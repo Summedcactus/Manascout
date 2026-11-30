@@ -3,9 +3,6 @@
   "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
   "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
   "multiverse_ids": [],
-  "resource_id": "6E2563539E9F655E72FB890E5F3DADB875B955F950DB271BC8B2190C3E6ADE01",
-  "tcgplayer_id": 693039,
-  "cardmarket_id": 898542,
   "name": "Smaug the Magnificent",
   "lang": "en",
   "released_at": "2026-08-14",
@@ -103,7 +100,6 @@
   "promo": false,
   "reprint": false,
   "variation": false,
-  "set_id": "59218c23-cb7a-4fde-9cff-3f2f71af1308",
   "set": "hob",
   "set_name": "The Hobbit",
   "set_type": "expansion",
@@ -115,7 +111,6 @@
   "collector_number": "249",
   "digital": false,
   "rarity": "mythic",
-  "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
   "artist": "Ted Nasmith",
   "artist_ids": [
     "0228be22-0e84-4cb9-bf9b-658f21e19ae6"
