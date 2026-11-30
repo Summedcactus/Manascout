@@ -55,7 +55,7 @@ test("Contact is crawlable with noindex and all sitemap targets are clean", () =
   assert.ok(contact.includes(`<link rel="canonical" href="${origin}/contact/">`));
   const targets = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
   assert.equal(new Set(targets).size, targets.length);
-  assert.equal(targets.length, guideCount + 5);
+  assert.equal(targets.length, guideCount + 6);
   assert.deepEqual(targets.filter(url => url.startsWith(origin + "/deck/")), [origin + "/deck/"]);
   assert.ok(targets.every(url => url.startsWith(origin + "/") && !/[?#]/.test(url)));
   assert.ok(!targets.includes(origin + "/contact/"));
@@ -68,6 +68,7 @@ test("prepared analytics uses canonical Deck Studio page identity for handoffs",
   const location = new URL(origin + "/deck/?card=Private+card&printing=uuid&finish=foil#restore");
   const adapter = createPlausibleAdapter({ enabled: true, provider: "plausible", domain: location.hostname }, {
     location, navigator: {}, document: { referrer: "" },
+    getCkyConsent: () => ({ isUserActionCompleted: true, categories: { analytics: true } }),
     fetch(_url, init) { sent.push(JSON.parse(init.body)); }
   });
   adapter.pageview();

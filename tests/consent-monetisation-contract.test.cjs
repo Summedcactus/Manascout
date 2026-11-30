@@ -44,7 +44,7 @@ const consent = (advertisement, analytics = false, acted = true) => ({
 
 test("each public page has exactly one approved CMP tag first and one native settings button", () => {
   const pages = ["index.html", "404.html",
-    ...["about", "card", "contact", "deck", "privacy", "support", "terms"].map(dir => `${dir}/index.html`),
+    ...["about", "card", "contact", "deck", "original-mtg-printings", "privacy", "support", "terms"].map(dir => `${dir}/index.html`),
     ...catalogue.slugs.map(slug => `card/${slug}/index.html`)];
   for (const path of pages) {
     const html = read(path);
@@ -115,7 +115,7 @@ test("revoking advertisement consent stops the active provider on document reloa
 });
 
 test("only published editorial routes are eligible, even on approved consent", () => {
-  for (const pathname of ["/", "/deck/", "/privacy/", "/terms/", "/about/", "/contact/", "/support/",
+  for (const pathname of ["/", "/deck/", "/privacy/", "/terms/", "/about/", "/contact/", "/support/", "/original-mtg-printings/",
     "/404", "/404.html", "/google230ea5a7f96d4db1.html", "/card/missing/", "/card/sol-ring/extra"]) {
     const page = browser({ pathname, config: approved, state: consent(true) });
     start(page.environment);
