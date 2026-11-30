@@ -34,10 +34,11 @@
     guide_deck_start:{guide:oneOf(GUIDES),commander_seeded:bool},
     deck_generation_start:{deck_format:oneOf(FORMATS),primary_style:oneOf(STYLES),commander_seeded:bool,bracket_selected:integer(1,5)},
     deck_generation_complete:{deck_format:oneOf(FORMATS),primary_style:oneOf(STYLES),commander_seeded:bool,result:oneOf(['success','failure','cancelled'])},
-    merchant_exit:{merchant:oneOf(MERCHANTS),guide,exact_printing:bool,finish:oneOf(FINISHES)}
+    merchant_exit:{merchant:oneOf(MERCHANTS),guide,exact_printing:bool,finish:oneOf(FINISHES)},
+    support_exit:{surface:oneOf(['support']),provider:oneOf(['kofi'])}
   });
   for(const schema of Object.values(schemas))Object.freeze(schema);
-  const MAPPING=Object.freeze({search_success:'Search Success',exact_printing_select:'Exact Printing Select',guide_compare_start:'Compare Started',printing_table_select:'Printing Table Select',finish_switch:'Finish Switch',printing_difference_expand:'Printing Difference Expand',comparison_save:'Comparison Save',comparison_share:'Comparison Share',deck_import_complete:'Deck Import Complete',deck_export:'Deck Export',cotw_inspect:'COTW Inspect',cotw_deck_start:'COTW Deck Start',deck_studio_open:'Deck Studio Open',guide_deck_start:'Guide Deck Start',deck_generation_start:'Deck Generation Start',deck_generation_complete:'Deck Generation Complete',merchant_exit:'Merchant Exit'});
+  const MAPPING=Object.freeze({search_success:'Search Success',exact_printing_select:'Exact Printing Select',guide_compare_start:'Compare Started',printing_table_select:'Printing Table Select',finish_switch:'Finish Switch',printing_difference_expand:'Printing Difference Expand',comparison_save:'Comparison Save',comparison_share:'Comparison Share',deck_import_complete:'Deck Import Complete',deck_export:'Deck Export',cotw_inspect:'COTW Inspect',cotw_deck_start:'COTW Deck Start',deck_studio_open:'Deck Studio Open',guide_deck_start:'Guide Deck Start',deck_generation_start:'Deck Generation Start',deck_generation_complete:'Deck Generation Complete',merchant_exit:'Merchant Exit',support_exit:'Support Exit'});
   function validate(event,properties){
     try{
       if(typeof event!=='string'||!Object.hasOwn(schemas,event)||!properties||typeof properties!=='object'||Array.isArray(properties))return null;
@@ -72,7 +73,7 @@
   }
   function canonicalPath(path){
     if(typeof path!=='string')return null;
-    if(['/', '/card/', '/about/', '/deck/', '/contact/', '/privacy/', '/terms/'].includes(path))return path;
+    if(['/', '/card/', '/about/', '/deck/', '/contact/', '/privacy/', '/support/', '/terms/'].includes(path))return path;
     const m=path.match(/^\/card\/([a-z0-9-]+)\/$/);return m&&GUIDES.includes(m[1])?path:null;
   }
   const productionHosts=['manascout.co.uk','www.manascout.co.uk'];
@@ -150,6 +151,11 @@
     const config=root.ManaScoutAnalyticsConfig||{};
     const adapter=createPlausibleAdapter(config)||createGA4Adapter(config)||createDebugAdapter(config);
     root.ManaScoutAnalytics=createTracker({adapter});
+    if (adapter && root.location?.pathname === '/support/') {
+      root.document.querySelector('a[data-support-provider="kofi"]')?.addEventListener('click', () => {
+        root.ManaScoutAnalytics.track('support_exit', {surface:'support',provider:'kofi'});
+      });
+    }
     // One canonical pageview per document load, no automatic SPA/history observers.
     if(adapter?.pageview)adapter.pageview();
   }

@@ -146,6 +146,17 @@
 .deck-studio .ds-footer > span:first-child { white-space: nowrap; }
 .deck-studio .ds-footer > span:first-child > span { color: var(--ds-accent-text); margin-inline: 4px; }
 .deck-studio .ds-footer a:hover { text-decoration: underline; }
+.deck-studio .ds-footer .cky-banner-element {
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.deck-studio .ds-footer .cky-banner-element:hover { text-decoration: underline; }
+.deck-studio .ds-footer .cky-banner-element:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .deck-studio .ds-mobile-nav { grid-area: sections; }
 .deck-studio .ds-noscript { margin: 10px 24px; font-size: 12px; color: var(--ds-linen); }
 .deck-studio .ds-noscript a { text-decoration: underline; }

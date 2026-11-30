@@ -3633,7 +3633,8 @@ span:last-child {
   flex: 0 0 auto;
 }
 
-.footer a {
+.footer a,
+.footer .cky-banner-element {
   margin-left: 16px;
 
   color:
@@ -3645,9 +3646,24 @@ span:last-child {
     color .15s ease;
 }
 
-.footer a:hover {
+.footer a:hover,
+.footer .cky-banner-element:hover {
   color:
     var(--text);
+}
+
+.footer .cky-banner-element {
+  min-height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.footer .cky-banner-element:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
 }
 
 
@@ -4377,7 +4393,8 @@ span:last-child {
     margin-top: 14px;
   }
 
-  .footer a {
+  .footer a,
+  .footer .cky-banner-element {
     margin-left: 0;
     margin-right: 16px;
 
