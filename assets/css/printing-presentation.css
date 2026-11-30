@@ -101,6 +101,12 @@
 .ms-physical[data-surface="rainbowfoil"] .ms-physical-reflection {
   background: linear-gradient(115deg, transparent 19%, #f68c9e6b 31%, #f7d58157 40%, #aceba95c 48%, #85dcf579 55%, #c3a2f866 63%, transparent 76%) var(--card-x) var(--card-y) / 160% 155%;
 }
+.ms-physical[data-surface="gleaminggold"] .ms-physical-reflection {
+  background:
+    linear-gradient(116deg, transparent 22%, #a46a302f 36%, #eebb6566 47%, #ffebac90 52%, #c68b4345 59%, transparent 73%) var(--card-x) var(--card-y) / 185% 155%,
+    radial-gradient(ellipse 62% 70% at var(--card-x) var(--card-y), #dab36c33, transparent 82%);
+  opacity: calc(.56 + var(--incidence, 0) * .28);
+}
 .ms-physical[data-surface="stepandcompleat"] .ms-physical-reflection {
   background:
     repeating-conic-gradient(from 45deg, #cfb1d84d 0% 10%, #0000 10% 33%, #efc0c356 33% 42%, #0000 42% 50%) 0 0 / 24px 34px,

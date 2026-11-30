@@ -2037,6 +2037,55 @@
   .weekly-theme-cosmic .weekly-scene::after { transform: none; }
 }
 
+/* Week 010 — reflected gold and sparse embers behind the card. */
+.weekly-theme-hoard {
+  --weekly-idle-z: 16px;
+  background: radial-gradient(ellipse at 20% 59%, #302216, #18120f 51%, #0d0b0c 83%);
+  border-color: #ae80524d;
+}
+.weekly-theme-hoard::before,
+.weekly-theme-hoard::after { content: none; }
+.weekly-theme-hoard :is(.weekly-card-column, .weekly-story) { background: transparent; }
+.weekly-theme-hoard .weekly-scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 11% 27%, #ffcc6880 0 1px, transparent 2px),
+    radial-gradient(circle at 35% 82%, #efad5d70 0 1px, transparent 2px),
+    radial-gradient(circle at 21% 74%, #e9995270 0 1.2px, transparent 2.4px),
+    radial-gradient(circle at 47% 44%, #eab36666 0 .8px, transparent 1.7px),
+    radial-gradient(ellipse at 23% 71%, #b4753738, transparent 43%);
+}
+.weekly-theme-hoard .weekly-card-halo {
+  background: radial-gradient(ellipse, #b786476b, #8f633d33 51%, transparent 73%);
+  animation: none;
+  opacity: .56;
+}
+.weekly-theme-hoard .weekly-card-halo::after { content: none; }
+.weekly-theme-hoard .weekly-story h3 { color: #f7eadd; }
+.weekly-theme-hoard .weekly-story::before { background: linear-gradient(90deg, #d7a26085, transparent); }
+[data-weekly-panel-theme="hoard"] .weekly-edition-badge,
+.weekly-theme-hoard :is(.weekly-kicker, .weekly-printing, .weekly-printing-detail, .weekly-source a) { color: #e3bd89; }
+[data-weekly-panel-theme="hoard"] .weekly-edition-badge { border-color: #b9885566; background: #251b14; }
+.weekly-theme-hoard .weekly-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 24px 18px; }
+.weekly-theme-hoard .weekly-actions a {
+  display: grid;
+  place-items: center;
+  flex: 1 1 205px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid #b9885599;
+  border-radius: 8px;
+  color: #eed6b6;
+  background: #211912;
+  font-weight: 700;
+  text-align: center;
+}
+.weekly-theme-hoard .weekly-actions .weekly-inspect { color: #23170e; background: #e1b477; }
+.weekly-theme-hoard .weekly-actions a:hover { border-color: #f4d7a5; }
+.weekly-theme-hoard .weekly-actions a:focus-visible { outline: 2px solid #f4d7a5; outline-offset: 3px; }
+
 .weekly-physical .ms-physical-shell { background: #08080c; }
 .weekly-physical .ms-physical-face > img { border-radius: inherit; }
 .weekly-physical[data-weekly-art-ready="false"] :is(.ms-physical-edge, .ms-physical-reflection) { visibility: hidden; }

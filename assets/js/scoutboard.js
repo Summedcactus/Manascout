@@ -987,6 +987,36 @@
   /* Card of the Week — validate the active explicit profile before any changes.
      API failures retain the independent static image and catalogue link. */
 
+  const weeklyProfiles = {
+    "j25/35": {
+      identity: { id: "8810b817-7349-468b-bcca-ba0843bbc852", name: "Cynette, Jelly Drover", artist: "Daisuke Tatsuma", lang: "en" },
+      games: ["paper"], finishes: ["nonfoil"], finishCount: 1
+    },
+    "mh3/383": {
+      identity: { name: "Ulamog, the Defiler", artist: "Vincent Proce" },
+      finishes: ["foil"], promo_types: ["concept"], excludedPromos: ["serialized"]
+    },
+    "spm/271": {
+      identity: { id: "61b28030-6d05-429e-a4eb-fceead3f7b18", name: "Cosmic Spider-Man", artist: "Zoltan Boros", lang: "en", rarity: "mythic" },
+      games: ["paper"], finishes: ["foil", "nonfoil"], frame_effects: ["extendedart"], foilSurface: "foil"
+    },
+    "hob/249": {
+      identity: { id: "43c56e15-ba46-4a27-b9b0-55cde9f8c933", oracle_id: "c53b7602-5e36-4900-896c-844bf6eac22e", name: "Smaug the Magnificent", set_name: "The Hobbit", artist: "Ted Nasmith", lang: "en", rarity: "mythic" },
+      games: ["paper"], finishes: ["foil"], finishCount: 1,
+      promo_types: ["poster", "headliner", "gleaminggold", "universesbeyond"], foilSurface: "gleaminggold"
+    }
+  };
+
+  function matchesWeeklyProfile(card, profile) {
+    return !!card && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(card.id || "") &&
+      Object.entries(profile.identity).every(([field, value]) => card[field] === value) &&
+      ["games", "finishes", "promo_types", "frame_effects"].every(field => !profile[field] ||
+        (Array.isArray(card[field]) && profile[field].every(value => card[field].includes(value)))) &&
+      (!profile.finishCount || card.finishes.length === profile.finishCount) &&
+      !profile.excludedPromos?.some(value => card.promo_types?.includes(value)) &&
+      (!profile.foilSurface || presentation.surface(card, "foil") === profile.foilSurface);
+  }
+
   async function loadWeekly() {
     if (!weekly) {
       return;
@@ -1029,16 +1059,8 @@
 
       if (weekly.dataset.weeklyCard && card.name !== weekly.dataset.weeklyCard) throw new Error("Active weekly identity mismatch.");
       if (weekly.dataset.weeklyId && card.id !== weekly.dataset.weeklyId) throw new Error("Active weekly printing mismatch.");
-      const isCynette = set === "j25" && number === "35";
-      const validCynette = isCynette && card.id === "8810b817-7349-468b-bcca-ba0843bbc852" && card.name === "Cynette, Jelly Drover" && card.artist === "Daisuke Tatsuma" && card.lang === "en" && card.games?.includes("paper") && card.finishes?.length === 1 && card.finishes[0] === "nonfoil";
-      const validEldrazi = set === "mh3" && number === "383" && card.name === "Ulamog, the Defiler" && card.artist === "Vincent Proce" && card.finishes?.includes("foil") && card.promo_types?.includes("concept") && !card.promo_types?.includes("serialized");
-      const isCosmic = set === "spm" && number === "271";
-      const validCosmic = isCosmic && card.name === "Cosmic Spider-Man" && card.artist === "Zoltan Boros" &&
-        card.lang === "en" && card.games?.includes("paper") && card.rarity === "mythic" &&
-        card.frame_effects?.includes("extendedart") && card.finishes?.includes("foil") && card.finishes.includes("nonfoil") &&
-        presentation.surface(card, "foil") === "foil";
-      const validId = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(card.id || "");
-      if (!validId || !(validCosmic || validCynette || validEldrazi)) {
+      const profile = weeklyProfiles[`${set}/${number}`];
+      if (!profile || !matchesWeeklyProfile(card, profile)) {
         throw new Error("Featured artwork/treatment mismatch; retaining the exact static fallback.");
       }
       if (!card.name || !card.set_name || !cardImage(card)) throw new Error("Incomplete featured record; retaining static identity.");
@@ -1070,6 +1092,7 @@
 
       if (
         weeklyLink &&
+        weekly.dataset.weeklyGuideAvailable !== "true" &&
         card.id
       ) {
         weeklyLink.href =
@@ -1216,17 +1239,15 @@
           { cache: true }
         );
 
+      const profile = weeklyProfiles[`${key.code}/${key.number}`];
       if (
         norm(card.set) !== key.code ||
-        String(
-          card.collector_number
-        ) !== key.number ||
-        norm(card.name) !==
-          norm(entry.card)
+        String(card.collector_number) !== key.number ||
+        norm(card.name) !== norm(entry.card) ||
+        (entry.printingId && card.id !== entry.printingId) ||
+        (profile && !matchesWeeklyProfile(card, profile))
       ) {
-        throw new Error(
-          "Archived printing did not match its entry"
-        );
+        throw new Error("Archived printing did not match its entry");
       }
 
       link.href =
@@ -1373,10 +1394,10 @@
           "a"
         );
 
-      link.href =
-        linkToCard(
-          entry.card
-        );
+      const archivedPrinting = entry.printingId && entry.finish
+        ? { id: entry.printingId, finishes: [entry.finish] }
+        : null;
+      link.href = linkToCard(entry.card, archivedPrinting);
 
       link.textContent =
         `Week ${String(entry.week).padStart(3, "0")}` +

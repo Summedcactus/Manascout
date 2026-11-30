@@ -7,7 +7,7 @@ const cards = require('./fixtures/phase10-printings.json');
 const specialFinishes = {
   surgefoil: 'Surge Foil', galaxyfoil: 'Galaxy Foil', halofoil: 'Halo Foil',
   confettifoil: 'Confetti Foil', textured: 'Textured Foil', rainbowfoil: 'Rainbow Foil',
-  stepandcompleat: 'Step-and-Compleat Foil'
+  stepandcompleat: 'Step-and-Compleat Foil', gleaminggold: 'Gleaming Gold Foil'
 };
 const css = fs.readFileSync('assets/css/printing-presentation.css', 'utf8');
 for (const [value, label] of Object.entries(specialFinishes)) test(`${label} requires a verified foil treatment and gets its own paint`, () => {
