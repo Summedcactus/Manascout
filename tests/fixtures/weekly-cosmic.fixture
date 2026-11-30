@@ -1,0 +1,172 @@
+      <section
+        class="scoutboard-panel"
+        id="scoutboard-panel-weekly" data-weekly-panel-theme="cosmic"
+        aria-labelledby="weekly-heading"
+      >
+
+        <div class="scoutboard-panel-heading">
+
+          <div>
+
+            <p class="scoutboard-kicker">
+              CARD OF THE WEEK · WEEK 009
+            </p>
+
+            <h3 id="weekly-heading">
+              Cosmic Spider-Man in zero gravity
+            </h3>
+
+            <p>
+              An extended-art foil from Marvel’s Spider-Man and a five-colour commander for Spider decks.
+            </p>
+
+          </div>
+
+          <span class="weekly-edition-badge">
+            WEEK 009
+          </span>
+
+        </div>
+
+
+        <article class="weekly-card-feature weekly-physical weekly-theme-cosmic" id="card-of-the-week"
+          data-weekly-card="Cosmic Spider-Man" data-weekly-week="9" data-weekly-id="61b28030-6d05-429e-a4eb-fceead3f7b18"
+          data-weekly-guide-available="false" data-weekly-set="spm" data-weekly-number="271"
+          data-weekly-artist="Zoltan Boros" data-weekly-finish="foil" data-weekly-theme="cosmic-zero-gravity" data-weekly-art-ready="false">
+          <div class="weekly-scene cosmic-depth" aria-hidden="true"></div>
+          <div class="weekly-card-column">
+            <svg class="weekly-cosmic-filaments" viewBox="0 0 440 560" fill="none" aria-hidden="true" focusable="false">
+              <path d="M4 160 C88 164 104 89 183 55 S336 70 422 14"/>
+              <path d="M12 516 C124 460 211 546 296 464 S364 337 438 334"/>
+            </svg>
+            <div class="weekly-card-stage ms-physical" data-ms-physical-scene data-ms-physical="61b28030-6d05-429e-a4eb-fceead3f7b18" data-surface="foil">
+              <div class="weekly-card-halo" aria-hidden="true"></div>
+              <div class="weekly-card-rest-shadow" aria-hidden="true"></div>
+              <div class="weekly-card-float">
+                <div class="weekly-card-shell ms-physical-shell" id="weekly-card-shell">
+                  <div class="weekly-card-face ms-physical-face">
+                    <div class="weekly-card-placeholder" id="card-week-placeholder"><small>COSMIC SPIDER-MAN · SPM #271<br>Artwork unavailable. The exact printing link is below.</small></div>
+                    <img id="card-week-image" class="weekly-card-image" src="https://cards.scryfall.io/normal/front/6/1/61b28030-6d05-429e-a4eb-fceead3f7b18.jpg?1783905267" alt="Cosmic Spider-Man, Marvel’s Spider-Man SPM #271, extended art by Zoltan Boros, traditional foil" loading="lazy" decoding="async" width="488" height="680">
+                    <div class="ms-physical-reflection" aria-hidden="true"></div>
+                    <div class="ms-physical-edge" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="weekly-printing" id="card-week-printing">MARVEL’S SPIDER-MAN · SPM #271</p>
+            <p class="weekly-printing-detail">EXTENDED ART · TRADITIONAL FOIL · MYTHIC RARE · ZOLTAN BOROS</p>
+          </div>
+          <div class="weekly-story">
+            <p class="weekly-kicker">FIVE-COLOUR SPIDERS</p>
+            <h3>Cosmic Spider-Man</h3>
+            <p class="weekly-intro">At the beginning of combat on your turn, Cosmic Spider-Man gives your other Spiders flying, first strike, trample, lifelink and haste. In a five-colour Spider deck, even a Spider you just cast can join a sudden aerial attack.</p>
+            <div class="weekly-actions">
+              <a class="weekly-build" data-cotw-action="deck" href="/deck/?card=Cosmic%20Spider-Man&amp;printing=61b28030-6d05-429e-a4eb-fceead3f7b18&amp;finish=foil&amp;set=spm&amp;number=271&amp;source=cotw&amp;intent=commander">Build a deck with Cosmic Spider-Man</a>
+              <a class="weekly-inspect" id="card-week-link" data-cotw-action="inspect" href="/?q=Cosmic%20Spider-Man&amp;printing=61b28030-6d05-429e-a4eb-fceead3f7b18&amp;finish=foil&amp;source=cotw">Inspect exact printing</a>
+            </div>
+            <p>SPM #271 is the mythic extended-art printing of this legendary Spider Human Hero. Zoltan Boros’s artwork appears in both nonfoil and traditional foil, with the foil featured here.</p>
+            <p class="weekly-source"><a href="https://scryfall.com/card/spm/271/cosmic-spider-man">Scryfall catalogue record for SPM #271</a></p>
+          </div>
+        </article>
+
+
+        <!-- WEEKLY ARCHIVE -->
+        <!-- Future JS can use this JSON for weekly navigation -->
+
+        <script
+          id="card-week-archive-data"
+          type="application/json"
+        >{
+  "currentWeek": 9,
+  "entries": [
+    {
+      "week": 1,
+      "card": "Thassa, Deep-Dwelling",
+      "set": "Theros Beyond Death",
+      "collectorNumber": "261",
+      "status": "archived"
+    },
+    {
+      "week": 2,
+      "card": "Rhystic Study",
+      "set": "Wilds of Eldraine: Enchanting Tales",
+      "collectorNumber": "71",
+      "status": "archived"
+    },
+    {
+      "week": 3,
+      "card": "Wildfire",
+      "set": "Urza's Saga",
+      "collectorNumber": "228",
+      "status": "archived"
+    },
+    {
+      "week": 4,
+      "card": "Edgar Markov",
+      "set": "Innistrad Remastered",
+      "collectorNumber": "328",
+      "artist": "Betty Jiang",
+      "theme": "blood-moon-court",
+      "status": "archived"
+    },
+    {
+      "week": 5,
+      "card": "Mystic Sanctuary",
+      "set": "Secret Lair Drop",
+      "collectorNumber": "2143",
+      "artist": "Amélie Fléchais",
+      "theme": "sanctuary-tide",
+      "status": "archived"
+    },
+    {
+      "week": 6,
+      "card": "Cabal Coffers",
+      "displayName": "Minas Morgul",
+      "set": "Tales of Middle-earth Commander",
+      "setCode": "ltc",
+      "collectorNumber": "390",
+      "artist": "Sean Vo",
+      "treatment": "Surge Foil",
+      "theme": "morgul-shadow",
+      "status": "archived"
+    },
+    {
+      "week": 7,
+      "card": "Ulamog, the Defiler",
+      "set": "Modern Horizons 3",
+      "setCode": "mh3",
+      "collectorNumber": "383",
+      "artist": "Vincent Proce",
+      "treatment": "Traditional foil",
+      "theme": "eldrazi-void",
+      "status": "archived"
+    },
+    {
+      "week": 8,
+      "card": "Cynette, Jelly Drover",
+      "set": "Foundations Jumpstart",
+      "setCode": "j25",
+      "collectorNumber": "35",
+      "printingId": "8810b817-7349-468b-bcca-ba0843bbc852",
+      "artist": "Daisuke Tatsuma",
+      "treatment": "Nonfoil",
+      "theme": "ocean-jellyfish",
+      "status": "archived"
+    },
+    {
+      "week": 9,
+      "card": "Cosmic Spider-Man",
+      "set": "Marvel's Spider-Man",
+      "setCode": "spm",
+      "collectorNumber": "271",
+      "printingId": "61b28030-6d05-429e-a4eb-fceead3f7b18",
+      "artist": "Zoltan Boros",
+      "treatment": "Extended Art",
+      "finish": "foil",
+      "theme": "cosmic-zero-gravity",
+      "status": "current"
+    }
+  ]
+}</script>
+
+      </section>

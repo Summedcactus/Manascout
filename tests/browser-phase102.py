@@ -132,6 +132,8 @@ def audit(browser, base, width, directory):
     context = browser.new_context(viewport={"width": width, "height": 900}, is_mobile=mobile, has_touch=mobile)
     context.route("https://api.scryfall.com/**", lambda route: route.abort())
     context.route("https://cards.scryfall.io/**", lambda route: route.abort())
+    context.route("https://cdn-cookieyes.com/**",
+                  lambda route: route.fulfill(content_type="application/javascript", body=""))
     page = context.new_page()
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))

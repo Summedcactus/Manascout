@@ -125,7 +125,7 @@ def visual_checks(browser, base, artwork, screenshots):
             page.goto(base + "/")
             selector = "#card-of-the-week"
             expect(page.locator(selector)).to_have_attribute("data-weekly-printing-id", WEEKLY["id"])
-            expect(page.locator(f"{selector} [data-surface]")).to_have_attribute("data-surface", "foil")
+            expect(page.locator(f"{selector} [data-surface]")).to_have_attribute("data-surface", "gleaminggold")
             expect(page.locator(".ms-edge-atmosphere")).to_be_attached()
             finish_initial(page, calls)
             assert page.evaluate("document.documentElement.scrollWidth") <= width

@@ -40,7 +40,8 @@ class ArtworkStructure(HTMLParser):
 
 
 structure = ArtworkStructure(html)
-card = json.loads((ROOT / 'tests/fixtures/cosmic-spider-man.json').read_text())
+records = json.loads((ROOT / 'docs/phase6-search-growth.json').read_text())['new_guides']['smaug-the-magnificent']['records']
+card = next(card for card in records if card['collector_number'] == '249')
 assert card['image_uris']['normal'] == structure.image_urls['card-week-image']
 assert 'ms-physical-edge' in structure.layers
 assert 'ms-physical-reflection' in structure.layers
@@ -72,9 +73,9 @@ validate_css(home)
 validate_css(physical)
 keyframes = re.findall(r'@keyframes\s+([\w-]+)', home)
 assert len(keyframes) == len(set(keyframes)), 'Duplicate homepage keyframes'
-assert 'data-weekly-set="spm"' in html and 'data-weekly-number="271"' in html
-assert card['scryfall_uri'].split('?')[0] in html
-assert 'Zoltan Boros' in html and 'EXTENDED ART · TRADITIONAL FOIL · MYTHIC RARE' in html
+assert 'data-weekly-set="hob"' in html and 'data-weekly-number="249"' in html
+assert card['source'] in html
+assert 'Ted Nasmith' in html and 'GLEAMING GOLD FOIL · MYTHIC RARE' in html
 assert 'perspective: 950px' in physical and 'rotateX(var(--rx' in physical and 'rotateY(var(--ry' in physical
 eldrazi = home.split('/* Week 007', 1)[1]
 assert 'saturate(' not in eldrazi and 'brightness(' not in eldrazi
