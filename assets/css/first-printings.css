@@ -1,0 +1,76 @@
+.first-printings .hero.compact {
+  min-height: 0;
+  padding-block: clamp(2.25rem, 6vw, 4.75rem) 2rem;
+}
+.first-printings .hero::after {
+  display: none;
+}
+.first-printings-byline,
+.first-printings-note {
+  font-size: .875rem;
+}
+.first-printings-steps {
+  margin-block: 0 1.25rem;
+  padding-inline-start: 1.25rem;
+}
+.first-printings-steps li {
+  margin-block: .6rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.first-printings-steps strong,
+.first-printings-records dt,
+.first-printings-specimens strong {
+  color: var(--text);
+}
+.first-printings-specimens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 232px), 1fr));
+  gap: 1rem;
+}
+.first-printings-specimens figure {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #17191f;
+}
+.first-printings-specimen {
+  display: grid;
+  align-content: space-between;
+  min-height: 105px;
+  margin-bottom: .75rem;
+  padding: .65rem;
+  border: 2px solid #a89983;
+  border-radius: 9px;
+  background: #24211e;
+  color: #f1e9da;
+  font-size: .75rem;
+  letter-spacing: .08em;
+}
+.first-printings-specimen span:last-child {
+  padding-top: .4rem;
+  border-top: 1px solid #a89983;
+  font-size: .68rem;
+}
+.first-printings-specimens figcaption {
+  color: var(--muted);
+  line-height: 1.6;
+}
+.first-printings-records > div {
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+.first-printings-records dt {
+  margin-bottom: .4rem;
+  font-size: 1.12rem;
+  font-weight: 700;
+}
+.first-printings-records dd {
+  margin: 0;
+}
+.first-printings main a {
+  color: #e6a9b2;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
