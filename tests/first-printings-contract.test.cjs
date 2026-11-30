@@ -19,14 +19,14 @@ test('the indexable collector resource has a canonical, static archive entry and
 
 test('static reference pairs distinguish release, catalogue number and physical evidence', () => {
   const examples = [
-    ['sol-ring', 'lea/269', '1993-08-05', 'Mark Tedin'],
-    ['black-lotus', 'lea/232', '1993-08-05', 'Christopher Rush'],
-    ['brainstorm', 'ice/61', '1995-06-03', 'Christopher Rush'],
-    ['force-of-will', 'all/28', '1996-06-10', 'Terese Nielsen'],
-    ['arcane-signet', 'eld/331', '2019-10-04', 'Dan Murayama Scott']
+    ['sol-ring', 'Sol Ring', 'lea/269', '1993-08-05', 'Mark Tedin'],
+    ['black-lotus', 'Black Lotus', 'lea/232', '1993-08-05', 'Christopher Rush'],
+    ['brainstorm', 'Brainstorm', 'ice/61', '1995-06-03', 'Christopher Rush'],
+    ['force-of-will', 'Force of Will', 'all/28', '1996-06-10', 'Terese Nielsen'],
+    ['arcane-signet', 'Arcane Signet', 'eld/331', '2019-10-04', 'Dan Murayama Scott']
   ];
-  for (const [slug, number, date, artist] of examples) {
-    const [detail] = [...page.matchAll(/<dt>.*?<\/dd>/gs)].map(m => m[0]).filter(example => example.includes(`/card/${slug}/`));
+  for (const [slug, name, number, date, artist] of examples) {
+    const [detail] = [...page.matchAll(/<dt>.*?<\/dd>/gs)].map(m => m[0]).filter(example => example.split('</dt>')[0].includes(name));
     assert.ok(detail);
     for (const value of [`https://scryfall.com/card/${number}`, `datetime="${date}"`, artist, 'Nonfoil']) {
       assert.ok(detail.includes(value), `${slug}: ${value}`);
@@ -37,6 +37,8 @@ test('static reference pairs distinguish release, catalogue number and physical 
   assert.match(page, /Brawl decks/);
   assert.match(page, /Schematic examples/);
   assert.equal((page.match(/<figcaption>/g) || []).length, 2);
+  const links = [...page.matchAll(/href="\/card\/([a-z-]+)\/"/g)].map(match => match[1]);
+  assert.deepEqual(links, ['black-lotus', 'brainstorm', 'force-of-will', 'dark-ritual', 'swords-to-plowshares']);
 });
 
 test('Smaug explicitly distinguishes the headliner production estimate from discovered copies', () => {

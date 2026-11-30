@@ -62,15 +62,15 @@ def static_resource(browser, base, shots, width):
         expect(page.get_by_role("heading", level=1)).to_have_text("Original MTG printings")
         expect(page.locator('link[rel="canonical"]')).to_have_attribute("href", ORIGIN + RESOURCE)
         expect(page.get_by_text("331 · ELD · EN")).to_be_visible()
-        expect(page.locator(".first-printings-records dt a")).to_have_count(5)
+        expect(page.locator(".first-printings-records dt")).to_have_count(5)
         expect(page.locator("time")).to_have_count(5)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
         assert any(url.endswith("/first-printings.css") and status == 200 for url, status in local_assets)
         assert all(status < 400 for _, status in local_assets), local_assets
         if shots:
             page.screenshot(path=shots / f"first-printings-{width}.png", full_page=True)
-        page.get_by_role("link", name="Sol Ring", exact=True).click()
-        expect(page).to_have_url(base + "/card/sol-ring/")
+        page.get_by_role("link", name="Brainstorm", exact=True).click()
+        expect(page).to_have_url(base + "/card/brainstorm/")
         expect(page.get_by_role("heading", level=1)).to_be_visible()
     print(f"PASS {width}px keyboard discovery, static reference and exact guide link with JS disabled", flush=True)
 

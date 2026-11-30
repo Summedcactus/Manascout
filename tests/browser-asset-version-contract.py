@@ -107,7 +107,7 @@ def product_flows(browser, base, width, artwork, manifest):
         check_layout()
         go("/original-mtg-printings/")
         expect(page.get_by_role("heading", level=1)).to_have_text("Original MTG printings")
-        expect(page.locator(".first-printings-records dt a")).to_have_count(5)
+        expect(page.locator(".first-printings-records dt")).to_have_count(5)
         assert any("first-printings.css" in response.url for response in assets)
         assert not local_errors and not page_errors, (local_errors, page_errors)
         assert assets and any(response.request.resource_type == "stylesheet" for response in assets)
