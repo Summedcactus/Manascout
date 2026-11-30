@@ -125,8 +125,8 @@ Phase 1 implementation is committed on DEVELOPMENT; publication remains manual. 
 - [x] T02 Audit generator payoff/enabler compatibility with representative commanders. Assess output strategy and draw/ramp/interaction; preserve honest bracket/price qualifications. Do not market role counts as proof of deck quality.
 - [ ] T03 Verify HTTP/HTTPS behavior and plan draft recovery before HTTPS enforcement. Hosting changes remain manual under repository rules.
 - [ ] T04 Obtain missing indexing/Google-selected-canonical and private AdSense evidence through available authorized access. Keep unknowns recorded; no paid Windsor upgrade is required merely to provide exports from native GSC.
-- [ ] T05 **Partially implemented, Phase 6.1 (17 November 2026):** bounded core/COTW/deck-generation events, an opt-in Plausible adapter and canonical pageviews are implemented and tested; production collection is PREPARED-BUT-DISABLED. Owner account/site configuration, activation verification and completed-support measurement remain pending. See [product analytics](product-analytics.md). See [US search growth](us-search-growth.md). Establish a small privacy-appropriate event schema: successful search, compare selection, saved shortlist, deck import/export, merchant exit and completed support. Do not collect raw deck contents, emails or unrestricted search strings by default.
-- [ ] T06 Add an About/methodology explanation: real operator, what data comes from where, recommendation criteria, price limitations and correction route. Never invent personal experience or credentials.
+- [ ] T05 **Partially implemented, Phase 6.1 (17 November 2026):** bounded core/COTW/deck-generation events, an opt-in Plausible adapter and canonical pageviews are implemented and tested; production collection is PREPARED-BUT-DISABLED. Owner account configuration and activation verification remain pending. Growth Prompt 2 adds a bounded support exit event. Payment completion stays with Ko-fi. See [product analytics](product-analytics.md). See [US search growth](us-search-growth.md). Establish a small privacy-appropriate event schema: successful search, compare selection, saved shortlist, deck import/export, merchant exit and support exit. Do not collect raw deck contents, emails or unrestricted search strings by default.
+- [x] T06 About and the editorial method shipped in Growth Prompt 1. The page describes ManaScout’s research sources, verification process, caveats and corrections route.
 
 ### Whole-site usefulness and presentation
 
@@ -141,8 +141,8 @@ Phase 1 implementation is committed on DEVELOPMENT; publication remains manual. 
 
 - [x] T13 Add explicitly supported text/CSV deck import and export alongside existing JSON recovery. Preview matches; preserve set/number/finish where supplied; flag ambiguity. Never silently substitute an edition or overwrite an existing deck.
 - [x] T14 Provide useful sharing of selected printings/comparisons. Decide separately whether public deck storage is justified; do not imply browser-local decks are already publicly shareable.
-- [ ] T15 Add a restrained Support page once an actual owner-controlled payment destination exists. Offer voluntary one-off/monthly support; keep fan content free. No fake checkout or placeholder contribution counters.
-- [ ] T16 Prepare limited ad placements and accurate privacy/consent implementation tied to real AdSense setup. Verify approval/status separately; avoid activating a cluttered ad layout.
+- [x] T15 Growth Prompt 2 adds the Support page and owner’s public Ko-fi link. ManaScout remains free. Ko-fi handles any payment externally.
+- [ ] T16 CookieYes and the updated Privacy Policy are ready to go live with Growth Prompt 2. Infolinks is consent-gated and serving remains disabled pending approval. AdSense is not serving. See [monetisation setup](monetisation-setup.md).
 - [ ] T17 Prepare a truthful sponsor offering with actual audience metrics when available, a single labelled placement and written boundaries on editorial independence. Do not contact prospects without authorization.
 - [ ] T18 Record actual partner terms and tracking before treating Cardmarket or other outbound links as income-producing. Preserve the owner's vendor preferences.
 

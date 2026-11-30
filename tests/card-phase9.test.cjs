@@ -42,16 +42,17 @@ for (const [input, query, lookup] of [
 
 test("Week 009 has the verified foil profile and decorative effects are outside the artwork", () => {
   const archive = JSON.parse(home.match(/id="card-week-archive-data"[^>]*>([\s\S]*?)<\/script>/)[1]);
-  const featured = archive.entries.find(entry => entry.status === "current");
-  assert.equal(archive.currentWeek, 9);
+  const featured = archive.entries.find(entry => entry.week === 9);
+  assert.equal(featured.status, "archived");
+  const scene = readFileSync("tests/fixtures/weekly-cosmic.fixture", "utf8");
   assert.deepEqual([featured.card, featured.set, featured.collectorNumber, featured.artist, featured.treatment, featured.finish],
     [cosmic.name, cosmic.set_name, cosmic.collector_number, cosmic.artist, "Extended Art", "foil"]);
   assert.equal(featured.printingId, cosmic.id);
   assert.deepEqual(cosmic.finishes, ["nonfoil", "foil"]);
   assert.deepEqual(new Set(cosmic.color_identity), new Set("WUBRG"));
-  assert.match(home, /<svg class="weekly-cosmic-filaments"[^>]+aria-hidden="true"/);
-  assert.ok(home.indexOf('class="weekly-cosmic-filaments"') < home.indexOf('class="weekly-card-stage ms-physical"'));
-  assert.match(home, /class="weekly-card-face ms-physical-face"[\s\S]*?<img[^>]+id="card-week-image"[\s\S]*?class="ms-physical-reflection"/);
+  assert.match(scene, /<svg class="weekly-cosmic-filaments"[^>]+aria-hidden="true"/);
+  assert.ok(scene.indexOf('class="weekly-cosmic-filaments"') < scene.indexOf('class="weekly-card-stage ms-physical"'));
+  assert.match(scene, /class="weekly-card-face ms-physical-face"[\s\S]*?<img[^>]+id="card-week-image"[\s\S]*?class="ms-physical-reflection"/);
 });
 
 test("Week 009 refresh checks the exact catalogue profile and keeps the static fallback on mismatch", async () => {
@@ -70,7 +71,7 @@ test("Week 009 refresh checks the exact catalogue profile and keeps the static f
     response: cosmic, getScryfall: async () => context.response
   });
   vm.runInContext(source.slice(source.indexOf("  function linkToCard("), source.indexOf("  /* ========================================\n     HOMEPAGE / RESULT STATES")), context);
-  vm.runInContext(source.slice(source.indexOf("  async function loadWeekly()"), source.indexOf("  void loadWeekly();")), context);
+  vm.runInContext(source.slice(source.indexOf("  const weeklyProfiles ="), source.indexOf("  void loadWeekly();")), context);
   await context.loadWeekly();
   assert.equal(image.src, cosmic.image_uris.normal);
   assert.match(context.weeklyLink.href, /finish=foil/);

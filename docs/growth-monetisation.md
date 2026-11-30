@@ -97,3 +97,18 @@ The next growth decision should use the first cohort's 14- and 28-day results. I
 `python tests/run-deck-studio.py` passed 1,282 JavaScript cases and the static validators. `node --test tests/*-contract.test.cjs` passed 71 cases. `python scripts/sync-guide-catalogue.py --check` verified all 68 guides. A released-source comparison verified that all guide bodies apart from the byline, all editorial dates, and all prior sitemap entries and dates stayed intact.
 
 The localhost growth browser contract passed at 320, 390, 768, 1024, 1440 and 1920px. It checked About and its keyboard skip link, archive filters, four guides, Search, Cardmarket product and name-search links, Scryfall verification and Deck handoff. It observed zero analytics or ad requests. The existing Search and Scoutboard browser suites passed four and 15 checks respectively. Staged browser checks also passed with zero asset 404s. Catalogue responses and artwork came from saved fixtures.
+
+
+## Growth Prompt 2
+
+### Search evidence and experiment boundary
+
+The owner’s normal Google Web audit for 31 October–27 November 2026 recorded approximately 46 clicks, 3,877 impressions, 1.19% CTR and average position 9.48. The seven days ending 27 November recorded approximately 18 clicks, 1,699 impressions, 1.06% CTR and average position 8.49. The Smaug guide received roughly 132 impressions at position 8.8 in the latest seven days. Queries asked about the Gleaming Gold printing and how many copies had been printed or found. The repository supports the approximate print quantity for HOB #249. It supplies no reliable count of copies found.
+
+Growth Prompt 1 was released 27 November 2026. Its eight experimental titles and descriptions and the homepage and Rhystic Study controls are held fixed. That release has insufficient post-release data here for a result. Record Force of Will, Swords to Plowshares, Jeweled Lotus and Dark Ritual as potential Cohort 2 candidates after the scheduled 14-day review. No Cohort 2 metadata is changed.
+
+### Release scope
+
+- Week 10 features Ted Nasmith’s Gleaming Gold Foil Smaug the Magnificent, HOB #249, and links to the exact foil selection in its guide. Cosmic Spider-Man remains Week 9 in the archive. Approximately 500 applies only to the HOB #249 headliner.
+- The archive links five collector questions to existing guide sections. Guide publication and modification dates are preserved, and Support adds the one new canonical sitemap URL.
+- Support and the CookieYes banner are ready for the manual release. Infolinks serving is disabled pending application approval, and Plausible and GA4 remain disabled. The consent and advertisement browser checks use intercepted provider responses. The owner still has to verify CookieYes on the production domain after publishing. See [monetisation setup](monetisation-setup.md).

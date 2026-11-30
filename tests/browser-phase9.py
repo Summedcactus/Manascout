@@ -12,6 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
+COSMIC_WEEK = (ROOT / "tests/fixtures/weekly-cosmic.fixture").read_text().strip("\n")
 CARD = json.loads((ROOT / "tests/fixtures/cosmic-spider-man.json").read_text())
 WIDTHS = (320, 360, 390, 430, 768, 820, 1024, 1280, 1440, 1920)
 ART_BOX = """image => {
@@ -62,6 +63,20 @@ async def main():
                 else:
                     await route.fulfill(content_type="image/svg+xml", body='<svg xmlns="http://www.w3.org/2000/svg" width="488" height="680"><rect width="488" height="680" fill="#342553"/></svg>')
 
+            async def homepage_with_cosmic_week(route):
+                if urlsplit(route.request.url).path != "/":
+                    await route.fallback()
+                    return
+                response = await route.fetch()
+                html = await response.text()
+                marker = html.index('id="scoutboard-panel-weekly"')
+                start = html.rindex("      <section", 0, marker)
+                finish = html.index("      </section>", marker) + len("      </section>")
+                await route.fulfill(response=response, body=html[:start] + COSMIC_WEEK + html[finish:])
+
+            await context.route(args.base_url + "/**", homepage_with_cosmic_week)
+            await context.route("https://cdn-cookieyes.com/**",
+                                lambda route: route.fulfill(content_type="application/javascript", body=""))
             await context.route("https://api.scryfall.com/**", catalogue)
             await context.route("https://cards.scryfall.io/**", image)
             await context.route("https://api.frankfurter.dev/**", lambda r: r.abort())

@@ -11,7 +11,7 @@
     nonfoil: "Nonfoil", foil: "Traditional Foil", etched: "Etched Foil",
     surgefoil: "Surge Foil", galaxyfoil: "Galaxy Foil", halofoil: "Halo Foil",
     confettifoil: "Confetti Foil", textured: "Textured Foil", rainbowfoil: "Rainbow Foil",
-    stepandcompleat: "Step-and-Compleat Foil"
+    stepandcompleat: "Step-and-Compleat Foil", gleaminggold: "Gleaming Gold Foil"
   });
   const treatmentNames = Object.freeze({
     ...finishNames, extendedart: "Extended art", fullart: "Full art", borderless: "Borderless",
@@ -24,7 +24,7 @@
     commanderparty: "Commander Party", bundle: "Bundle promo", poster: "Poster",
     sourcematerial: "Source Material", boxtopper: "Box topper"
   });
-  const special = ["surgefoil", "galaxyfoil", "halofoil", "confettifoil", "textured", "rainbowfoil", "stepandcompleat"];
+  const special = ["surgefoil", "galaxyfoil", "halofoil", "confettifoil", "textured", "rainbowfoil", "stepandcompleat", "gleaminggold"];
   const aliases = Object.freeze({ texturedfoil: "textured", rainbow: "rainbowfoil", etchedfoil: "etched" });
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
@@ -52,6 +52,7 @@
     // Explicit selection and the record must agree, even on saved or imported previews.
     if (!available(card).includes(finish)) return "unavailable";
     const key = lookup(aliases, finish) || finish;
+    if (key === "gleaminggold" && !tokens(card).includes(key)) return "unavailable";
     if (key !== "foil") return lookup(finishNames, key) ? key : "unavailable";
     const verified = [...new Set(tokens(card).map(token => lookup(aliases, token) || token).filter(token => special.includes(token) || token === "etched" && !available(card).includes("etched")))];
     return verified.length === 1 ? verified[0] : "foil";

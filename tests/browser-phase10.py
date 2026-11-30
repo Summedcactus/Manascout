@@ -12,7 +12,9 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 CARDS = json.loads((ROOT / "tests/fixtures/phase10-printings.json").read_text())
-WEEKLY = json.loads((ROOT / "tests/fixtures/cosmic-spider-man.json").read_text())
+WEEKLY = json.loads((ROOT / "tests/fixtures/smaug-gleaming-gold.json").read_text())
+SMAUG_RECORDS = [WEEKLY, *(card for card in json.loads((ROOT / "docs/phase6-search-growth.json").read_text())[
+    "new_guides"]["smaug-the-magnificent"]["records"] if card["id"] != WEEKLY["id"])]
 SPOCK = CARDS[:5]
 WIDTHS = (320, 360, 390, 430, 768, 820, 1024, 1280, 1440, 1920)
 BASE_URL = "http://127.0.0.1:8765"
@@ -65,6 +67,8 @@ def install(context, artwork, extra_cards=()):
     context.route("https://api.scryfall.com/**", catalogue)
     context.route("https://cards.scryfall.io/**", image)
     context.route("https://api.frankfurter.dev/**", lambda route: route.abort())
+    context.route("https://cdn-cookieyes.com/**",
+                  lambda route: route.fulfill(content_type="application/javascript", body=""))
 
 
 def no_overflow(page, width):
@@ -107,9 +111,9 @@ def audit(browser, width, base, artwork, screenshots):
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(base, wait_until="domcontentloaded")
     weekly = page.locator("#card-of-the-week")
-    expect(weekly.locator(".ms-physical")).to_have_attribute("data-surface", "foil")
+    expect(weekly.locator(".ms-physical")).to_have_attribute("data-surface", "gleaminggold")
     if width in (390, 1440):
-        physical(weekly.locator(".ms-physical"), "foil", artwork is not None)
+        physical(weekly.locator(".ms-physical"), "gleaminggold", artwork is not None)
         screenshot(weekly, screenshots, f"card-of-the-week-{width}.png")
         featured = page.locator('[data-feature-card="Sol Ring"] .ms-physical')
         expect(featured).to_have_attribute("data-surface", "nonfoil")

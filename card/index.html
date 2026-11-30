@@ -4,6 +4,11 @@
 
 <head>
   <meta charset="utf-8">
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js"></script>
+  <!-- End cookieyes banner -->
+  <script defer src="/assets/js/ads-config.js"></script>
+  <script defer src="/assets/js/infolinks.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta
@@ -60,8 +65,8 @@
     content="Explore 68 Magic card guides covering printings, reprints, foils and collector artwork."
   >
 
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=phase102&amp;mist-motion=1">
+  <link rel="stylesheet" href="/assets/css/style.css?consent=1">
+  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=phase102&amp;mist-motion=1&amp;gold=1">
 
   <!-- Structured data -->
 
@@ -1029,6 +1034,24 @@
         transform: none !important;
       }
     }
+    .hub-collector-questions ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+      gap: 4px 24px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .hub-collector-questions a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .hub-collector-questions a:hover { color: #e6a9b2; }
+    .hub-collector-questions a:focus-visible { outline: 2px solid #e6a9b2; outline-offset: 3px; }
   </style>
 
 </head>
@@ -1102,6 +1125,19 @@
 
       </section>
 
+
+      <section class="hub-panel hub-collector-questions" aria-labelledby="hub-collector-questions-heading">
+        <div class="hub-section-header">
+          <h2 id="hub-collector-questions-heading">Popular collector questions</h2>
+        </div>
+        <ul>
+          <li><a href="/card/smaug-the-magnificent/#smaug-the-magnificent-art-heading">How many Gleaming Gold Smaug cards were printed?</a></li>
+          <li><a href="/card/sol-ring/#sol-first-printing">When was Sol Ring first printed?</a></li>
+          <li><a href="/card/arcane-signet/#signet-history-heading">When was Arcane Signet first printed?</a></li>
+          <li><a href="/card/deflecting-swat/#swat-board-wipe-heading">Can Deflecting Swat affect a board wipe?</a></li>
+          <li><a href="/card/the-one-ring/#the-one-ring-identify-heading">Which printing of The One Ring is this?</a></li>
+        </ul>
+      </section>
 
       <!-- FEATURED GUIDES -->
 
@@ -1902,6 +1938,8 @@
         <a href="/terms/">Terms</a>
       <a href="/about/">About</a>
       <a href="/contact/">Contact</a>
+      <a href="/support/">Support ManaScout</a>
+      <button type="button" class="cky-banner-element">Cookie settings</button>
 </div>
 
     </div>
@@ -2029,7 +2067,7 @@
     })();
   </script>
 
-<script src="/assets/js/printing-presentation.js?v=phase102"></script>
+<script src="/assets/js/printing-presentation.js?v=phase102&amp;gold=1"></script>
 <script src="/assets/js/analytics-config.js?v=phase61&amp;growth1=1"></script>
 <script src="/assets/js/guide-catalogue.js"></script>
 <script src="/assets/js/analytics.js?v=stability1&amp;growth1=1"></script>

@@ -7,7 +7,7 @@ const { setTimeout: wait } = require("node:timers/promises");
 const { dom } = require("./helpers/card-dom.cjs");
 const presentation = require("../assets/js/printing-presentation.js");
 const scryfall = require("../assets/js/scryfall-client.js");
-const weekly = require("./fixtures/cosmic-spider-man.json");
+const weekly = require("../docs/phase6-search-growth.json").new_guides["smaug-the-magnificent"].records.find(card => card.collector_number === "249");
 
 const root = path.join(__dirname, "..");
 const source = fs.readFileSync(path.join(root, "assets/js/scoutboard.js"), "utf8");
@@ -15,6 +15,7 @@ const homepage = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const weeklyMarkup = homepage.match(/<article\b[^>]*\bid="card-of-the-week"[^>]*>/s)[0];
 const weeklyData = Object.fromEntries([...weeklyMarkup.matchAll(/(data-weekly-[\w-]+)="([^"]*)"/g)]
   .map(([, key, value]) => [key, value]));
+const staticGuideLink = homepage.match(/id="card-week-link"[^>]*href="([^"]+)"/)[1].replaceAll("&amp;", "&");
 const first = "Rhystic Study";
 const searchPage = number => `${scryfall.origin}/cards/search?page=${number}`;
 const card = (id, fields = {}) => ({
@@ -71,7 +72,7 @@ function mount(answer, { features = true, active = false, archive = [], random }
   const weeklyElement = $("card-of-the-week");
   if (weeklyElement) {
     for (const [key, value] of Object.entries(weeklyData)) weeklyElement.setAttribute(key, value);
-    weeklyLink.href = "/?printing=static&source=cotw";
+    weeklyLink.href = staticGuideLink;
   }
   if (archive.length) $("card-week-archive-data").textContent = JSON.stringify({ entries: archive });
   const scrolls = [];
@@ -204,14 +205,14 @@ test("weekly identity or incomplete artwork mismatches retain static COTW", asyn
   for (const change of [
     { set: "dsk" }, { collector_number: "1" }, { name: "Other" },
     { id: "11111111-1111-4111-8111-111111111111" }, { artist: "Other" }, { lang: "ja" },
-    { games: ["arena"] }, { finishes: ["etched"] }, { finishes: ["foil"] }, { promo_types: ["surgefoil"] },
-    { frame_effects: [] }, { rarity: "rare" }, { image_uris: {} }, { set_name: "" }
+    { games: ["arena"] }, { finishes: ["etched"] }, { finishes: ["nonfoil", "foil"] }, { promo_types: ["surgefoil"] },
+    { promo_types: weekly.promo_types.filter(token => token !== "headliner") }, { oracle_id: weekly.id }, { rarity: "rare" }, { image_uris: {} }, { set_name: "" }
   ]) {
     const page = mount(() => ({ ...weekly, ...change }), { features: false, active: true });
     await until(() => page.warnings.length);
     assert.equal(page.$("card-week-image").src, "static.jpg");
     assert.equal(page.$("card-week-printing").textContent, "Static printing");
-    assert.equal(page.$("card-week-link").href, "/?printing=static&source=cotw");
+    assert.equal(page.$("card-week-link").href, staticGuideLink);
     assert.equal(page.enhanced.length, 0);
   }
 });
@@ -222,7 +223,7 @@ test("weekly 404, 429, hard timeout and connection failure retain static COTW", 
     const page = mount(answer, { features: false, active: true });
     await until(() => page.warnings.length);
     assert.equal(page.$("card-week-image").src, "static.jpg");
-    assert.equal(page.$("card-week-link").href, "/?printing=static&source=cotw");
+    assert.equal(page.$("card-week-link").href, staticGuideLink);
   }
 });
 
