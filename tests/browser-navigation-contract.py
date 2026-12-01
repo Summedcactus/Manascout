@@ -237,6 +237,8 @@ def audit_catalogue(browser, args):
             page.goto(args.base_url + route, wait_until="domcontentloaded")
             expect(page.locator("link[rel=canonical]")).to_have_attribute("href", HOST + route)
             expect(page.locator(DETAILS + " .ms-compact-card")).to_be_visible()
+            # The guide can render an initial card before its default printing is chosen.
+            page.wait_for_function("new URLSearchParams(location.search).has('printing')")
             art = page.locator('figure.guide-static-art a[href*="printing="]').first
             href = art.evaluate("a => a.href")
             state = parse_qs(urlsplit(href).query)
