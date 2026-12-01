@@ -181,11 +181,54 @@
     for (let index = 0; index < 4; index++) atmosphere.append(document.createElement("span"));
     document.body.prepend(atmosphere);
 
+    const winterSpotlight = document.querySelector("[data-winter-spotlight]");
+    const content = document.querySelector("body > main");
+    const header = document.querySelector("body > .site-header");
+    const snow = ["left", "right"].map(side => {
+      const lane = document.createElement("div");
+      lane.className = "ms-winter-snow";
+      lane.dataset.edge = side;
+      return lane;
+    });
     let winterTimer;
+    let observer;
+
+    function fitSnow() {
+      if (!content || !snow[0].isConnected) return;
+      const bounds = content.getBoundingClientRect();
+      const gutters = [bounds.left, atmosphere.clientWidth - bounds.right];
+      snow.forEach((lane, index) => {
+        const width = Math.max(0, Math.floor(gutters[index] - 4));
+        lane.hidden = width < 10;
+        lane.style.setProperty("--snow-width", `${width}px`);
+      });
+      const top = Math.ceil(header?.getBoundingClientRect().height || 0);
+      atmosphere.style.setProperty("--snow-top", `${top}px`);
+    }
+
     function refreshWinter() {
       if (winterTimer !== undefined) root.clearTimeout(winterTimer);
       const now = Date.now();
-      atmosphere.toggleAttribute("data-winter", winterActive(now));
+      const active = winterActive(now);
+      atmosphere.toggleAttribute("data-winter", active);
+      if (winterSpotlight) winterSpotlight.hidden = !active;
+      if (active && content) {
+        if (!snow[0].isConnected) {
+          atmosphere.append(...snow);
+          if (typeof root.ResizeObserver === "function") {
+            observer = new root.ResizeObserver(fitSnow);
+            observer.observe(content, { box: "border-box" });
+            if (header) observer.observe(header, { box: "border-box" });
+          }
+          root.addEventListener("resize", fitSnow);
+        }
+        fitSnow();
+      } else if (snow[0].isConnected) {
+        observer?.disconnect();
+        root.removeEventListener("resize", fitSnow);
+        snow.forEach(lane => lane.remove());
+        atmosphere.style.removeProperty("--snow-top");
+      }
       if (winterOverride === "auto" && now < winterEnd &&
           (now >= winterStart || winterStart - now < 32 * 86400000)) {
         const boundary = now < winterStart ? winterStart : winterEnd;

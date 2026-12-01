@@ -1,0 +1,145 @@
+{
+  "reviewed": "2026-12-01",
+  "catalogue_scope": "Selected English paper foil records, reviewed with photographs and the exact catalogue fields. Catalogue release dates identify the year, without asserting the day a gift reached recipients.",
+  "product_history_sources": [
+    "https://magic.wizards.com/en/news/making-magic/seeing-forest-treefolk-2007-12-17-0",
+    "https://mtg.wtf/set/hho"
+  ],
+  "cards": [
+    {
+      "id": "ba72c564-0ca6-4f52-b19a-175646965291",
+      "name": "Gifts Given",
+      "oracle_id": "e717c42b-3177-42e1-83c1-11da11d62aa5",
+      "set": "hho",
+      "collector_number": "7",
+      "lang": "en",
+      "artist": "Jason Chan",
+      "released_at": "2007-12-01",
+      "finishes": [
+        "foil"
+      ],
+      "games": [
+        "paper"
+      ],
+      "border_color": "silver",
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "not_legal",
+        "timeless": "not_legal",
+        "gladiator": "not_legal",
+        "pioneer": "not_legal",
+        "modern": "not_legal",
+        "legacy": "not_legal",
+        "pauper": "not_legal",
+        "vintage": "not_legal",
+        "penny": "not_legal",
+        "commander": "not_legal",
+        "oathbreaker": "not_legal",
+        "standardbrawl": "not_legal",
+        "brawl": "not_legal",
+        "competitivebrawl": "not_legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "not_legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "oracle_text": "Search target opponent's library for four cards with different names and reveal them. That player chooses two of those cards. Put the chosen cards into the player's graveyard and the rest into your hand. Then that player shuffles their library.",
+      "catalogue_url": "https://scryfall.com/card/hho/7/gifts-given",
+      "image_url": "https://cards.scryfall.io/small/front/b/a/ba72c564-0ca6-4f52-b19a-175646965291.jpg?1783942818"
+    },
+    {
+      "id": "cdafb8ac-e9af-4195-928a-43d004a2e9bd",
+      "name": "Snow Mercy",
+      "oracle_id": "768ae935-3a06-4317-aee4-22ccc2ab84b8",
+      "set": "hho",
+      "collector_number": "10",
+      "lang": "en",
+      "artist": "rk post",
+      "released_at": "2010-12-01",
+      "finishes": [
+        "foil"
+      ],
+      "games": [
+        "paper"
+      ],
+      "border_color": "silver",
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "not_legal",
+        "timeless": "not_legal",
+        "gladiator": "not_legal",
+        "pioneer": "not_legal",
+        "modern": "not_legal",
+        "legacy": "not_legal",
+        "pauper": "not_legal",
+        "vintage": "not_legal",
+        "penny": "not_legal",
+        "commander": "not_legal",
+        "oathbreaker": "not_legal",
+        "standardbrawl": "not_legal",
+        "brawl": "not_legal",
+        "competitivebrawl": "not_legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "not_legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "oracle_text": "Whenever a creature deals damage to you, put a globe counter on it.\n{T}, {Q}, {T}, {Q}, {T}: Tap all creatures with globe counters on them.",
+      "catalogue_url": "https://scryfall.com/card/hho/10/snow-mercy",
+      "image_url": "https://cards.scryfall.io/small/front/c/d/cdafb8ac-e9af-4195-928a-43d004a2e9bd.jpg?1783941564"
+    },
+    {
+      "id": "616af376-26a2-4302-8a0e-e922634602f4",
+      "name": "Stocking Tiger",
+      "oracle_id": "4dc780cc-9961-445f-93bc-54ec80789bce",
+      "set": "hho",
+      "collector_number": "13",
+      "lang": "en",
+      "artist": "Terese Nielsen",
+      "released_at": "2013-12-01",
+      "finishes": [
+        "foil"
+      ],
+      "games": [
+        "paper"
+      ],
+      "border_color": "silver",
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "not_legal",
+        "timeless": "not_legal",
+        "gladiator": "not_legal",
+        "pioneer": "not_legal",
+        "modern": "not_legal",
+        "legacy": "not_legal",
+        "pauper": "not_legal",
+        "vintage": "not_legal",
+        "penny": "not_legal",
+        "commander": "not_legal",
+        "oathbreaker": "not_legal",
+        "standardbrawl": "not_legal",
+        "brawl": "not_legal",
+        "competitivebrawl": "not_legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "not_legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "oracle_text": "Stocking Tiger enters with a sealed Magic booster pack under it.\nWhen Stocking Tiger deals combat damage to a player, unwrap the booster pack and put it into your hand.",
+      "catalogue_url": "https://scryfall.com/card/hho/13/stocking-tiger",
+      "image_url": "https://cards.scryfall.io/small/front/6/1/616af376-26a2-4302-8a0e-e922634602f4.jpg?1783939598"
+    }
+  ]
+}
