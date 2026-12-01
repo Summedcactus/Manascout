@@ -161,8 +161,16 @@
     face.toggleAttribute("data-art-ready", image.complete && !!image.naturalWidth);
   }
 
+  // Release-wide override: "auto", "off" or "on". London uses GMT at both boundaries.
+  const winterOverride = "auto";
+  const winterStart = Date.UTC(2026, 11, 1);
+  const winterEnd = Date.UTC(2027, 0, 1);
+  function winterActive(now = Date.now(), override = winterOverride) {
+    return override === "on" || (override === "auto" && now >= winterStart && now < winterEnd);
+  }
+
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
-    surface, finishLabel, finishList, prices, artwork, rules, differences, markup, enhance };
+    surface, finishLabel, finishList, prices, artwork, rules, differences, markup, enhance, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 
@@ -172,6 +180,21 @@
     atmosphere.setAttribute("aria-hidden", "true");
     for (let index = 0; index < 4; index++) atmosphere.append(document.createElement("span"));
     document.body.prepend(atmosphere);
+
+    let winterTimer;
+    function refreshWinter() {
+      if (winterTimer !== undefined) root.clearTimeout(winterTimer);
+      const now = Date.now();
+      atmosphere.toggleAttribute("data-winter", winterActive(now));
+      if (winterOverride === "auto" && now < winterEnd &&
+          (now >= winterStart || winterStart - now < 32 * 86400000)) {
+        const boundary = now < winterStart ? winterStart : winterEnd;
+        winterTimer = root.setTimeout(refreshWinter, Math.min(boundary - now, 2147483647));
+      }
+    }
+    refreshWinter();
+    document.addEventListener("visibilitychange", refreshWinter);
+    root.addEventListener("pageshow", refreshWinter);
   }
 
   // Observe only the floating wrapper. Exact-printing changes can replace its host.
