@@ -1034,6 +1034,18 @@
         transform: none !important;
       }
     }
+    .hub-collector-resource {
+      margin-block: 1rem 0;
+    }
+    .hub-collector-resource a {
+      color: #e6a9b2;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .hub-collector-resource a:focus-visible {
+      outline: 2px solid #e6a9b2;
+      outline-offset: 3px;
+    }
     .hub-collector-questions ul {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
@@ -1122,6 +1134,7 @@
           <button type="button" class="hub-filter" data-guide-filter="artwork" aria-controls="hub-directory" aria-pressed="false">Artwork &amp; History<span aria-hidden="true">✓</span></button>
         </div>
         <a class="hub-filter-results" id="hub-filter-results" href="#hub-directory" hidden>View results</a>
+        <p class="hub-collector-resource"><a href="/original-mtg-printings/">How to identify an original MTG printing</a></p>
 
       </section>
 
@@ -2070,7 +2083,7 @@
 <script src="/assets/js/printing-presentation.js?v=phase102&amp;gold=1"></script>
 <script src="/assets/js/analytics-config.js?v=phase61&amp;growth1=1"></script>
 <script src="/assets/js/guide-catalogue.js"></script>
-<script src="/assets/js/analytics.js?v=stability1&amp;growth1=1"></script>
+<script src="/assets/js/analytics.js?v=stability1&amp;growth1=1&amp;cmp=1"></script>
 </body>
 
 </html>

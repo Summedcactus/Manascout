@@ -62,6 +62,7 @@ test("merchant exit is shared with Plausible and only projects configured mercha
   const requests = [];
   const environment = {
     location: { pathname: "/card/sol-ring/", protocol: "https:", hostname: "manascout.co.uk" },
+    getCkyConsent: () => ({ isUserActionCompleted: true, categories: { analytics: true } }),
     fetch: (url, options) => requests.push({ url, body: JSON.parse(options.body) })
   };
   const config = { enabled: true, provider: "plausible", domain: "manascout.co.uk" };
@@ -91,6 +92,7 @@ function googleEnvironment() {
       get hash() { throw Error("Hash must stay local"); }
     },
     document: { referrer: "https://example.org/private?deck=secret#comparison" },
+    getCkyConsent: () => ({ isUserActionCompleted: true, categories: { analytics: true } }),
     ManaScoutAnalyticsConsent: { ga4Ready: () => true },
     gtag: (...args) => commands.push(args)
   };

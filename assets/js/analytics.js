@@ -73,7 +73,7 @@
   }
   function canonicalPath(path){
     if(typeof path!=='string')return null;
-    if(['/', '/card/', '/about/', '/deck/', '/contact/', '/privacy/', '/support/', '/terms/'].includes(path))return path;
+    if(['/', '/card/', '/about/', '/deck/', '/contact/', '/original-mtg-printings/', '/privacy/', '/support/', '/terms/'].includes(path))return path;
     const m=path.match(/^\/card\/([a-z0-9-]+)\/$/);return m&&GUIDES.includes(m[1])?path:null;
   }
   const productionHosts=['manascout.co.uk','www.manascout.co.uk'];
@@ -97,11 +97,21 @@
     return '';
   }
 
+  function analyticsConsent(environment) {
+    try {
+      const state = environment.getCkyConsent?.();
+      return state?.isUserActionCompleted === true && state.categories?.analytics === true;
+    } catch {
+      return false;
+    }
+  }
+
   function createPlausibleAdapter(config={},environment=root){
     try{
       const url=configuredPage(config,'plausible',environment);
-      if(!url||typeof environment.fetch!=='function')return null;
+      if(!url||!analyticsConsent(environment)||typeof environment.fetch!=='function')return null;
       function send(name,props){
+        if(configuredPage(config,'plausible',environment)!==url||!analyticsConsent(environment))return false;
         const body={name,domain:config.domain,url};if(props)body.props=props;
         const referrer=externalReferrer(environment);
         if(referrer)body.referrer=referrer;
@@ -117,7 +127,7 @@
       const page=configuredPage(config,'ga4',environment);
       const id=config.ga4MeasurementId;
       // The consent integration owns tag loading, consent changes and stream settings.
-      const ready=()=>environment.ManaScoutAnalyticsConsent?.ga4Ready?.(id)===true&&typeof environment.gtag==='function';
+      const ready=()=>analyticsConsent(environment)&&environment.ManaScoutAnalyticsConsent?.ga4Ready?.(id)===true&&typeof environment.gtag==='function';
       if(!page||typeof id!=='string'||!/^G-[A-Z0-9]{4,20}$/.test(id)||!ready())return null;
       const identity={page_location:page,page_referrer:externalReferrer(environment),page_title:'ManaScout'};
       environment.gtag('config',id,{...identity,send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false});
@@ -146,17 +156,95 @@
     return payload=>{try{const safe=payload?.version===1&&validate(payload.event,payload.properties);if(!safe)return false;environment.console?.info('[ManaScout event]',safe.event,safe.properties);return true;}catch{return false;}};
     }catch{return null;}
   }
-  if(typeof module==='object'&&module.exports)module.exports=Object.freeze({createTracker,createPlausibleAdapter,createGA4Adapter,createDebugAdapter,canonicalPath,GUIDES,FORMATS,STYLES,SOURCES,schemas,MAPPING});
-  else {
-    const config=root.ManaScoutAnalyticsConfig||{};
-    const adapter=createPlausibleAdapter(config)||createGA4Adapter(config)||createDebugAdapter(config);
-    root.ManaScoutAnalytics=createTracker({adapter});
-    if (adapter && root.location?.pathname === '/support/') {
-      root.document.querySelector('a[data-support-provider="kofi"]')?.addEventListener('click', () => {
-        root.ManaScoutAnalytics.track('support_exit', {surface:'support',provider:'kofi'});
+
+  function startBrowserAnalytics(config, environment) {
+    if (environment.ManaScoutAnalytics) return environment.ManaScoutAnalytics;
+    const debug = createDebugAdapter(config, environment);
+    const { provider, ga4MeasurementId: id } = config;
+    const page = configuredPage(config, provider, environment);
+    const canStartGA4 = provider === 'ga4' && typeof id === 'string' && /^G-[A-Z0-9]{4,20}$/.test(id);
+    const disableKey = canStartGA4 ? 'ga-disable-' + id : '';
+    let adapter, tagRequested = false, tagLoaded = false, pageviewSent = false, rejected = false;
+    const allowed = () => !!page && configuredPage(config, provider, environment) === page &&
+      !rejected && analyticsConsent(environment);
+    const tracker = createTracker({adapter: payload => debug ? debug(payload) : allowed() && !!adapter && adapter(payload)});
+    environment.ManaScoutAnalytics = tracker;
+    if (!page || !(canStartGA4 || provider === 'plausible')) return tracker;
+
+    const document = environment.document;
+    if (canStartGA4) {
+      environment[disableKey] = true;
+      environment.ManaScoutAnalyticsConsent = Object.freeze({
+        ga4Ready: measurementId => measurementId === id && tagLoaded && allowed() && environment[disableKey] === false
       });
     }
-    // One canonical pageview per document load, no automatic SPA/history observers.
-    if(adapter?.pageview)adapter.pageview();
+    if (environment.location.pathname === '/support/') {
+      document.querySelector('a[data-support-provider="kofi"]')?.addEventListener('click', () => {
+        tracker.track('support_exit', {surface:'support',provider:'kofi'});
+      });
+    }
+
+    function requestGA4() {
+      // An existing Google tag can carry its own settings or queued events.
+      if (tagRequested || environment.gtag || environment.dataLayer) return;
+      tagRequested = true;
+      const layer = [];
+      environment.dataLayer = layer;
+      environment.gtag = function () { layer.push(arguments); };
+      // These local commands contain no product events and run before tag configuration.
+      environment.gtag('consent', 'default', {
+        analytics_storage: 'denied', ad_storage: 'denied',
+        ad_user_data: 'denied', ad_personalization: 'denied'
+      });
+      environment.gtag('set', {
+        page_location: page, page_referrer: externalReferrer(environment), page_title: 'ManaScout',
+        allow_google_signals: false, allow_ad_personalization_signals: false
+      });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.referrerPolicy = 'no-referrer';
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      tag.addEventListener('load', () => { tagLoaded = true; refresh(); }, {once:true});
+      document.head.append(tag);
+    }
+
+    function refresh(event) {
+      if (event?.type === 'cookieyes_consent_update') {
+        // A negative event takes precedence over a still-stale CMP snapshot.
+        if (Array.isArray(event.detail?.rejected) && event.detail.rejected.includes('analytics')) {
+          rejected = true;
+        } else if (Array.isArray(event.detail?.accepted) && event.detail.accepted.includes('analytics')) {
+          rejected = false;
+        }
+      }
+      if (!allowed()) {
+        // Google documents this flag as a tag-wide off switch. Sending a
+        // denied consent update instead may itself cause provider pings.
+        if (canStartGA4) environment[disableKey] = true;
+        return;
+      }
+      if (canStartGA4) {
+        if (!tagLoaded) { requestGA4(); return; }
+        environment[disableKey] = false;
+        if (!adapter) {
+          environment.gtag('consent', 'update', {analytics_storage:'granted'});
+          environment.gtag('js', new Date());
+          adapter = createGA4Adapter(config, environment);
+        }
+      } else {
+        adapter ||= createPlausibleAdapter(config, environment);
+      }
+      if (!pageviewSent && adapter?.pageview()) pageviewSent = true;
+    }
+
+    for (const event of ['cookieyes_banner_load', 'cookieyes_banner_loaded', 'cookieyes_consent_update']) {
+      document.addEventListener(event, refresh);
+    }
+    environment.addEventListener?.('pageshow', refresh);
+    environment.addEventListener?.('focus', refresh);
+    refresh();
+    return tracker;
   }
+  if(typeof module==='object'&&module.exports)module.exports=Object.freeze({createTracker,createPlausibleAdapter,createGA4Adapter,createDebugAdapter,startBrowserAnalytics,canonicalPath,GUIDES,FORMATS,STYLES,SOURCES,schemas,MAPPING});
+  else startBrowserAnalytics(root.ManaScoutAnalyticsConfig||{}, root);
 })(typeof window==='undefined'?globalThis:window);
