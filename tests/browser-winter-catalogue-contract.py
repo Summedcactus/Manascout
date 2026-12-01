@@ -60,24 +60,31 @@ def versioned_pages(browser, base, baseline, artwork, screenshots, width):
             page.locator("#hub-total").wait_for()
             PRODUCT["no_overflow"](page, width)
             paint = page.locator(MIST).evaluate("""el => {
-                const snow = getComputedStyle(el, "::before");
-                return {container: getComputedStyle(el).pointerEvents, snow: snow.pointerEvents,
-                        content: snow.content, animation: snow.animationName, width: parseFloat(snow.width),
-                        layers: (snow.backgroundImage.match(/radial-gradient/g) || []).length,
-                        fog: getComputedStyle(el.firstElementChild).backgroundImage};
+                const lane = el.querySelector('.ms-winter-snow');
+                const snow = lane && getComputedStyle(lane, "::before");
+                const secondLayer = lane && getComputedStyle(lane, "::after");
+                const main = document.querySelector('main').getBoundingClientRect();
+                return {container: getComputedStyle(el).pointerEvents, snow: snow?.pointerEvents,
+                        left: lane?.getBoundingClientRect().right, backgroundLimit: main.left,
+                        content: snow?.content, animation: snow?.animationName,
+                        layers: snow && (snow.backgroundImage.match(/radial-gradient/g) || []).length,
+                        secondary: secondLayer?.content, fog: getComputedStyle(el.firstElementChild).backgroundImage};
             }""")
             if label == "december":
-                assert paint["layers"] == (1 if width <= 620 else 3), paint
-                assert paint["width"] <= max(4, (width - 1344) / 2), paint
+                assert paint["layers"] == (2 if width <= 620 else 5), paint
+                assert (paint["secondary"] == "none") == (width <= 620), paint
                 assert paint["snow"] == paint["container"] == "none", paint
                 assert paint["animation"] == "none", paint
-                assert "137, 152, 168" in paint["fog"], paint
+                assert paint["left"] <= paint["backgroundLimit"], paint
+                assert "229, 237, 249" in paint["fog"], paint
                 page.evaluate("""() => {
                     const consent = document.createElement('div');
                     consent.className = 'cky-consent-container';
+                    consent.style.display = 'none';
                     document.body.append(consent);
                 }""")
-                assert page.locator(MIST).evaluate("el => getComputedStyle(el,'::before').content") == "none"
+                assert page.locator(MIST + " .ms-winter-snow").first.evaluate(
+                    "el => getComputedStyle(el,'::before').content") != "none"
                 page.locator(".cky-consent-container").evaluate("el => el.remove()")
                 button = page.get_by_role("button", name="Premium Treatments")
                 button.click()
@@ -85,9 +92,9 @@ def versioned_pages(browser, base, baseline, artwork, screenshots, width):
                 page.get_by_role("button", name="All 75 Guides").click()
             elif label == "standard":
                 standard = paint["fog"]
-                assert paint["content"] == "none", paint
+                assert paint["content"] is None, paint
             else:
-                assert paint["content"] == "none" and paint["fog"] == standard, paint
+                assert paint["content"] is None and paint["fog"] == standard, paint
             page.evaluate("window.scrollTo(0,0)")
             page.evaluate("Promise.all([...document.images].filter(img => img.loading !== 'lazy').map(img => img.decode().catch(() => {})))")
             page.screenshot(path=screenshots / f"archive-{width}-{label}.png")
@@ -103,8 +110,8 @@ def active_session(browser, base, artwork, screenshots):
         page.goto(base + "/")
         page.locator(MIST).wait_for()
         assert page.locator(MIST).evaluate("""el => {
-            const snow = getComputedStyle(el, '::before');
-            return snow.animationName === 'ms-winter-fall' && snow.animationDuration === '37s' &&
+            const snow = getComputedStyle(el.querySelector('.ms-winter-snow'), '::before');
+            return snow.animationName === 'ms-winter-fall' && snow.animationDuration === '14s' &&
                 el.getAnimations({subtree: true}).some(anim => anim.playState === 'running');
         }""")
         page.evaluate("Promise.all([...document.images].filter(img => img.loading !== 'lazy').map(img => img.decode().catch(() => {})))")

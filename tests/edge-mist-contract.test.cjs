@@ -1,3 +1,4 @@
+const { createHash } = require("node:crypto");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
@@ -21,14 +22,16 @@ test("normal mist remains CSS-driven and only animates transform and opacity", (
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)\s*\{\s*\.ms-edge-atmosphere > span[^\n]+animation: none/);
 });
 
-test("all shared stylesheet references receive the mist cache marker", () => {
+test("every branch-published page uses reproducible versions for the shared presentation assets", () => {
+  const expected = new Map(["assets/css/printing-presentation.css", "assets/js/printing-presentation.js"]
+    .map(path => [path, createHash("sha256").update(readFileSync(path)).digest("hex").slice(0, 16)]));
   const pages = ["index.html", "card/index.html", "deck/index.html",
     ...guides.map(({ slug }) => `card/${slug}/index.html`)];
   for (const file of pages) {
     const html = readFileSync(file, "utf8");
-    const references = [...html.matchAll(/href="(\/assets\/css\/printing-presentation\.css[^"]*)"/g)];
-    assert.equal(references.length, 1, file);
-    const url = new URL(references[0][1].replaceAll("&amp;", "&"), "https://manascout.co.uk");
-    assert.deepEqual(url.searchParams.getAll("mist-motion"), ["1"], file);
+    const refs = [...html.matchAll(/(?:src|href)="\/(assets\/(?:css|js)\/printing-presentation\.(?:js|css))([^"]*)"/g)];
+    assert.equal(refs.length, expected.size, file);
+    assert.deepEqual(new Map(refs.map(([, path, query]) => [path, query])),
+      new Map([...expected].map(([path, hash]) => [path, `?v=${hash}`])), file);
   }
 });

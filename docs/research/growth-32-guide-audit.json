@@ -1,0 +1,1017 @@
+{
+  "reviewed": "2026-12-01",
+  "individual_guide_count": 75,
+  "base_audit": "growth-31-guide-audit.json",
+  "interpretation": "Join the base and follow-up audit by slug. The base retains the full individual research details, and the follow-up records the current decisions and interventions. Fragment suffixes identify the slug key for human lookup.",
+  "guides": [
+    {
+      "slug": "ancient-tomb",
+      "card_name": "Ancient Tomb",
+      "canonical_url": "https://manascout.co.uk/card/ancient-tomb/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#ancient-tomb",
+      "decision": "Remediated",
+      "current_collector_intent": "original/expedition foil identification",
+      "improvement": "Put EXP #36 and ZNE #21 together and show both Galaxy Foil records, EOS #91 and #136. Link their corresponding ordinary #1 and #46 records. LTC #387z is a distinct serialized double-rainbow record in the catalogue. It is outside this Expedition and Stellar Sights comparison.",
+      "previous_weakness": "Expeditions appeared in separate sections and Stellar Sights lacked a direct Galaxy Foil comparison.",
+      "preserved_strength": "The Tempest original, both Expedition artists and the separate Balin’s Tomb Surge Foil.",
+      "evidence_ref": "growth-32-printings.json#ancient-tomb",
+      "exact_comparison_records": [
+        "exp/36",
+        "zne/21",
+        "eos/91",
+        "eos/136"
+      ],
+      "additional_exact_links": [
+        "eos/1",
+        "eos/46"
+      ],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 4,
+      "changed_snippet": true,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/ancient-tomb/",
+        "impressions": 39,
+        "clicks": 0,
+        "position": 16.6923
+      }
+    },
+    {
+      "slug": "arcane-signet",
+      "card_name": "Arcane Signet",
+      "canonical_url": "https://manascout.co.uk/card/arcane-signet/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#arcane-signet",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "birds-of-paradise",
+      "card_name": "Birds of Paradise",
+      "canonical_url": "https://manascout.co.uk/card/birds-of-paradise/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#birds-of-paradise",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "black-lotus",
+      "card_name": "Black Lotus",
+      "canonical_url": "https://manascout.co.uk/card/black-lotus/",
+      "original_classification": "Substantial targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#black-lotus",
+      "decision": "Remediated",
+      "current_collector_intent": "Alpha, Beta and Unlimited physical identification",
+      "improvement": "Use verified LEA #232, LEB #233 and 2ED #233 scans and an original schematic to check border colour, corner cut and the card back. Treat the numbers as catalogue identifiers and note the limits of photos for trimmed edges, rebacks or authenticity.",
+      "previous_weakness": "Alpha, Beta and Unlimited were documented in separate prose and table rows.",
+      "preserved_strength": "Christopher Rush’s art, Collectors’ Edition and International Collectors’ Edition, 30th Anniversary distinctions and format-dependent legality. No valuation.",
+      "evidence_ref": "growth-32-printings.json#black-lotus",
+      "exact_comparison_records": [
+        "lea/232",
+        "leb/233",
+        "2ed/233"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 3,
+      "changed_snippet": true,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/black-lotus/",
+        "impressions": 320,
+        "clicks": 0,
+        "position": 17.2812
+      }
+    },
+    {
+      "slug": "bloodline-recollector",
+      "card_name": "Bloodline Recollector",
+      "canonical_url": "https://manascout.co.uk/card/bloodline-recollector/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#bloodline-recollector",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "brainstorm",
+      "card_name": "Brainstorm",
+      "canonical_url": "https://manascout.co.uk/card/brainstorm/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#brainstorm",
+      "decision": "Remediated",
+      "current_collector_intent": "original Ice Age edition and artwork eras",
+      "improvement": "Compare the Rush and DiTerlizzi images. Both are catalogued as #61, so the ICE and MMQ set identities and art matter.",
+      "previous_weakness": "A general artwork heading buried the key early example.",
+      "preserved_strength": "Ice Age debut, game rules and the later Archive and Secret Lair survey.",
+      "evidence_ref": "growth-32-printings.json#brainstorm",
+      "exact_comparison_records": [
+        "ice/61",
+        "mmq/61"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 2,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/brainstorm/",
+        "impressions": 44,
+        "clicks": 1,
+        "position": 6.8409
+      }
+    },
+    {
+      "slug": "captain-james-t-kirk",
+      "card_name": "Captain James T. Kirk",
+      "canonical_url": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#captain-james-t-kirk",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "captain-jean-luc-picard",
+      "card_name": "Captain Jean-Luc Picard",
+      "canonical_url": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "original_classification": "Substantial targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#captain-jean-luc-picard",
+      "decision": "Remediated",
+      "current_collector_intent": "LCARS versus signed portrait identification",
+      "improvement": "State the 13 November tabletop release and dated paper format check. Identify the #7 Pavleeva frame, Perl’s #363 and Surge Foil #497, and Rodriguez’s signed #1701D. The reference scan shows an unsigned autograph panel, and the artist credit is a separate printed field.",
+      "previous_weakness": "A pre-launch lead and playability statements remained after release.",
+      "preserved_strength": "The verified Pavleeva, Perl and Rodriguez artwork, Collector Booster treatment guidance and four exact TRK records.",
+      "evidence_ref": "growth-32-printings.json#captain-jean-luc-picard",
+      "exact_comparison_records": [
+        "trk/7",
+        "trk/363",
+        "trk/497",
+        "trk/1701D"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 4,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+        "impressions": 99,
+        "clicks": 1,
+        "position": 10.2424
+      }
+    },
+    {
+      "slug": "cavern-of-souls",
+      "card_name": "Cavern of Souls",
+      "canonical_url": "https://manascout.co.uk/card/cavern-of-souls/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#cavern-of-souls",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "chrome-mox",
+      "card_name": "Chrome Mox",
+      "canonical_url": "https://manascout.co.uk/card/chrome-mox/",
+      "original_classification": "Research required",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#chrome-mox",
+      "decision": "Preserved after evidence review",
+      "reason": "Current guide already names both exact records, cites the Box Topper product, and differentiates first-place foil from an event prize. Catalogue scans cannot verify the physical sheen or an additional prize mark.",
+      "evidence_ref": "growth-32-printings.json#chrome-mox",
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/chrome-mox/",
+        "impressions": 6,
+        "clicks": 0,
+        "position": 13.6667
+      }
+    },
+    {
+      "slug": "command-tower",
+      "card_name": "Command Tower",
+      "canonical_url": "https://manascout.co.uk/card/command-tower/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#command-tower",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "counterspell",
+      "card_name": "Counterspell",
+      "canonical_url": "https://manascout.co.uk/card/counterspell/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#counterspell",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "cyclonic-rift",
+      "card_name": "Cyclonic Rift",
+      "canonical_url": "https://manascout.co.uk/card/cyclonic-rift/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#cyclonic-rift",
+      "decision": "Remediated",
+      "current_collector_intent": "Ravnica original and serialized number",
+      "improvement": "Compare RTR #35, RVR #313, its serialized #313z and Sakuma’s #419. Explain the catalogue suffix versus a physical serial stamp. Link etched CMM #485 and the exact Japanese silver scroll SOA #144.",
+      "previous_weakness": "Serialization and alternate art required reading across several sections.",
+      "preserved_strength": "Original overload explanation and the Japanese #79 versus silver scroll #144 distinction. The English SOA #14 remains a separate illustrated record.",
+      "evidence_ref": "growth-32-printings.json#cyclonic-rift",
+      "exact_comparison_records": [
+        "rtr/35",
+        "rvr/313",
+        "rvr/313z",
+        "rvr/419"
+      ],
+      "additional_exact_links": [
+        "cmm/485",
+        "soa/144"
+      ],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 4,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/cyclonic-rift/",
+        "impressions": 48,
+        "clicks": 0,
+        "position": 8.9583
+      }
+    },
+    {
+      "slug": "dark-ritual",
+      "card_name": "Dark Ritual",
+      "canonical_url": "https://manascout.co.uk/card/dark-ritual/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#dark-ritual",
+      "decision": "Remediated",
+      "current_collector_intent": "Alpha identity and the Sandra Everingham artwork",
+      "improvement": "Use the Alpha Everingham and Ice Age Hampton scans. Identify the braziers and snowflake on ICE #120 versus LEA #98. Two related headings now identify the actual subject.",
+      "previous_weakness": "The generic artwork heading hid a practical early-framed identification question.",
+      "preserved_strength": "Early-set history, colour and gameplay context, and modern premium coverage.",
+      "evidence_ref": "growth-32-printings.json#dark-ritual",
+      "exact_comparison_records": [
+        "lea/98",
+        "ice/120"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 2,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/dark-ritual/",
+        "impressions": 64,
+        "clicks": 1,
+        "position": 7.4688
+      }
+    },
+    {
+      "slug": "deep-space-9",
+      "card_name": "Deep Space 9",
+      "canonical_url": "https://manascout.co.uk/card/deep-space-9/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#deep-space-9",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "deflecting-swat",
+      "card_name": "Deflecting Swat",
+      "canonical_url": "https://manascout.co.uk/card/deflecting-swat/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#deflecting-swat",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "demonic-consultation",
+      "card_name": "Demonic Consultation",
+      "canonical_url": "https://manascout.co.uk/card/demonic-consultation/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#demonic-consultation",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "demonic-tutor",
+      "card_name": "Demonic Tutor",
+      "canonical_url": "https://manascout.co.uk/card/demonic-tutor/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#demonic-tutor",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "dockside-extortionist",
+      "card_name": "Dockside Extortionist",
+      "canonical_url": "https://manascout.co.uk/card/dockside-extortionist/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#dockside-extortionist",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "doubling-season",
+      "card_name": "Doubling Season",
+      "canonical_url": "https://manascout.co.uk/card/doubling-season/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#doubling-season",
+      "decision": "Remediated",
+      "current_collector_intent": "confetti versus other premium surfaces",
+      "improvement": "Pair WOT #81 with Confetti Foil #101 and FDN #428 with Fracture Foil #438. The text explains which physical photo evidence can establish a foil pattern.",
+      "previous_weakness": "Generic foil wording could obscure which same-art editions carry the special finishes.",
+      "preserved_strength": "Reynolds’ original, the several distinct artists and the existing rules explanation.",
+      "evidence_ref": "growth-32-printings.json#doubling-season",
+      "exact_comparison_records": [
+        "wot/81",
+        "wot/101",
+        "fdn/428",
+        "fdn/438"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 4,
+      "changed_snippet": true,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/doubling-season/",
+        "impressions": 30,
+        "clicks": 0,
+        "position": 9.9333
+      }
+    },
+    {
+      "slug": "edgar-markov",
+      "card_name": "Edgar Markov",
+      "canonical_url": "https://manascout.co.uk/card/edgar-markov/",
+      "original_classification": "Research required",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#edgar-markov",
+      "decision": "Preserved after evidence review",
+      "reason": "Current guide distinguishes deck-size C17 from oversized OC17, which shares the art, finish and number. Normalised scans are unsuitable as independent evidence of dimensions.",
+      "evidence_ref": "growth-32-printings.json#edgar-markov",
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/edgar-markov/",
+        "impressions": 95,
+        "clicks": 2,
+        "position": 9.2737
+      }
+    },
+    {
+      "slug": "enlightened-tutor",
+      "card_name": "Enlightened Tutor",
+      "canonical_url": "https://manascout.co.uk/card/enlightened-tutor/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#enlightened-tutor",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "esper-sentinel",
+      "card_name": "Esper Sentinel",
+      "canonical_url": "https://manascout.co.uk/card/esper-sentinel/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#esper-sentinel",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "fierce-guardianship",
+      "card_name": "Fierce Guardianship",
+      "canonical_url": "https://manascout.co.uk/card/fierce-guardianship/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#fierce-guardianship",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "force-of-will",
+      "card_name": "Force of Will",
+      "canonical_url": "https://manascout.co.uk/card/force-of-will/",
+      "original_classification": "Substantial targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#force-of-will",
+      "decision": "Remediated",
+      "current_collector_intent": "Alliances printing versus Judge/Invocation",
+      "improvement": "Match ALL #28, J14 #4 and MP2 #14 by artist, frame, number and finish. Link each edition directly. DMR #284 shows why a retro frame alone cannot establish original release.",
+      "previous_weakness": "Three specialist editions and their cues were spread across the guide.",
+      "preserved_strength": "Alliances debut, alternate-cost rules and historical artwork coverage.",
+      "evidence_ref": "growth-32-printings.json#force-of-will",
+      "exact_comparison_records": [
+        "all/28",
+        "j14/4",
+        "mp2/14"
+      ],
+      "additional_exact_links": [
+        "dmr/284"
+      ],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 3,
+      "changed_snippet": true,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/force-of-will/",
+        "impressions": 103,
+        "clicks": 0,
+        "position": 9.0777
+      }
+    },
+    {
+      "slug": "gaeas-cradle",
+      "card_name": "Gaea's Cradle",
+      "canonical_url": "https://manascout.co.uk/card/gaeas-cradle/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#gaeas-cradle",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "gifts-given",
+      "card_name": "Gifts Given",
+      "canonical_url": "https://manascout.co.uk/card/gifts-given/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#gifts-given",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "grim-monolith",
+      "card_name": "Grim Monolith",
+      "canonical_url": "https://manascout.co.uk/card/grim-monolith/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#grim-monolith",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "heroic-intervention",
+      "card_name": "Heroic Intervention",
+      "canonical_url": "https://manascout.co.uk/card/heroic-intervention/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#heroic-intervention",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "highly-illogical",
+      "card_name": "Highly Illogical",
+      "canonical_url": "https://manascout.co.uk/card/highly-illogical/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#highly-illogical",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "hit-it",
+      "card_name": "Hit It!",
+      "canonical_url": "https://manascout.co.uk/card/hit-it/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#hit-it",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "jace-the-mind-sculptor",
+      "card_name": "Jace, the Mind Sculptor",
+      "canonical_url": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#jace-the-mind-sculptor",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "jeskas-will",
+      "card_name": "Jeska's Will",
+      "canonical_url": "https://manascout.co.uk/card/jeskas-will/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#jeskas-will",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "jeweled-lotus",
+      "card_name": "Jeweled Lotus",
+      "canonical_url": "https://manascout.co.uk/card/jeweled-lotus/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#jeweled-lotus",
+      "decision": "Remediated",
+      "current_collector_intent": "traditional, etched and textured treatments",
+      "improvement": "Compare CMR #319, etched CMM #611, borderless #702 and textured #1066. #396 and #611 separate Danner’s frame and treatment. The #702/#1066 pair controls for Richards’ illustration. Wizards and the catalogue still list the Commander ban.",
+      "previous_weakness": "The ordinary and premium finishes were easy to lose in the longer history.",
+      "preserved_strength": "Original Alayna Danner edition and the distinction between collector interest and deck legality.",
+      "evidence_ref": "growth-32-printings.json#jeweled-lotus",
+      "exact_comparison_records": [
+        "cmr/319",
+        "cmm/611",
+        "cmm/702",
+        "cmm/1066"
+      ],
+      "additional_exact_links": [
+        "cmm/396"
+      ],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 4,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/jeweled-lotus/",
+        "impressions": 67,
+        "clicks": 0,
+        "position": 6.9552
+      }
+    },
+    {
+      "slug": "lightning-bolt",
+      "card_name": "Lightning Bolt",
+      "canonical_url": "https://manascout.co.uk/card/lightning-bolt/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#lightning-bolt",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "lightning-greaves",
+      "card_name": "Lightning Greaves",
+      "canonical_url": "https://manascout.co.uk/card/lightning-greaves/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#lightning-greaves",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "living-death",
+      "card_name": "Living Death",
+      "canonical_url": "https://manascout.co.uk/card/living-death/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#living-death",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "lotus-petal",
+      "card_name": "Lotus Petal",
+      "canonical_url": "https://manascout.co.uk/card/lotus-petal/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#lotus-petal",
+      "decision": "Remediated",
+      "current_collector_intent": "Tempest versus promotional foil",
+      "improvement": "Show TMP #294, V09 #7 and etched P30M #2 with exact dates and finish options. Link the separate MPS #15 Invention with Maniak’s artwork.",
+      "previous_weakness": "A buyer could read about later foil choices without seeing how the April Lee image recurs.",
+      "preserved_strength": "Tempest’s nonfoil common and existing Inventions and Mystery Booster research.",
+      "evidence_ref": "growth-32-printings.json#lotus-petal",
+      "exact_comparison_records": [
+        "tmp/294",
+        "v09/7",
+        "p30m/2"
+      ],
+      "additional_exact_links": [
+        "mps/15"
+      ],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 3,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/lotus-petal/",
+        "impressions": 70,
+        "clicks": 1,
+        "position": 12.0571
+      }
+    },
+    {
+      "slug": "mana-crypt",
+      "card_name": "Mana Crypt",
+      "canonical_url": "https://manascout.co.uk/card/mana-crypt/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#mana-crypt",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "mana-drain",
+      "card_name": "Mana Drain",
+      "canonical_url": "https://manascout.co.uk/card/mana-drain/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mana-drain",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "mana-vault",
+      "card_name": "Mana Vault",
+      "canonical_url": "https://manascout.co.uk/card/mana-vault/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mana-vault",
+      "decision": "Remediated",
+      "current_collector_intent": "Alpha identification and premium suffixes",
+      "improvement": "Compare PUMA #U29 and 2X2 #560 with the same Choi painting. Link the standard UMA #229 to isolate frame. Show the AKQA Fallout SLD #796★, including the exact star character.",
+      "previous_weakness": "The box topper, etched and Fallout rainbow distinctions were text-led.",
+      "preserved_strength": "Mark Tedin’s Alpha original, early printed-number caveat and later artwork timeline.",
+      "evidence_ref": "growth-32-printings.json#mana-vault",
+      "exact_comparison_records": [
+        "puma/U29",
+        "2x2/560",
+        "sld/796★"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 3,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/mana-vault/",
+        "impressions": 58,
+        "clicks": 1,
+        "position": 6.9483
+      }
+    },
+    {
+      "slug": "mox-diamond",
+      "card_name": "Mox Diamond",
+      "canonical_url": "https://manascout.co.uk/card/mox-diamond/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mox-diamond",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "mox-jasper",
+      "card_name": "Mox Jasper",
+      "canonical_url": "https://manascout.co.uk/card/mox-jasper/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mox-jasper",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "mox-opal",
+      "card_name": "Mox Opal",
+      "canonical_url": "https://manascout.co.uk/card/mox-opal/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mox-opal",
+      "decision": "Remediated",
+      "current_collector_intent": "Scars, Judge and Invention identification",
+      "improvement": "Match SOM #179 and the same-art J19 #3, then distinguish Rahn’s MPS #19 by art and ornate frame. Both later reference editions are foil-only.",
+      "previous_weakness": "The Judge promo and Invention lacked an image-led comparison with the original.",
+      "preserved_strength": "Scars release history and the metalcraft explanation.",
+      "evidence_ref": "growth-32-printings.json#mox-opal",
+      "exact_comparison_records": [
+        "som/179",
+        "j19/3",
+        "mps/19"
+      ],
+      "additional_exact_links": [],
+      "exact_figure_references_before": 0,
+      "exact_figure_references_after": 3,
+      "changed_snippet": false,
+      "measured_web_page": {
+        "page": "https://manascout.co.uk/card/mox-opal/",
+        "impressions": 78,
+        "clicks": 0,
+        "position": 10.1026
+      }
+    },
+    {
+      "slug": "mr-spock-science-officer",
+      "card_name": "Mr. Spock, Science Officer",
+      "canonical_url": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#mr-spock-science-officer",
+      "decision": "Protected owner review",
+      "reason": "Protected. Current legality is already stated in a dated note, but the source review and archived prerelease note could be made clearer after the active window.",
+      "evidence_ref": "growth-32-printings.json#mr-spock-science-officer",
+      "measured_web_page": null
+    },
+    {
+      "slug": "mystic-remora",
+      "card_name": "Mystic Remora",
+      "canonical_url": "https://manascout.co.uk/card/mystic-remora/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mystic-remora",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "mystic-sanctuary",
+      "card_name": "Mystic Sanctuary",
+      "canonical_url": "https://manascout.co.uk/card/mystic-sanctuary/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mystic-sanctuary",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "mystical-tutor",
+      "card_name": "Mystical Tutor",
+      "canonical_url": "https://manascout.co.uk/card/mystical-tutor/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#mystical-tutor",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "nazgul",
+      "card_name": "Nazgûl",
+      "canonical_url": "https://manascout.co.uk/card/nazgul/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#nazgul",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "necropotence",
+      "card_name": "Necropotence",
+      "canonical_url": "https://manascout.co.uk/card/necropotence/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#necropotence",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "orcish-bowmasters",
+      "card_name": "Orcish Bowmasters",
+      "canonical_url": "https://manascout.co.uk/card/orcish-bowmasters/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#orcish-bowmasters",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "path-to-exile",
+      "card_name": "Path to Exile",
+      "canonical_url": "https://manascout.co.uk/card/path-to-exile/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#path-to-exile",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "reanimate",
+      "card_name": "Reanimate",
+      "canonical_url": "https://manascout.co.uk/card/reanimate/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#reanimate",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "rhystic-study",
+      "card_name": "Rhystic Study",
+      "canonical_url": "https://manascout.co.uk/card/rhystic-study/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#rhystic-study",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "senseis-divining-top",
+      "card_name": "Sensei's Divining Top",
+      "canonical_url": "https://manascout.co.uk/card/senseis-divining-top/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#senseis-divining-top",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "sheoldred-the-apocalypse",
+      "card_name": "Sheoldred, the Apocalypse",
+      "canonical_url": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#sheoldred-the-apocalypse",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "skullclamp",
+      "card_name": "Skullclamp",
+      "canonical_url": "https://manascout.co.uk/card/skullclamp/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#skullclamp",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "sliver-queen",
+      "card_name": "Sliver Queen",
+      "canonical_url": "https://manascout.co.uk/card/sliver-queen/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#sliver-queen",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "smaug-the-magnificent",
+      "card_name": "Smaug the Magnificent",
+      "canonical_url": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#smaug-the-magnificent",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "smaug-wicked-worm",
+      "card_name": "Smaug, Wicked Worm",
+      "canonical_url": "https://manascout.co.uk/card/smaug-wicked-worm/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#smaug-wicked-worm",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "smothering-tithe",
+      "card_name": "Smothering Tithe",
+      "canonical_url": "https://manascout.co.uk/card/smothering-tithe/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#smothering-tithe",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "sol-ring",
+      "card_name": "Sol Ring",
+      "canonical_url": "https://manascout.co.uk/card/sol-ring/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#sol-ring",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "swan-song",
+      "card_name": "Swan Song",
+      "canonical_url": "https://manascout.co.uk/card/swan-song/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#swan-song",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "swords-to-plowshares",
+      "card_name": "Swords to Plowshares",
+      "canonical_url": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#swords-to-plowshares",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "teferis-protection",
+      "card_name": "Teferi's Protection",
+      "canonical_url": "https://manascout.co.uk/card/teferis-protection/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#teferis-protection",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "the-great-henge",
+      "card_name": "The Great Henge",
+      "canonical_url": "https://manascout.co.uk/card/the-great-henge/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#the-great-henge",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "the-one-ring",
+      "card_name": "The One Ring",
+      "canonical_url": "https://manascout.co.uk/card/the-one-ring/",
+      "original_classification": "Protected experiment",
+      "protected_by_ctr_experiment": true,
+      "original_audit_reference": "growth-31-guide-audit.json#the-one-ring",
+      "decision": "Protected",
+      "reason": "Active CTR window"
+    },
+    {
+      "slug": "the-theorist-jace-beleren",
+      "card_name": "The Theorist, Jace Beleren",
+      "canonical_url": "https://manascout.co.uk/card/the-theorist-jace-beleren/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#the-theorist-jace-beleren",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "thoughtseize",
+      "card_name": "Thoughtseize",
+      "canonical_url": "https://manascout.co.uk/card/thoughtseize/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#thoughtseize",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "traveling-chocobo",
+      "card_name": "Traveling Chocobo",
+      "canonical_url": "https://manascout.co.uk/card/traveling-chocobo/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#traveling-chocobo",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "ulamog-the-defiler",
+      "card_name": "Ulamog, the Defiler",
+      "canonical_url": "https://manascout.co.uk/card/ulamog-the-defiler/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#ulamog-the-defiler",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "urzas-saga",
+      "card_name": "Urza's Saga",
+      "canonical_url": "https://manascout.co.uk/card/urzas-saga/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#urzas-saga",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "vampiric-tutor",
+      "card_name": "Vampiric Tutor",
+      "canonical_url": "https://manascout.co.uk/card/vampiric-tutor/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#vampiric-tutor",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "worldly-tutor",
+      "card_name": "Worldly Tutor",
+      "canonical_url": "https://manascout.co.uk/card/worldly-tutor/",
+      "original_classification": "Minor targeted improvement",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#worldly-tutor",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    },
+    {
+      "slug": "zilortha-strength-incarnate",
+      "card_name": "Zilortha, Strength Incarnate",
+      "canonical_url": "https://manascout.co.uk/card/zilortha-strength-incarnate/",
+      "original_classification": "Preserve",
+      "protected_by_ctr_experiment": false,
+      "original_audit_reference": "growth-31-guide-audit.json#zilortha-strength-incarnate",
+      "decision": "Preserved",
+      "reason": "Outside the authorised remediation batch."
+    }
+  ]
+}

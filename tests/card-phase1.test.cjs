@@ -3,13 +3,16 @@ const fs=require('node:fs'),vm=require('node:vm');
 const app=fs.readFileSync('assets/js/app.js','utf8');
 const guides=Object.keys(require('../docs/phase61-baseline.json').guides).map(name=>({name}));
 const references=JSON.parse(fs.readFileSync('docs/phase1-reference-verification.json','utf8'));
+const verifiedComparisons=require('../docs/research/growth-32-printings.json').guides;
 const registry=new Set(require("../assets/js/guide-catalogue.js").slugs);
 test('every original permanent guide exposes one compact navigation, static reference and early comparison',()=>{
  for(const g of guides){
   const s=fs.readFileSync(`card/${g.name}/index.html`,'utf8');
   assert.equal((s.match(/class="guide-jump-links"/g)||[]).length,1,g.name);
   assert.equal((s.match(/data-guide-static/g)||[]).length,1,g.name);
-  assert.equal((s.match(/<img\b/g)||[]).length,g.name==="mr-spock-science-officer"?5:1,g.name);
+  const additionalFigures = Object.keys(verifiedComparisons[g.name]?.figures || {}).length;
+  const priorFigures = g.name === "mr-spock-science-officer" ? 5 : 1;
+  assert.equal((s.match(/<img\b/g) || []).length, priorFigures + additionalFigures, g.name);
   assert.match(s,/class="printing-guide"/);assert.match(s,/guide-editorial.css/);
   const nav=s.match(/<nav class="guide-jump-links"[^]*?<\/nav>/)[0];
   assert.match(nav,/Sources/);assert.match(nav,/Printing shortlist/);if([...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).upgrades),...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).new_guides),'mr-spock-science-officer','sol-ring','arcane-signet','rhystic-study','deflecting-swat'].includes(g.name)) assert.match(nav,/<a class="guide-primary-cta" href="#[^"]+-printings-heading">Compare printings<\/a>/);else assert.match(nav,/Live explorer/);

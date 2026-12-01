@@ -1,3 +1,4 @@
+const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const guideCount = require("../data/guides.json").length;
 const phase6=JSON.parse(require('node:fs').readFileSync('docs/phase6-search-growth.json','utf8'));
@@ -34,7 +35,7 @@ for(const slug of slugs){
   const meta=html.match(/<meta name="description" content="([^"]+)"/)[1];assert.ok(meta.length>100);assert.equal(plain(html.match(/<title>([^]*?)<\/title>/)[1]),revision.title);assert.match(g.title,/Printings|First Printing/);
   assert.ok(html.includes(`<link rel="canonical" href="${url}">`));assert.ok(html.includes(`<meta property="og:url" content="${url}">`));
   const ld=graph(html),page=ld.find(x=>x['@type']==='WebPage'),article=ld.find(x=>x['@type']==='Article'),crumb=ld.find(x=>x['@type']==='BreadcrumbList');
-  assert.equal(page.url,url);assert.equal(page.mainEntity['@id'],article['@id']);assert.equal(article.mainEntityOfPage['@id'],page['@id']);assert.equal(article.about.name,name);assert.equal(article.description,revision.description);assert.equal(article.dateModified,phase5[slug]?.reviewed||revisions[slug]?.reviewed||'2026-11-04');assert.ok(article.citation.length>=count);assert.ok(article.citation.every(x=>/^https:\/\//.test(x)));assert.equal(crumb.itemListElement.at(-1).item,url);
+  assert.equal(page.url,url);assert.equal(page.mainEntity['@id'],article['@id']);assert.equal(article.mainEntityOfPage['@id'],page['@id']);assert.equal(article.about.name,name);assert.equal(article.description,revision.description);assert.equal(article.dateModified,currentGuideReview(slug, phase5[slug]?.reviewed||revisions[slug]?.reviewed||'2026-11-04'));assert.ok(article.citation.length>=count);assert.ok(article.citation.every(x=>/^https:\/\//.test(x)));assert.equal(crumb.itemListElement.at(-1).item,url);
   assert.doesNotMatch(JSON.stringify(ld),/"(?:Offer|Product|AggregateRating|price|ratingValue)"/);
  });
  test(`${name}: independently scoped shortlist, artists and finish records agree with research ledger`,()=>{
@@ -47,7 +48,7 @@ for(const slug of slugs){
  });
  test(`${name}: shared explorer, precise name lookup and optional guide/deck links remain functional`,async()=>{
   for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp(`id="${id}"`,'g'))||[]).length,1);
-  assert.ok(html.includes('/assets/js/card-page.js'));assert.ok(html.includes('/assets/js/app.js?v='+ (revisions[slug]?'seo-ctr1':'eldrazi-guides1')));assert.match(html,/<noscript>/);assert.doesNotMatch(html,/data-ms-flip|data-ms-nonfoil/);assert.equal((html.match(/<img\b/g)||[]).length,1);
+  assert.ok(html.includes('/assets/js/card-page.js'));assert.ok(html.includes('/assets/js/app.js?v='+ (revisions[slug]?'seo-ctr1':'eldrazi-guides1')));assert.match(html,/<noscript>/);assert.doesNotMatch(html,/data-ms-flip|data-ms-nonfoil/);assert.equal((html.match(/<figure class="guide-static-art"[^>]*>[\s\S]*?<\/figure>/)?.[0].match(/<img\b/g)||[]).length,1);
   for(const link of g.related)assert.ok(html.includes(`href="/card/${link}/"`));
   const calls=[],ctx={API:'https://api.scryfall.com',encodeURIComponent,getScryfall:async u=>{calls.push(u);return{name};}};vm.createContext(ctx);vm.runInContext(app.slice(app.indexOf('  async function namedCard('),app.indexOf('  async function cardId(')),ctx);assert.equal((await ctx.namedCard(name)).name,name);assert.equal(new URL(calls[0]).searchParams.get('exact'),name);assert.equal(calls.length,1);
  });

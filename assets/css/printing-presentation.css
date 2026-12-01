@@ -150,7 +150,7 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   opacity: calc(var(--mist-rest) * var(--mist-strength));
   animation: ms-edge-flow var(--mist-cycle) cubic-bezier(.4, .28, .6, .72) var(--mist-offset) infinite;
 }
-.ms-edge-atmosphere > :nth-child(1) {
+.ms-edge-atmosphere > span:nth-child(1) {
   left: -5.5%; top: -20%;
   --mist-cycle: 16s; --mist-offset: -1.2s;
   --mist-x1: 82px; --mist-y1: 40px; --mist-scale1: 1.09, 1.04;
@@ -158,7 +158,7 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   --mist-x3: -25px; --mist-y3: 29px; --mist-scale3: 1.02, 1.04;
   --mist-rest: .32; --mist-alpha1: .52; --mist-alpha2: .43; --mist-alpha3: .36;
 }
-.ms-edge-atmosphere > :nth-child(2) {
+.ms-edge-atmosphere > span:nth-child(2) {
   left: -1.5%; bottom: -21%; height: 57vh;
   --mist-softness: 19px; --mist-cycle: 19s; --mist-offset: -10.5s;
   --mist-x1: -59px; --mist-y1: -56px; --mist-scale1: .9, 1.12;
@@ -166,7 +166,7 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   --mist-x3: 24px; --mist-y3: 31px; --mist-scale3: 1.14, .94;
   --mist-rest: .38; --mist-alpha1: .42; --mist-alpha2: .47; --mist-alpha3: .32;
 }
-.ms-edge-atmosphere > :nth-child(3) {
+.ms-edge-atmosphere > span:nth-child(3) {
   right: -5%; top: -18%; height: 60vh;
   --mist-cycle: 17.5s; --mist-offset: -11.4s;
   --mist-x1: 72px; --mist-y1: 29px; --mist-scale1: 1.06, .96;
@@ -174,7 +174,7 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   --mist-x3: -26px; --mist-y3: -19px; --mist-scale3: .96, 1.08;
   --mist-rest: .33; --mist-alpha1: .46; --mist-alpha2: .38; --mist-alpha3: .52;
 }
-.ms-edge-atmosphere > :nth-child(4) {
+.ms-edge-atmosphere > span:nth-child(4) {
   right: -4%; bottom: -19%; height: 56vh;
   --mist-softness: 21px; --mist-cycle: 21s; --mist-offset: -.7s;
   --mist-x1: 91px; --mist-y1: -24px; --mist-scale1: 1.16, .99;
@@ -182,12 +182,12 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   --mist-x3: -28px; --mist-y3: -30px; --mist-scale3: 1.07, 1.02;
   --mist-rest: .42; --mist-alpha1: .48; --mist-alpha2: .36; --mist-alpha3: .29;
 }
-.ms-edge-atmosphere > :nth-child(even) {
+.ms-edge-atmosphere > span:nth-child(even) {
   background:
     radial-gradient(ellipse 58% 31% at 35% 38%, #554f59 0%, #47414b 36%, transparent 85%),
     radial-gradient(ellipse 68% 27% at 49% 63%, #57515b 0%, transparent 88%);
 }
-.ms-edge-atmosphere > :nth-child(n + 3) {
+.ms-edge-atmosphere > span:nth-child(n + 3) {
   /* Mirror the right-hand paint and its local horizontal path. */
   scale: -1 1;
 }
@@ -533,54 +533,138 @@ body.ms-home .card-display.ms-compact-card { grid-template-columns: minmax(0, mi
   .ms-face-turner { transition: none !important; }
 }
 
-/* December only. Keep the existing mist geometry and motion, with a silver atmosphere. */
+/* December only. The original mist motion carries brighter, softer silver paint. */
+.ms-edge-atmosphere[data-winter] {
+  background:
+    linear-gradient(90deg, #c8dcf225, #c8dcf20b 33px, transparent min(13vw, 156px)),
+    linear-gradient(270deg, #c8dcf225, #c8dcf20b 33px, transparent min(13vw, 156px));
+}
+
 .ms-edge-atmosphere[data-winter] > span {
   background:
-    radial-gradient(ellipse 57% 28% at 26% 31%, #8998a870, #676f8160 44%, transparent 88%),
-    radial-gradient(ellipse 51% 32% at 48% 62%, #7b849968 7%, transparent 88%),
-    radial-gradient(ellipse 56% 27% at 23% 77%, #a4aeba65 1%, transparent 87%);
+    radial-gradient(ellipse 58% 30% at 26% 31%, #e5edf9, #a5bace 43%, transparent 90%),
+    radial-gradient(ellipse 55% 35% at 48% 62%, #aebdcecd 10%, transparent 87%),
+    radial-gradient(ellipse 56% 27% at 23% 77%, #cedbeece 4%, transparent 88%);
 }
-.ms-edge-atmosphere[data-winter] > :nth-child(even) {
+
+.ms-edge-atmosphere[data-winter] > span:nth-child(even) {
   background:
-    radial-gradient(ellipse 59% 33% at 35% 38%, #a5aeb76e, #717a8a60 39%, transparent 87%),
-    radial-gradient(ellipse 68% 29% at 49% 63%, #7e899990, transparent 89%);
+    radial-gradient(ellipse 60% 33% at 35% 38%, #e0ebfc, #a3b0c4bd 44%, transparent 90%),
+    radial-gradient(ellipse 68% 29% at 49% 63%, #aabbd0e6, transparent 89%);
 }
-.ms-edge-atmosphere[data-winter]::before,
-.ms-edge-atmosphere[data-winter]::after {
+
+/* The clipping lanes stop at the measured foreground boundary. The snowfall
+   stays behind the site and its consent controls regardless of consent state. */
+.ms-winter-snow {
+  position: absolute;
+  top: var(--snow-top, 0px);
+  bottom: 0;
+  width: min(var(--snow-width, 0px), 152px);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ms-winter-snow[data-edge="left"] { left: 0; }
+.ms-winter-snow[data-edge="right"] { right: 0; scale: -1 1; }
+
+.ms-winter-snow::before,
+.ms-winter-snow::after {
   content: "";
   position: absolute;
-  top: -240px;
-  bottom: 0;
-  /* Desktop space beyond the widest guide; four screen-edge pixels at smaller sizes. */
-  width: clamp(4px, calc((100% - 1344px) / 2), 76px);
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 23% 17%, #edfbfdb0 0 1px, transparent 1.8px),
-    radial-gradient(circle at 54% 53%, #e4edf99e 0 1.15px, transparent 2px),
-    radial-gradient(circle at 79% 87%, #f3f8fd75 0 .8px, transparent 1.6px);
-  background-size: 100% 240px;
+  inset: -511px -4px 0;
   background-repeat: repeat-y;
-  opacity: .66;
-  animation: ms-winter-fall 37s linear infinite;
+  background-size: 100% 511px;
+  animation: ms-winter-fall 14s linear -5s infinite;
 }
-.ms-edge-atmosphere[data-winter]::before { left: 0; }
-.ms-edge-atmosphere[data-winter]::after { right: 0; animation-duration: 46s; animation-delay: -19s; }
+
+.ms-winter-snow::before {
+  background-image:
+    radial-gradient(circle at 19% 8%, #eaf4fb 0 .8px, transparent 1.7px),
+    radial-gradient(circle at 73% 24%, #f4f9ff 0 1.7px, #e4f2fe75 2.4px, transparent 3.4px),
+    radial-gradient(circle at 36% 44%, #dceafb 0 1px, transparent 2px),
+    radial-gradient(circle at 81% 65%, #f4f9ff 0 1.3px, #e5f3fb60 2px, transparent 3px),
+    radial-gradient(circle at 26% 86%, #eaf2fe 0 1.45px, transparent 2.6px);
+  opacity: .88;
+}
+
+.ms-winter-snow::after {
+  background-image:
+    radial-gradient(circle at 57% 12%, #eff7ff 0 1.2px, transparent 2.1px),
+    radial-gradient(circle at 31% 32%, #e6f0ff 0 1.5px, transparent 2.7px),
+    radial-gradient(circle at 89% 49%, #dfecff 0 .8px, transparent 1.8px),
+    radial-gradient(circle at 38% 72%, #eff7ff 0 1.8px, #eff7ff59 2.5px, transparent 3.5px),
+    radial-gradient(circle at 63% 93%, #e6f0fc 0 1px, transparent 2px);
+  opacity: .7;
+  animation-duration: 21s;
+  animation-delay: -13s;
+}
+
+.ms-winter-snow[data-edge="right"]::before { animation-delay: -10s; }
+.ms-winter-snow[data-edge="right"]::after { animation-delay: -3s; }
+
 @keyframes ms-winter-fall {
-  from { transform: translateY(0); }
-  to { transform: translateY(240px); }
+  0% { transform: translate3d(-2px, 0, 0); }
+  48% { transform: translate3d(3px, 245px, 0); }
+  100% { transform: translate3d(-2px, 511px, 0); }
 }
+
+.ms-card-archive [data-winter-spotlight][hidden] { display: none; }
+
+.ms-card-archive .winter-spotlight {
+  margin-block: 0 20px;
+}
+
+.ms-card-archive .winter-spotlight-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 192px), 1fr));
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+}
+
+.ms-card-archive .winter-spotlight-list a {
+  display: flex;
+  width: 100%;
+  min-height: 58px;
+  gap: 10px;
+  align-items: center;
+  color: inherit;
+  text-underline-offset: .18em;
+}
+
+.ms-card-archive .winter-spotlight-list img {
+  display: block;
+  width: 42px;
+  height: auto;
+  flex: 0 0 42px;
+  border-radius: 3px;
+}
+
+.ms-card-archive .winter-spotlight-list small {
+  display: block;
+  font-size: .78rem;
+  color: var(--muted);
+}
+
 @media (max-width: 620px) {
-  .ms-edge-atmosphere[data-winter]::before,
-  .ms-edge-atmosphere[data-winter]::after {
-    background-image: radial-gradient(circle at 50% 21%, #edfbfd8a 0 .8px, transparent 1.4px);
-    opacity: .48;
+  .ms-edge-atmosphere[data-winter] {
+    background:
+      linear-gradient(90deg, #c8dcf235, #c8dcf210 15px, transparent 44px),
+      linear-gradient(270deg, #c8dcf235, #c8dcf210 15px, transparent 44px);
+  }
+  /* Phone layouts leave little clear space beside controls. Keep the frosted
+     mist and one soft snowfall layer only where a wider gutter really exists. */
+  .ms-winter-snow::after { content: none; }
+  .ms-winter-snow::before {
+    background-image:
+      radial-gradient(circle at 45% 22%, #eff7ff 0 1.15px, transparent 2.2px),
+      radial-gradient(circle at 57% 73%, #d8e9fa 0 .8px, transparent 1.7px);
+    opacity: .74;
   }
 }
-body:has(.cky-consent-container:not(.cky-hide), .cky-modal.cky-modal-open)
-  .ms-edge-atmosphere[data-winter]::before,
-body:has(.cky-consent-container:not(.cky-hide), .cky-modal.cky-modal-open)
-  .ms-edge-atmosphere[data-winter]::after { content: none; }
+
 @media (prefers-reduced-motion: reduce) {
-  .ms-edge-atmosphere[data-winter]::before,
-  .ms-edge-atmosphere[data-winter]::after { animation: none; }
+  .ms-winter-snow::before,
+  .ms-winter-snow::after { animation: none; }
 }

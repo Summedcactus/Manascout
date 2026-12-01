@@ -1,0 +1,27 @@
+New permanent guides — check indexed and live versions after release
+https://manascout.co.uk/card/traveling-chocobo/
+https://manascout.co.uk/card/nazgul/
+https://manascout.co.uk/card/ulamog-the-defiler/
+https://manascout.co.uk/card/sliver-queen/
+https://manascout.co.uk/card/mox-jasper/
+https://manascout.co.uk/card/zilortha-strength-incarnate/
+https://manascout.co.uk/card/gifts-given/
+
+Previously released resources — inspect if not already recorded
+https://manascout.co.uk/original-mtg-printings/
+https://manascout.co.uk/support/
+
+Existing guides — reinspect substantial Growth 3.2 updates
+https://manascout.co.uk/card/black-lotus/
+https://manascout.co.uk/card/force-of-will/
+https://manascout.co.uk/card/captain-jean-luc-picard/
+
+Existing guides — optional reinspection for secondary snippet changes
+https://manascout.co.uk/card/ancient-tomb/
+https://manascout.co.uk/card/doubling-season/
+
+Confirmed indexing defects
+None identified in the release candidate. Live URL Inspection is pending.
+
+Sitemap
+https://manascout.co.uk/sitemap.xml

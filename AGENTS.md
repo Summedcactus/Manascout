@@ -10,3 +10,4 @@
 - Validate affected behaviour and report actual outcomes and environment limitations. Do not repeatedly retry blocked network, socket or browser operations.
 - Never fabricate card data, artists, finishes, legality, prices or successful tests. Clearly distinguish selected cards from cards added to a deck.
 - Respect the authorised phase. Disabled future controls must be labelled honestly; do not advertise unfinished functionality as available.
+- For visual changes, record technical, visual and production acceptance separately. Inspect full rendered viewports and representative animation frames before marking visual acceptance. Verify deployed asset fingerprints and behaviour after an authorised release, or leave production acceptance pending. Follow [the visual acceptance standard](docs/visual-acceptance.md).

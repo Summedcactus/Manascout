@@ -1,3 +1,4 @@
+const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const guideCount = require("../data/guides.json").length;
 const phase6=JSON.parse(require('node:fs').readFileSync('docs/phase6-search-growth.json','utf8'));
@@ -20,7 +21,13 @@ const slug=s=>s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').r
 for(const g of guides){
  const html=read(`card/${g.slug}/index.html`),url=`https://manascout.co.uk/card/${g.slug}/`;
  test(`${g.name}: unique printing-intent metadata and Article/WebPage/Breadcrumb identity agree`,()=>{
-  assert.ok(html.includes(`data-card-name="${g.name}"`));const title=plain(html.match(/<title>([^]*?)<\/title>/)[1]);if(g.key==='spock')assert.equal(title,currentSnippet(g.slug,phase5[g.slug]).title);else if(phase5[g.slug])assert.equal(title,phase5[g.slug].title);else assert.match(title,/Printings.*Foils.*ManaScout/);const description=html.match(/<meta name="description" content="([^"]+)"/)[1];assert.ok(g.key==="spock"?description===currentSnippet(g.slug,phase5[g.slug]).description:description.includes(`TRK #${g.first}`));assert.ok(html.includes(`<link rel="canonical" href="${url}">`));const ld=graph(html)['@graph'];assert.equal(ld.find(x=>x['@type']==='WebPage').url,url);const article=ld.find(x=>x['@type']==='Article');assert.equal(article.description,description);assert.equal(article.dateModified,phase5[g.slug]?.reviewed||'2026-11-04');assert.equal(article.about.name,g.name);assert.ok(article.citation.includes('https://magic.wizards.com/en/news/feature/collecting-star-trek'));assert.equal(ld.find(x=>x['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);assert.doesNotMatch(JSON.stringify(ld),/"(?:Offer|Product|AggregateRating|price|ratingValue)"/);assert.match(html,/13 November 2026/);assert.match(html,/not yet Commander-legal/);
+  assert.ok(html.includes(`data-card-name="${g.name}"`));const title=plain(html.match(/<title>([^]*?)<\/title>/)[1]);if(g.key==='spock')assert.equal(title,currentSnippet(g.slug,phase5[g.slug]).title);else if(phase5[g.slug])assert.equal(title,phase5[g.slug].title);else assert.match(title,/Printings.*Foils.*ManaScout/);const description=html.match(/<meta name="description" content="([^"]+)"/)[1];assert.ok(g.key==="spock"?description===currentSnippet(g.slug,phase5[g.slug]).description:description.includes(`TRK #${g.first}`));assert.ok(html.includes(`<link rel="canonical" href="${url}">`));const ld=graph(html)['@graph'];assert.equal(ld.find(x=>x['@type']==='WebPage').url,url);const article=ld.find(x=>x['@type']==='Article');assert.equal(article.description,description);assert.equal(article.dateModified,currentGuideReview(g.slug, phase5[g.slug]?.reviewed||'2026-11-04'));assert.equal(article.about.name,g.name);assert.ok(article.citation.includes('https://magic.wizards.com/en/news/feature/collecting-star-trek'));assert.equal(ld.find(x=>x['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);assert.doesNotMatch(JSON.stringify(ld),/"(?:Offer|Product|AggregateRating|price|ratingValue)"/);assert.match(html,/13 November 2026/);if (g.key === "spock") {
+    assert.match(html,/not yet Commander-legal/);
+  } else {
+    assert.match(html,/debuted in Star Trek \(TRK\) on 13 November 2026/);
+    assert.match(html,/legal in Commander, Standard, Pioneer, Modern, Legacy and Vintage/);
+    assert.doesNotMatch(html,/not yet Commander-legal|scheduled for global tabletop release/);
+  }
  });
  test(`${g.name}: shortlist has every verified number/artist/finish and makes no invented edition rows`,()=>{
   const rows=[...html.match(/<tbody>([^]*?)<\/tbody>/)[1].matchAll(/<tr>([^]*?)<\/tr>/g)].map(x=>x[1]);assert.equal(rows.length,g.records.length);

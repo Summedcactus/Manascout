@@ -138,6 +138,11 @@ def audit():
     for slug in expansion['guides']:
         evidence[ORIGIN + '/card/' + slug + '/'] = {'lastmod': expansion['reviewed'], 'basis': 'New researched collector guide.'}
     evidence[ORIGIN + '/card/'] = {'lastmod': expansion['reviewed'], 'basis': 'The directory gained seven guide entries.'}
+    remediation = json.loads((ROOT / 'docs/research/growth-32-printings.json').read_text())
+    for slug, guide in remediation['guides'].items():
+        if 'figures' in guide:
+            evidence[ORIGIN + '/card/' + slug + '/'] = {
+                'lastmod': remediation['reviewed'], 'basis': 'Exact collector comparison added.'}
     assert set(evidence) <= expected
     assert all(dates[url] == record['lastmod'] and record['basis']
                for url, record in evidence.items() if url != ORIGIN + '/card/')

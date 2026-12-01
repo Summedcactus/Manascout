@@ -65,7 +65,7 @@ def static_resource(browser, base, shots, width):
         expect(page.locator(".first-printings-records dt")).to_have_count(5)
         expect(page.locator("time")).to_have_count(5)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), width
-        assert any(url.endswith("/first-printings.css") and status == 200 for url, status in local_assets)
+        assert any(urlsplit(url).path.endswith("/first-printings.css") and status == 200 for url, status in local_assets)
         assert all(status < 400 for _, status in local_assets), local_assets
         if shots:
             page.screenshot(path=shots / f"first-printings-{width}.png", full_page=True)
