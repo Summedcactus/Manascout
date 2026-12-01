@@ -28,6 +28,7 @@
   "fierce-guardianship",
   "force-of-will",
   "gaeas-cradle",
+  "gifts-given",
   "grim-monolith",
   "heroic-intervention",
   "highly-illogical",
@@ -43,11 +44,13 @@
   "mana-drain",
   "mana-vault",
   "mox-diamond",
+  "mox-jasper",
   "mox-opal",
   "mr-spock-science-officer",
   "mystic-remora",
   "mystic-sanctuary",
   "mystical-tutor",
+  "nazgul",
   "necropotence",
   "orcish-bowmasters",
   "path-to-exile",
@@ -56,6 +59,7 @@
   "senseis-divining-top",
   "sheoldred-the-apocalypse",
   "skullclamp",
+  "sliver-queen",
   "smaug-the-magnificent",
   "smaug-wicked-worm",
   "smothering-tithe",
@@ -67,9 +71,12 @@
   "the-one-ring",
   "the-theorist-jace-beleren",
   "thoughtseize",
+  "traveling-chocobo",
+  "ulamog-the-defiler",
   "urzas-saga",
   "vampiric-tutor",
-  "worldly-tutor"
+  "worldly-tutor",
+  "zilortha-strength-incarnate"
 ]);
   const catalogue = Object.freeze({ slugs });
   if (typeof module === "object" && module.exports) module.exports = catalogue;

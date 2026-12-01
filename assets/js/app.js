@@ -81,8 +81,10 @@
     }
   };
 
-    const slug = x =>
+  const slug = x =>
     norm(x)
+      .normalize("NFD")
+      .replace(/\p{M}/gu, "")
       .replace(/['’]/g, "")
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
