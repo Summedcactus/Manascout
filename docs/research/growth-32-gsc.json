@@ -1,0 +1,812 @@
+{
+  "date_from": "2026-11-03",
+  "date_to": "2026-11-29",
+  "requested_end_date": "2026-11-30",
+  "property": "https://manascout.co.uk/",
+  "search_type": "web",
+  "source": "Authorised Search Console Search Analytics via Windsor.ai. Read 1 December 2026. Non-final dates are separate.",
+  "property_total": {
+    "impressions": 4437,
+    "clicks": 48
+  },
+  "countries": [
+    {
+      "country": "United States",
+      "impressions": 1805,
+      "clicks": 17,
+      "position": 6.8648
+    },
+    {
+      "country": "United Kingdom",
+      "impressions": 758,
+      "clicks": 10,
+      "position": 17.0778
+    }
+  ],
+  "devices": [
+    {
+      "device": "MOBILE",
+      "impressions": 2702,
+      "clicks": 34,
+      "position": 8.3701
+    },
+    {
+      "device": "DESKTOP",
+      "impressions": 1707,
+      "clicks": 14,
+      "position": 10.8606
+    },
+    {
+      "device": "TABLET",
+      "impressions": 28,
+      "clicks": 0,
+      "position": 6.8214
+    }
+  ],
+  "selected_pages": [
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "impressions": 95,
+      "clicks": 2,
+      "position": 9.2737
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "impressions": 44,
+      "clicks": 1,
+      "position": 6.8409
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "impressions": 99,
+      "clicks": 1,
+      "position": 10.2424
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "impressions": 64,
+      "clicks": 1,
+      "position": 7.4688
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "impressions": 70,
+      "clicks": 1,
+      "position": 12.0571
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "impressions": 58,
+      "clicks": 1,
+      "position": 6.9483
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "impressions": 39,
+      "clicks": 0,
+      "position": 16.6923
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "impressions": 320,
+      "clicks": 0,
+      "position": 17.2812
+    },
+    {
+      "page": "https://manascout.co.uk/card/chrome-mox/",
+      "impressions": 6,
+      "clicks": 0,
+      "position": 13.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "impressions": 48,
+      "clicks": 0,
+      "position": 8.9583
+    },
+    {
+      "page": "https://manascout.co.uk/card/doubling-season/",
+      "impressions": 30,
+      "clicks": 0,
+      "position": 9.9333
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "impressions": 103,
+      "clicks": 0,
+      "position": 9.0777
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "impressions": 67,
+      "clicks": 0,
+      "position": 6.9552
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "impressions": 78,
+      "clicks": 0,
+      "position": 10.1026
+    }
+  ],
+  "us_selected_pages": [
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 13.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 17
+    }
+  ],
+  "observed_queries_all_markets": [
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus",
+      "clicks": 0,
+      "impressions": 62,
+      "position": 22.6774
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering black lotus",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 44
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus max numbers",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 24.5556
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when did black lotus come out",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 8.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 55.8571
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "lotus petal",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 48.1667
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 67.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic card",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 33.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus release date",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 7.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov foil",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 6.8
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "force of will mtg",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 38
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "mtg black lotus",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 52.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "query": "dark ritual printings",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 11.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "query": "mana vault",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 10.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus versions",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean-luc picard",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 42.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift mtg",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov reprint",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "when did edgar markov come out",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 17
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus card",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 50
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mint",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 82
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus original",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic: the gathering black lotus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 35.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean luc mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 3.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "query": "dark ritual original art",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov full art",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 17
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "force of will art",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 4.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "jeweled lotus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 28.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "jewelled lotus mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "query": "mtg mana vault",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 35
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "query": "mox opal reprint",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "etched foil lotus petal",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 43
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb reprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb scryfall",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lorus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 27
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic: the gathering",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 63
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 69
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus original art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 37
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus reprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus vintage",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 59
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotys",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black.lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "blaxk lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 14
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many black lotus exist",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 68
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many black lotus were printed",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 33
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering cards black lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "older version",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "original black lotus magic card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "the black lotus magic the gathering",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 28
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "what pack is black lotus in",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when was black lotus printed",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "query": "brainstorm japanese art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 26
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 40
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 44
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean-luc picard (borderless) (signed)",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "collectors booster",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "jean luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 28
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "jean-luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "signed picard mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 43
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift mtggoldfish",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 38
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift serialized",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "query": "dark ritual art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov movie poster",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov release date",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "force of will magic",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 71
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "force of will mtg art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "foil jeweled lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "jewelled lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "mtg jeweled lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "mtg jewelled lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "lotus petal reprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "mtg lotus petal",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 99
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "query": "mox opal",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 57
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "query": "mox opal mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 67
+    }
+  ],
+  "us_matching_query_rows_property_wide": [
+    {
+      "query": "black lotus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
+    },
+    {
+      "query": "black lotus foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "query": "black lotus release date",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.75
+    },
+    {
+      "query": "dark ritual original art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "query": "how many black lotus exist",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 68
+    },
+    {
+      "query": "how many black lotus were printed",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 33
+    },
+    {
+      "query": "when did black lotus come out",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8.6667
+    },
+    {
+      "query": "when did edgar markov come out",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 17
+    }
+  ],
+  "latest_including_non_final": [
+    {
+      "date": "2026-11-28",
+      "impressions": 376,
+      "clicks": 4,
+      "position": 10.5186
+    },
+    {
+      "date": "2026-11-29",
+      "impressions": 349,
+      "clicks": 3,
+      "position": 10.0659
+    },
+    {
+      "date": "2026-11-30",
+      "impressions": 356,
+      "clicks": 2,
+      "position": 7.9242
+    },
+    {
+      "date": "2026-12-01",
+      "impressions": 11,
+      "clicks": 0,
+      "position": 6.5455
+    }
+  ],
+  "exposure_limits": "Query and segmented rows can be suppressed, so totals cannot be reconstructed from listed rows. The newest two dates are provisional. No cohort evaluation was done."
+}
