@@ -7,6 +7,8 @@
   const key = x => `${x.id}:${x.finish}`;
   const text = (x, max = 200) => typeof x === 'string' ? x.slice(0,max) : '';
   const fail = message => { throw new Error(message); };
+  const node = typeof module === 'object' && module.exports;
+  const presentation = node ? require('./printing-presentation.js') : root.ManaScoutPrinting;
   function snapshot(c) {
     const out = {};
     for (const k of ['id','oracle_id','name','set','set_name','collector_number','lang','artist','frame','released_at','illustration_id','scryfall_uri','border_color']) out[k] = text(c[k]);
@@ -15,8 +17,7 @@
     if (Array.isArray(c.card_faces)) out.card_faces = c.card_faces.slice(0, 4).map(face => ({ illustration_id: text(face.illustration_id), oracle_text: text(face.oracle_text, 3000) }));
     out.oracle_text = text(c.oracle_text, 6000);
     out.image_uris = {normal:text(c.image_uris?.normal || c.card_faces?.[0]?.image_uris?.normal,2000)};
-    out.prices = {};
-    for(const k of ['eur','eur_foil','usd','usd_foil','usd_etched','eur_etched']) out.prices[k] = /^\d+(\.\d+)?$/.test(c.prices?.[k]) ? c.prices[k] : null;
+    out.prices = presentation.priceSnapshot(c);
     return out;
   }
   function validate(source) {
@@ -92,7 +93,6 @@
     }
     return items;
   }
-  const node = typeof module === 'object' && module.exports;
   const urlState = node ? require('./url-state.js') : root.ManaScoutURLState;
   const guideSlugs = node ? require('./guide-catalogue.js').slugs : root.ManaScoutGuideCatalogue?.slugs;
   function link(x, base = 'https://manascout.co.uk/') {
@@ -102,7 +102,12 @@
   const cell = value => '"' + (/^[\s]*[=+\-@\t\r\n]/.test(String(value)) ? "'" : '') + String(value ?? '').replaceAll('"','""') + '"';
   function csv(items) {
     const rows = [['Name','Printing UUID','Gameplay UUID','Finish','Set','Collector number','Language','Artist','Frame','Released','EUR reference','USD reference','Status','Source','Exact inspect link','Qualification']];
-    for(const x of items) { const c=x.card,p=c.prices||{}; rows.push([c.name,x.id,x.oracleId,x.finish,c.set,c.collector_number,c.lang,c.artist,c.frame,c.released_at,x.finish==='etched'?'':p[x.finish==='foil'?'eur_foil':'eur']||'',p[x.finish==='foil'?'usd_foil':x.finish==='etched'?'usd_etched':'usd']||'',x.status,source(c.scryfall_uri),link(x),'Scryfall reference; not a delivered shop quote; source price timestamp unknown']); }
+    for(const x of items) {
+      const c = x.card;
+      const values = ['EUR', 'USD'].map(currency => presentation.referencePrice(c, x.finish, currency));
+      const qualification = `${x.live ? 'Scryfall reference' : 'Cached Scryfall snapshot'}; not a delivered shop quote; source price timestamp unknown`;
+      rows.push([c.name,x.id,x.oracleId,x.finish,c.set,c.collector_number,c.lang,c.artist,c.frame,c.released_at,...values,x.status,source(c.scryfall_uri),link(x),qualification]);
+    }
     return '\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\r\n');
   }
   function source(raw) { try {const u=new URL(raw);return u.protocol==='https:' && u.hostname==='scryfall.com'?u.href:'';}catch{return '';} }
@@ -111,7 +116,6 @@
   root.ManaScoutComparisons=Object.freeze(api);
   document.addEventListener('DOMContentLoaded',mount);
   function mount() {
-    const presentation = root.ManaScoutPrinting;
     const anchor=document.getElementById('card-details'), bridge=root.ManaScout?.comparison;
     if(!anchor || !bridge) return;
     let items=[],saved=[],preview=null,busy=false,storageOkay=true,storedRevision=null;
@@ -239,19 +243,38 @@
       try{const file=e.target.files[0];if(!file)return;if(file.size>150000)fail('Comparison file is too large.');preview=decode(await file.text());const box=$('.cmp-preview');box.hidden=false;box.innerHTML=`<h3>Import preview: ${esc(preview.name)}</h3><p>${preview.items.map(x=>`${esc(x.card.name || "Unavailable card")} · ${esc(identity(x.card, x.finish))}`).join('<br>')}</p><p>${preview.items.length} exact versions. Imported snapshots are unverified until checked. Import adds a new saved entry; existing saved work is retained. The current working comparison will be replaced.</p><button data-cmp="import">Import and open</button><button data-cmp="cancel">Cancel</button>`;box.querySelector('button').focus();}catch(err){say(err.message);}
     });
     renderLibrary();
-    async function fromSharedLink(){
-      if(!location.hash.startsWith('#compare='))return;
+    document.addEventListener('click', event => {
+      if (busy || event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      const link = event.target.closest('a[data-build-deck]');
+      if (!link || (link.target && link.target !== '_self') || (!items.length && !location.hash.startsWith('#compare='))) return;
+      history.replaceState({...history.state, msComparisonReturn: items.length ? shareState(items) : ''}, '');
+    });
+    async function restoreExact(raw, returning = false){
       if(busy){say('Wait for the current exact lookup before opening another comparison link.');return;}
       busy=true;
       try{
-        if(location.hash.length>SHARE_MAX+20)fail('Shared comparison URL state is too long.');
-        const raw=decodeURIComponent(location.hash.slice('#compare='.length));
-        say('Loading shared exact versions…');
+        say(returning ? 'Restoring the comparison…' : 'Loading shared exact versions…');
         const result=await reconstructShared(raw,bridge.exact);
-        items=result;$('.cmp-name').value='Shared comparison';draw();say('Shared comparison opened in memory only. Choose Save to keep it in this browser.');$('.cmp-current h2').focus();
+        items=result;
+        if (!returning) $('.cmp-name').value='Shared comparison';
+        draw();
+        say(returning ? 'Comparison restored after Deck Studio.' : 'Shared comparison opened in memory only. Choose Save to keep it in this browser.');
+        if (!returning) $('.cmp-current h2').focus();
       }catch(err){say(err.message);}
       finally{busy=false;}
     }
-    window.addEventListener('hashchange',fromSharedLink);fromSharedLink();
+    function fromSharedLink(){
+      if (!location.hash.startsWith('#compare=')) return;
+      try {
+        if(location.hash.length>SHARE_MAX+20)fail('Shared comparison URL state is too long.');
+        void restoreExact(decodeURIComponent(location.hash.slice('#compare='.length)));
+      } catch (error) { say(error.message); }
+    }
+    window.addEventListener('hashchange',fromSharedLink);
+    const {msComparisonReturn, ...previousState} = history.state || {};
+    if (typeof msComparisonReturn === 'string') {
+      history.replaceState(previousState, '');
+      if (msComparisonReturn) void restoreExact(msComparisonReturn, true);
+    } else fromSharedLink();
   }
 })(typeof window==='undefined'?globalThis:window);

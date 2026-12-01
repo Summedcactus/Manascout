@@ -41,7 +41,15 @@ test("clear and invalid state discard printing, invalid finish and malformed sea
   assert.equal(state.parse(`?printing=${id}&finish=galaxy`).finish, "");
   assert.equal(state.parse("?q=Sol+Ring&finish=foil").finish, "");
   const old = state.restore("?q=Sol+Ring&printing=bad&finish=foil", { search: { query: 123 } });
-  assert.deepEqual(old, { kind: "search", query: "Sol Ring", filters: {} });
+  assert.equal(old.kind, "invalid");
+  assert.match(old.message, /invalid printing ID/);
+});
+
+test("malformed exact finish, ambiguous exact input and missing homepage name are recoverable errors", () => {
+  assert.match(state.restore(`?printing=${id}&finish=surgefoil`, null, "Sol Ring").message, /unrecognised finish/);
+  assert.match(state.restore(`?printing=${id}&printing=${id}`, null, "Sol Ring").message, /invalid printing ID/);
+  assert.match(state.restore(`?printing=${id}`).message, /missing the card name/);
+  assert.deepEqual(state.restore("?q=Sol+Ring&finish=foil"), { kind: "search", query: "Sol Ring", filters: {} });
 });
 
 test("list results keep the existing back/forward payload and clean home URL", () => {

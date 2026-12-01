@@ -50,6 +50,8 @@ for (const [slug, guide] of Object.entries(evidence)) {
 test("the ongoing CTR experiment preserves the eight guide pages and both controls", () => {
   for (const slug of Object.keys(cohort)) {
     const page = read(slug === "home" ? "index.html" : `card/${slug}/index.html`)
+      .replace('<script id="cookieyes" type="text/javascript" async ', '<script id="cookieyes" type="text/javascript" ')
+      .replace('\n  <script defer src="/assets/js/cookie-settings.js"></script>', '')
       .replace(/(['"])\/assets\/([^?'"\s]+)\?[^'"]+\1/g, "$1/assets/$2$1");
     const content = page.slice(page.indexOf("<head>"), page.lastIndexOf(slug === "home" ? "</head>" : "</main>"));
     const reviewed = navigation[slug];

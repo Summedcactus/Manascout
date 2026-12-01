@@ -50,7 +50,8 @@ test("each public page has exactly one approved CMP tag first and one native set
     const html = read(path);
     assert.equal((html.match(/cdn-cookieyes\.com/g) || []).length, 1, path);
     assert.equal(html.match(/<script\b[^>]*>/i)[0],
-      `<script id="cookieyes" type="text/javascript" src="${cmp}">`, path);
+      `<script id="cookieyes" type="text/javascript" async src="${cmp}">`, path);
+    assert.match(html, /<script defer src="\/assets\/js\/cookie-settings\.js">/, path);
     assert.equal((html.match(/<button type="button" class="cky-banner-element">Cookie settings<\/button>/g) || []).length, 1, path);
     for (const asset of ["ads-config.js", "infolinks.js"]) {
       assert.equal(html.includes(`/assets/js/${asset}`), path.startsWith("card/"), path);
@@ -144,7 +145,7 @@ test("Support leaves payments to the exact Ko-fi destination and bounds exit ana
 
 test("privacy distinguishes active consent, disabled ads, disabled analytics and external payment", () => {
   const policy = read("privacy/index.html");
-  for (const text of ["30 November 2026", "uses CookieYes", "Necessary.", "Analytics.", "Advertisement.",
+  for (const text of ["1 December 2026", "uses CookieYes", "Necessary.", "Analytics.", "Advertisement.",
     "Ad serving is disabled", "Google Analytics 4 are disabled", "does not collect card numbers"]) {
     assert.ok(policy.includes(text), text);
   }

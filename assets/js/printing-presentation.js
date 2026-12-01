@@ -63,16 +63,30 @@
   }
   const finishList = card => available(card).map(finish => finishLabel(finish, card)).join(" · ") || "Finishes not supplied";
 
+  const priceFields = Object.freeze({
+    nonfoil: { EUR: "eur", USD: "usd" },
+    foil: { EUR: "eur_foil", USD: "usd_foil" },
+    etched: { EUR: "eur_etched", USD: "usd_etched" }
+  });
+
+  function referencePrice(card, finish, currency) {
+    const field = lookup(lookup(priceFields, finish) || {}, currency);
+    if (!field || !available(card).includes(finish)) return null;
+    const value = card.prices?.[field];
+    return (typeof value === "number" || typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value)) &&
+      Number.isFinite(Number(value)) && Number(value) > 0 ? value : null;
+  }
+
+  function priceSnapshot(card) {
+    return Object.fromEntries(Object.entries(priceFields).flatMap(([finish, fields]) =>
+      Object.entries(fields).map(([currency, field]) => [field, referencePrice(card, finish, currency)])));
+  }
+
   function prices(card, finish) {
-    if (!available(card).includes(finish)) return [];
-    const key = lookup(aliases, finish) || finish;
-    const fields = key === "nonfoil" ? [["EUR", "eur"], ["USD", "usd"]] :
-      key === "etched" ? [["EUR", "eur_etched"], ["USD", "usd_etched"]] :
-      key === "foil" ? [["EUR", "eur_foil"], ["USD", "usd_foil"]] : [];
-    return fields.flatMap(([currency, field]) => {
-      const value = card.prices?.[field];
-      return /^\d+(\.\d+)?$/.test(value) && Number.isFinite(+value) && +value > 0
-        ? [`${currency === "USD" ? "$" : "€"}${Number(value).toFixed(2)} ${currency}`] : [];
+    return [["EUR", "€"], ["USD", "$"]].flatMap(([currency, symbol]) => {
+      const value = referencePrice(card, finish, currency);
+      if (value === null) return [];
+      return [Number(value) < .01 ? `<${symbol}0.01 ${currency}` : `${symbol}${Number(value).toFixed(2)} ${currency}`];
     });
   }
 
@@ -170,7 +184,7 @@
   }
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
-    surface, finishLabel, finishList, prices, artwork, rules, differences, markup, enhance, winterActive };
+    surface, finishLabel, finishList, referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 

@@ -241,9 +241,13 @@
     async function euroRate({ signal } = {}) {
       const url = "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP";
       return cached(url, async () => {
-        const raw = await request(url, { signal });
+        const unavailable = () => new data.SelectionError("A current EUR/GBP reference rate is unavailable. Try No limit, or retry later.", true);
+        const raw = await request(url, { signal }).catch(error => {
+          if (error.name === "AbortError") throw error;
+          throw unavailable();
+        });
         const age = now() - Date.parse(raw?.date);
-        if (raw?.base !== "EUR" || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date || "") || !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 || typeof raw.rates?.GBP !== "number" || !Number.isFinite(raw.rates.GBP) || raw.rates.GBP <= 0) throw new data.SelectionError("A current EUR/GBP reference rate is unavailable. Try No limit, or retry later.");
+        if (raw?.base !== "EUR" || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date || "") || !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 || typeof raw.rates?.GBP !== "number" || !Number.isFinite(raw.rates.GBP) || raw.rates.GBP <= 0) throw unavailable();
         return { rate: raw.rates.GBP, date: raw.date };
       }, 3600000);
     }

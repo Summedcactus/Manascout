@@ -65,7 +65,13 @@ test('untrusted image, source and guide URLs are rejected', () => {
     const m = data.normaliseCard(record({ image_uris: { normal: url }, scryfall_uri: url }), { ...selected, guide: 'https://evil.example' });
     assert.deepEqual(m.images, []); assert.equal(m.sourceUrl, ''); assert.equal(m.guide, '');
   }
-  assert.equal(data.normaliseCard(record({ name: "Urza's Fixture" }), { ...selected, guide: '/card/urzas-fixture/' }).guide, '/card/urzas-fixture/');
+  assert.equal(data.normaliseCard(record({ name: "Urza's Fixture" }), { ...selected, cardName: "Urza’s Fixture", guide: '/card/urzas-fixture/' }).guide, '/card/urzas-fixture/');
+});
+
+test('Deck handoff rejects a conflicting card name and supports explicit printed names', async () => {
+  assert.throws(() => data.parseSelection('?printing=&finish=nonfoil'), data.SelectionError);
+  await assert.rejects(data.fetchPrinting({ ...selected, cardName: 'Another card' }, { fetchImpl: async () => response() }), /do not match/);
+  assert.equal(data.normaliseCard(record({ flavor_name: 'Variant Name' }), { ...selected, cardName: 'Variant Name' }).id, id);
 });
 
 test('one exact GET, no search fallback or automatic retry', async () => {

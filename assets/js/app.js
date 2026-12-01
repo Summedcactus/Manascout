@@ -33,7 +33,7 @@
   let suggestTimer = 0;
   let generation = 0;
   let activeSuggestion = -1;
-  let fxPromise = null;
+  const fxRates = new Map();
   let currentCard = null;
   let currentPick = false;
   let archive = null;
@@ -91,13 +91,6 @@
 
   const has = (c, finish) =>
     (c?.finishes || []).includes(finish);
-
-  const number = x =>
-    x == null || x === ""
-      ? null
-      : Number.isFinite(Number(x))
-        ? Number(x)
-        : null;
 
   const paper = c =>
     Array.isArray(c?.games) && c.games.includes("paper");
@@ -270,11 +263,14 @@
     announce("home");
   }
 
-  function guideFallback(message) {
+  function guideFallback(message, failed = false) {
     const fallback = guideName && ui.details?.querySelector("[data-guide-static]");
     if (!fallback) return false;
     const status = fallback.querySelector("[data-static-status]");
-    if (status) status.textContent = message;
+    if (status) {
+      status.textContent = message;
+      status.setAttribute("data-guide-live-error", String(failed));
+    }
     return true;
   }
 
@@ -297,7 +293,10 @@
   }
 
   function errorState(message, retry) {
-    if (ui.details && !guideFallback(message + " The researched printing reference remains below.")) {
+    currentCard = null;
+    currentPick = false;
+    $("ms-card-information")?.remove();
+    if (ui.details && !guideFallback(message + " The researched printing reference remains available.", true)) {
       disposePreview();
       ui.details.innerHTML = `
         <div
@@ -308,8 +307,8 @@
         </div>
       `;
     }
+    ui.details?.querySelector("[data-retry-exact]")?.remove();
     if (retry && ui.details) {
-      ui.details.querySelector("[data-retry-exact]")?.remove();
       const button = document.createElement("button");
       button.type = "button";
       button.dataset.retryExact = "";
@@ -426,8 +425,18 @@
     const session = { host, id: card.id, controller: new AbortController(), side: 0, ready: false, faces: reversibleFaces(card) };
     previewSession = session;
     const images = [...host.querySelectorAll(".ms-card-face img")], button = host.querySelector("[data-ms-flip]"), status = host.querySelector(".ms-face-status");
+    const artStatus = ui.details.querySelector("[data-ms-art-status]");
     const active = () => previewSession === session && host.isConnected;
-    if (images[0]) imageReady(images[0], session.controller.signal).then(() => { if (active()) host.dataset.msImageReady = "true"; }).catch(() => { if (active()) { host.dataset.msImageReady = "false"; showAction("Artwork could not load. The exact printing and card details remain available."); if (status) status.textContent = "Front artwork is unavailable; card details remain accessible."; } });
+    if (images[0]) imageReady(images[0], session.controller.signal).then(() => {
+      if (active()) host.dataset.msImageReady = "true";
+    }).catch(() => {
+      if (!active()) return;
+      host.dataset.msImageReady = "false";
+      if (artStatus) {
+        artStatus.hidden = false;
+        artStatus.textContent = "Artwork could not load. The exact printing remains selected. Reload this page to try the image again.";
+      }
+    });
     if (button && images.length === 2) Promise.all(images.map(image => imageReady(image, session.controller.signal))).then(() => {
       if (!active()) return;
       session.ready = true; button.disabled = false;
@@ -674,6 +683,7 @@
 
         <div class="card-image-wrap">
           ${previewImage(card)}
+          <p class="ms-note" data-ms-art-status role="status" hidden></p>
         </div>
 
         <div class="card-text-details">
@@ -844,95 +854,50 @@
       });
       if (!response.ok) throw new Error("FX rate unavailable");
       const data = await response.json();
-      const rate = Number(data?.rate);
-      if (!Number.isFinite(rate) || rate <= 0) throw new Error("FX rate invalid");
+      const { base, quote, date, rate } = data || {};
+      const dateValue = /^\d{4}-\d{2}-\d{2}$/.test(date) ? Date.parse(date) : NaN;
+      const age = Date.now() - dateValue;
+      if (base !== currency || quote !== "GBP" || !Number.isFinite(rate) || rate <= 0 ||
+          !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 ||
+          new Date(dateValue).toISOString().slice(0, 10) !== date) throw new Error("FX rate invalid");
       return rate;
     } finally {
       clearTimeout(timer);
     }
   }
 
+  function cachedRate(currency) {
+    const cached = fxRates.get(currency);
+    if (cached && Date.now() < cached.expires) return cached.promise;
+    const entry = { expires: Infinity, promise: null };
+    entry.promise = fetchRate(currency).catch(() => null).then(rate => {
+      entry.expires = Date.now() + (rate === null ? 60_000 : 3_600_000);
+      return rate;
+    });
+    fxRates.set(currency, entry);
+    return entry.promise;
+  }
+
   function exchangeRates() {
-    if (!fxPromise) {
-      fxPromise = Promise.all([
-        fetchRate("EUR"),
-        fetchRate("USD")
-      ])
-        .then(
-          ([eur, usd]) => ({
-            eur,
-            usd
-          })
-        )
-        .catch(
-          error => {
-            fxPromise = null;
-            throw error;
-          }
-        );
-    }
-
-    return fxPromise;
+    const available = {};
+    const pending = ["EUR", "USD"].map(async currency => {
+      const rate = await cachedRate(currency);
+      if (rate !== null) available[currency] = rate;
+    });
+    return {
+      ready: Promise.race([Promise.all(pending), delay(750)]),
+      snapshot: () => ({...available})
+    };
   }
 
-  function gbp(
-    c,
-    finish,
-    rates
-  ) {
-    if (!rates) {
-      return null;
+  function priceValue(card, finish, rates) {
+    for (const currency of ["EUR", "USD"]) {
+      const raw = presentation.referencePrice(card, finish, currency);
+      if (raw === null || !rates?.[currency]) continue;
+      const converted = Number(raw) * rates[currency];
+      if (Number.isFinite(converted) && converted > 0) return converted;
     }
-
-    const prices =
-      c?.prices || {};
-
-    const eur =
-      number(
-        prices[
-          finish === "foil"
-            ? "eur_foil"
-            : "eur"
-        ]
-      );
-
-    const usd =
-      number(
-        prices[
-          finish === "foil"
-            ? "usd_foil"
-            : finish === "etched"
-              ? "usd_etched"
-              : "usd"
-        ]
-      );
-
-    if (
-      finish !== "etched" &&
-      eur !== null &&
-      rates.eur
-    ) {
-      return eur * rates.eur;
-    }
-
-    return usd !== null &&
-      rates.usd
-        ? usd * rates.usd
-        : null;
-  }
-
-  function priceValue(
-    c,
-    finish,
-    rates
-  ) {
-    const value =
-      gbp(c, finish, rates);
-
-    return value !== null &&
-      value > 0
-        ? value
-        : null;
+    return null;
   }
 
   /* ========================================
@@ -1456,14 +1421,10 @@
     `;
   }
 
-  function snapshotMarkup(
-    cards,
-    rates,
-    s
-  ) {
+  function snapshotMarkup(cards, s) {
     const fmt = x =>
       x
-        ? `£${x.price.toFixed(2)}`
+        ? x.price < .01 ? "<£0.01" : `≈£${x.price.toFixed(2)}`
         : "—";
 
     return `
@@ -1503,14 +1464,14 @@
           ${snapshotButton(
             "cheapest",
             fmt(s.cheapest),
-            "Cheapest",
+            "Cheapest nonfoil",
             !s.cheapest
           )}
 
           ${snapshotButton(
             "most-expensive",
             fmt(s["most-expensive"]),
-            "Most expensive",
+            "Most expensive nonfoil",
             !s["most-expensive"]
           )}
 
@@ -1560,9 +1521,9 @@
 
         <p class="snapshot-note">
           Tap a tile to explore matching printings.
-          GBP prices are approximate conversions
-          from available Scryfall data,
-          not live shop quotations.
+          GBP estimates use available EUR or USD Scryfall
+          references for that finish. Price dates, UK retailer
+          stock and delivery costs are unverified.
         </p>
       </section>
     `;
@@ -1678,6 +1639,7 @@
     const cards =
       result.cards;
 
+    const hasRates = Boolean(rates?.EUR || rates?.USD);
     const s =
       snapshot(
         cards.filter(card => card.lang === "en" && paper(card)),
@@ -1843,11 +1805,11 @@
             <option value="oldest">
               Oldest
             </option>
-            <option value="price-asc">
-              £ Low → High
+            <option value="price-asc"${hasRates ? "" : " disabled"}>
+              Est. GBP · Low → High
             </option>
-            <option value="price-desc">
-              £ High → Low
+            <option value="price-desc"${hasRates ? "" : " disabled"}>
+              Est. GBP · High → Low
             </option>
             <option value="name">
               Set A–Z
@@ -1867,6 +1829,7 @@
 
       </div>
 
+      ${hasRates ? "" : '<p class="ms-note">GBP estimates are unavailable. EUR and USD references are shown where supplied.</p>'}
       </details>
 
       <div class="ms-live-printings">
@@ -1885,7 +1848,7 @@
       <p id="ms-archive-request" class="ms-note" role="status"></p>
       <details class="ms-printing-notes ms-snapshot-options">
         <summary>English printing highlights</summary>
-        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), rates, s)}
+        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), s)}
       </details>
       <details class="ms-printing-notes"><summary>About printing records and prices</summary><p class="ms-help">
         Each row is a catalogue record for a set, collector number and language;
@@ -2061,29 +2024,9 @@
               "price-desc"
             ].includes(c.sort.value)
           ) {
-            const aPrice =
-              priceValue(
-                a,
-                "nonfoil",
-                rates
-              ) ??
-              priceValue(
-                a,
-                "foil",
-                rates
-              );
-
-            const bPrice =
-              priceValue(
-                b,
-                "nonfoil",
-                rates
-              ) ??
-              priceValue(
-                b,
-                "foil",
-                rates
-              );
+            const finish = card => c.finish.value === "all" ? selectedFinish(card) : c.finish.value;
+            const aPrice = priceValue(a, finish(a), rates);
+            const bPrice = priceValue(b, finish(b), rates);
 
             if (aPrice == null) {
               return bPrice == null
@@ -2266,7 +2209,7 @@
             : null;
 
           if (chosen && filtered().some(card => card.id === chosen.id)) {
-            selectCard(chosen, state.snapshot.includes("foil") ? "foil" : "", false);
+            selectCard(chosen, state.snapshot.endsWith("-foil") ? "foil" : "nonfoil", false);
           } else {
             update();
           }
@@ -2370,6 +2313,12 @@
 
     cancelActive();
 
+    const invalidLink = opts.fromHistory && urlState.exactLinkError(window.location.search);
+    if (invalidLink) {
+      errorState(invalidLink);
+      return null;
+    }
+
     const token =
       generation;
 
@@ -2447,7 +2396,10 @@
 
         } catch (error) {
           if (error.name === "AbortError" || error.exactPrinting) throw error;
-          throw Object.assign(new Error("The requested printing could not be loaded. Your exact link has been kept; please retry."), {exactPrinting: true});
+          const message = error.status === 429
+            ? "Scryfall is rate limiting requests. Your exact link has been kept. Wait a moment and retry."
+            : "The requested printing could not be loaded. Your exact link has been kept; please retry.";
+          throw Object.assign(new Error(message), {exactPrinting: true});
         }
       }
 
@@ -2487,7 +2439,7 @@
       );
       if (exact && opts.userSearch) trackExact(card, "search");
 
-      const rateRequest = Promise.race([exchangeRates(), delay(750).then(() => null)]).catch(() => null);
+      const rateRequest = exchangeRates();
       let result;
 
       try {
@@ -2525,7 +2477,8 @@
         return null;
       }
 
-      const rates = await rateRequest;
+      await rateRequest.ready;
+      const rates = rateRequest.snapshot();
 
       if (
         signal.aborted || token !== generation
@@ -3353,7 +3306,10 @@
      ======================================== */
 
   function restoreSelection(state) {
-    if (state.kind === "home") {
+    if (state.kind === "invalid") {
+      cancelActive();
+      errorState(state.message);
+    } else if (state.kind === "home") {
       setHome();
     } else if (state.kind === "search" && intentEngine && ui.input) {
       ui.input.value = state.query;
@@ -3432,7 +3388,7 @@
   installGuideImages();
   updateSearchRobots();
 
-  if (urlState.parse(window.location.search).query) {
+  if (urlState.parse(window.location.search).query || !guideName && new URLSearchParams(window.location.search).has("printing")) {
     restoreSelection(urlState.restore(window.location.search, null, guideName));
   }
 

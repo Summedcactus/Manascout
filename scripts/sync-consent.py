@@ -9,9 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- Start cookieyes banner -->"
 END = "<!-- End cookieyes banner -->"
 CMP = (
-    '<script id="cookieyes" type="text/javascript" '
+    '<script id="cookieyes" type="text/javascript" async '
     'src="https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js"></script>'
 )
+SETTINGS_FEEDBACK = '<script defer src="/assets/js/cookie-settings.js"></script>'
 SETTINGS = '<button type="button" class="cky-banner-element">Cookie settings</button>'
 AD_SCRIPTS = (
     '<script defer src="/assets/js/ads-config.js"></script>',
@@ -25,12 +26,12 @@ def sync_page(source, editorial):
         generated_head += rf"(?:\n  {re.escape(script)})?"
     source = re.sub(generated_head, "", source, flags=re.S)
     source = source.replace("\n      " + SETTINGS, "")
-    # Keep the UTF-8 declaration first and CookieYes before all executable scripts.
+    # Start CookieYes early without blocking the document on its response.
     charset = re.search(r'<meta\s+charset="utf-8"\s*/?>', source, re.I)
     if not charset or not source.index("<head>") < charset.start() < source.index("</head>"):
         raise ValueError("Missing UTF-8 declaration in head")
     after_charset = charset.end()
-    head_lines = [START, CMP, END, *(AD_SCRIPTS if editorial else ())]
+    head_lines = [START, CMP, SETTINGS_FEEDBACK, END, *(AD_SCRIPTS if editorial else ())]
     head = "".join("\n  " + line for line in head_lines)
     source = source[:after_charset] + head + source[after_charset:]
     footer_start, footer_end = source.index("<footer"), source.index("</footer>")
