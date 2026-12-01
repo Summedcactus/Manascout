@@ -1,0 +1,64 @@
+"use strict";
+
+const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
+const fs = require("node:fs");
+const path = require("node:path");
+const { test } = require("node:test");
+
+const read = relative => fs.readFileSync(path.join(__dirname, "..", relative), "utf8");
+const guides = require("../data/guides.json");
+const evidence = require("../docs/research/growth-31-printings.json").guides;
+const audit = require("../docs/research/growth-31-guide-audit.json");
+const similarity = require("../docs/research/growth-31-similarity.json");
+const cohort = require("./fixtures/ctr-editorial-2026-11.json");
+const allGuideHTML = guides.map(guide => read(`card/${guide.slug}/index.html`));
+const resource = slug => `https://manascout.co.uk/card/${slug}/`;
+
+for (const [slug, guide] of Object.entries(evidence)) {
+  test(`${guide.name} has sourced exact previews, static discovery and its own canonical`, () => {
+    const html = read(`card/${slug}/index.html`);
+    const records = new Map(guide.catalogue_records.map(record => [record.id, record]));
+    assert.equal(records.get(guide.initial_printing_id)?.oracle_id, guide.oracle_id);
+    assert.ok(Object.keys(guide.sources).some(label => /Wizards/.test(label)));
+    assert.match(html, /<meta name="robots" content="index,follow,max-image-preview:large">/);
+    assert.ok(html.includes(`rel="canonical" href="${resource(slug)}"`));
+    const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)"/)?.[1];
+    assert.ok(title && description);
+    assert.equal(allGuideHTML.filter(doc => doc.includes(`<title>${title}</title>`)).length, 1);
+    assert.equal(allGuideHTML.filter(doc => doc.includes(`name="description" content="${description}"`)).length, 1);
+    const archive = read("card/index.html");
+    assert.ok(archive.includes(`class="hub-guide" href="/card/${slug}/"`));
+    assert.ok(read("sitemap.xml").includes(`<loc>${resource(slug)}</loc>`));
+    assert.ok(html.includes(`data-guide-initial-printing="${guide.initial_printing_id}"`));
+    assert.match(html, /<p class="hero-copy"><strong>[^<]+<\/strong>/);
+    const exact = [...html.matchAll(/href="\?printing=([^&]+)&amp;finish=([^#]+)#collector-printings"/g)];
+    assert.ok(exact.length >= 1);
+    for (const [ , id, finish] of exact) {
+      assert.equal(records.get(id)?.oracle_id, guide.oracle_id, id);
+      assert.ok(records.get(id).finishes.includes(finish), `${id}/${finish}`);
+    }
+    for (const protectedSlug of Object.keys(cohort).filter(name => name !== "home")) {
+      assert.ok(!html.includes(`href="/card/${protectedSlug}/"`), protectedSlug);
+    }
+  });
+}
+
+test("the ongoing CTR experiment preserves the eight guide pages and both controls", () => {
+  for (const [slug, expected] of Object.entries(cohort)) {
+    const page = read(slug === "home" ? "index.html" : `card/${slug}/index.html`)
+      .replace(/(['"])\/assets\/([^?'"\s]+)\?[^'"]+\1/g, "$1/assets/$2$1");
+    const content = page.slice(page.indexOf("<head>"), page.lastIndexOf(slug === "home" ? "</head>" : "</main>"));
+    assert.equal(createHash("sha256").update(content).digest("hex"), expected, slug);
+  }
+});
+
+test("the dated assessment addresses the whole catalogue and identifies the protected cohort", () => {
+  assert.deepEqual(audit.guides.map(row => row.slug), guides.map(guide => guide.slug));
+  assert.equal(similarity.guides, guides.length);
+  assert.equal(audit.guides.filter(row => row.gsc).length, 10);
+  assert.deepEqual(audit.guides.filter(row => row.protected_by_ctr_experiment).map(row => row.slug).sort(),
+    Object.keys(cohort).filter(name => name !== "home").sort());
+  assert.ok(audit.guides.every(row => row.primary_visitor_intent && row.proposed_individual_remediation));
+});

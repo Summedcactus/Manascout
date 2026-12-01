@@ -1219,7 +1219,8 @@
 
   async function hydrateArchiveLink(
     link,
-    entry
+    entry,
+    guide
   ) {
     const key =
       exactArchivedCard(
@@ -1253,7 +1254,8 @@
       link.href =
         linkToCard(
           entry.card,
-          card
+          card,
+          guide
         );
 
       link.title =
@@ -1397,7 +1399,9 @@
       const archivedPrinting = entry.printingId && entry.finish
         ? { id: entry.printingId, finishes: [entry.finish] }
         : null;
-      link.href = linkToCard(entry.card, archivedPrinting);
+      const guide = entry.guide === true &&
+        window.ManaScoutGuideCatalogue?.slugs.includes(guideSlug(entry.card));
+      link.href = linkToCard(entry.card, archivedPrinting, guide);
 
       link.textContent =
         `Week ${String(entry.week).padStart(3, "0")}` +
@@ -1422,7 +1426,8 @@
 
       jobs.push({
         link,
-        entry
+        entry,
+        guide
       });
     }
 
@@ -1439,7 +1444,8 @@
     ) {
       await hydrateArchiveLink(
         job.link,
-        job.entry
+        job.entry,
+        job.guide
       );
     }
   }

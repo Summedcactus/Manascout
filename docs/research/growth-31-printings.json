@@ -1,0 +1,4795 @@
+{
+  "reviewed": "2026-12-01",
+  "provider": "Scryfall exact-name paper Search, including language editions and catalogue variants, with primary Wizards sources for release and production claims",
+  "guides": {
+    "traveling-chocobo": {
+      "name": "Traveling Chocobo",
+      "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+      "initial_printing_id": "2462df62-fc35-47ed-9571-40452074dc6d",
+      "sources": {
+        "Wizards’ Final Fantasy collector checklist and distribution": "https://magic.wizards.com/en/news/feature/collecting-final-fantasy",
+        "Wizards’ Final Fantasy release and product information": "https://magic.wizards.com/en/products/final-fantasy",
+        "Exact catalogue record": "https://scryfall.com/card/fin/210/traveling-chocobo"
+      },
+      "catalogue_records": [
+        {
+          "id": "2462df62-fc35-47ed-9571-40452074dc6d",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/2/4/2462df62-fc35-47ed-9571-40452074dc6d.jpg?1783906576"
+        },
+        {
+          "id": "ec868703-7046-40c6-93a7-0782ac783124",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Reisender Chocobo",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "de",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/de/reisender-chocobo-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ec868703-7046-40c6-93a7-0782ac783124.jpg?1782771787"
+        },
+        {
+          "id": "148fe054-68f3-4be8-9b6d-0d58491bc40b",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo de viaje",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "es",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/es/chocobo-de-viaje-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/1/4/148fe054-68f3-4be8-9b6d-0d58491bc40b.jpg?1782771789"
+        },
+        {
+          "id": "bafc17de-348a-4ed4-9092-f2a37e02fe38",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo voyageur",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "fr",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/fr/chocobo-voyageur-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/b/a/bafc17de-348a-4ed4-9092-f2a37e02fe38.jpg?1782771790"
+        },
+        {
+          "id": "be3d3aa7-ad02-4082-9417-331f7c1f99c0",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo Viaggiatore",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "it",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/it/chocobo-viaggiatore-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/b/e/be3d3aa7-ad02-4082-9417-331f7c1f99c0.jpg?1782771791"
+        },
+        {
+          "id": "00e66626-0a5b-4e84-92a1-16479e7a0afc",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "旅するチョコボ",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "210",
+          "lang": "ja",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/210/ja/%E6%97%85%E3%81%99%E3%82%8B%E3%83%81%E3%83%A7%E3%82%B3%E3%83%9C-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/0/0/00e66626-0a5b-4e84-92a1-16479e7a0afc.jpg?1782771793"
+        },
+        {
+          "id": "28ce1dbc-508c-4d09-8e44-37bf5ebfdc8f",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/2/8/28ce1dbc-508c-4d09-8e44-37bf5ebfdc8f.jpg?1783906500"
+        },
+        {
+          "id": "3f6eccc1-d98b-495d-aca4-9a783e1d5773",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Reisender Chocobo",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "de",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/de/reisender-chocobo-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/3/f/3f6eccc1-d98b-495d-aca4-9a783e1d5773.jpg?1782770955"
+        },
+        {
+          "id": "479c32de-2a98-4092-9697-aeef7aab9606",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo de viaje",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "es",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/es/chocobo-de-viaje-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/4/7/479c32de-2a98-4092-9697-aeef7aab9606.jpg?1782770957"
+        },
+        {
+          "id": "c59afc82-0716-48f5-aa14-4bbf1e9ee440",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo voyageur",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "fr",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/fr/chocobo-voyageur-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/c/5/c59afc82-0716-48f5-aa14-4bbf1e9ee440.jpg?1782770957"
+        },
+        {
+          "id": "f7826112-5387-47de-acbf-bf257be4a829",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "Chocobo Viaggiatore",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "it",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/it/chocobo-viaggiatore-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/f/7/f7826112-5387-47de-acbf-bf257be4a829.jpg?1782770957"
+        },
+        {
+          "id": "e354fa0a-b1e9-417d-83c1-cb97ee92c62d",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "printed_name": "旅するチョコボ",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "406",
+          "lang": "ja",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/406/ja/%E6%97%85%E3%81%99%E3%82%8B%E3%83%81%E3%83%A7%E3%82%B3%E3%83%9C-(traveling-chocobo)",
+          "image": "https://cards.scryfall.io/normal/front/e/3/e354fa0a-b1e9-417d-83c1-cb97ee92c62d.jpg?1782770959"
+        },
+        {
+          "id": "71b97e69-f198-41ec-9385-015ec2f0160f",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551",
+          "lang": "ja",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "18c4fd7b-3c35-4375-ae06-f9a66f6820fb",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "ffxv",
+            "universesbeyond",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551/ja/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/7/1/71b97e69-f198-41ec-9385-015ec2f0160f.jpg?1783906437"
+        },
+        {
+          "id": "81690ce7-0651-40e4-9769-baebe10e2cbf",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551a",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551a/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/8/1/81690ce7-0651-40e4-9769-baebe10e2cbf.jpg?1783906438"
+        },
+        {
+          "id": "ac3db85f-8cc3-4869-a555-882b62a1726b",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551b",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "4c9800e3-3ab9-4578-bd73-93c75d848563",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551b/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/a/c/ac3db85f-8cc3-4869-a555-882b62a1726b.jpg?1783906437"
+        },
+        {
+          "id": "156cfd45-1556-4804-becf-039cfff7de3d",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551c",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "7016de96-acb0-4db6-a582-d3877dba1a35",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551c/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/1/5/156cfd45-1556-4804-becf-039cfff7de3d.jpg?1783906436"
+        },
+        {
+          "id": "e40d85a5-ecfa-4f95-920b-404eb448324f",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551d",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "633d0671-0bf0-4947-a423-3675b87f8a0c",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551d/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/e/4/e40d85a5-ecfa-4f95-920b-404eb448324f.jpg?1783906437"
+        },
+        {
+          "id": "6ce8744a-ede3-4662-968a-360eb6639f08",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "551f",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Toni Infante",
+          "illustration_id": "a0e3781d-d29d-471e-913c-3ed75bdf57d9",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "serialized",
+            "headliner",
+            "universesbeyond",
+            "ffvii",
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/551f/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/6/c/6ce8744a-ede3-4662-968a-360eb6639f08.jpg?1783906436"
+        },
+        {
+          "id": "9eedb34d-9815-48d3-be1b-d08c0adb1448",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "pfin",
+          "set_name": "Final Fantasy Promos",
+          "set_type": "promo",
+          "collector_number": "210s",
+          "lang": "en",
+          "released_at": "2025-06-13",
+          "artist": "Ashley Mackenzie",
+          "illustration_id": "fd46653c-3bad-49c2-838b-29806f52effe",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "prerelease",
+            "datestamped",
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/pfin/210s/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/9/e/9eedb34d-9815-48d3-be1b-d08c0adb1448.jpg?1783906166"
+        },
+        {
+          "id": "f58e882a-c59f-4f72-91b5-0291f8360a2c",
+          "oracle_id": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+          "set": "fin",
+          "set_name": "Final Fantasy",
+          "set_type": "expansion",
+          "collector_number": "568",
+          "lang": "en",
+          "released_at": "2025-12-05",
+          "artist": "Ishikawa Kenta",
+          "illustration_id": "0be12591-9339-4032-98fc-c0edc37f1766",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "chocobotrackfoil",
+            "universesbeyond",
+            "ffvii"
+          ],
+          "frame_effects": [
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/fin/568/traveling-chocobo",
+          "image": "https://cards.scryfall.io/normal/front/f/5/f58e882a-c59f-4f72-91b5-0291f8360a2c.jpg?1783904641"
+        }
+      ],
+      "card": {
+        "type_line": "Creature — Bird",
+        "color_identity": [
+          "G"
+        ],
+        "legalities": {
+          "standard": "legal",
+          "future": "legal",
+          "historic": "legal",
+          "timeless": "legal",
+          "gladiator": "legal",
+          "pioneer": "legal",
+          "modern": "legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "legal",
+          "brawl": "legal",
+          "competitivebrawl": "legal",
+          "alchemy": "legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "legal"
+        },
+        "reserved": false,
+        "oracle_text": "You may look at the top card of your library any time.\nYou may play lands and cast Bird spells from the top of your library.\nIf a land or Bird you control entering the battlefield causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time."
+      },
+      "notes": "Printed colours visually checked. 551a yellow, 551b pink, 551c blue, 551d green. 551 is Japanese black. 551f is gold."
+    },
+    "nazgul": {
+      "name": "Nazgûl",
+      "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+      "initial_printing_id": "833936c6-9381-4c0b-a81c-4a938be95040",
+      "sources": {
+        "Wizards’ nine commissioned illustrations and set variants": "https://magic.wizards.com/en/news/feature/collecting-the-lord-of-the-rings-tales-of-middle-earth",
+        "Exact catalogue record": "https://scryfall.com/card/ltr/100/nazg%C3%BBl"
+      },
+      "catalogue_records": [
+        {
+          "id": "ed492c1d-4448-4dff-a6eb-900d72c72e27",
+          "oracle_id": "7bcf7c5c-52fa-448f-9bf9-ff9346445449",
+          "name": "Nazgûl // Nazgûl",
+          "set": "altr",
+          "set_name": "Tales of Middle-earth Art Series",
+          "set_type": "memorabilia",
+          "collector_number": "53",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "finishes": [
+            "nonfoil"
+          ],
+          "promo_types": [
+            "universesbeyond",
+            "stamped"
+          ],
+          "oversized": false,
+          "reserved": false,
+          "type_line": "Card // Card",
+          "color_identity": [],
+          "legalities": {
+            "standard": "not_legal",
+            "future": "not_legal",
+            "historic": "not_legal",
+            "timeless": "not_legal",
+            "gladiator": "not_legal",
+            "pioneer": "not_legal",
+            "modern": "not_legal",
+            "legacy": "not_legal",
+            "pauper": "not_legal",
+            "vintage": "not_legal",
+            "penny": "not_legal",
+            "commander": "not_legal",
+            "oathbreaker": "not_legal",
+            "standardbrawl": "not_legal",
+            "brawl": "not_legal",
+            "competitivebrawl": "not_legal",
+            "alchemy": "not_legal",
+            "paupercommander": "not_legal",
+            "duel": "not_legal",
+            "oldschool": "not_legal",
+            "premodern": "not_legal",
+            "predh": "not_legal",
+            "tlr": "not_legal"
+          },
+          "border_color": "borderless",
+          "layout": "art_series",
+          "source": "https://scryfall.com/card/altr/53/nazg%C3%BBl-nazg%C3%BBl",
+          "image": null
+        },
+        {
+          "id": "833936c6-9381-4c0b-a81c-4a938be95040",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/8/3/833936c6-9381-4c0b-a81c-4a938be95040.jpg?1783916298"
+        },
+        {
+          "id": "b2c2994d-926f-4a18-9b30-c3f21e96b2f4",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/b/2/b2c2994d-926f-4a18-9b30-c3f21e96b2f4.jpg?1782821713"
+        },
+        {
+          "id": "d861d973-fa05-4140-af73-666f6bf48de6",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/d/8/d861d973-fa05-4140-af73-666f6bf48de6.jpg?1782821713"
+        },
+        {
+          "id": "d9aa4642-6896-4331-bea4-5d8aa647d751",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/d/9/d9aa4642-6896-4331-bea4-5d8aa647d751.jpg?1782821714"
+        },
+        {
+          "id": "5021acd5-814d-47e4-94e3-1bb2b6942c4c",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/5/0/5021acd5-814d-47e4-94e3-1bb2b6942c4c.jpg?1782821715"
+        },
+        {
+          "id": "e17bf115-573a-4d46-a065-27c892041e51",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "ナズグル",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "ja",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/ja/%E3%83%8A%E3%82%BA%E3%82%B0%E3%83%AB-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/e/1/e17bf115-573a-4d46-a065-27c892041e51.jpg?1782821715"
+        },
+        {
+          "id": "bee5f750-3cc6-4650-991c-2122fa2b5446",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/b/e/bee5f750-3cc6-4650-991c-2122fa2b5446.jpg?1782821716"
+        },
+        {
+          "id": "3e6ec67d-10c4-4b9a-b586-0306d7fb6349",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "那兹古尔",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "100",
+          "lang": "zhs",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "2dcd00ec-331a-47fd-afe4-569d74bdadca",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/100/zhs/%E9%82%A3%E5%85%B9%E5%8F%A4%E5%B0%94-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/3/e/3e6ec67d-10c4-4b9a-b586-0306d7fb6349.jpg?1782821718"
+        },
+        {
+          "id": "ce65226a-12cd-416a-bb60-12e9b35f609b",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/c/e/ce65226a-12cd-416a-bb60-12e9b35f609b.jpg?1783916197"
+        },
+        {
+          "id": "11766bc2-84dd-444f-babb-b24e5337b69b",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/1/11766bc2-84dd-444f-babb-b24e5337b69b.jpg?1782820441"
+        },
+        {
+          "id": "ab6484cf-5deb-4ee7-9529-ac1fc2b7f551",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/a/b/ab6484cf-5deb-4ee7-9529-ac1fc2b7f551.jpg?1782820441"
+        },
+        {
+          "id": "a0c0cd63-484e-41bf-8633-61668c1d072e",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/a/0/a0c0cd63-484e-41bf-8633-61668c1d072e.jpg?1782820442"
+        },
+        {
+          "id": "a16ce6ba-5ab9-424c-825c-036f5437edf7",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/a/1/a16ce6ba-5ab9-424c-825c-036f5437edf7.jpg?1782820442"
+        },
+        {
+          "id": "db9a7416-38c8-4892-946d-9e87a2434974",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "332",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/332/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/d/b/db9a7416-38c8-4892-946d-9e87a2434974.jpg?1782820444"
+        },
+        {
+          "id": "69b32f90-b32f-41a6-af0c-1c967ec49b73",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/6/9/69b32f90-b32f-41a6-af0c-1c967ec49b73.jpg?1783916197"
+        },
+        {
+          "id": "669d2ef6-b333-4ee7-97ad-85029c04ecc3",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/6/6/669d2ef6-b333-4ee7-97ad-85029c04ecc3.jpg?1782820436"
+        },
+        {
+          "id": "c1641478-d8bf-4f1a-ad10-8d2926711f32",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/c/1/c1641478-d8bf-4f1a-ad10-8d2926711f32.jpg?1782820437"
+        },
+        {
+          "id": "512ab164-251d-466a-b295-eafd273b67ba",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/5/1/512ab164-251d-466a-b295-eafd273b67ba.jpg?1782820438"
+        },
+        {
+          "id": "54aa7c22-1a4c-49f7-b3e1-b5f287b50abc",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/5/4/54aa7c22-1a4c-49f7-b3e1-b5f287b50abc.jpg?1782820440"
+        },
+        {
+          "id": "74e3f34d-70f3-47d4-b032-923a0be3ae22",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "333",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/333/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/7/4/74e3f34d-70f3-47d4-b032-923a0be3ae22.jpg?1782820440"
+        },
+        {
+          "id": "5e9c9901-c329-4a68-96ab-f33d7c12aefe",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/5/e/5e9c9901-c329-4a68-96ab-f33d7c12aefe.jpg?1783916196"
+        },
+        {
+          "id": "00f1dd80-9bc8-4f14-adf0-319860553c9e",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/0/0/00f1dd80-9bc8-4f14-adf0-319860553c9e.jpg?1782820433"
+        },
+        {
+          "id": "00f97abc-c1aa-4a9d-b43c-19b019871348",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/0/0/00f97abc-c1aa-4a9d-b43c-19b019871348.jpg?1782820433"
+        },
+        {
+          "id": "bd44c18e-6329-4d0a-9dde-ba26aaf8cdd7",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/b/d/bd44c18e-6329-4d0a-9dde-ba26aaf8cdd7.jpg?1782820434"
+        },
+        {
+          "id": "e0325e76-ceb5-4236-be50-7c015fc99973",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0325e76-ceb5-4236-be50-7c015fc99973.jpg?1782820435"
+        },
+        {
+          "id": "197b0978-263d-4ba3-9018-66544b37fa56",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "334",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/334/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/9/197b0978-263d-4ba3-9018-66544b37fa56.jpg?1782820435"
+        },
+        {
+          "id": "3f16e3fe-cc9f-414e-8643-3f66c0ab2536",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/3/f/3f16e3fe-cc9f-414e-8643-3f66c0ab2536.jpg?1783916196"
+        },
+        {
+          "id": "43026f1a-c3f3-417c-8a7b-eaca5bfe05e2",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/4/3/43026f1a-c3f3-417c-8a7b-eaca5bfe05e2.jpg?1782820429"
+        },
+        {
+          "id": "7900a7b0-2a1b-45f9-b6d7-4ba6838dcea2",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/7/9/7900a7b0-2a1b-45f9-b6d7-4ba6838dcea2.jpg?1782820432"
+        },
+        {
+          "id": "d2465ae2-255a-44e8-bbdc-775dd47c8a99",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/d/2/d2465ae2-255a-44e8-bbdc-775dd47c8a99.jpg?1782820432"
+        },
+        {
+          "id": "fc0057b4-c378-4af9-9557-54fd4b300292",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/f/c/fc0057b4-c378-4af9-9557-54fd4b300292.jpg?1782820432"
+        },
+        {
+          "id": "da417627-127e-44bf-8e21-0c947b58c6b1",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "335",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/335/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/d/a/da417627-127e-44bf-8e21-0c947b58c6b1.jpg?1782820433"
+        },
+        {
+          "id": "a92d5a03-a4c9-4432-b3bb-f5bb21f65db0",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/a/9/a92d5a03-a4c9-4432-b3bb-f5bb21f65db0.jpg?1783916197"
+        },
+        {
+          "id": "1a4f3700-554f-4c7c-b22e-d339ab118bc0",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/a/1a4f3700-554f-4c7c-b22e-d339ab118bc0.jpg?1782820425"
+        },
+        {
+          "id": "73d9128b-d37f-4bc0-98aa-6d38532edc6a",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/7/3/73d9128b-d37f-4bc0-98aa-6d38532edc6a.jpg?1782820425"
+        },
+        {
+          "id": "135169e6-d757-49de-8ab1-6427a2b67d15",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/3/135169e6-d757-49de-8ab1-6427a2b67d15.jpg?1782820426"
+        },
+        {
+          "id": "0f9be375-e259-4c0b-a9fa-179e5948384e",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/0/f/0f9be375-e259-4c0b-a9fa-179e5948384e.jpg?1782820427"
+        },
+        {
+          "id": "4b4b1b77-947d-4c65-be6d-c9bea2e1dfff",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "336",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/336/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/4/b/4b4b1b77-947d-4c65-be6d-c9bea2e1dfff.jpg?1782820429"
+        },
+        {
+          "id": "e0a5630d-325f-4f7a-9885-b249c6480023",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0a5630d-325f-4f7a-9885-b249c6480023.jpg?1783916197"
+        },
+        {
+          "id": "16b7d4d1-3da1-48d4-a036-370528c61ba9",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/6/16b7d4d1-3da1-48d4-a036-370528c61ba9.jpg?1782820423"
+        },
+        {
+          "id": "9853b191-d46e-4a78-b1b9-3435df96ad54",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/9/8/9853b191-d46e-4a78-b1b9-3435df96ad54.jpg?1782820423"
+        },
+        {
+          "id": "26e04758-f5e4-4a83-b217-d1ef4d3de590",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/2/6/26e04758-f5e4-4a83-b217-d1ef4d3de590.jpg?1782820423"
+        },
+        {
+          "id": "f49a4c1f-c404-472e-b2e6-4323e58e07f1",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/f/4/f49a4c1f-c404-472e-b2e6-4323e58e07f1.jpg?1782820424"
+        },
+        {
+          "id": "0804cc9f-5232-4167-af1c-bbe0a4dfa2bc",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "337",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/337/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/0/8/0804cc9f-5232-4167-af1c-bbe0a4dfa2bc.jpg?1782820425"
+        },
+        {
+          "id": "bf96c268-c86b-4d5e-bf04-200c427e5fa5",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/b/f/bf96c268-c86b-4d5e-bf04-200c427e5fa5.jpg?1783916195"
+        },
+        {
+          "id": "10e061e2-2f43-4ed0-8c13-10bba93f1fc3",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/0/10e061e2-2f43-4ed0-8c13-10bba93f1fc3.jpg?1782820417"
+        },
+        {
+          "id": "6307235c-27c1-4c32-9b00-8f9660106d3c",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/6/3/6307235c-27c1-4c32-9b00-8f9660106d3c.jpg?1782820419"
+        },
+        {
+          "id": "f99fb41a-2be6-49ae-84cc-b2c16cd884c2",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/f/9/f99fb41a-2be6-49ae-84cc-b2c16cd884c2.jpg?1782820420"
+        },
+        {
+          "id": "0c40f999-d24a-4197-bc79-1a4ad23402fc",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/0/c/0c40f999-d24a-4197-bc79-1a4ad23402fc.jpg?1782820421"
+        },
+        {
+          "id": "f90037a2-c8e0-4849-b694-1065b1d88fca",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "338",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/338/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/f/9/f90037a2-c8e0-4849-b694-1065b1d88fca.jpg?1782820423"
+        },
+        {
+          "id": "4023a6de-3ac7-488a-b1a9-b1e26681d9bc",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "en",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/4/0/4023a6de-3ac7-488a-b1a9-b1e26681d9bc.jpg?1783916195"
+        },
+        {
+          "id": "2bc549d3-02cb-4934-82f2-1931df70c33b",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "de",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/de/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/2/b/2bc549d3-02cb-4934-82f2-1931df70c33b.jpg?1782820414"
+        },
+        {
+          "id": "e77451b6-af62-4a1f-bacb-570021a92e3f",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "es",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/es/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/e/7/e77451b6-af62-4a1f-bacb-570021a92e3f.jpg?1782820415"
+        },
+        {
+          "id": "43806953-743f-45be-afac-c79878615e8b",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "fr",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/fr/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/4/3/43806953-743f-45be-afac-c79878615e8b.jpg?1782820415"
+        },
+        {
+          "id": "2440fb0c-180d-4c65-a687-ee28faeff4f2",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "it",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/it/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/2/4/2440fb0c-180d-4c65-a687-ee28faeff4f2.jpg?1782820416"
+        },
+        {
+          "id": "1d05b890-990e-427a-ae65-f7745f497721",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "printed_name": "Nazgûl",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "339",
+          "lang": "pt",
+          "released_at": "2023-06-23",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "universesbeyond"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/339/pt/nazg%C3%BBl-(nazg%C3%BBl)",
+          "image": "https://cards.scryfall.io/normal/front/1/d/1d05b890-990e-427a-ae65-f7745f497721.jpg?1782820416"
+        },
+        {
+          "id": "5d03872a-42df-47e3-ace4-dce13a69f916",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "551",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/551/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/5/d/5d03872a-42df-47e3-ace4-dce13a69f916.jpg?1783914119"
+        },
+        {
+          "id": "a8b11411-8f7d-4fb8-a262-11e857975418",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "723",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Wonchun Choi",
+          "illustration_id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/723/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a8b11411-8f7d-4fb8-a262-11e857975418.jpg?1783914014"
+        },
+        {
+          "id": "1a708266-e3e9-4d25-a75b-80671bf36f5e",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "724",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Chris Cold",
+          "illustration_id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/724/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/1/a/1a708266-e3e9-4d25-a75b-80671bf36f5e.jpg?1783914013"
+        },
+        {
+          "id": "b87485b3-af48-4de6-8b17-eb60ac1d0f6b",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "725",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Nino Is",
+          "illustration_id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/725/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/b/8/b87485b3-af48-4de6-8b17-eb60ac1d0f6b.jpg?1783914014"
+        },
+        {
+          "id": "3a91aea3-3d04-4d66-bfbc-b039ccf1eb62",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "726",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Yigit Koroglu",
+          "illustration_id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/726/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/3/a/3a91aea3-3d04-4d66-bfbc-b039ccf1eb62.jpg?1783914012"
+        },
+        {
+          "id": "15bab0bd-3467-429f-897a-188e11ff101e",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "727",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Igor Krstic",
+          "illustration_id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/727/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/1/5/15bab0bd-3467-429f-897a-188e11ff101e.jpg?1783914013"
+        },
+        {
+          "id": "8c20df77-2a4d-44a6-9389-125c4e5f5e40",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "728",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Miklós Ligeti",
+          "illustration_id": "00253c12-db22-4881-be42-95f78051abda",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/728/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/8/c/8c20df77-2a4d-44a6-9389-125c4e5f5e40.jpg?1783914012"
+        },
+        {
+          "id": "8bb48b87-8ed9-41b2-80ca-5d37cf24455a",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "729",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/729/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/8/b/8bb48b87-8ed9-41b2-80ca-5d37cf24455a.jpg?1783914012"
+        },
+        {
+          "id": "b9b6ec63-7df4-450e-b849-920121fe245c",
+          "oracle_id": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+          "set": "ltr",
+          "set_name": "The Lord of the Rings: Tales of Middle-earth",
+          "set_type": "draft_innovation",
+          "collector_number": "730",
+          "lang": "en",
+          "released_at": "2023-11-03",
+          "artist": "Lorenzo Mastroianni",
+          "illustration_id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ],
+          "frame_effects": [
+            "showcase"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ltr/730/nazg%C3%BBl",
+          "image": "https://cards.scryfall.io/normal/front/b/9/b9b6ec63-7df4-450e-b849-920121fe245c.jpg?1783914011"
+        }
+      ],
+      "card": {
+        "type_line": "Creature — Wraith Knight",
+        "color_identity": [
+          "B"
+        ],
+        "legalities": {
+          "standard": "not_legal",
+          "future": "not_legal",
+          "historic": "legal",
+          "timeless": "legal",
+          "gladiator": "legal",
+          "pioneer": "not_legal",
+          "modern": "legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "not_legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "not_legal",
+          "brawl": "legal",
+          "competitivebrawl": "legal",
+          "alchemy": "not_legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "legal"
+        },
+        "reserved": false,
+        "oracle_text": "Deathtouch\nWhen this creature enters, the Ring tempts you.\nWhenever the Ring tempts you, put a +1/+1 counter on each Wraith you control.\nA deck can have up to nine cards named Nazgûl."
+      },
+      "notes": "The ALTR art-series record has a separate Oracle ID and is excluded from card printing counts."
+    },
+    "ulamog-the-defiler": {
+      "name": "Ulamog, the Defiler",
+      "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+      "initial_printing_id": "339f83ca-4f46-4246-be23-5ca4add31d81",
+      "sources": {
+        "Wizards’ three titan concept editions and serialized run": "https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3",
+        "Wizards’ Modern Horizons 3 release notes": "https://magic.wizards.com/en/news/feature/modern-horizons-3-release-notes",
+        "Exact catalogue record": "https://scryfall.com/card/mh3/383/ulamog-the-defiler"
+      },
+      "catalogue_records": [
+        {
+          "id": "fd00d56a-86bd-41d8-82b6-975404ef8067",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/f/d/fd00d56a-86bd-41d8-82b6-975404ef8067.jpg?1783911305"
+        },
+        {
+          "id": "8979b923-8e37-4738-be5f-8229937a6f55",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog der Verseucher",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "de",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/de/ulamog-der-verseucher-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/8/9/8979b923-8e37-4738-be5f-8229937a6f55.jpg?1782794207"
+        },
+        {
+          "id": "9ad26786-e7dd-4e1a-9bd3-cdffd59e15d7",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, el Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "es",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/es/ulamog-el-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9ad26786-e7dd-4e1a-9bd3-cdffd59e15d7.jpg?1782794207"
+        },
+        {
+          "id": "1f5f5a89-8337-45cd-bcc5-2d7a89788461",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, le Contaminateur",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "fr",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/fr/ulamog-le-contaminateur-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/1/f/1f5f5a89-8337-45cd-bcc5-2d7a89788461.jpg?1782794208"
+        },
+        {
+          "id": "13e0f305-38a8-42c6-9fc0-27090420092e",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, il Contaminatore",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "it",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/it/ulamog-il-contaminatore-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/1/3/13e0f305-38a8-42c6-9fc0-27090420092e.jpg?1782794209"
+        },
+        {
+          "id": "88de388f-0434-40c1-948a-30d80e6f615e",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "穢すもの、ウラモグ",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "ja",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/ja/%E7%A9%A2%E3%81%99%E3%82%82%E3%81%AE%E3%80%81%E3%82%A6%E3%83%A9%E3%83%A2%E3%82%B0-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/8/8/88de388f-0434-40c1-948a-30d80e6f615e.jpg?1782794209"
+        },
+        {
+          "id": "595a40e6-907e-41f7-bbb5-d383a035e967",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, o Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "pt",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/pt/ulamog-o-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/5/9/595a40e6-907e-41f7-bbb5-d383a035e967.jpg?1782794210"
+        },
+        {
+          "id": "4b1a297b-d4fe-4b4e-b8a3-727368ca5af1",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "渎界秽体钨拉莫",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "15",
+          "lang": "zhs",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/15/zhs/%E6%B8%8E%E7%95%8C%E7%A7%BD%E4%BD%93%E9%92%A8%E6%8B%89%E8%8E%AB-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/4/b/4b1a297b-d4fe-4b4e-b8a3-727368ca5af1.jpg?1782794213"
+        },
+        {
+          "id": "339f83ca-4f46-4246-be23-5ca4add31d81",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180"
+        },
+        {
+          "id": "6c8a7c9e-a9c6-4bd7-9693-444d5ee28e21",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog der Verseucher",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "de",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/de/ulamog-der-verseucher-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/6/c/6c8a7c9e-a9c6-4bd7-9693-444d5ee28e21.jpg?1782791859"
+        },
+        {
+          "id": "33b5a09b-af1a-4d5f-ae83-636b8b4777b0",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, el Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "es",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/es/ulamog-el-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/3/3/33b5a09b-af1a-4d5f-ae83-636b8b4777b0.jpg?1782791862"
+        },
+        {
+          "id": "320edfe7-817b-4710-acb3-0576079ec02d",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, le Contaminateur",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "fr",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/fr/ulamog-le-contaminateur-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/3/2/320edfe7-817b-4710-acb3-0576079ec02d.jpg?1782791863"
+        },
+        {
+          "id": "3f6945d1-7685-40a1-a455-d396eea494fe",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, il Contaminatore",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "it",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/it/ulamog-il-contaminatore-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/3/f/3f6945d1-7685-40a1-a455-d396eea494fe.jpg?1782791863"
+        },
+        {
+          "id": "bf20c1b3-d4a7-45b9-bd53-8befd7a7eed9",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "穢すもの、ウラモグ",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "ja",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/ja/%E7%A9%A2%E3%81%99%E3%82%82%E3%81%AE%E3%80%81%E3%82%A6%E3%83%A9%E3%83%A2%E3%82%B0-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/b/f/bf20c1b3-d4a7-45b9-bd53-8befd7a7eed9.jpg?1782791863"
+        },
+        {
+          "id": "a0c9e6ee-5558-4cb5-ab99-8b01f705aeee",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, o Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "pt",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/pt/ulamog-o-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/a/0/a0c9e6ee-5558-4cb5-ab99-8b01f705aeee.jpg?1782791864"
+        },
+        {
+          "id": "9bfeaa5c-a4ea-4c23-a6c1-2eb05e648403",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "渎界秽体钨拉莫",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383",
+          "lang": "zhs",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "concept"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383/zhs/%E6%B8%8E%E7%95%8C%E7%A7%BD%E4%BD%93%E9%92%A8%E6%8B%89%E8%8E%AB-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/9/b/9bfeaa5c-a4ea-4c23-a6c1-2eb05e648403.jpg?1782791865"
+        },
+        {
+          "id": "ab8edf1e-1892-49d4-8612-0208b41bc97e",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "383z",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Vincent Proce",
+          "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "serialized",
+            "concept",
+            "doublerainbow"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/383z/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183"
+        },
+        {
+          "id": "d577b0a9-b680-4dd2-9df2-865bab48a318",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/d/5/d577b0a9-b680-4dd2-9df2-865bab48a318.jpg?1783911178"
+        },
+        {
+          "id": "c060558b-9ad6-4457-8dc6-b41ee94ab326",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog der Verseucher",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "de",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/de/ulamog-der-verseucher-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/c/0/c060558b-9ad6-4457-8dc6-b41ee94ab326.jpg?1782791821"
+        },
+        {
+          "id": "91a368b3-6716-473a-8bf4-542f6aeb96b4",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, el Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "es",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/es/ulamog-el-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/9/1/91a368b3-6716-473a-8bf4-542f6aeb96b4.jpg?1782791822"
+        },
+        {
+          "id": "d610b664-81dd-47f0-aec8-729a261a5a66",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, le Contaminateur",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "fr",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/fr/ulamog-le-contaminateur-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/d/6/d610b664-81dd-47f0-aec8-729a261a5a66.jpg?1782791825"
+        },
+        {
+          "id": "8b493140-02c1-4f47-a7d6-edaa582328a0",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, il Contaminatore",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "it",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/it/ulamog-il-contaminatore-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/8/b/8b493140-02c1-4f47-a7d6-edaa582328a0.jpg?1782791825"
+        },
+        {
+          "id": "7180a927-800e-4bf1-9c1b-73b8335afac8",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "穢すもの、ウラモグ",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "ja",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/ja/%E7%A9%A2%E3%81%99%E3%82%82%E3%81%AE%E3%80%81%E3%82%A6%E3%83%A9%E3%83%A2%E3%82%B0-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/7/1/7180a927-800e-4bf1-9c1b-73b8335afac8.jpg?1782791826"
+        },
+        {
+          "id": "eb02a99b-e0e3-45a0-8d5c-af279b17f565",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, o Profanador",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "pt",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/pt/ulamog-o-profanador-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/e/b/eb02a99b-e0e3-45a0-8d5c-af279b17f565.jpg?1782791827"
+        },
+        {
+          "id": "004d85dd-9cb7-4c3a-8064-2b8e603ab685",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "渎界秽体钨拉莫",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "389",
+          "lang": "zhs",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/389/zhs/%E6%B8%8E%E7%95%8C%E7%A7%BD%E4%BD%93%E9%92%A8%E6%8B%89%E8%8E%AB-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/0/0/004d85dd-9cb7-4c3a-8064-2b8e603ab685.jpg?1782791828"
+        },
+        {
+          "id": "a73da8a4-301e-4a80-9430-1d5cae8bb7f9",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "476",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/476/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/a/7/a73da8a4-301e-4a80-9430-1d5cae8bb7f9.jpg?1783911149"
+        },
+        {
+          "id": "95a774fe-c309-4785-b961-ec3833e84efe",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog der Verseucher",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "476",
+          "lang": "de",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/476/de/ulamog-der-verseucher-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/9/5/95a774fe-c309-4785-b961-ec3833e84efe.jpg?1782791382"
+        },
+        {
+          "id": "55c40034-5148-4360-b759-4dc15175d4d5",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "Ulamog, le Contaminateur",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "476",
+          "lang": "fr",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/476/fr/ulamog-le-contaminateur-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/5/5/55c40034-5148-4360-b759-4dc15175d4d5.jpg?1782791383"
+        },
+        {
+          "id": "50d15eff-fbc5-4c06-9f9b-c482b19f7283",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "穢すもの、ウラモグ",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "476",
+          "lang": "ja",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/476/ja/%E7%A9%A2%E3%81%99%E3%82%82%E3%81%AE%E3%80%81%E3%82%A6%E3%83%A9%E3%83%A2%E3%82%B0-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/5/0/50d15eff-fbc5-4c06-9f9b-c482b19f7283.jpg?1782791383"
+        },
+        {
+          "id": "974534ac-82cd-4dcd-9422-fadccd7d33a0",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "printed_name": "渎界秽体钨拉莫",
+          "set": "mh3",
+          "set_name": "Modern Horizons 3",
+          "set_type": "draft_innovation",
+          "collector_number": "476",
+          "lang": "zhs",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/mh3/476/zhs/%E6%B8%8E%E7%95%8C%E7%A7%BD%E4%BD%93%E9%92%A8%E6%8B%89%E8%8E%AB-(ulamog-the-defiler)",
+          "image": "https://cards.scryfall.io/normal/front/9/7/974534ac-82cd-4dcd-9422-fadccd7d33a0.jpg?1782791384"
+        },
+        {
+          "id": "c4209e00-2cd6-49a4-afc2-902e3b353bf9",
+          "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+          "set": "pmh3",
+          "set_name": "Modern Horizons 3 Promos",
+          "set_type": "promo",
+          "collector_number": "15s",
+          "lang": "en",
+          "released_at": "2024-06-14",
+          "artist": "Chase Stone",
+          "illustration_id": "2e9d842a-d143-4b6e-9af1-b6dbba7b5265",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "prerelease",
+            "datestamped"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/pmh3/15s/ulamog-the-defiler",
+          "image": "https://cards.scryfall.io/normal/front/c/4/c4209e00-2cd6-49a4-afc2-902e3b353bf9.jpg?1783911104"
+        }
+      ],
+      "card": {
+        "type_line": "Legendary Creature — Eldrazi",
+        "color_identity": [],
+        "legalities": {
+          "standard": "not_legal",
+          "future": "not_legal",
+          "historic": "legal",
+          "timeless": "legal",
+          "gladiator": "legal",
+          "pioneer": "not_legal",
+          "modern": "legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "not_legal",
+          "brawl": "legal",
+          "competitivebrawl": "legal",
+          "alchemy": "not_legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "not_legal"
+        },
+        "reserved": false,
+        "oracle_text": "When you cast this spell, target opponent exiles the top half of their library, rounded up.\nWard—Sacrifice two permanents.\nUlamog enters with a number of +1/+1 counters on it equal to the greatest mana value among cards in exile.\nUlamog has annihilator X, where X is the number of +1/+1 counters on it."
+      },
+      "notes": "Primary publisher claims and exact paper records were checked independently."
+    },
+    "sliver-queen": {
+      "name": "Sliver Queen",
+      "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+      "initial_printing_id": "235c0ece-aed0-4120-99cc-5d0e28fa70ab",
+      "sources": {
+        "Wizards’ official Reserved List reprint policy": "https://magic.wizards.com/en/news/announcements/official-reprint-policy",
+        "Exact catalogue record": "https://scryfall.com/card/sth/129/sliver-queen"
+      },
+      "catalogue_records": [
+        {
+          "id": "235c0ece-aed0-4120-99cc-5d0e28fa70ab",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "en",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/sliver-queen",
+          "image": "https://cards.scryfall.io/normal/front/2/3/235c0ece-aed0-4120-99cc-5d0e28fa70ab.jpg?1783946543"
+        },
+        {
+          "id": "97f7425b-1fd8-4f10-887c-c2800dc071ac",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "Remasurikönigin",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "de",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/de/remasurik%C3%B6nigin-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/9/7/97f7425b-1fd8-4f10-887c-c2800dc071ac.jpg?1783049584"
+        },
+        {
+          "id": "312b452f-0f1e-4d82-acf6-3a18ad59b020",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "Reina de los fragmentados",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "es",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/es/reina-de-los-fragmentados-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/3/1/312b452f-0f1e-4d82-acf6-3a18ad59b020.jpg?1783049584"
+        },
+        {
+          "id": "28c3a7df-ef63-4039-ad9b-f2b8b34f32eb",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "Reine des slivoïdes",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "fr",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/fr/reine-des-slivo%C3%AFdes-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/2/8/28c3a7df-ef63-4039-ad9b-f2b8b34f32eb.jpg?1783049585"
+        },
+        {
+          "id": "1a29b50c-0a83-4df6-89cd-59dd95de93d1",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "Regina dei Tramutanti",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "it",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/it/regina-dei-tramutanti-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/1/a/1a29b50c-0a83-4df6-89cd-59dd95de93d1.jpg?1783049585"
+        },
+        {
+          "id": "8d1af564-2c77-455a-9ed4-e4b0535a7a00",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "スリヴァーの女王",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "ja",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/ja/%E3%82%B9%E3%83%AA%E3%83%B4%E3%82%A1%E3%83%BC%E3%81%AE%E5%A5%B3%E7%8E%8B-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/8/d/8d1af564-2c77-455a-9ed4-e4b0535a7a00.jpg?1783049586"
+        },
+        {
+          "id": "9b864f9a-3d76-4bea-91a8-617c61007cc8",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "ko",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/ko/sliver-queen",
+          "image": "https://cards.scryfall.io/normal/front/9/b/9b864f9a-3d76-4bea-91a8-617c61007cc8.jpg?1783049586"
+        },
+        {
+          "id": "efce87d9-3df2-4b3d-8863-e228e184baef",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "printed_name": "Fractius Rainha",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "pt",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/pt/fractius-rainha-(sliver-queen)",
+          "image": "https://cards.scryfall.io/normal/front/e/f/efce87d9-3df2-4b3d-8863-e228e184baef.jpg?1783049587"
+        },
+        {
+          "id": "623f2125-e025-4edf-ae3b-98ca1a54378b",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "set": "sth",
+          "set_name": "Stronghold",
+          "set_type": "expansion",
+          "collector_number": "129",
+          "lang": "zht",
+          "released_at": "1998-03-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "nonfoil"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/sth/129/zht/sliver-queen",
+          "image": "https://cards.scryfall.io/normal/front/6/2/623f2125-e025-4edf-ae3b-98ca1a54378b.jpg?1783049587"
+        },
+        {
+          "id": "ab68bd00-7151-4a6b-ad98-134ca02d7d59",
+          "oracle_id": "b8376cca-ea96-478a-8e98-c4482031300a",
+          "set": "ocm1",
+          "set_name": "Commander's Arsenal Oversized",
+          "set_type": "memorabilia",
+          "collector_number": "9",
+          "lang": "en",
+          "released_at": "2012-11-02",
+          "artist": "Ron Spencer",
+          "illustration_id": "97f5100a-2a65-41cf-b199-ce6019f40181",
+          "finishes": [
+            "foil"
+          ],
+          "oversized": true,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ocm1/9/sliver-queen",
+          "image": "https://cards.scryfall.io/normal/front/a/b/ab68bd00-7151-4a6b-ad98-134ca02d7d59.jpg?1783940310"
+        }
+      ],
+      "card": {
+        "type_line": "Legendary Creature — Sliver",
+        "color_identity": [
+          "B",
+          "G",
+          "R",
+          "U",
+          "W"
+        ],
+        "legalities": {
+          "standard": "not_legal",
+          "future": "not_legal",
+          "historic": "not_legal",
+          "timeless": "not_legal",
+          "gladiator": "not_legal",
+          "pioneer": "not_legal",
+          "modern": "not_legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "not_legal",
+          "brawl": "not_legal",
+          "competitivebrawl": "not_legal",
+          "alchemy": "not_legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "legal",
+          "predh": "legal",
+          "tlr": "not_legal"
+        },
+        "reserved": true,
+        "oracle_text": "{2}: Create a 1/1 colorless Sliver creature token."
+      },
+      "notes": "The oversized OCM1 card is a display item, even though the catalogue includes it under the same Oracle ID."
+    },
+    "mox-jasper": {
+      "name": "Mox Jasper",
+      "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+      "initial_printing_id": "ec33ea23-c8e8-4066-91b9-5e0ad191bcdb",
+      "sources": {
+        "Wizards’ Tarkir treatment and 500-copy headliner checklist": "https://magic.wizards.com/en/news/feature/collecting-tarkir-dragonstorm",
+        "Wizards’ Tarkir: Dragonstorm release": "https://magic.wizards.com/en/products/tarkir-dragonstorm",
+        "Exact catalogue record": "https://scryfall.com/card/tdm/419/mox-jasper"
+      },
+      "catalogue_records": [
+        {
+          "id": "a851d2d3-7e93-4887-bee5-4d6c9aaf9419",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/mox-jasper",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a851d2d3-7e93-4887-bee5-4d6c9aaf9419.jpg?1783907282"
+        },
+        {
+          "id": "a8accc9e-d5be-4898-af01-cb6153694938",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Jaspismox",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "de",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/de/jaspismox-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a8accc9e-d5be-4898-af01-cb6153694938.jpg?1782774890"
+        },
+        {
+          "id": "b05fb608-eefd-4a2b-976b-dd71c29f96bf",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox de jaspe",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "es",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/es/mox-de-jaspe-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/b/0/b05fb608-eefd-4a2b-976b-dd71c29f96bf.jpg?1782774890"
+        },
+        {
+          "id": "094061dd-0752-499f-80b5-dd469be40bbc",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox de jaspe",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "fr",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/fr/mox-de-jaspe-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/0/9/094061dd-0752-499f-80b5-dd469be40bbc.jpg?1782774891"
+        },
+        {
+          "id": "aa5b4e55-55bc-4369-a56f-50f895914e1c",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox di Diaspro",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "it",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/it/mox-di-diaspro-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/a/a/aa5b4e55-55bc-4369-a56f-50f895914e1c.jpg?1782774891"
+        },
+        {
+          "id": "3b8ec823-fcbc-4f04-91b7-c2f7b0ea701c",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "モックス・ジャスパー",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "246",
+          "lang": "ja",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/246/ja/%E3%83%A2%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%91%E3%83%BC-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/3/b/3b8ec823-fcbc-4f04-91b7-c2f7b0ea701c.jpg?1782774891"
+        },
+        {
+          "id": "2c0372d8-362d-486e-96c0-5738427a1087",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "showcase",
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/mox-jasper",
+          "image": "https://cards.scryfall.io/normal/front/2/c/2c0372d8-362d-486e-96c0-5738427a1087.jpg?1783907239"
+        },
+        {
+          "id": "cb495e2b-f2ad-40ee-b29e-475ab12559ae",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Jaspismox",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "de",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/de/jaspismox-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/c/b/cb495e2b-f2ad-40ee-b29e-475ab12559ae.jpg?1782774587"
+        },
+        {
+          "id": "1f3eba06-bca5-4af8-b481-d5491018b7aa",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox de jaspe",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "es",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/es/mox-de-jaspe-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/1/f/1f3eba06-bca5-4af8-b481-d5491018b7aa.jpg?1782774587"
+        },
+        {
+          "id": "d0945d9f-d239-4436-b211-db605aa77586",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox de jaspe",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "fr",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/fr/mox-de-jaspe-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/d/0/d0945d9f-d239-4436-b211-db605aa77586.jpg?1782774589"
+        },
+        {
+          "id": "2a436aac-9b82-4d12-9fc2-a6746c01e489",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "Mox di Diaspro",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "it",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/it/mox-di-diaspro-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/2/a/2a436aac-9b82-4d12-9fc2-a6746c01e489.jpg?1782774590"
+        },
+        {
+          "id": "6938ad36-835c-4738-9041-ad17c2723822",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "printed_name": "モックス・ジャスパー",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "325",
+          "lang": "ja",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "illustration_id": "11121e0e-daba-469a-b447-bc375dec6993",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/325/ja/%E3%83%A2%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%91%E3%83%BC-(mox-jasper)",
+          "image": "https://cards.scryfall.io/normal/front/6/9/6938ad36-835c-4738-9041-ad17c2723822.jpg?1782774591"
+        },
+        {
+          "id": "ec33ea23-c8e8-4066-91b9-5e0ad191bcdb",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "set": "tdm",
+          "set_name": "Tarkir: Dragonstorm",
+          "set_type": "expansion",
+          "collector_number": "419",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "Dan Frazier",
+          "illustration_id": "fd58ddb6-6803-4fd4-8656-3fa95c595088",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "serialized",
+            "headliner",
+            "doublerainbow"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/tdm/419/mox-jasper",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ec33ea23-c8e8-4066-91b9-5e0ad191bcdb.jpg?1783907191"
+        },
+        {
+          "id": "c718437e-113e-4ca4-9365-05f3f2e25e3f",
+          "oracle_id": "a25d4439-de07-4352-ba66-7a4d5447dcd2",
+          "name": "Mox Jasper // Mox Jasper",
+          "set": "atdm",
+          "set_name": "Tarkir: Dragonstorm Art Series",
+          "set_type": "memorabilia",
+          "collector_number": "28",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "finishes": [
+            "nonfoil"
+          ],
+          "promo_types": [
+            "stamped"
+          ],
+          "oversized": false,
+          "reserved": false,
+          "type_line": "Card // Card",
+          "color_identity": [],
+          "legalities": {
+            "standard": "not_legal",
+            "future": "not_legal",
+            "historic": "not_legal",
+            "timeless": "not_legal",
+            "gladiator": "not_legal",
+            "pioneer": "not_legal",
+            "modern": "not_legal",
+            "legacy": "not_legal",
+            "pauper": "not_legal",
+            "vintage": "not_legal",
+            "penny": "not_legal",
+            "commander": "not_legal",
+            "oathbreaker": "not_legal",
+            "standardbrawl": "not_legal",
+            "brawl": "not_legal",
+            "competitivebrawl": "not_legal",
+            "alchemy": "not_legal",
+            "paupercommander": "not_legal",
+            "duel": "not_legal",
+            "oldschool": "not_legal",
+            "premodern": "not_legal",
+            "predh": "not_legal",
+            "tlr": "not_legal"
+          },
+          "border_color": "borderless",
+          "layout": "art_series",
+          "source": "https://scryfall.com/card/atdm/28/mox-jasper-mox-jasper",
+          "image": null
+        },
+        {
+          "id": "96f7a3c8-ff47-4d82-b1e3-bef11e251590",
+          "oracle_id": "a25d4439-de07-4352-ba66-7a4d5447dcd2",
+          "name": "Mox Jasper // Mox Jasper",
+          "set": "atdm",
+          "set_name": "Tarkir: Dragonstorm Art Series",
+          "set_type": "memorabilia",
+          "collector_number": "41",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "DZO",
+          "finishes": [
+            "nonfoil"
+          ],
+          "promo_types": [
+            "stamped"
+          ],
+          "oversized": false,
+          "reserved": false,
+          "type_line": "Card // Card",
+          "color_identity": [],
+          "legalities": {
+            "standard": "not_legal",
+            "future": "not_legal",
+            "historic": "not_legal",
+            "timeless": "not_legal",
+            "gladiator": "not_legal",
+            "pioneer": "not_legal",
+            "modern": "not_legal",
+            "legacy": "not_legal",
+            "pauper": "not_legal",
+            "vintage": "not_legal",
+            "penny": "not_legal",
+            "commander": "not_legal",
+            "oathbreaker": "not_legal",
+            "standardbrawl": "not_legal",
+            "brawl": "not_legal",
+            "competitivebrawl": "not_legal",
+            "alchemy": "not_legal",
+            "paupercommander": "not_legal",
+            "duel": "not_legal",
+            "oldschool": "not_legal",
+            "premodern": "not_legal",
+            "predh": "not_legal",
+            "tlr": "not_legal"
+          },
+          "border_color": "borderless",
+          "layout": "art_series",
+          "source": "https://scryfall.com/card/atdm/41/mox-jasper-mox-jasper",
+          "image": null
+        },
+        {
+          "id": "94a5615d-61ca-4541-9f84-4b59010274ec",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "set": "ptdm",
+          "set_name": "Tarkir: Dragonstorm Promos",
+          "set_type": "promo",
+          "collector_number": "246p",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "promopack",
+            "stamped"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ptdm/246p/mox-jasper",
+          "image": "https://cards.scryfall.io/normal/front/9/4/94a5615d-61ca-4541-9f84-4b59010274ec.jpg?1783906818"
+        },
+        {
+          "id": "782bba2b-fc3b-4d8a-8fae-814ecbd25394",
+          "oracle_id": "d5fca77c-377f-41b4-a9e9-e91a89d351cc",
+          "set": "ptdm",
+          "set_name": "Tarkir: Dragonstorm Promos",
+          "set_type": "promo",
+          "collector_number": "246s",
+          "lang": "en",
+          "released_at": "2025-04-11",
+          "artist": "Steven Belledin",
+          "illustration_id": "b501bdc8-3641-4fca-876a-961dcc3d868b",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "prerelease",
+            "datestamped"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/ptdm/246s/mox-jasper",
+          "image": "https://cards.scryfall.io/normal/front/7/8/782bba2b-fc3b-4d8a-8fae-814ecbd25394.jpg?1783906818"
+        }
+      ],
+      "card": {
+        "type_line": "Legendary Artifact",
+        "color_identity": [],
+        "legalities": {
+          "standard": "legal",
+          "future": "legal",
+          "historic": "legal",
+          "timeless": "legal",
+          "gladiator": "legal",
+          "pioneer": "legal",
+          "modern": "legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "not_legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "legal",
+          "brawl": "legal",
+          "competitivebrawl": "legal",
+          "alchemy": "legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "legal"
+        },
+        "reserved": false,
+        "oracle_text": "{T}: Add one mana of any color. Activate only if you control a Dragon."
+      },
+      "notes": "Primary publisher claims and exact paper records were checked independently."
+    },
+    "zilortha-strength-incarnate": {
+      "name": "Zilortha, Strength Incarnate",
+      "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+      "initial_printing_id": "9a0639a0-c898-4a07-975c-a02bdd53175b",
+      "sources": {
+        "Wizards’ interchangeable-name rules update": "https://magic.wizards.com/en/news/announcements/comprehensive-rules-changes-4-20-22",
+        "Wizards’ explanation of the Godzilla series names": "https://magic.wizards.com/en/news/making-magic/odds-ends-ikoria-2020-05-11",
+        "Exact catalogue record": "https://scryfall.com/card/iko/275/zilortha-strength-incarnate"
+      },
+      "catalogue_records": [
+        {
+          "id": "9a0639a0-c898-4a07-975c-a02bdd53175b",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "en",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/zilortha-strength-incarnate",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9a0639a0-c898-4a07-975c-a02bdd53175b.jpg?1783930992"
+        },
+        {
+          "id": "727d9724-bf72-4046-96a7-2b95a16d0888",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, Inkarnation der Stärke",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "de",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/de/zilortha-inkarnation-der-st%C3%A4rke-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/7/2/727d9724-bf72-4046-96a7-2b95a16d0888.jpg?1783484108"
+        },
+        {
+          "id": "e0564599-5f00-4ab9-972d-151ee4d7279a",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, fuerza encarnada",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "es",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/es/zilortha-fuerza-encarnada-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0564599-5f00-4ab9-972d-151ee4d7279a.jpg?1782906251"
+        },
+        {
+          "id": "3fbf8cb9-eb35-42ba-a221-8caa3f7f241a",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, force incarnée",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "fr",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/fr/zilortha-force-incarn%C3%A9e-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/3/f/3fbf8cb9-eb35-42ba-a221-8caa3f7f241a.jpg?1782906252"
+        },
+        {
+          "id": "fc3c7712-c1fc-4ed3-9692-5d801d36cff5",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, Incarnazione della Forza",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "it",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/it/zilortha-incarnazione-della-forza-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/f/c/fc3c7712-c1fc-4ed3-9692-5d801d36cff5.jpg?1782906253"
+        },
+        {
+          "id": "4caef4f5-05b4-4d42-9805-2c1f6b1a3631",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "力の具現、ジローサ",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "ja",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/ja/%E5%8A%9B%E3%81%AE%E5%85%B7%E7%8F%BE%E3%80%81%E3%82%B8%E3%83%AD%E3%83%BC%E3%82%B5-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/4/c/4caef4f5-05b4-4d42-9805-2c1f6b1a3631.jpg?1782906255"
+        },
+        {
+          "id": "8cbcec5d-52dd-45d2-ada6-4b22e3e49d61",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "힘의 현신, 질로르사",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "ko",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/ko/%ED%9E%98%EC%9D%98-%ED%98%84%EC%8B%A0-%EC%A7%88%EB%A1%9C%EB%A5%B4%EC%82%AC-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/8/c/8cbcec5d-52dd-45d2-ada6-4b22e3e49d61.jpg?1782906257"
+        },
+        {
+          "id": "1d899465-6591-4fed-a678-38803acc9065",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, Força Encarnada",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "pt",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/pt/zilortha-for%C3%A7a-encarnada-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/1/d/1d899465-6591-4fed-a678-38803acc9065.jpg?1782906257"
+        },
+        {
+          "id": "93227f2b-1003-4a6d-a003-172a4c9a4174",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Зилорта, Воплощение Силы",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "ru",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/ru/%D0%B7%D0%B8%D0%BB%D0%BE%D1%80%D1%82%D0%B0-%D0%B2%D0%BE%D0%BF%D0%BB%D0%BE%D1%89%D0%B5%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%BB%D1%8B-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/9/3/93227f2b-1003-4a6d-a003-172a4c9a4174.jpg?1782906257"
+        },
+        {
+          "id": "8450f3a4-0822-4e42-a0a6-0c79b1bb3233",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "雄威化身兹罗塔",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "zhs",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/zhs/%E9%9B%84%E5%A8%81%E5%8C%96%E8%BA%AB%E5%85%B9%E7%BD%97%E5%A1%94-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/8/4/8450f3a4-0822-4e42-a0a6-0c79b1bb3233.jpg?1782906258"
+        },
+        {
+          "id": "d28fb91c-f320-4590-8b36-348a66bb0436",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "雄威化身茲羅塔",
+          "set": "iko",
+          "set_name": "Ikoria: Lair of Behemoths",
+          "set_type": "expansion",
+          "collector_number": "275",
+          "lang": "zht",
+          "released_at": "2020-04-24",
+          "artist": "Antonio José Manzanedo",
+          "illustration_id": "8d559a97-e193-48f3-93c4-e8161ce0613a",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "promo_types": [
+            "godzillaseries",
+            "buyabox"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted"
+          ],
+          "oversized": false,
+          "border_color": "borderless",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/iko/275/zht/%E9%9B%84%E5%A8%81%E5%8C%96%E8%BA%AB%E8%8C%B2%E7%BE%85%E5%A1%94-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/d/2/d28fb91c-f320-4590-8b36-348a66bb0436.jpg?1782906259"
+        },
+        {
+          "id": "84e4e130-df21-4491-97c3-1b643d7e57ef",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "366",
+          "lang": "en",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/366/zilortha-strength-incarnate",
+          "image": "https://cards.scryfall.io/normal/front/8/4/84e4e130-df21-4491-97c3-1b643d7e57ef.jpg?1783915606"
+        },
+        {
+          "id": "dbc67ff4-aacb-4d9c-97ca-8c957c5dba57",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, Inkarnation der Stärke",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "366",
+          "lang": "de",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/366/de/zilortha-inkarnation-der-st%C3%A4rke-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/d/b/dbc67ff4-aacb-4d9c-97ca-8c957c5dba57.jpg?1782816920"
+        },
+        {
+          "id": "6db2bb3a-2c1e-45dd-b694-2c0c02df576a",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, fuerza encarnada",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "366",
+          "lang": "es",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/366/es/zilortha-fuerza-encarnada-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/6/d/6db2bb3a-2c1e-45dd-b694-2c0c02df576a.jpg?1782816920"
+        },
+        {
+          "id": "3c93cf53-9b7f-40a5-b7f4-d6ea3e0956b8",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "力の具現、ジローサ",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "366",
+          "lang": "ja",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/366/ja/%E5%8A%9B%E3%81%AE%E5%85%B7%E7%8F%BE%E3%80%81%E3%82%B8%E3%83%AD%E3%83%BC%E3%82%B5-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/3/c/3c93cf53-9b7f-40a5-b7f4-d6ea3e0956b8.jpg?1782816921"
+        },
+        {
+          "id": "f792d325-29a5-4df0-bef6-bb94bb6d31f6",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "雄威化身兹罗塔",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "366",
+          "lang": "zhs",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "nonfoil",
+            "foil"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/366/zhs/%E9%9B%84%E5%A8%81%E5%8C%96%E8%BA%AB%E5%85%B9%E7%BD%97%E5%A1%94-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/f/7/f792d325-29a5-4df0-bef6-bb94bb6d31f6.jpg?1782816922"
+        },
+        {
+          "id": "fd12285b-12f8-42f5-bff1-2b66c4f5c568",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "en",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "inverted",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/zilortha-strength-incarnate",
+          "image": "https://cards.scryfall.io/normal/front/f/d/fd12285b-12f8-42f5-bff1-2b66c4f5c568.jpg?1783915525"
+        },
+        {
+          "id": "54ef368e-70cd-4c23-be87-13fca62aa882",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, Inkarnation der Stärke",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "de",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/de/zilortha-inkarnation-der-st%C3%A4rke-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/5/4/54ef368e-70cd-4c23-be87-13fca62aa882.jpg?1782815975"
+        },
+        {
+          "id": "715de9d9-0c12-413c-855a-5dbd67e1544c",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, fuerza encarnada",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "es",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/es/zilortha-fuerza-encarnada-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/7/1/715de9d9-0c12-413c-855a-5dbd67e1544c.jpg?1782815975"
+        },
+        {
+          "id": "fab4374e-2a13-4385-835d-141c6314e1cf",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "Zilortha, force incarnée",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "fr",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/fr/zilortha-force-incarn%C3%A9e-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/f/a/fab4374e-2a13-4385-835d-141c6314e1cf.jpg?1782815975"
+        },
+        {
+          "id": "ea4aad9e-0e33-4b2e-88eb-af718ebec536",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "力の具現、ジローサ",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "ja",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/ja/%E5%8A%9B%E3%81%AE%E5%85%B7%E7%8F%BE%E3%80%81%E3%82%B8%E3%83%AD%E3%83%BC%E3%82%B5-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/e/a/ea4aad9e-0e33-4b2e-88eb-af718ebec536.jpg?1782815975"
+        },
+        {
+          "id": "d4f63d1e-9f8c-48a7-8b79-4f27264ae4fb",
+          "oracle_id": "2dba8d8d-891e-482e-8014-879f701d0619",
+          "printed_name": "雄威化身兹罗塔",
+          "set": "cmm",
+          "set_name": "Commander Masters",
+          "set_type": "masters",
+          "collector_number": "599",
+          "lang": "zhs",
+          "released_at": "2023-08-04",
+          "artist": "Chase Stone",
+          "illustration_id": "9c23e9b6-2be4-4de8-83e4-c9280f1d4451",
+          "finishes": [
+            "etched"
+          ],
+          "promo_types": [
+            "boosterfun"
+          ],
+          "frame_effects": [
+            "legendary",
+            "etched"
+          ],
+          "oversized": false,
+          "border_color": "black",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/cmm/599/zhs/%E9%9B%84%E5%A8%81%E5%8C%96%E8%BA%AB%E5%85%B9%E7%BD%97%E5%A1%94-(zilortha-strength-incarnate)",
+          "image": "https://cards.scryfall.io/normal/front/d/4/d4f63d1e-9f8c-48a7-8b79-4f27264ae4fb.jpg?1782815977"
+        }
+      ],
+      "card": {
+        "type_line": "Legendary Creature — Dinosaur",
+        "color_identity": [
+          "G",
+          "R"
+        ],
+        "legalities": {
+          "standard": "not_legal",
+          "future": "not_legal",
+          "historic": "legal",
+          "timeless": "legal",
+          "gladiator": "legal",
+          "pioneer": "legal",
+          "modern": "legal",
+          "legacy": "legal",
+          "pauper": "not_legal",
+          "vintage": "legal",
+          "penny": "legal",
+          "commander": "legal",
+          "oathbreaker": "legal",
+          "standardbrawl": "not_legal",
+          "brawl": "legal",
+          "competitivebrawl": "legal",
+          "alchemy": "not_legal",
+          "paupercommander": "not_legal",
+          "duel": "legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "not_legal"
+        },
+        "reserved": false,
+        "oracle_text": "Trample\nLethal damage dealt to creatures you control is determined by their power rather than their toughness."
+      },
+      "notes": "Primary publisher claims and exact paper records were checked independently."
+    },
+    "gifts-given": {
+      "name": "Gifts Given",
+      "oracle_id": "e717c42b-3177-42e1-83c1-11da11d62aa5",
+      "initial_printing_id": "ba72c564-0ca6-4f52-b19a-175646965291",
+      "sources": {
+        "Wizards’ December 2007 article on the card and its distribution": "https://magic.wizards.com/en/news/making-magic/seeing-forest-treefolk-2007-12-17-0",
+        "Happy Holidays set checklist": "https://mtg.wtf/set/hho",
+        "Exact catalogue record": "https://scryfall.com/card/hho/7/gifts-given"
+      },
+      "catalogue_records": [
+        {
+          "id": "ba72c564-0ca6-4f52-b19a-175646965291",
+          "oracle_id": "e717c42b-3177-42e1-83c1-11da11d62aa5",
+          "set": "hho",
+          "set_name": "Happy Holidays",
+          "set_type": "funny",
+          "collector_number": "7",
+          "lang": "en",
+          "released_at": "2007-12-01",
+          "artist": "Jason Chan",
+          "illustration_id": "ea9cfae4-50ad-441f-8653-8b80ebb95657",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "datestamped",
+            "event"
+          ],
+          "oversized": false,
+          "border_color": "silver",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/hho/7/gifts-given",
+          "image": "https://cards.scryfall.io/normal/front/b/a/ba72c564-0ca6-4f52-b19a-175646965291.jpg?1783942818"
+        },
+        {
+          "id": "b74ed7df-0d88-49e6-af51-21f2a42114a1",
+          "oracle_id": "e717c42b-3177-42e1-83c1-11da11d62aa5",
+          "set": "hho",
+          "set_name": "Happy Holidays",
+          "set_type": "funny",
+          "collector_number": "7†",
+          "lang": "en",
+          "released_at": "2007-12-01",
+          "artist": "Jason Chan",
+          "illustration_id": "ea9cfae4-50ad-441f-8653-8b80ebb95657",
+          "finishes": [
+            "foil"
+          ],
+          "promo_types": [
+            "event"
+          ],
+          "oversized": false,
+          "border_color": "silver",
+          "layout": "normal",
+          "source": "https://scryfall.com/card/hho/7%E2%80%A0/gifts-given",
+          "image": "https://cards.scryfall.io/normal/front/b/7/b74ed7df-0d88-49e6-af51-21f2a42114a1.jpg?1795590488"
+        }
+      ],
+      "card": {
+        "type_line": "Instant",
+        "color_identity": [
+          "U"
+        ],
+        "legalities": {
+          "standard": "not_legal",
+          "future": "not_legal",
+          "historic": "not_legal",
+          "timeless": "not_legal",
+          "gladiator": "not_legal",
+          "pioneer": "not_legal",
+          "modern": "not_legal",
+          "legacy": "not_legal",
+          "pauper": "not_legal",
+          "vintage": "not_legal",
+          "penny": "not_legal",
+          "commander": "not_legal",
+          "oathbreaker": "not_legal",
+          "standardbrawl": "not_legal",
+          "brawl": "not_legal",
+          "competitivebrawl": "not_legal",
+          "alchemy": "not_legal",
+          "paupercommander": "not_legal",
+          "duel": "not_legal",
+          "oldschool": "not_legal",
+          "premodern": "not_legal",
+          "predh": "not_legal",
+          "tlr": "not_legal"
+        },
+        "reserved": false,
+        "oracle_text": "Search target opponent's library for four cards with different names and reveal them. That player chooses two of those cards. Put the chosen cards into the player's graveyard and the rest into your hand. Then that player shuffles their library."
+      },
+      "notes": "The two HHO catalogue records are kept distinct. Silver border and collector scans do not establish a run size."
+    }
+  }
+}

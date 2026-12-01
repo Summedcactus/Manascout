@@ -134,7 +134,10 @@ def audit():
     evidence[ORIGIN + '/about/'] = {'lastmod': '2026-11-27', 'basis': 'Publisher methodology and corrections page added.'}
     for slug in phase101['guides']:
         evidence[ORIGIN + '/card/' + slug + '/'] = {'lastmod': phase101['reviewed'], 'basis': 'New researched collector guide.'}
-    evidence[ORIGIN + '/card/'] = {'lastmod': phase101['reviewed'], 'basis': 'The directory gained five guide entries.'}
+    expansion = json.loads((ROOT / 'docs/research/growth-31-printings.json').read_text())
+    for slug in expansion['guides']:
+        evidence[ORIGIN + '/card/' + slug + '/'] = {'lastmod': expansion['reviewed'], 'basis': 'New researched collector guide.'}
+    evidence[ORIGIN + '/card/'] = {'lastmod': expansion['reviewed'], 'basis': 'The directory gained seven guide entries.'}
     assert set(evidence) <= expected
     assert all(dates[url] == record['lastmod'] and record['basis']
                for url, record in evidence.items() if url != ORIGIN + '/card/')
@@ -186,7 +189,7 @@ def audit():
         if '/assets/css/guide-editorial.css' not in [a.get('href', '').split('?')[0] for t, a in page.tags if t == 'link']: reasons.append('Does not load guide-editorial.css')
         if reasons: outliers.append({'path': relative, 'reasons': reasons})
         records.append({'path': relative, 'card_name': body[0]['data-card-name'], 'canonical': url, 'lastmod': dates[url], 'schema_types': types, 'local_links_assets_aria': 'pass', 'metadata': 'pass', 'unique_explorer_ids': 'pass'})
-    return {'reviewed': phase101['reviewed'], 'guide_count': len(files), 'registry_count': len(slugs), 'itemlist_count': len(archive), 'sitemap_unique_urls': len(dates), 'sitemap_lastmod_counts': {d: list(dates.values()).count(d) for d in sorted(set(dates.values()))}, 'pages': records, 'structural_outliers_for_final_audit': outliers, 'preservation': 'Five new collector guides and a revised directory. Historical guide dates are preserved.', 'limitations': ['Static validation does not prove visual/mobile rendering, physical foil appearance, live API responses, marketplace stock or indexing.']}
+    return {'reviewed': expansion['reviewed'], 'guide_count': len(files), 'registry_count': len(slugs), 'itemlist_count': len(archive), 'sitemap_unique_urls': len(dates), 'sitemap_lastmod_counts': {d: list(dates.values()).count(d) for d in sorted(set(dates.values()))}, 'pages': records, 'structural_outliers_for_final_audit': outliers, 'preservation': 'Seven new collector guides and a revised directory. Historical guide dates are preserved.', 'limitations': ['Static validation does not prove visual/mobile rendering, physical foil appearance, live API responses, marketplace stock or indexing.']}
 
 
 if __name__ == '__main__':

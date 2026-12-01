@@ -532,3 +532,55 @@ body.ms-home .card-display.ms-compact-card { grid-template-columns: minmax(0, mi
 @media (prefers-reduced-motion:reduce) {
   .ms-face-turner { transition: none !important; }
 }
+
+/* December only. Keep the existing mist geometry and motion, with a silver atmosphere. */
+.ms-edge-atmosphere[data-winter] > span {
+  background:
+    radial-gradient(ellipse 57% 28% at 26% 31%, #8998a870, #676f8160 44%, transparent 88%),
+    radial-gradient(ellipse 51% 32% at 48% 62%, #7b849968 7%, transparent 88%),
+    radial-gradient(ellipse 56% 27% at 23% 77%, #a4aeba65 1%, transparent 87%);
+}
+.ms-edge-atmosphere[data-winter] > :nth-child(even) {
+  background:
+    radial-gradient(ellipse 59% 33% at 35% 38%, #a5aeb76e, #717a8a60 39%, transparent 87%),
+    radial-gradient(ellipse 68% 29% at 49% 63%, #7e899990, transparent 89%);
+}
+.ms-edge-atmosphere[data-winter]::before,
+.ms-edge-atmosphere[data-winter]::after {
+  content: "";
+  position: absolute;
+  top: -240px;
+  bottom: 0;
+  /* Desktop space beyond the widest guide; four screen-edge pixels at smaller sizes. */
+  width: clamp(4px, calc((100% - 1344px) / 2), 76px);
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 23% 17%, #edfbfdb0 0 1px, transparent 1.8px),
+    radial-gradient(circle at 54% 53%, #e4edf99e 0 1.15px, transparent 2px),
+    radial-gradient(circle at 79% 87%, #f3f8fd75 0 .8px, transparent 1.6px);
+  background-size: 100% 240px;
+  background-repeat: repeat-y;
+  opacity: .66;
+  animation: ms-winter-fall 37s linear infinite;
+}
+.ms-edge-atmosphere[data-winter]::before { left: 0; }
+.ms-edge-atmosphere[data-winter]::after { right: 0; animation-duration: 46s; animation-delay: -19s; }
+@keyframes ms-winter-fall {
+  from { transform: translateY(0); }
+  to { transform: translateY(240px); }
+}
+@media (max-width: 620px) {
+  .ms-edge-atmosphere[data-winter]::before,
+  .ms-edge-atmosphere[data-winter]::after {
+    background-image: radial-gradient(circle at 50% 21%, #edfbfd8a 0 .8px, transparent 1.4px);
+    opacity: .48;
+  }
+}
+body:has(.cky-consent-container:not(.cky-hide), .cky-modal.cky-modal-open)
+  .ms-edge-atmosphere[data-winter]::before,
+body:has(.cky-consent-container:not(.cky-hide), .cky-modal.cky-modal-open)
+  .ms-edge-atmosphere[data-winter]::after { content: none; }
+@media (prefers-reduced-motion: reduce) {
+  .ms-edge-atmosphere[data-winter]::before,
+  .ms-edge-atmosphere[data-winter]::after { animation: none; }
+}
