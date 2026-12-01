@@ -1,3 +1,4 @@
+const exactNavigation = require('./helpers/exact-navigation.cjs');
 const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const guideCount = require("../data/guides.json").length;
@@ -74,7 +75,7 @@ test('registry cache refresh is loaded by the homepage and all eight explorer gu
 test('new guide names resolve through the existing shared exact-name search and guide/deck handoff',async()=>{
  const app=read('assets/js/app.js'),registry=new Set(require("../assets/js/guide-catalogue.js").slugs);for(const [slug,card]of Object.entries(ledger.new_guides)){
   const calls=[],c={API:'https://api.scryfall.com',encodeURIComponent,getScryfall:async u=>{calls.push(u);return{name:card.name};}};vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  async function namedCard('),app.indexOf('  async function cardId(')),c);assert.equal((await c.namedCard(card.name)).name,card.name);assert.equal(new URL(calls[0]).searchParams.get('exact'),card.name);
-  Object.assign(c,{GUIDE_SLUGS:registry,window:{location:{pathname:'/'}},URLSearchParams,slug:s=>s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-'),esc:s=>s,selectedFinish:()=> 'foil'});vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace(')),c);const record={name:card.name,id:'11111111-1111-4111-8111-111111111111'};assert.ok(c.guideLink(record).includes('/card/'+slug+'/'));const url=new URL(c.deckLink(record).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),host);assert.equal(url.searchParams.get('printing'),record.id);assert.equal(url.searchParams.get('finish'),'foil');
+  Object.assign(c,{...exactNavigation.context(),URLSearchParams,esc:s=>s,selectedFinish:()=> 'foil'});vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace(')),c);const record={name:card.name,id:'11111111-1111-4111-8111-111111111111'};assert.ok(c.guideLink(record).includes('/card/'+slug+'/'));const url=new URL(c.deckLink(record).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),host);assert.equal(url.searchParams.get('printing'),record.id);assert.equal(url.searchParams.get('finish'),'foil');
  }
 });
 

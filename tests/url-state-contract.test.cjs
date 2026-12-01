@@ -61,3 +61,24 @@ test("utility query presence remains distinct from the canonical homepage", () =
   assert.ok(state.isVariant("?collector_number=269"));
   assert.ok(!state.isVariant("?utm_source=foo"));
 });
+
+test("inspection uses the registry for accented and two-part guide names", () => {
+  const { slugs } = require("../assets/js/guide-catalogue.js");
+  for (const [name, slug] of [["Nazgûl", "nazgul"], ["Bloodline Recollector // Ancestral Craving", "bloodline-recollector"]]) {
+    const path = state.guidePath(name, slugs);
+    assert.equal(path, `/card/${slug}/`);
+    const url = state.inspectionUrl(home + "?q=older#compare=one", { name, id }, "foil", path);
+    assert.equal(url.hash, "#card-details");
+    assert.deepEqual(state.parse(url.search), { query: "", printingId: id, finish: "foil" });
+  }
+});
+
+test("unguided exact inspection stays same-origin and deduces no unknown UUID or finish", () => {
+  const holiday = { name: "Snow Mercy", id };
+  const url = state.inspectionUrl(home, holiday, "foil", "https://example.com/card/");
+  assert.equal(url.origin, new URL(home).origin);
+  assert.equal(url.pathname, "/");
+  assert.deepEqual(state.restore(url.search), { kind: "card", query: holiday.name, printingId: id, finish: "foil" });
+  assert.equal(state.inspectionUrl(home, { ...holiday, id: "unknown" }, "foil"), null);
+  assert.equal(state.inspectionUrl(home, holiday, "surgefoil").searchParams.has("finish"), false);
+});

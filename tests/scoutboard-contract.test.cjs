@@ -1,4 +1,5 @@
 const assert = require("node:assert/strict");
+const { createHash } = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
@@ -18,10 +19,14 @@ const weeklyData = Object.fromEntries([...weeklyMarkup.matchAll(/(data-weekly-[\
 const staticGuideLink = homepage.match(/id="card-week-link"[^>]*href="([^"]+)"/)[1].replaceAll("&amp;", "&");
 const first = "Rhystic Study";
 const searchPage = number => `${scryfall.origin}/cards/search?page=${number}`;
-const card = (id, fields = {}) => ({
-  id, name: first, set: "wot", set_name: "Enchanting Tales", collector_number: "71",
+const cardId = seed => {
+  const value = createHash("md5").update(seed).digest("hex");
+  return `${value.slice(0, 8)}-${value.slice(8, 12)}-${value.slice(12, 16)}-${value.slice(16, 20)}-${value.slice(20)}`;
+};
+const card = (seed, fields = {}) => ({
+  id: cardId(seed), name: first, set: "wot", set_name: "Enchanting Tales", collector_number: "71",
   lang: "en", games: ["paper"], finishes: ["nonfoil"], released_at: "2023-09-08",
-  image_uris: { normal: `https://cards.scryfall.io/${id}.jpg` }, ...fields
+  image_uris: { normal: `https://cards.scryfall.io/${cardId(seed)}.jpg` }, ...fields
 });
 const list = (data, next_page) => ({ data, has_more: Boolean(next_page), next_page });
 const missing = { status: 404 };
@@ -91,6 +96,7 @@ function mount(answer, { features = true, active = false, archive = [], random }
   const window = {
     location: { search: "" }, addEventListener() {}, matchMedia: () => ({ matches: true }),
     ManaScoutPrinting: { ...presentation, enhance: (...args) => enhanced.push(args) },
+    ManaScoutURLState: require("../assets/js/url-state.js"),
     ManaScout: { scoutRandom: random }, ManaScoutScryfall: { ...scryfall, get }
   };
   // Advance Scoutboard's UI pauses independently of any request deadline.
@@ -120,7 +126,7 @@ test("feature pagination prefers valid exact-name paper art and breaks score tie
     })]);
     assert.equal(featureQuery(url), firstPage);
     assert.equal(url.searchParams.get("unique"), "prints");
-    return list([card("base"), card("older", { ...winner, id: "older", released_at: "2020-01-01" }),
+    return list([card("base"), card("older", { ...winner, id: cardId("older"), released_at: "2020-01-01" }),
       card("digital", { border_color: "borderless", full_art: true, digital: true })], searchPage(2));
   });
   await until(() => linkParams(page.link()).has("printing"));
@@ -150,14 +156,14 @@ test("first-page failure falls back to exact named lookup", async () => {
   await until(() => linkParams(page.link()).has("printing"));
   assert.deepEqual(page.calls.map(url => url.pathname), ["/cards/search", "/cards/named"]);
   assert.equal(page.calls[1].searchParams.get("exact"), first);
-  assert.equal(linkParams(page.link()).get("printing"), "named");
+  assert.equal(linkParams(page.link()).get("printing"), cardId("named"));
 });
 
 test("later-page failure retains the best earlier printing", async () => {
   const page = mount(url => featureQuery(url) === firstPage
     ? list([card("earlier")], searchPage(2)) : missing);
   await until(() => linkParams(page.link()).has("printing"));
-  assert.equal(linkParams(page.link()).get("printing"), "earlier");
+  assert.equal(linkParams(page.link()).get("printing"), cardId("earlier"));
   assert.deepEqual(page.calls.map(url => url.pathname), ["/cards/search", "/cards/search"]);
 });
 
@@ -175,11 +181,11 @@ test("rotating while a request is pending prevents older art and navigation from
     ? held.promise : list([card("sol", { name: "Sol Ring" })]));
   await until(() => page.calls.length === 1);
   await page.rotate.emit("click");
-  await until(() => linkParams(page.link()).get("printing") === "sol");
+  await until(() => linkParams(page.link()).get("printing") === cardId("sol"));
   held.resolve(list([card("stale")]));
   await wait(10);
   assert.equal(page.feature.querySelector("h4").textContent, "Sol Ring");
-  assert.equal(linkParams(page.link()).get("printing"), "sol");
+  assert.equal(linkParams(page.link()).get("printing"), cardId("sol"));
   assert.match(page.art().querySelector("img").alt, /^Sol Ring/);
 });
 

@@ -41,10 +41,11 @@ async def main():
    for slug,g in b['new_guides'].items():
     cards=g['records'];ctx,page=await context(cards)
     await page.goto(args.base_url+'/card/'+slug+'/');await page.wait_for_selector('.detail-grid',state='attached')
-    check(slug+' visible/image source match',await page.locator('.guide-reference-source').get_attribute('href')==await page.locator('[data-guide-reference-link]').get_attribute('href'))
+    check(slug+' artwork remains internal and evidence remains at the catalogue', (await page.locator('[data-guide-reference-link]').evaluate('link => link.origin === location.origin')) and (await page.locator('.guide-reference-source').evaluate('link => link.hostname === "scryfall.com"')))
     target=next(c for c in cards if c['id']!=g['first_id'])
     await page.goto(args.base_url+'/card/'+slug+'/?printing='+target['id']+'&finish='+target['finishes'][0]);await page.wait_for_selector('.detail-grid',state='attached')
     check(slug+' persistent source follows exact record',await page.locator('.guide-reference-source').get_attribute('href')==target['source'])
+    check(slug+' selected artwork points to the exact internal UUID and finish', await page.locator('[data-guide-reference-link]').evaluate('link => {const u=new URL(link.href);return [u.origin===location.origin,u.searchParams.get("printing"),u.searchParams.get("finish")]}') == [True,target['id'],target['finishes'][0]])
     await ctx.route('**/missing-source.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/missing-source.jpg'");await page.locator('.guide-image-error').wait_for(state='visible')
     check(slug+' selected source survives image error',await page.locator('.guide-reference-source').is_visible() and await page.locator('.guide-reference-source').get_attribute('href')==target['source']);await ctx.close()
    check('no uncaught source-check errors',not errors)

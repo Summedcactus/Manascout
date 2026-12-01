@@ -40,6 +40,24 @@
     return url;
   }
 
+  function guidePath(name, slugs = root.ManaScoutGuideCatalogue?.slugs || []) {
+    const slug = value => text(value).toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+      .replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const match = [slug(name), slug(text(name).split(" // ")[0])].find(key => slugs.includes(key));
+    return match ? `/card/${match}/` : "";
+  }
+
+  function inspectionUrl(href, card, selected, path = guidePath(card?.name)) {
+    const route = /^\/card\/[a-z0-9-]+\/$/.test(path) ? path : "/";
+    const base = new URL(route, href);
+    const id = printing(card?.id);
+    const name = text(card?.name);
+    if (!id || !name) return null;
+    const url = selectionUrl(base.href, {query: name, printingId: id, finish: selected, guideName: route !== "/" ? name : ""});
+    url.hash = "card-details";
+    return url;
+  }
+
   function filtersFor(value) {
     return Object.fromEntries(filterKeys
       .map(key => [key, key === "finish" ? finish(value?.[key]) : text(value?.[key])])
@@ -68,7 +86,7 @@
     return ["q", "printing", ...filterKeys].some(key => params.has(key));
   }
 
-  const api = Object.freeze({ parse, printing, finish, selectionUrl, searchEntry, restore, isVariant });
+  const api = Object.freeze({ parse, printing, finish, selectionUrl, guidePath, inspectionUrl, searchEntry, restore, isVariant });
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.ManaScoutURLState = api;
 })(typeof window === "undefined" ? globalThis : window);

@@ -98,10 +98,9 @@ function rendererContext(card, pathname) {
   const source = fs.readFileSync(path.join(root, 'assets/js/app.js'), 'utf8');
   const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function marketplace('));
   const render = source.slice(source.indexOf('  function renderCard('), source.indexOf('  /* ========================================\n     CURRENCY AND PRICE DATA'));
-  const registry = new Set(require("../assets/js/guide-catalogue.js").slugs);
   const blank = () => '';
   const information = { innerHTML: "" };
-  const c = { card, URLSearchParams, GUIDE_SLUGS: registry, window: { location: { pathname } },
+  const c = { card, URLSearchParams, ...require("./helpers/exact-navigation.cjs").context(pathname),
     $: () => information, information, ui: { details: { innerHTML: "" }, printings: { closest: () => ({}) } },
     currentCard: null, currentPick: false, updateGuideReference: blank, slug: x => x.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
     esc: x => String(x ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'),

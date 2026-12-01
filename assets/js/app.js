@@ -5,6 +5,7 @@
 
   const { origin: API, get: getScryfall, searchPageUrl: printingSearchUrl } = window.ManaScoutScryfall;
   const urlState = window.ManaScoutURLState;
+  const guidePath = name => urlState.guidePath(name, window.ManaScoutGuideCatalogue?.slugs);
   const FX = "https://api.frankfurter.dev/v2/rate";
   const $ = id => document.getElementById(id);
 
@@ -19,8 +20,6 @@
 
   const guideName =
     document.body?.dataset?.cardName?.trim() || "";
-
-  const GUIDE_SLUGS = new Set(window.ManaScoutGuideCatalogue?.slugs || []);
 
   const presentation = window.ManaScoutPrinting;
   const LANGS = presentation.languages;
@@ -80,14 +79,6 @@
       return "";
     }
   };
-
-  const slug = x =>
-    norm(x)
-      .normalize("NFD")
-      .replace(/\p{M}/gu, "")
-      .replace(/['’]/g, "")
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "");
 
   const img = (c, size = "normal") =>
     safe(
@@ -177,8 +168,7 @@
     document.querySelector('meta[name="robots"]')?.setAttribute("content", utility ? "noindex,follow" : "index,follow,max-image-preview:large");
   }
 
-  function startUrl(query, printingId, replace = false) {
-    const { finish } = urlState.parse(window.location.search);
+  function startUrl(query, printingId, finish, replace = false) {
     setSelectionUrl(urlState.selectionUrl(window.location.href, { query, printingId, finish, guideName }), replace);
   }
 
@@ -306,7 +296,7 @@
     }
   }
 
-  function errorState(message) {
+  function errorState(message, retry) {
     if (ui.details && !guideFallback(message + " The researched printing reference remains below.")) {
       disposePreview();
       ui.details.innerHTML = `
@@ -317,6 +307,15 @@
           ${esc(message)}
         </div>
       `;
+    }
+    if (retry && ui.details) {
+      ui.details.querySelector("[data-retry-exact]")?.remove();
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.retryExact = "";
+      button.textContent = "Retry this printing";
+      button.addEventListener("click", retry);
+      ui.details.append(button);
     }
 
     if (ui.status) {
@@ -518,22 +517,14 @@
   }
 
   function guideLink(card) {
-    const path =
-      slug(card?.name?.split(" // ")[0]);
-
-    if (
-      !GUIDE_SLUGS.has(path) ||
-      window.location.pathname.replace(
-        /\/+$/,
-        ""
-      ) === `/card/${path}`
-    ) {
-      return "";
-    }
+    const path = guidePath(card?.name);
+    if (!path || window.location.pathname === path) return "";
+    const url = urlState.inspectionUrl(window.location.href, card, selectedFinish(card), path);
+    if (!url) return "";
 
     return `
       <div class="manascout-guide-link">
-        <a href="/card/${esc(path)}/${card?.id ? `?${esc(new URLSearchParams({printing: card.id, finish: selectedFinish(card)}).toString())}` : ""}">
+        <a href="${esc(url.pathname + url.search + url.hash)}">
           ◇ View this printing in the guide →
         </a>
       </div>
@@ -542,14 +533,14 @@
 
   function deckLink(card) {
     if (!card?.id) return "";
-    const path = slug(card.name?.split(" // ")[0]);
+    const path = guidePath(card.name);
     const query = new URLSearchParams({
       card: card.name || "",
       printing: card.id,
       finish: selectedFinish(card),
       source: window.location?.pathname?.startsWith("/card/") ? "guide" : "home"
     });
-    if (GUIDE_SLUGS.has(path)) query.set("guide", `/card/${path}/`);
+    if (path) query.set("guide", path);
     return `
       <div class="manascout-guide-link">
         <a data-build-deck href="/deck/?${esc(query.toString())}"
@@ -563,13 +554,12 @@
   function marketplace(card) {
     const retailers = window.ManaScoutRetailers;
     const links = retailers?.linksFor(card) || [];
-    const source = retailers?.verificationLink(card);
-    if (source) links.push(source);
-    if (!links.length) return "";
     const anchors = links.map(({ href, label, merchant, affiliate }) =>
       `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer${affiliate ? " sponsored" : ""}"${merchant ? ` data-ms-merchant="${esc(merchant)}"` : ""}>${esc(label)}${affiliate ? " (affiliate)" : ""}</a>`);
     if (links.some(link => link.affiliate)) anchors.push('<a href="/about/#affiliate-disclosure">Affiliate disclosure</a>');
-    return `<div class="marketplace-links">${anchors.join("")}</div>`;
+    const source = retailers?.verificationLink(card);
+    const evidence = source ? `<details><summary>Catalogue source</summary><a href="${esc(source.href)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></details>` : "";
+    return `${anchors.length ? `<div class="marketplace-links">${anchors.join("")}</div>` : ""}${evidence}`;
   }
 
   function trackMerchantLink(event) {
@@ -597,7 +587,9 @@
     if (!figure) return;
     const image = figure.querySelector("img"), label = figure.querySelector("[data-guide-reference-label]");
     const link = figure.querySelector("[data-guide-reference-link]"), notice = figure.querySelector(".guide-image-error");
-    const imageUrl = img(card), sourceUrl = safe(card.scryfall_uri);
+    const imageUrl = img(card);
+    const sourceUrl = window.ManaScoutRetailers?.verificationLink(card)?.href;
+    const finish = selectedFinish(card);
     if (image && !imageUrl) {
       image.hidden = true;
       if (notice) notice.hidden = false;
@@ -609,8 +601,14 @@
     if (image) image.alt = `${card.name} — ${presentation.setCode(card.set)} #${card.collector_number}, ${finishLabel(selectedFinish(card), card)}`;
     presentation.enhance(image, card, selectedFinish(card));
     if (label) label.textContent = `Selected printing · ${presentation.setCode(card.set)} #${card.collector_number} · ${card.artist || "Artist not listed"} · ${presentation.language(card.lang)} · ${finishLabel(selectedFinish(card), card)}. Catalogue image; physical finishes vary.`;
-    for (const sourceLink of [link, figure.querySelector(".guide-reference-source")]) {
-      if (!sourceLink) continue;
+    if (link) {
+      const url = urlState.inspectionUrl(window.location.href, card, finish, guidePath(card.name));
+      if (url) link.href = url.pathname + url.search + url.hash;
+      else link.removeAttribute("href");
+      if (image) link.setAttribute("aria-label", `Inspect ${image.alt}`);
+    }
+    const sourceLink = figure.querySelector(".guide-reference-source");
+    if (sourceLink) {
       if (sourceUrl) sourceLink.href = sourceUrl;
       else sourceLink.removeAttribute("href");
     }
@@ -2386,6 +2384,7 @@
       startUrl(
         query,
         requestedId,
+        requestedFinish,
         Boolean(opts.replace)
       );
     }
@@ -2467,6 +2466,9 @@
       }
 
       if (!validSearchCard(card)) throw new Error("Incomplete physical card response.");
+      if (requestedId && norm(card.id) !== requestedId) {
+        throw Object.assign(new Error("The requested printing could not be verified. Your exact link has been kept."), {exactPrinting: true});
+      }
 
       if (
         exact &&
@@ -2593,7 +2595,9 @@
       errorState(
         error.exactPrinting ? error.message : error.status === 429 ? searchError(error) : error.status === 404
           ? `No card matched “${query}”. Check the spelling and try again.`
-          : "Scryfall could not be reached. Please try again."
+          : "Scryfall could not be reached. Please try again.",
+        error.exactPrinting ? () => void loadCard(query, {fromHistory: true, printingId: requestedId,
+          finish: requestedFinish, focusSelection: true}) : undefined
       );
 
       return null;
@@ -3354,7 +3358,8 @@
       void submitSearch(state.query, state.filters, true);
     } else {
       void loadCard(state.query, {
-        fromHistory: true, printingId: state.printingId, finish: state.finish
+        fromHistory: true, printingId: state.printingId, finish: state.finish,
+        focusSelection: Boolean(state.printingId && window.location.hash === "#card-details")
       });
     }
   }
@@ -3362,6 +3367,21 @@
   window.addEventListener("popstate", event => {
     updateSearchRobots();
     restoreSelection(urlState.restore(window.location.search, event.state, guideName));
+  });
+
+  document.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest?.('a[href*="printing="]');
+    if (!link || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
+    const url = new URL(link.href, window.location.href);
+    if (url.origin !== window.location.origin || url.pathname !== window.location.pathname) return;
+    const state = urlState.restore(url.search, null, guideName);
+    if (!state.printingId || state.kind !== "card") return;
+    event.preventDefault();
+    if (url.href !== window.location.href) setSelectionUrl(url, false);
+    const record = archive?.cards.find(card => card.id === state.printingId && sameName(card.name, state.query));
+    void loadCard(state.query, {fromHistory: true, printingId: state.printingId, finish: state.finish,
+      record, focusSelection: Boolean(url.hash)});
   });
 
 
@@ -3378,10 +3398,7 @@
         exact: cardId,
         image: img
       }),
-      guidePath: name => {
-        const path = slug(name);
-        return GUIDE_SLUGS.has(path) ? `/card/${path}/` : "";
-      },
+      guidePath,
 
       scoutRandom: async () => {
         const result =

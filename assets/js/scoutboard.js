@@ -22,6 +22,7 @@
   "use strict";
 
   const { origin: API, get: getScryfall, searchPageUrl } = window.ManaScoutScryfall;
+  const urlState = window.ManaScoutURLState;
 
   const $ = id =>
     document.getElementById(id);
@@ -123,60 +124,15 @@
      EXACT PRINTING LINKS
      ======================================== */
 
-  function linkToCard(
-    name,
-    card = null,
-    guide = false
-  ) {
-    const target = guide
-      ? `/card/${guideSlug(name)}/`
-      : "/";
-
-    const query =
-      new URLSearchParams();
-
-    if (!guide) {
-      query.set("q", name);
-    }
-
-    if (card?.id) {
-      query.set(
-        "printing",
-        card.id
-      );
-    }
-
-    if (
-      card?.finishes?.includes("foil")
-    ) {
-      query.set(
-        "finish",
-        "foil"
-      );
-
-    } else if (
-      card?.finishes?.includes("etched")
-    ) {
-      query.set(
-        "finish",
-        "etched"
-      );
-
-    } else if (
-      card?.finishes?.includes("nonfoil")
-    ) {
-      query.set(
-        "finish",
-        "nonfoil"
-      );
-    }
-
-    return target +
-      (
-        query.size
-          ? `?${query.toString()}`
-          : ""
-      );
+  function linkToCard(name, card = null, guide = false, requested = "") {
+    const path = guide ? `/card/${guideSlug(name)}/` : "/";
+    const finishes = card?.finishes || [];
+    const finish = finishes.includes(requested) ? requested
+      : ["foil", "etched", "nonfoil"].find(value => finishes.includes(value));
+    const url = urlState.selectionUrl("https://manascout.co.uk" + path, {
+      query: name, guideName: guide ? name : "", printingId: card?.id, finish
+    });
+    return url.pathname + url.search;
   }
 
 
@@ -1246,6 +1202,7 @@
         String(card.collector_number) !== key.number ||
         norm(card.name) !== norm(entry.card) ||
         (entry.printingId && card.id !== entry.printingId) ||
+        (entry.finish && !card.finishes?.includes(entry.finish)) ||
         (profile && !matchesWeeklyProfile(card, profile))
       ) {
         throw new Error("Archived printing did not match its entry");
@@ -1255,7 +1212,8 @@
         linkToCard(
           entry.card,
           card,
-          guide
+          guide,
+          entry.finish
         );
 
       link.title =
@@ -1268,9 +1226,7 @@
 
     } catch (error) {
       /*
-       * Keep the ordinary card-search
-       * fallback rather than linking
-       * to an incorrect printing.
+       * Keep the authored exact link or the legacy fallback for entries without an ID.
        */
       console.warn(
         `Week ${entry.week} exact printing unavailable:`,

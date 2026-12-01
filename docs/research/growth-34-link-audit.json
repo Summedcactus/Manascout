@@ -1,0 +1,1859 @@
+{
+  "baseline": "1ac49fb79c875b56cb41e7313d56fddffc0c1ebd",
+  "pages": 85,
+  "static": {
+    "before": {
+      "total": 1534,
+      "same_tab": 1370,
+      "artwork": 76,
+      "domains": {
+        "deckbuilder.co.uk": 1,
+        "facetofacegames.com": 5,
+        "ko-fi.com": 1,
+        "m.mtg.wtf": 1,
+        "magery.com": 30,
+        "magic.wizards.com": 202,
+        "magicguru.co.za": 1,
+        "magicuntapped.com": 1,
+        "mailto": 6,
+        "media.wizards.com": 1,
+        "mtg-collector.com": 1,
+        "mtg.wtf": 702,
+        "mtgprices.io": 2,
+        "rhysticstudies.substack.com": 1,
+        "scryfall.com": 519,
+        "tablecommander.com": 2,
+        "themanagrove.com": 2,
+        "www.cardmarket.com": 16,
+        "www.cardtrader.com": 3,
+        "www.ccgforge.com": 1,
+        "www.echomtg.com": 2,
+        "www.magiclibrarities.net": 1,
+        "www.mtg.wtf": 20,
+        "www.mtggoldfish.com": 1,
+        "www.mtgnexus.com": 2,
+        "www.mtgpics.com": 1,
+        "www.psacard.com": 1,
+        "www.spellbinder.gg": 8
+      },
+      "classes": {
+        "attribution": 87,
+        "commercial_or_service": 23,
+        "factual_citation": 509,
+        "misrouted_printing": 653,
+        "official_reference": 203,
+        "redundant_navigation": 59
+      }
+    },
+    "after": {
+      "total": 893,
+      "same_tab": 729,
+      "artwork": 0,
+      "domains": {
+        "deckbuilder.co.uk": 1,
+        "facetofacegames.com": 5,
+        "ko-fi.com": 1,
+        "m.mtg.wtf": 1,
+        "magery.com": 30,
+        "magic.wizards.com": 202,
+        "magicguru.co.za": 1,
+        "magicuntapped.com": 1,
+        "mailto": 6,
+        "media.wizards.com": 1,
+        "mtg-collector.com": 1,
+        "mtg.wtf": 364,
+        "mtgprices.io": 2,
+        "rhysticstudies.substack.com": 1,
+        "scryfall.com": 222,
+        "tablecommander.com": 2,
+        "themanagrove.com": 2,
+        "www.cardmarket.com": 16,
+        "www.cardtrader.com": 3,
+        "www.ccgforge.com": 1,
+        "www.echomtg.com": 2,
+        "www.magiclibrarities.net": 1,
+        "www.mtg.wtf": 14,
+        "www.mtggoldfish.com": 1,
+        "www.mtgnexus.com": 2,
+        "www.mtgpics.com": 1,
+        "www.psacard.com": 1,
+        "www.spellbinder.gg": 8
+      },
+      "classes": {
+        "attribution": 87,
+        "commercial_or_service": 23,
+        "factual_citation": 580,
+        "official_reference": 203
+      }
+    }
+  },
+  "guides": {
+    "before": {
+      "total": 1509,
+      "same_tab": 1349,
+      "artwork": 74,
+      "domains": {
+        "deckbuilder.co.uk": 1,
+        "facetofacegames.com": 5,
+        "m.mtg.wtf": 1,
+        "magery.com": 30,
+        "magic.wizards.com": 199,
+        "magicguru.co.za": 1,
+        "magicuntapped.com": 1,
+        "media.wizards.com": 1,
+        "mtg-collector.com": 1,
+        "mtg.wtf": 699,
+        "mtgprices.io": 2,
+        "rhysticstudies.substack.com": 1,
+        "scryfall.com": 507,
+        "tablecommander.com": 2,
+        "themanagrove.com": 2,
+        "www.cardmarket.com": 16,
+        "www.cardtrader.com": 3,
+        "www.ccgforge.com": 1,
+        "www.echomtg.com": 2,
+        "www.magiclibrarities.net": 1,
+        "www.mtg.wtf": 20,
+        "www.mtggoldfish.com": 1,
+        "www.mtgnexus.com": 2,
+        "www.mtgpics.com": 1,
+        "www.psacard.com": 1,
+        "www.spellbinder.gg": 8
+      },
+      "classes": {
+        "attribution": 85,
+        "commercial_or_service": 16,
+        "factual_citation": 508,
+        "misrouted_printing": 641,
+        "official_reference": 200,
+        "redundant_navigation": 59
+      }
+    },
+    "after": {
+      "total": 868,
+      "same_tab": 708,
+      "artwork": 0,
+      "domains": {
+        "deckbuilder.co.uk": 1,
+        "facetofacegames.com": 5,
+        "m.mtg.wtf": 1,
+        "magery.com": 30,
+        "magic.wizards.com": 199,
+        "magicguru.co.za": 1,
+        "magicuntapped.com": 1,
+        "media.wizards.com": 1,
+        "mtg-collector.com": 1,
+        "mtg.wtf": 361,
+        "mtgprices.io": 2,
+        "rhysticstudies.substack.com": 1,
+        "scryfall.com": 210,
+        "tablecommander.com": 2,
+        "themanagrove.com": 2,
+        "www.cardmarket.com": 16,
+        "www.cardtrader.com": 3,
+        "www.ccgforge.com": 1,
+        "www.echomtg.com": 2,
+        "www.magiclibrarities.net": 1,
+        "www.mtg.wtf": 14,
+        "www.mtggoldfish.com": 1,
+        "www.mtgnexus.com": 2,
+        "www.mtgpics.com": 1,
+        "www.psacard.com": 1,
+        "www.spellbinder.gg": 8
+      },
+      "classes": {
+        "attribution": 85,
+        "commercial_or_service": 16,
+        "factual_citation": 567,
+        "official_reference": 200
+      }
+    }
+  },
+  "per_guide": {
+    "ancient-tomb": {
+      "before": {
+        "external": 25,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 23
+      },
+      "after": {
+        "external": 15,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 13
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/exp/36",
+        "https://scryfall.com/card/ltc/357",
+        "https://scryfall.com/card/ltc/387",
+        "https://scryfall.com/card/puma/U31",
+        "https://scryfall.com/card/uma/236",
+        "https://scryfall.com/card/v12/1",
+        "https://scryfall.com/card/zne/21"
+      ]
+    },
+    "arcane-signet": {
+      "before": {
+        "external": 31,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 28
+      },
+      "after": {
+        "external": 22,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 19
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/cmr/297/Arcane-Signet",
+        "https://mtg.wtf/card/eld/331",
+        "https://mtg.wtf/card/pip/752/Arcane-Signet"
+      ]
+    },
+    "birds-of-paradise": {
+      "before": {
+        "external": 24,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 22
+      },
+      "after": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/7ed/231",
+        "https://scryfall.com/card/7ed/231★",
+        "https://scryfall.com/card/dmr/151",
+        "https://scryfall.com/card/dmr/336",
+        "https://scryfall.com/card/dmr/439",
+        "https://scryfall.com/card/pm11/165★",
+        "https://scryfall.com/card/rav/153"
+      ]
+    },
+    "black-lotus": {
+      "before": {
+        "external": 24,
+        "scryfall": 11,
+        "artwork": 1,
+        "same_tab": 22
+      },
+      "after": {
+        "external": 15,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 13
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2ed/233",
+        "https://scryfall.com/card/30a/228",
+        "https://scryfall.com/card/30a/525",
+        "https://scryfall.com/card/ced/233",
+        "https://scryfall.com/card/cei/233",
+        "https://scryfall.com/card/leb/233"
+      ]
+    },
+    "bloodline-recollector": {
+      "before": {
+        "external": 13,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 7,
+        "scryfall": 6,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 6,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "brainstorm": {
+      "before": {
+        "external": 18,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "captain-james-t-kirk": {
+      "before": {
+        "external": 13,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 7,
+        "scryfall": 6,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 6,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "captain-jean-luc-picard": {
+      "before": {
+        "external": 19,
+        "scryfall": 8,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 11
+      },
+      "exact_redirects": 6,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/trk/1701D",
+        "https://scryfall.com/card/trk/363",
+        "https://scryfall.com/card/trk/497"
+      ]
+    },
+    "cavern-of-souls": {
+      "before": {
+        "external": 35,
+        "scryfall": 17,
+        "artwork": 1,
+        "same_tab": 33
+      },
+      "after": {
+        "external": 20,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 18
+      },
+      "exact_redirects": 15,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2x2/320",
+        "https://scryfall.com/card/2x2/402",
+        "https://scryfall.com/card/2x2/569",
+        "https://scryfall.com/card/lci/269",
+        "https://scryfall.com/card/lci/345",
+        "https://scryfall.com/card/lci/410a",
+        "https://scryfall.com/card/ltc/362",
+        "https://scryfall.com/card/ltc/392",
+        "https://scryfall.com/card/mm3/232",
+        "https://scryfall.com/card/puma/U32",
+        "https://scryfall.com/card/uma/237",
+        "https://scryfall.com/card/zne/22"
+      ]
+    },
+    "chrome-mox": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/ema/219/Chrome-Mox",
+        "https://mtg.wtf/card/spg/102/Chrome-Mox",
+        "https://mtg.wtf/card/spg/92/Chrome-Mox"
+      ]
+    },
+    "command-tower": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "counterspell": {
+      "before": {
+        "external": 21,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 19
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/7ed/67/Counterspell",
+        "https://mtg.wtf/card/7ed/67★/Counterspell",
+        "https://mtg.wtf/card/g00/1/Counterspell",
+        "https://mtg.wtf/card/lea/54/Counterspell",
+        "https://mtg.wtf/card/mh2/267/Counterspell",
+        "https://mtg.wtf/card/mh2/308/Counterspell",
+        "https://mtg.wtf/card/mmq/69/Counterspell",
+        "https://mtg.wtf/card/sta/78/Counterspell"
+      ]
+    },
+    "cyclonic-rift": {
+      "before": {
+        "external": 26,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 24
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 15,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2xm/339/Cyclonic-Rift",
+        "https://mtg.wtf/card/c14/104/Cyclonic-Rift",
+        "https://mtg.wtf/card/cmm/485/Cyclonic-Rift",
+        "https://mtg.wtf/card/cmm/84/Cyclonic-Rift",
+        "https://mtg.wtf/card/mm3/35/Cyclonic-Rift",
+        "https://mtg.wtf/card/rvr/313/Cyclonic-Rift",
+        "https://mtg.wtf/card/rvr/313z/Cyclonic-Rift",
+        "https://mtg.wtf/card/rvr/40/Cyclonic-Rift",
+        "https://mtg.wtf/card/rvr/419/Cyclonic-Rift",
+        "https://mtg.wtf/card/soa/14/Cyclonic-Rift",
+        "https://mtg.wtf/card/soa/144/Cyclonic-Rift",
+        "https://mtg.wtf/card/soa/79/Cyclonic-Rift"
+      ]
+    },
+    "dark-ritual": {
+      "before": {
+        "external": 21,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 18
+      },
+      "after": {
+        "external": 12,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "deep-space-9": {
+      "before": {
+        "external": 8,
+        "scryfall": 6,
+        "artwork": 1,
+        "same_tab": 7
+      },
+      "after": {
+        "external": 4,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 3
+      },
+      "exact_redirects": 4,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/trk/479/deep-space-9",
+        "https://scryfall.com/card/trk/556/deep-space-9"
+      ]
+    },
+    "deflecting-swat": {
+      "before": {
+        "external": 23,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 19
+      },
+      "after": {
+        "external": 15,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 11
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/c20/50",
+        "https://mtg.wtf/card/cmm/214/Deflecting-Swat",
+        "https://mtg.wtf/card/cmm/698/Deflecting-Swat"
+      ]
+    },
+    "demonic-consultation": {
+      "before": {
+        "external": 16,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 14
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/slc/4/Demonic-Consultation"
+      ]
+    },
+    "demonic-tutor": {
+      "before": {
+        "external": 24,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 20
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/3ed/105/Demonic-Tutor",
+        "https://mtg.wtf/card/cmm/150/Demonic-Tutor",
+        "https://mtg.wtf/card/cmm/509/Demonic-Tutor",
+        "https://mtg.wtf/card/cmm/696/Demonic-Tutor",
+        "https://mtg.wtf/card/sta/27/Demonic-Tutor",
+        "https://mtg.wtf/card/sta/90/Demonic-Tutor",
+        "https://mtg.wtf/card/uma/93"
+      ]
+    },
+    "dockside-extortionist": {
+      "before": {
+        "external": 22,
+        "scryfall": 10,
+        "artwork": 1,
+        "same_tab": 20
+      },
+      "after": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2x2/107",
+        "https://scryfall.com/card/2x2/360",
+        "https://scryfall.com/card/2x2/452",
+        "https://scryfall.com/card/plst/2X2-107",
+        "https://scryfall.com/card/tle/28"
+      ]
+    },
+    "doubling-season": {
+      "before": {
+        "external": 40,
+        "scryfall": 19,
+        "artwork": 1,
+        "same_tab": 38
+      },
+      "after": {
+        "external": 23,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 21
+      },
+      "exact_redirects": 17,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2xm/164",
+        "https://scryfall.com/card/2xm/350",
+        "https://scryfall.com/card/bbd/195",
+        "https://scryfall.com/card/cmm/283",
+        "https://scryfall.com/card/cmm/557",
+        "https://scryfall.com/card/fdn/216",
+        "https://scryfall.com/card/fdn/428",
+        "https://scryfall.com/card/fdn/438",
+        "https://scryfall.com/card/g11/7",
+        "https://scryfall.com/card/mma/141",
+        "https://scryfall.com/card/pza/11",
+        "https://scryfall.com/card/wot/101",
+        "https://scryfall.com/card/wot/52",
+        "https://scryfall.com/card/wot/81"
+      ]
+    },
+    "edgar-markov": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "enlightened-tutor": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "esper-sentinel": {
+      "before": {
+        "external": 18,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 16
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/h2r/2/Esper-Sentinel",
+        "https://mtg.wtf/card/mh2/328/Esper-Sentinel",
+        "https://mtg.wtf/card/plst/MH2-12/Esper-Sentinel",
+        "https://mtg.wtf/card/pmh2/12s/Esper-Sentinel",
+        "https://mtg.wtf/card/sld/2123/Esper-Sentinel"
+      ]
+    },
+    "fierce-guardianship": {
+      "before": {
+        "external": 16,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 14
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/cmm/94/Fierce-Guardianship",
+        "https://mtg.wtf/card/sld/1823/Fierce-Guardianship"
+      ]
+    },
+    "force-of-will": {
+      "before": {
+        "external": 24,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 22
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 13,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2xm/340/Force-of-Will",
+        "https://mtg.wtf/card/dmr/284/Force-of-Will",
+        "https://mtg.wtf/card/dmr/418/Force-of-Will",
+        "https://mtg.wtf/card/dmr/50/Force-of-Will",
+        "https://mtg.wtf/card/ema/49/Force-of-Will",
+        "https://mtg.wtf/card/mp2/14/Force-of-Will",
+        "https://mtg.wtf/card/soa/149/Force-of-Will",
+        "https://mtg.wtf/card/soa/19/Force-of-Will",
+        "https://mtg.wtf/card/soa/84/Force-of-Will"
+      ]
+    },
+    "gaeas-cradle": {
+      "before": {
+        "external": 14,
+        "scryfall": 7,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 5,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/jgp/3",
+        "https://scryfall.com/card/wc99/ml321"
+      ]
+    },
+    "gifts-given": {
+      "before": {
+        "external": 8,
+        "scryfall": 6,
+        "artwork": 1,
+        "same_tab": 7
+      },
+      "after": {
+        "external": 5,
+        "scryfall": 3,
+        "artwork": 0,
+        "same_tab": 4
+      },
+      "exact_redirects": 3,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/search?q=%21%22Evil%20Presents%22",
+        "https://scryfall.com/search?q=%21%22Fruitcake%20Elemental%22"
+      ]
+    },
+    "grim-monolith": {
+      "before": {
+        "external": 14,
+        "scryfall": 7,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 5,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/wc00/jf126",
+        "https://scryfall.com/card/wc99/kb126"
+      ]
+    },
+    "heroic-intervention": {
+      "before": {
+        "external": 18,
+        "scryfall": 15,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 5,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 4
+      },
+      "exact_redirects": 13,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/afc/161/heroic-intervention",
+        "https://scryfall.com/card/cmm/295/heroic-intervention",
+        "https://scryfall.com/card/cmm/563/heroic-intervention",
+        "https://scryfall.com/card/m21/375/heroic-intervention",
+        "https://scryfall.com/card/mar/78/heroic-intervention",
+        "https://scryfall.com/card/pip/471/heroic-intervention",
+        "https://scryfall.com/card/pip/999/heroic-intervention",
+        "https://scryfall.com/card/slc/66/heroic-intervention",
+        "https://scryfall.com/card/slc/97/heroic-intervention",
+        "https://scryfall.com/card/sld/1872/heroic-intervention",
+        "https://scryfall.com/card/who/1067/heroic-intervention"
+      ]
+    },
+    "highly-illogical": {
+      "before": {
+        "external": 7,
+        "scryfall": 5,
+        "artwork": 1,
+        "same_tab": 6
+      },
+      "after": {
+        "external": 4,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 3
+      },
+      "exact_redirects": 3,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/pw26/17/highly-illogical"
+      ]
+    },
+    "hit-it": {
+      "before": {
+        "external": 7,
+        "scryfall": 5,
+        "artwork": 1,
+        "same_tab": 6
+      },
+      "after": {
+        "external": 4,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 3
+      },
+      "exact_redirects": 3,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/trk/476/hit-it!"
+      ]
+    },
+    "jace-the-mind-sculptor": {
+      "before": {
+        "external": 26,
+        "scryfall": 14,
+        "artwork": 1,
+        "same_tab": 24
+      },
+      "after": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2xm/334",
+        "https://scryfall.com/card/2xm/56",
+        "https://scryfall.com/card/a25/62",
+        "https://scryfall.com/card/blc/75",
+        "https://scryfall.com/card/blc/93",
+        "https://scryfall.com/card/ema/57",
+        "https://scryfall.com/card/med/WS3",
+        "https://scryfall.com/card/sld/8001",
+        "https://scryfall.com/card/v13/18"
+      ]
+    },
+    "jeskas-will": {
+      "before": {
+        "external": 23,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 21
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 11
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/clb/799",
+        "https://scryfall.com/card/cmr/668",
+        "https://scryfall.com/card/mkc/156",
+        "https://scryfall.com/card/sld/1744",
+        "https://scryfall.com/card/soa/109",
+        "https://scryfall.com/card/soa/174",
+        "https://scryfall.com/card/soa/44"
+      ]
+    },
+    "jeweled-lotus": {
+      "before": {
+        "external": 26,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 22
+      },
+      "after": {
+        "external": 18,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 14
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "lightning-bolt": {
+      "before": {
+        "external": 24,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 22
+      },
+      "after": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/m10/146",
+        "https://scryfall.com/card/sld/83",
+        "https://scryfall.com/card/sld/84",
+        "https://scryfall.com/card/sld/85",
+        "https://scryfall.com/card/sld/86",
+        "https://scryfall.com/card/sta/105",
+        "https://scryfall.com/card/sta/42"
+      ]
+    },
+    "lightning-greaves": {
+      "before": {
+        "external": 20,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 18
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2xm/267/Lightning-Greaves",
+        "https://mtg.wtf/card/2xm/360/Lightning-Greaves",
+        "https://mtg.wtf/card/f09/8/Lightning-Greaves",
+        "https://mtg.wtf/card/mps/14/Lightning-Greaves",
+        "https://mtg.wtf/card/mrd/199/Lightning-Greaves",
+        "https://mtg.wtf/card/who/243/Lightning-Greaves",
+        "https://mtg.wtf/card/who/834/Lightning-Greaves"
+      ]
+    },
+    "living-death": {
+      "before": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 7,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 5
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "lotus-petal": {
+      "before": {
+        "external": 17,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 13
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "mana-crypt": {
+      "before": {
+        "external": 45,
+        "scryfall": 18,
+        "artwork": 1,
+        "same_tab": 43
+      },
+      "after": {
+        "external": 29,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 27
+      },
+      "exact_redirects": 16,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2xm/270",
+        "https://scryfall.com/card/2xm/361",
+        "https://scryfall.com/card/ema/225",
+        "https://scryfall.com/card/g11/5",
+        "https://scryfall.com/card/mps/16",
+        "https://scryfall.com/card/plst/EMA-225",
+        "https://scryfall.com/card/spg/17",
+        "https://scryfall.com/card/spg/17a",
+        "https://scryfall.com/card/spg/17b",
+        "https://scryfall.com/card/spg/17c",
+        "https://scryfall.com/card/spg/17d",
+        "https://scryfall.com/card/spg/17e",
+        "https://scryfall.com/card/spg/17f"
+      ]
+    },
+    "mana-drain": {
+      "before": {
+        "external": 21,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 19
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2x2/348/Mana-Drain",
+        "https://mtg.wtf/card/2x2/432/Mana-Drain",
+        "https://mtg.wtf/card/2x2/57/Mana-Drain",
+        "https://mtg.wtf/card/cmr/637/Mana-Drain",
+        "https://mtg.wtf/card/cmr/80/Mana-Drain",
+        "https://mtg.wtf/card/ima/65/Mana-Drain",
+        "https://mtg.wtf/card/otp/11/Mana-Drain",
+        "https://mtg.wtf/card/otp/67/Mana-Drain"
+      ]
+    },
+    "mana-vault": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2x2/308/Mana-Vault",
+        "https://mtg.wtf/card/2x2/394/Mana-Vault",
+        "https://mtg.wtf/card/mps/17/Mana-Vault",
+        "https://mtg.wtf/card/sld/796★/Mana-Vault",
+        "https://mtg.wtf/card/uma/229/Mana-Vault"
+      ]
+    },
+    "mox-diamond": {
+      "before": {
+        "external": 12,
+        "scryfall": 6,
+        "artwork": 1,
+        "same_tab": 10
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 4,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/v10/10"
+      ]
+    },
+    "mox-jasper": {
+      "before": {
+        "external": 9,
+        "scryfall": 7,
+        "artwork": 1,
+        "same_tab": 8
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 6,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 1,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "mox-opal": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "mr-spock-science-officer": {
+      "before": {
+        "external": 19,
+        "scryfall": 9,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 12,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 10
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/trk/1702",
+        "https://scryfall.com/card/trk/353",
+        "https://scryfall.com/card/trk/411",
+        "https://scryfall.com/card/trk/535"
+      ]
+    },
+    "mystic-remora": {
+      "before": {
+        "external": 17,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 9,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/dmr/288/Mystic-Remora",
+        "https://mtg.wtf/card/dmr/420/Mystic-Remora",
+        "https://mtg.wtf/card/dmr/59/Mystic-Remora",
+        "https://mtg.wtf/card/sld/1842/Mystic-Remora",
+        "https://mtg.wtf/card/sld/406/Mystic-Remora",
+        "https://mtg.wtf/card/tle/16/Mystic-Remora"
+      ]
+    },
+    "mystic-sanctuary": {
+      "before": {
+        "external": 19,
+        "scryfall": 9,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 12,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 10
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/mb2/110",
+        "https://scryfall.com/card/mkc/277",
+        "https://scryfall.com/card/sld/2143",
+        "https://scryfall.com/card/tsr/408"
+      ]
+    },
+    "mystical-tutor": {
+      "before": {
+        "external": 26,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 23
+      },
+      "after": {
+        "external": 15,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "nazgul": {
+      "before": {
+        "external": 21,
+        "scryfall": 20,
+        "artwork": 1,
+        "same_tab": 20
+      },
+      "after": {
+        "external": 20,
+        "scryfall": 19,
+        "artwork": 0,
+        "same_tab": 19
+      },
+      "exact_redirects": 1,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "necropotence": {
+      "before": {
+        "external": 17,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/ice/154/Necropotence",
+        "https://mtg.wtf/card/ima/98/Necropotence",
+        "https://mtg.wtf/card/wot/31/Necropotence",
+        "https://mtg.wtf/card/wot/74/Necropotence"
+      ]
+    },
+    "orcish-bowmasters": {
+      "before": {
+        "external": 16,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 14
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/ltr/433/Orcish-Bowmasters",
+        "https://mtg.wtf/card/ltr/554/Orcish-Bowmasters"
+      ]
+    },
+    "path-to-exile": {
+      "before": {
+        "external": 27,
+        "scryfall": 14,
+        "artwork": 1,
+        "same_tab": 25
+      },
+      "after": {
+        "external": 15,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 13
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/cmm/49",
+        "https://scryfall.com/card/cmm/626",
+        "https://scryfall.com/card/dci/24",
+        "https://scryfall.com/card/ddi/23",
+        "https://scryfall.com/card/f15/7",
+        "https://scryfall.com/card/mma/25",
+        "https://scryfall.com/card/sld/226",
+        "https://scryfall.com/card/sld/477",
+        "https://scryfall.com/card/slz/7"
+      ]
+    },
+    "reanimate": {
+      "before": {
+        "external": 12,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 11
+      },
+      "after": {
+        "external": 2,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 1
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/cc2/5/reanimate",
+        "https://scryfall.com/card/f04/10/reanimate",
+        "https://scryfall.com/card/fic/282/reanimate",
+        "https://scryfall.com/card/mar/20/reanimate",
+        "https://scryfall.com/card/otp/18/reanimate",
+        "https://scryfall.com/card/pd3/15/reanimate",
+        "https://scryfall.com/card/puma/U12/reanimate",
+        "https://scryfall.com/card/uma/110/reanimate"
+      ]
+    },
+    "rhystic-study": {
+      "before": {
+        "external": 37,
+        "scryfall": 11,
+        "artwork": 1,
+        "same_tab": 34
+      },
+      "after": {
+        "external": 26,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 23
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/cm1/15",
+        "https://scryfall.com/card/fca/31",
+        "https://scryfall.com/card/j18/7",
+        "https://scryfall.com/card/j22/114",
+        "https://scryfall.com/card/jmp/169",
+        "https://scryfall.com/card/wot/25",
+        "https://scryfall.com/card/wot/71",
+        "https://scryfall.com/card/wot/91"
+      ]
+    },
+    "senseis-divining-top": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "sheoldred-the-apocalypse": {
+      "before": {
+        "external": 24,
+        "scryfall": 22,
+        "artwork": 1,
+        "same_tab": 23
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 11,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "skullclamp": {
+      "before": {
+        "external": 17,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "sliver-queen": {
+      "before": {
+        "external": 8,
+        "scryfall": 7,
+        "artwork": 1,
+        "same_tab": 7
+      },
+      "after": {
+        "external": 4,
+        "scryfall": 3,
+        "artwork": 0,
+        "same_tab": 3
+      },
+      "exact_redirects": 1,
+      "named_discoveries": 3,
+      "relabeled_sources": 0,
+      "removed_external_destinations": [
+        "https://scryfall.com/search?q=%21%22Sliver%20Hivelord%22",
+        "https://scryfall.com/search?q=%21%22Sliver%20Overlord%22",
+        "https://scryfall.com/search?q=%21%22The%20First%20Sliver%22"
+      ]
+    },
+    "smaug-the-magnificent": {
+      "before": {
+        "external": 13,
+        "scryfall": 12,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 7,
+        "scryfall": 6,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 6,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "smaug-wicked-worm": {
+      "before": {
+        "external": 13,
+        "scryfall": 7,
+        "artwork": 1,
+        "same_tab": 11
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 5,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/hob/245",
+        "https://scryfall.com/card/hob/281"
+      ]
+    },
+    "smothering-tithe": {
+      "before": {
+        "external": 20,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 18
+      },
+      "after": {
+        "external": 8,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 6
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/2x2/31/Smothering-Tithe",
+        "https://mtg.wtf/card/2x2/342/Smothering-Tithe",
+        "https://mtg.wtf/card/2x2/423/Smothering-Tithe",
+        "https://mtg.wtf/card/cmm/473/Smothering-Tithe",
+        "https://mtg.wtf/card/cmm/57/Smothering-Tithe",
+        "https://mtg.wtf/card/cmm/693/Smothering-Tithe",
+        "https://mtg.wtf/card/wot/13/Smothering-Tithe",
+        "https://mtg.wtf/card/wot/67/Smothering-Tithe",
+        "https://mtg.wtf/card/wot/87/Smothering-Tithe"
+      ]
+    },
+    "sol-ring": {
+      "before": {
+        "external": 32,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 28
+      },
+      "after": {
+        "external": 22,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 18
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/cmm/410",
+        "https://mtg.wtf/card/lea/269/Sol-Ring"
+      ]
+    },
+    "swan-song": {
+      "before": {
+        "external": 14,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 12
+      },
+      "after": {
+        "external": 7,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 5
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "swords-to-plowshares": {
+      "before": {
+        "external": 28,
+        "scryfall": 14,
+        "artwork": 1,
+        "same_tab": 26
+      },
+      "after": {
+        "external": 16,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 14
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/ema/32",
+        "https://scryfall.com/card/ice/54",
+        "https://scryfall.com/card/j13/1",
+        "https://scryfall.com/card/pip/173",
+        "https://scryfall.com/card/pip/701",
+        "https://scryfall.com/card/sld/1021",
+        "https://scryfall.com/card/sta/10",
+        "https://scryfall.com/card/sta/73",
+        "https://scryfall.com/card/v13/2"
+      ]
+    },
+    "teferis-protection": {
+      "before": {
+        "external": 29,
+        "scryfall": 15,
+        "artwork": 1,
+        "same_tab": 27
+      },
+      "after": {
+        "external": 16,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 14
+      },
+      "exact_redirects": 13,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/2x2/32",
+        "https://scryfall.com/card/2x2/343",
+        "https://scryfall.com/card/2x2/424",
+        "https://scryfall.com/card/j18/5",
+        "https://scryfall.com/card/mar/51",
+        "https://scryfall.com/card/sld/164",
+        "https://scryfall.com/card/sld/1691",
+        "https://scryfall.com/card/sta/11",
+        "https://scryfall.com/card/sta/74",
+        "https://scryfall.com/card/tle/7"
+      ]
+    },
+    "the-great-henge": {
+      "before": {
+        "external": 20,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 18
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/cmm/294/The-Great-Henge",
+        "https://mtg.wtf/card/cmm/562/The-Great-Henge",
+        "https://mtg.wtf/card/eld/370/The-Great-Henge",
+        "https://mtg.wtf/card/ltc/378/The-Great-Henge"
+      ]
+    },
+    "the-one-ring": {
+      "before": {
+        "external": 37,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 33
+      },
+      "after": {
+        "external": 25,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 21
+      },
+      "exact_redirects": 12,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/ltr/246",
+        "https://mtg.wtf/card/ltr/697/The-One-Ring"
+      ]
+    },
+    "the-theorist-jace-beleren": {
+      "before": {
+        "external": 19,
+        "scryfall": 10,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 11,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://scryfall.com/card/fra/363",
+        "https://scryfall.com/card/fra/405",
+        "https://scryfall.com/card/fra/415",
+        "https://scryfall.com/card/fra/443",
+        "https://scryfall.com/card/pfra/43p"
+      ]
+    },
+    "thoughtseize": {
+      "before": {
+        "external": 23,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 20
+      },
+      "after": {
+        "external": 12,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 9
+      },
+      "exact_redirects": 11,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "traveling-chocobo": {
+      "before": {
+        "external": 18,
+        "scryfall": 16,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 11,
+        "artwork": 0,
+        "same_tab": 12
+      },
+      "exact_redirects": 5,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "ulamog-the-defiler": {
+      "before": {
+        "external": 16,
+        "scryfall": 14,
+        "artwork": 1,
+        "same_tab": 15
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 7,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 7,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    },
+    "urzas-saga": {
+      "before": {
+        "external": 21,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 19
+      },
+      "after": {
+        "external": 13,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 11
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/mb2/114/Urzas-Saga",
+        "https://mtg.wtf/card/mh2/380/Urzas-Saga",
+        "https://mtg.wtf/card/slc/21/Urzas-Saga"
+      ]
+    },
+    "vampiric-tutor": {
+      "before": {
+        "external": 19,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 17
+      },
+      "after": {
+        "external": 9,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 7
+      },
+      "exact_redirects": 10,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": [
+        "https://mtg.wtf/card/dmr/108/Vampiric-Tutor",
+        "https://mtg.wtf/card/dmr/314/Vampiric-Tutor",
+        "https://mtg.wtf/card/dmr/430/Vampiric-Tutor",
+        "https://mtg.wtf/card/ema/112/Vampiric-Tutor",
+        "https://mtg.wtf/card/soa/35/Vampiric-Tutor"
+      ]
+    },
+    "worldly-tutor": {
+      "before": {
+        "external": 18,
+        "scryfall": 2,
+        "artwork": 1,
+        "same_tab": 16
+      },
+      "after": {
+        "external": 10,
+        "scryfall": 2,
+        "artwork": 0,
+        "same_tab": 8
+      },
+      "exact_redirects": 8,
+      "named_discoveries": 0,
+      "relabeled_sources": 1,
+      "removed_external_destinations": []
+    },
+    "zilortha-strength-incarnate": {
+      "before": {
+        "external": 10,
+        "scryfall": 8,
+        "artwork": 1,
+        "same_tab": 9
+      },
+      "after": {
+        "external": 6,
+        "scryfall": 4,
+        "artwork": 0,
+        "same_tab": 5
+      },
+      "exact_redirects": 4,
+      "named_discoveries": 0,
+      "relabeled_sources": 0,
+      "removed_external_destinations": []
+    }
+  }
+}

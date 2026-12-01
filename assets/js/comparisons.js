@@ -92,7 +92,13 @@
     }
     return items;
   }
-  const link = x => `https://manascout.co.uk/?q=${encodeURIComponent(x.card.name || '')}&printing=${x.id}&finish=${x.finish}`;
+  const node = typeof module === 'object' && module.exports;
+  const urlState = node ? require('./url-state.js') : root.ManaScoutURLState;
+  const guideSlugs = node ? require('./guide-catalogue.js').slugs : root.ManaScoutGuideCatalogue?.slugs;
+  function link(x, base = 'https://manascout.co.uk/') {
+    const name = x.card.name?.replace(/\s+/g, ' ').trim();
+    return urlState.inspectionUrl(base, {name, id: x.id}, x.finish, urlState.guidePath(name, guideSlugs))?.href || '';
+  }
   const cell = value => '"' + (/^[\s]*[=+\-@\t\r\n]/.test(String(value)) ? "'" : '') + String(value ?? '').replaceAll('"','""') + '"';
   function csv(items) {
     const rows = [['Name','Printing UUID','Gameplay UUID','Finish','Set','Collector number','Language','Artist','Frame','Released','EUR reference','USD reference','Status','Source','Exact inspect link','Qualification']];
@@ -135,6 +141,9 @@
         ? 'Add another printing or finish to see what differs.' : items[0]?.card.name || '';
       grid.innerHTML = items.map(({card, id, finish, live, status, ...record}) => {
         const src = source(card.scryfall_uri);
+        const exact = link({card, id, finish}, location.origin);
+        const inspect = exact ? new URL(exact) : null;
+        if (inspect && inspect.pathname !== location.pathname) inspect.hash = 'compare=' + shareState(items);
         const title = card.collector_number ? presentation.printing(card) : 'Printing unavailable';
         const prices = presentation.prices(card, finish);
         const treatment = presentation.treatments(card);
@@ -148,7 +157,7 @@
             ${prices.length ? `<p class="cmp-price">${esc(prices.join(" · "))}<small>${live ? "Scryfall reference" : "Cached reference"}</small></p>` : '<p class="cmp-treatment">No reference price</p>'}
             ${!live ? '<p class="cmp-treatment">Exact finish could not be verified this session.</p>' : ""}
             <div class="cmp-actions">
-              ${card.name ? `<a href="${esc(link({card, id, finish}))}">Inspect</a>` : ""}
+              ${inspect ? `<a href="${esc(inspect.href)}" aria-label="${esc(`Inspect ${identity(card, finish)}`)}">Inspect</a>` : ""}
               <button type="button" data-remove="${esc(key({id, finish}))}" aria-label="${esc(`Remove ${identity(card, finish)} from comparison`)}">Remove</button>
             </div>
             <details class="cmp-technical">
@@ -217,7 +226,7 @@
         if(b.dataset.cmp==='save'){const s=decode(encode($('.cmp-name').value,items));const storage=persist([...saved,s]);renderLibrary();root.ManaScoutAnalytics?.track('comparison_save',{selection_count:items.length,storage});}
         if(b.dataset.cmp==='json')download(encode($('.cmp-name').value,items),'json','application/json');
         if(b.dataset.cmp==='csv')download(csv(items),'csv','text/csv;charset=utf-8');
-        if(b.dataset.cmp==='links'||b.dataset.cmp==='share'){const t=$('.cmp-links');t.hidden=false;const shared=new URL('/',location.origin);shared.hash='compare='+shareState(items);t.value=b.dataset.cmp==='share'?shared.href:items.map(link).join('\n');t.focus();t.select();let method='manual';try{await navigator.clipboard.writeText(t.value);method='clipboard';say(b.dataset.cmp==='share'?'Whole comparison link copied. Opening it does not save it automatically.':'Exact links copied.');}catch{say('Select and copy the exact links below.');}if(b.dataset.cmp==='share')root.ManaScoutAnalytics?.track('comparison_share',{selection_count:items.length,method});}
+        if(b.dataset.cmp==='links'||b.dataset.cmp==='share'){const t=$('.cmp-links');t.hidden=false;const shared=new URL('/',location.origin);shared.hash='compare='+shareState(items);t.value=b.dataset.cmp==='share'?shared.href:items.map(item=>link(item)).filter(Boolean).join('\n');t.focus();t.select();let method='manual';try{await navigator.clipboard.writeText(t.value);method='clipboard';say(b.dataset.cmp==='share'?'Whole comparison link copied. Opening it does not save it automatically.':'Exact links copied.');}catch{say('Select and copy the exact links below.');}if(b.dataset.cmp==='share')root.ManaScoutAnalytics?.track('comparison_share',{selection_count:items.length,method});}
         if(b.dataset.open!==undefined)await open(saved[Number(b.dataset.open)]);
         if(b.dataset.rename!==undefined){const i=Number(b.dataset.rename),next=[...saved];next[i]=validate({...next[i],name:host.querySelector(`[data-saved-name="${i}"]`).value});persist(next);renderLibrary();}
         if(b.dataset.delete!==undefined){const next=saved.filter((_,i)=>i!==Number(b.dataset.delete));persist(next);renderLibrary();$('.cmp-library summary').focus();}

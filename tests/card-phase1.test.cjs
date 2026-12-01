@@ -32,9 +32,12 @@ test('new reference images retain the verified source identity and never use inf
   assert.match(s,/<img[^>]+width="488" height="680"[^>]+fetchpriority="high"/);
  }
 });
+const urlState = require('../assets/js/url-state.js');
+const guidePath = name => urlState.guidePath(name, [...registry]);
+const retailers = require('../assets/js/retailers.js');
+
 function links(finish='foil'){
- const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},GUIDE_SLUGS:registry,window:{location:{pathname:'/'}},URLSearchParams,
-  slug:s=>s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-'),
+ const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},urlState,guidePath,window:{location:new URL('https://manascout.co.uk/')},URLSearchParams,
   esc:s=>String(s).replace(/&/g,'&amp;'),selectedFinish:()=>finish};
  vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace(')),c);return c;
 }
@@ -73,13 +76,13 @@ test('guide overview follows the live selected identity, language and finish',()
  const {dom}=require('./helpers/card-dom.cjs'),d=dom();
  d.document.querySelector=s=>d.document.body.querySelector(s);
  d.document.body.innerHTML='<figure data-guide-reference><a data-guide-reference-link href="https://scryfall.com/card/pcy/45"><img src="https://cards.scryfall.io/original.jpg"></a><figcaption data-guide-reference-label>Original reference</figcaption><p class="guide-image-error">Unavailable</p></figure>';
- const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},document:d.document,guideName:'Sol Ring',sameName:(a,b)=>a===b,safe:s=>s||'',img:c=>c.image_uris.normal,selectedFinish:()=> 'foil',finishLabel:()=> 'Foil',LANGS:{de:'German'}};
+ const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},document:d.document,urlState,guidePath,window:{location:new URL('https://manascout.co.uk/card/sol-ring/'),ManaScoutRetailers:retailers},guideName:'Sol Ring',sameName:(a,b)=>a===b,safe:s=>s||'',img:c=>c.image_uris.normal,selectedFinish:()=> 'foil',finishLabel:()=> 'Foil',LANGS:{de:'German'}};
  vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function updateGuideReference('),app.indexOf('  function renderCard(')),c);
- c.updateGuideReference({name:'Sol Ring',set:'cmd',collector_number:'269',artist:'Synthetic artist',lang:'de',image_uris:{normal:'https://cards.scryfall.io/selected.jpg'},scryfall_uri:'https://scryfall.com/card/cmd/269/de'});
+ c.updateGuideReference({id:'11111111-1111-4111-8111-111111111111',name:'Sol Ring',set:'cmd',collector_number:'269',artist:'Synthetic artist',lang:'de',image_uris:{normal:'https://cards.scryfall.io/selected.jpg'},scryfall_uri:'https://scryfall.com/card/cmd/269/de'});
  assert.match(d.document.body.textContent,/Selected printing · CMD #269 · Synthetic artist · German · Foil/);
  assert.equal(d.document.body.querySelector('img').src,'https://cards.scryfall.io/selected.jpg');
- assert.equal(d.document.body.querySelector('a').href,'https://scryfall.com/card/cmd/269/de');
- c.updateGuideReference({name:'Sol Ring',set:'cmd',collector_number:'270',lang:'de',image_uris:{normal:''},scryfall_uri:'https://scryfall.com/card/cmd/270/de'});
+ assert.equal(d.document.body.querySelector('a').href,'/card/sol-ring/?printing=11111111-1111-4111-8111-111111111111&finish=foil#card-details');
+ c.updateGuideReference({id:'11111111-1111-4111-8111-111111111111',name:'Sol Ring',set:'cmd',collector_number:'270',lang:'de',image_uris:{normal:''},scryfall_uri:'https://scryfall.com/card/cmd/270/de'});
  assert.equal(d.document.body.querySelector('img').hidden,true);
  assert.equal(d.document.body.querySelector('.guide-image-error').hidden,false);
  assert.match(d.document.body.textContent,/CMD #270/);

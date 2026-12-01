@@ -26,7 +26,9 @@ if (path === 'index.html') expected = expected.filter(url => ![
 ].includes(url)).concat('https://scryfall.com/card/hob/249/smaug-the-magnificent', 'https://magic.wizards.com/en/news/feature/collecting-the-hobbit').sort();
 const comparison = identification[path.match(/^card\/([^/]+)\//)?.[1]];
 if (comparison?.sources) expected = [...new Set([...expected, ...Object.values(comparison.sources)])].sort();
-assert.deepEqual([...new Set(links)].sort(),expected,path);assert.doesNotMatch(s,new RegExp('tcg'+'player','i'));}});
+const guideAudit = require('../docs/research/growth-34-link-audit.json').per_guide[path.match(/^card\/([^/]+)\//)?.[1]];
+const converted = new Set(guideAudit?.removed_external_destinations || []);
+assert.deepEqual([...new Set(links)].sort(),expected.filter(url => !converted.has(url)),path);assert.doesNotMatch(s,new RegExp('tcg'+'player','i'));}});
 test('instrumented pages load the central boundary before consumers, with no direct provider injection',()=>{
  for(const path of ['index.html','card/index.html','deck/index.html',...slugs.map(slug=>`card/${slug}/index.html`)]){
   const html=read(path),scripts=[...html.matchAll(/<script\b[^>]*src="\/assets\/js\/([^"?]+)/g)].map(match=>match[1]);
