@@ -1,3 +1,4 @@
+const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const {assertPreserved}=require("./helpers/preserved-hash.cjs");
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
@@ -30,7 +31,7 @@ const sitemapDates=text=>new Map([...text.matchAll(/<loc>([^<]+)<\/loc>\s*<lastm
 const currentDates=sitemapDates(current);
 for(const [url,date] of sitemapDates(expected)) {
   if(url==='https://manascout.co.uk/card/')assert.ok(currentDates.get(url)>=date,url);
-  else assert.equal(currentDates.get(url),date,url);
+  else assert.equal(currentDates.get(url),currentGuideReview(url.match(/\/card\/([^/]+)\//)?.[1],date),url);
 }
 for(const [slug,g]of Object.entries(b.guides)){const s=fs.readFileSync(`card/${slug}/index.html`,'utf8');const decode=value=>value.replaceAll("&amp;","&").replaceAll("&#x27;","'");const expected=currentSnippet(slug,{title:decode(g.title),description:decode(g.description)});assert.equal(decode(s.match(/<title>([^]*?)<\/title>/)[1]),expected.title);assert.equal(decode(s.match(/name="description" content="([^"]+)"/)[1]),expected.description);assert.equal(s.match(/class="hero-copy">([^]*?)<\/p>/)[1],g.opening);}for(const [p,hash]of Object.entries(b.preserved))assertPreserved(p,hash);});
 test('current COTW has exact copy, primary/secondary hierarchy and bounded handoff', () => {
