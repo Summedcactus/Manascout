@@ -67,7 +67,7 @@ def configure(context, artwork, approved=False, initial=None):
         body="window.testInfolinks = [window.infolinks_pid, window.infolinks_wsid];"))
     context.route(KOFI, lambda route: route.fulfill(body="Ko-fi external checkout fixture"))
     if approved:
-        context.route("**/assets/js/ads-config.js", approved_config)
+        context.route(lambda url: urlsplit(url).path == "/assets/js/ads-config.js", approved_config)
     requests = Counter()
     context.on("request", lambda request: requests.update([request.url]))
     page = context.new_page()
@@ -130,7 +130,9 @@ def inspect_weekly(browser, base, artwork, screenshots):
             assert gold != "none"
             floating = feature.locator(".weekly-card-float")
             expect(floating).to_be_visible()
-            assert floating.evaluate("node => node.getAnimations().some(anim => anim.playState === 'running')")
+            floating.evaluate("node => node.scrollIntoView({block:'center',behavior:'instant'})")
+            page.wait_for_function("""() => document.querySelector('#card-of-the-week .weekly-card-float')
+                ?.getAnimations().some(animation => animation.playState === 'running')""")
             box = surface.bounding_box()
             x, y = box["x"] + box["width"] * .73, box["y"] + box["height"] * .35
             if width == 390:

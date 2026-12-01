@@ -1,6 +1,7 @@
 """Measure short-window edge mist displacement and rendered contrast in Chromium."""
 
 import argparse
+from datetime import datetime, timezone
 from math import hypot
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -71,6 +72,8 @@ def audit(browser, base, directory, width, baseline=False):
         context.route("**/*", lambda route: route.continue_()
                       if urlsplit(route.request.url).netloc == urlsplit(base).netloc else route.abort())
         page = context.new_page()
+        # This contract measures ordinary mist. The winter contract measures December separately.
+        page.clock.set_fixed_time(datetime(2026, 11, 30, 12, tzinfo=timezone.utc))
         page.goto(base + "/card/")
         expect(page.locator(MIST)).to_have_attribute("aria-hidden", "true")
         expect(page.locator(LAYERS)).to_have_count(4)
