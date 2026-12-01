@@ -1,0 +1,2179 @@
+{
+  "guides": 75,
+  "eligible_paragraphs": 1582,
+  "repeated_headings": {
+    "a practical comparison path": [
+      "deflecting-swat",
+      "demonic-tutor",
+      "sol-ring",
+      "the-one-ring"
+    ],
+    "choose artwork edition and finish separately": [
+      "arcane-signet",
+      "rhystic-study",
+      "sol-ring",
+      "the-one-ring"
+    ],
+    "choose the printing before its finish": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "from the debut to later physical editions": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "identifying your copy": [
+      "deep-space-9",
+      "heroic-intervention",
+      "highly-illogical",
+      "hit-it",
+      "reanimate"
+    ],
+    "match the collector number and frame": [
+      "deep-space-9",
+      "highly-illogical",
+      "hit-it"
+    ],
+    "printing shortlist": [
+      "deep-space-9",
+      "heroic-intervention",
+      "highly-illogical",
+      "hit-it",
+      "reanimate"
+    ],
+    "reference notes": [
+      "ancient-tomb",
+      "arcane-signet",
+      "birds-of-paradise",
+      "black-lotus",
+      "brainstorm",
+      "captain-jean-luc-picard",
+      "cavern-of-souls",
+      "chrome-mox",
+      "command-tower",
+      "counterspell",
+      "cyclonic-rift",
+      "dark-ritual",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "dockside-extortionist",
+      "doubling-season",
+      "edgar-markov",
+      "enlightened-tutor",
+      "esper-sentinel",
+      "fierce-guardianship",
+      "force-of-will",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "jeweled-lotus",
+      "lightning-bolt",
+      "lightning-greaves",
+      "living-death",
+      "lotus-petal",
+      "mana-crypt",
+      "mana-drain",
+      "mana-vault",
+      "mox-diamond",
+      "mox-opal",
+      "mr-spock-science-officer",
+      "mystic-remora",
+      "mystic-sanctuary",
+      "mystical-tutor",
+      "necropotence",
+      "orcish-bowmasters",
+      "path-to-exile",
+      "rhystic-study",
+      "senseis-divining-top",
+      "skullclamp",
+      "smaug-wicked-worm",
+      "smothering-tithe",
+      "sol-ring",
+      "swan-song",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-great-henge",
+      "the-one-ring",
+      "the-theorist-jace-beleren",
+      "thoughtseize",
+      "urzas-saga",
+      "vampiric-tutor",
+      "worldly-tutor"
+    ],
+    "related manascout printing guides": [
+      "arcane-signet",
+      "chrome-mox",
+      "counterspell",
+      "cyclonic-rift",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "esper-sentinel",
+      "fierce-guardianship",
+      "force-of-will",
+      "lightning-greaves",
+      "mana-drain",
+      "mana-vault",
+      "mystic-remora",
+      "necropotence",
+      "orcish-bowmasters",
+      "smothering-tithe",
+      "sol-ring",
+      "the-great-henge",
+      "the-one-ring",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "related printing guides": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "bloodline-recollector",
+      "brainstorm",
+      "captain-james-t-kirk",
+      "cavern-of-souls",
+      "command-tower",
+      "dark-ritual",
+      "dockside-extortionist",
+      "doubling-season",
+      "edgar-markov",
+      "enlightened-tutor",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "jeweled-lotus",
+      "lightning-bolt",
+      "living-death",
+      "lotus-petal",
+      "mana-crypt",
+      "mox-diamond",
+      "mox-opal",
+      "mystic-sanctuary",
+      "mystical-tutor",
+      "path-to-exile",
+      "rhystic-study",
+      "senseis-divining-top",
+      "sheoldred-the-apocalypse",
+      "skullclamp",
+      "smaug-the-magnificent",
+      "smaug-wicked-worm",
+      "swan-song",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "separate artwork edition and finish": [
+      "deflecting-swat",
+      "demonic-tutor",
+      "sol-ring",
+      "the-one-ring"
+    ],
+    "verified english physical printing shortlist": [
+      "bloodline-recollector",
+      "captain-james-t-kirk",
+      "smaug-the-magnificent"
+    ],
+    "which differences change the illustration": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "which printing suits your collection": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ]
+  },
+  "exact_duplicate_paragraphs": [
+    {
+      "paragraph": "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+      "guides": [
+        "ancient-tomb",
+        "birds-of-paradise",
+        "black-lotus",
+        "cavern-of-souls",
+        "dockside-extortionist",
+        "doubling-season",
+        "gaeas-cradle",
+        "grim-monolith",
+        "jace-the-mind-sculptor",
+        "jeskas-will",
+        "lightning-bolt",
+        "mana-crypt",
+        "mox-diamond",
+        "mystic-sanctuary",
+        "path-to-exile",
+        "smaug-wicked-worm",
+        "swords-to-plowshares",
+        "teferis-protection",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "paragraph": "A curated comparison of meaningful paper editions and treatments; not every digital, oversized or minor reprint record.",
+      "guides": [
+        "ancient-tomb",
+        "birds-of-paradise",
+        "black-lotus",
+        "cavern-of-souls",
+        "dockside-extortionist",
+        "doubling-season",
+        "gaeas-cradle",
+        "grim-monolith",
+        "jace-the-mind-sculptor",
+        "jeskas-will",
+        "lightning-bolt",
+        "mana-crypt",
+        "mox-diamond",
+        "mystic-sanctuary",
+        "path-to-exile",
+        "rhystic-study",
+        "smaug-wicked-worm",
+        "swords-to-plowshares",
+        "teferis-protection",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "paragraph": "Number links identify exact Scryfall records; the source list supports the editorial comparison. Finish availability belongs to each individual record. A missing price is unknown, not zero.",
+      "guides": [
+        "ancient-tomb",
+        "birds-of-paradise",
+        "black-lotus",
+        "cavern-of-souls",
+        "dockside-extortionist",
+        "doubling-season",
+        "gaeas-cradle",
+        "grim-monolith",
+        "jace-the-mind-sculptor",
+        "jeskas-will",
+        "lightning-bolt",
+        "mana-crypt",
+        "mox-diamond",
+        "mystic-sanctuary",
+        "path-to-exile",
+        "rhystic-study",
+        "smaug-wicked-worm",
+        "swords-to-plowshares",
+        "teferis-protection",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "paragraph": "Browse the complete Card Guides directory. For deck work, the shared Build a Deck action passes the selected printing to Deck Studio, where current legality and role eligibility are checked independently of this editorial guide.",
+      "guides": [
+        "ancient-tomb",
+        "birds-of-paradise",
+        "black-lotus",
+        "cavern-of-souls",
+        "dockside-extortionist",
+        "doubling-season",
+        "gaeas-cradle",
+        "grim-monolith",
+        "jace-the-mind-sculptor",
+        "jeskas-will",
+        "lightning-bolt",
+        "mana-crypt",
+        "mox-diamond",
+        "mystic-sanctuary",
+        "path-to-exile",
+        "rhystic-study",
+        "smaug-wicked-worm",
+        "swords-to-plowshares",
+        "teferis-protection",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "paragraph": "Selected catalogue entries; non-English versions are labelled. Scroll the table horizontally on smaller screens.",
+      "guides": [
+        "arcane-signet",
+        "chrome-mox",
+        "counterspell",
+        "deflecting-swat",
+        "demonic-consultation",
+        "demonic-tutor",
+        "fierce-guardianship",
+        "force-of-will",
+        "lightning-greaves",
+        "mana-drain",
+        "mana-vault",
+        "mystic-remora",
+        "necropotence",
+        "orcish-bowmasters",
+        "sol-ring",
+        "the-great-henge",
+        "urzas-saga",
+        "vampiric-tutor"
+      ]
+    },
+    {
+      "paragraph": "This is a curated shortlist, not the complete archive. Linked catalogue entries support the printing details; use the live explorer for current records, languages and prices.",
+      "guides": [
+        "arcane-signet",
+        "chrome-mox",
+        "counterspell",
+        "cyclonic-rift",
+        "deflecting-swat",
+        "demonic-consultation",
+        "demonic-tutor",
+        "esper-sentinel",
+        "fierce-guardianship",
+        "force-of-will",
+        "lightning-greaves",
+        "mana-drain",
+        "mana-vault",
+        "mystic-remora",
+        "necropotence",
+        "orcish-bowmasters",
+        "smothering-tithe",
+        "sol-ring",
+        "the-great-henge",
+        "the-one-ring",
+        "urzas-saga",
+        "vampiric-tutor"
+      ]
+    },
+    {
+      "paragraph": "ManaScout’s digital foil animation is illustrative, not a photograph of the physical finish. Use real photographs to judge reflectivity, texture and condition.",
+      "guides": [
+        "arcane-signet",
+        "rhystic-study",
+        "sol-ring"
+      ]
+    },
+    {
+      "paragraph": "English physical records checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation.",
+      "guides": [
+        "bloodline-recollector",
+        "captain-james-t-kirk",
+        "smaug-the-magnificent"
+      ]
+    },
+    {
+      "paragraph": "The selected exact printing can be inspected in the shared explorer and passed to Deck Studio. Legality is checked from current data; selecting a preview does not add it automatically.",
+      "guides": [
+        "bloodline-recollector",
+        "captain-james-t-kirk",
+        "sheoldred-the-apocalypse",
+        "smaug-the-magnificent"
+      ]
+    },
+    {
+      "paragraph": "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+      "guides": [
+        "brainstorm",
+        "dark-ritual",
+        "mystical-tutor",
+        "thoughtseize"
+      ]
+    },
+    {
+      "paragraph": "Finish labels belong to the individual source record. An etched or textured treatment is not an extra finish invented for every edition. A missing price is unknown, not zero.",
+      "guides": [
+        "brainstorm",
+        "command-tower",
+        "dark-ritual",
+        "edgar-markov",
+        "enlightened-tutor",
+        "jeweled-lotus",
+        "living-death",
+        "lotus-petal",
+        "mox-opal",
+        "mystical-tutor",
+        "senseis-divining-top",
+        "skullclamp",
+        "swan-song",
+        "thoughtseize",
+        "worldly-tutor"
+      ]
+    },
+    {
+      "paragraph": "All rows are mythic rare TRK records for the announced 13 November 2026 release family. Catalogue checked 4 November 2026.",
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "paragraph": "Number links open Scryfall’s exact set/collector record. The sources below support the editorial shortlist; the shared explorer supplies current catalogue and finish data. A blank price is unknown, not zero.",
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "paragraph": "The One Ring — Compare a different crossover release where scene art, premium finishes and later reprints need to be separated carefully.",
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "paragraph": "Smaug, Wicked Worm — Explore another character-led collector guide alongside the complete Card Guides directory.",
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "paragraph": "For a deck: on 4 November 2026, the checked prerelease catalogue lists this card as not yet Commander-legal. Consult the live legality data rather than treating its legendary type as permission to play it now. Once current legality permits, the shared Build a Deck action sends the selected printing to Deck Studio; this guide does not change its eligibility checks.",
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "paragraph": "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+      "guides": [
+        "command-tower",
+        "edgar-markov",
+        "jeweled-lotus",
+        "lotus-petal",
+        "mox-opal",
+        "senseis-divining-top"
+      ]
+    },
+    {
+      "paragraph": "Selected English catalogue entries, plus Japanese versions where labelled. Scroll the table horizontally on smaller screens.",
+      "guides": [
+        "cyclonic-rift",
+        "esper-sentinel",
+        "smothering-tithe",
+        "the-one-ring"
+      ]
+    },
+    {
+      "paragraph": "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+      "guides": [
+        "enlightened-tutor",
+        "living-death",
+        "skullclamp",
+        "swan-song",
+        "worldly-tutor"
+      ]
+    },
+    {
+      "paragraph": "Sensei&#x27;s Divining Top — compare the related card’s own printing history and collector choices.",
+      "guides": [
+        "skullclamp",
+        "worldly-tutor"
+      ]
+    }
+  ],
+  "near_duplicate_paragraphs": [
+    {
+      "guides": [
+        "ancient-tomb",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "birds-of-paradise",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "black-lotus",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "cavern-of-souls",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "dockside-extortionist",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "doubling-season",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "gaeas-cradle",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "grim-monolith",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "jace-the-mind-sculptor",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "jeskas-will",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "lightning-bolt",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "mana-crypt",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "mox-diamond",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "mystic-sanctuary",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "path-to-exile",
+        "rhystic-study"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "rhystic-study",
+        "smaug-wicked-worm"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "rhystic-study",
+        "swords-to-plowshares"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "rhystic-study",
+        "teferis-protection"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "rhystic-study",
+        "the-theorist-jace-beleren"
+      ],
+      "score": 0.793,
+      "paragraphs": [
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 10 November 2026; current prices and legality can change.",
+        "Use the curated shortlist for meaningful edition differences, then the shared explorer for the wider catalogue. Editorial records reviewed 4 November 2026; current prices and legality can change."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "command-tower"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "dark-ritual"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "edgar-markov"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "edgar-markov"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "enlightened-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "enlightened-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "enlightened-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "enlightened-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "jeweled-lotus"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "jeweled-lotus"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "jeweled-lotus"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "living-death"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "living-death"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "living-death"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "living-death"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "living-death"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "lotus-petal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "lotus-petal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "lotus-petal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "living-death",
+        "lotus-petal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "mox-opal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "mox-opal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "mox-opal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "living-death",
+        "mox-opal"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "living-death",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "lotus-petal",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mox-opal",
+        "mystical-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "senseis-divining-top"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "senseis-divining-top"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "senseis-divining-top"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "living-death",
+        "senseis-divining-top"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mystical-tutor",
+        "senseis-divining-top"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "lotus-petal",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mox-opal",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mystical-tutor",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "senseis-divining-top",
+        "skullclamp"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "lotus-petal",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mox-opal",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mystical-tutor",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "senseis-divining-top",
+        "swan-song"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "enlightened-tutor",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "living-death",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "lotus-petal",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mox-opal",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "senseis-divining-top",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "skullclamp",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "swan-song",
+        "thoughtseize"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "brainstorm",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "command-tower",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "dark-ritual",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "edgar-markov",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "jeweled-lotus",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "lotus-petal",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mox-opal",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "mystical-tutor",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "senseis-divining-top",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 7 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "thoughtseize",
+        "worldly-tutor"
+      ],
+      "score": 0.778,
+      "paragraphs": [
+        "Printing records and official context reviewed 10 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data.",
+        "Printing records and official context reviewed 9 November 2026. Use the shortlist for a physical-edition comparison and the explorer for current availability and format data."
+      ]
+    },
+    {
+      "guides": [
+        "bloodline-recollector",
+        "sheoldred-the-apocalypse"
+      ],
+      "score": 0.756,
+      "paragraphs": [
+        "English physical records checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation.",
+        "Physical records, including Phyrexian-language DMU #369, checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation."
+      ]
+    },
+    {
+      "guides": [
+        "captain-james-t-kirk",
+        "sheoldred-the-apocalypse"
+      ],
+      "score": 0.756,
+      "paragraphs": [
+        "English physical records checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation.",
+        "Physical records, including Phyrexian-language DMU #369, checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation."
+      ]
+    },
+    {
+      "guides": [
+        "sheoldred-the-apocalypse",
+        "smaug-the-magnificent"
+      ],
+      "score": 0.756,
+      "paragraphs": [
+        "Physical records, including Phyrexian-language DMU #369, checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation.",
+        "English physical records checked on 17 November 2026. This is a dated shortlist, not a guarantee of exhaustive future coverage, stock or price. Special foil names combine the catalogue flags with the linked official treatment explanation."
+      ]
+    },
+    {
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ],
+      "score": 0.733,
+      "paragraphs": [
+        "Mr. Spock, Science Officer — Compare another TRK debut with its own artwork and collector numbers. Similar treatment names do not mean the two cards have identical version lists.",
+        "Captain Jean-Luc Picard — Compare another TRK debut with its own artwork and collector numbers. Similar treatment names do not mean the two cards have identical version lists."
+      ]
+    },
+    {
+      "guides": [
+        "mystical-tutor",
+        "worldly-tutor"
+      ],
+      "score": 0.724,
+      "paragraphs": [
+        "Mystical Tutor first appeared in Mirage (MIR), 8 October 1996. The original is MIR #80, at uncommon, illustrated by David O’Connor. Available original finishes: Nonfoil only.",
+        "Worldly Tutor first appeared in Mirage (MIR), 8 October 1996. The original is MIR #255, at uncommon, illustrated by David O’Connor. Available original finishes: Nonfoil only."
+      ]
+    }
+  ],
+  "repeated_sentence_openings": {
+    "a curated comparison of meaningful": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "a missing price is unknown": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "brainstorm",
+      "cavern-of-souls",
+      "command-tower",
+      "dark-ritual",
+      "dockside-extortionist",
+      "doubling-season",
+      "edgar-markov",
+      "enlightened-tutor",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "jeweled-lotus",
+      "lightning-bolt",
+      "living-death",
+      "lotus-petal",
+      "mana-crypt",
+      "mox-diamond",
+      "mox-opal",
+      "mystic-sanctuary",
+      "mystical-tutor",
+      "path-to-exile",
+      "rhystic-study",
+      "senseis-divining-top",
+      "skullclamp",
+      "smaug-wicked-worm",
+      "swan-song",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "an etched or textured treatment": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "available original finishes nonfoil only": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "enlightened-tutor",
+      "living-death",
+      "lotus-petal",
+      "mystical-tutor",
+      "worldly-tutor"
+    ],
+    "available original finishes nonfoil traditional": [
+      "jeweled-lotus",
+      "mox-opal",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize"
+    ],
+    "avatar the last airbender eternal": [
+      "deflecting-swat",
+      "dockside-extortionist",
+      "fierce-guardianship",
+      "mystic-remora",
+      "mystical-tutor"
+    ],
+    "both nonfoil and traditional foil": [
+      "deflecting-swat",
+      "dockside-extortionist",
+      "mox-opal",
+      "mystic-sanctuary",
+      "rhystic-study",
+      "skullclamp"
+    ],
+    "browse the complete card guides": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "commander masters in august 2023": [
+      "deflecting-swat",
+      "demonic-tutor",
+      "doubling-season",
+      "fierce-guardianship",
+      "sol-ring",
+      "the-great-henge"
+    ],
+    "dominaria remastered in january 2023": [
+      "birds-of-paradise",
+      "enlightened-tutor",
+      "force-of-will",
+      "vampiric-tutor",
+      "worldly-tutor"
+    ],
+    "editorial records reviewed 4 november": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "finish availability belongs to each": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "finish labels belong to the": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "for a deck copy compare": [
+      "captain-james-t-kirk",
+      "captain-jean-luc-picard",
+      "cyclonic-rift",
+      "the-one-ring"
+    ],
+    "for a playing budget compare": [
+      "chrome-mox",
+      "counterspell",
+      "demonic-consultation",
+      "demonic-tutor",
+      "fierce-guardianship",
+      "mana-drain",
+      "necropotence",
+      "orcish-bowmasters",
+      "the-great-henge",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "for deck work the shared": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "legality is checked from current": [
+      "bloodline-recollector",
+      "captain-james-t-kirk",
+      "sheoldred-the-apocalypse",
+      "smaug-the-magnificent"
+    ],
+    "linked catalogue entries support the": [
+      "arcane-signet",
+      "chrome-mox",
+      "counterspell",
+      "cyclonic-rift",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "esper-sentinel",
+      "fierce-guardianship",
+      "force-of-will",
+      "lightning-greaves",
+      "mana-drain",
+      "mana-vault",
+      "mystic-remora",
+      "necropotence",
+      "orcish-bowmasters",
+      "smothering-tithe",
+      "sol-ring",
+      "the-great-henge",
+      "the-one-ring",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "manascout s shimmer is illustrative": [
+      "chrome-mox",
+      "demonic-consultation",
+      "mana-drain",
+      "orcish-bowmasters",
+      "the-one-ring",
+      "urzas-saga"
+    ],
+    "number links identify exact scryfall": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "original finish availability nonfoil only": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "dockside-extortionist",
+      "gaeas-cradle",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "swords-to-plowshares",
+      "teferis-protection"
+    ],
+    "original finish availability nonfoil traditional": [
+      "cavern-of-souls",
+      "doubling-season",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "smaug-wicked-worm",
+      "the-theorist-jace-beleren"
+    ],
+    "printing records and official context": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "scroll the table horizontally on": [
+      "arcane-signet",
+      "chrome-mox",
+      "counterspell",
+      "cyclonic-rift",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "esper-sentinel",
+      "fierce-guardianship",
+      "force-of-will",
+      "lightning-greaves",
+      "mana-drain",
+      "mana-vault",
+      "mystic-remora",
+      "necropotence",
+      "orcish-bowmasters",
+      "smothering-tithe",
+      "sol-ring",
+      "the-great-henge",
+      "the-one-ring",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "selected catalogue entries non english": [
+      "arcane-signet",
+      "chrome-mox",
+      "counterspell",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "fierce-guardianship",
+      "force-of-will",
+      "lightning-greaves",
+      "mana-drain",
+      "mana-vault",
+      "mystic-remora",
+      "necropotence",
+      "orcish-bowmasters",
+      "sol-ring",
+      "the-great-henge",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "selected english catalogue entries plus": [
+      "cyclonic-rift",
+      "esper-sentinel",
+      "smothering-tithe",
+      "the-one-ring"
+    ],
+    "special foil names combine the": [
+      "bloodline-recollector",
+      "captain-james-t-kirk",
+      "sheoldred-the-apocalypse",
+      "smaug-the-magnificent"
+    ],
+    "the original record is lea": [
+      "birds-of-paradise",
+      "black-lotus",
+      "lightning-bolt",
+      "swords-to-plowshares"
+    ],
+    "the selected exact printing can": [
+      "bloodline-recollector",
+      "captain-james-t-kirk",
+      "sheoldred-the-apocalypse",
+      "smaug-the-magnificent"
+    ],
+    "this is a curated shortlist": [
+      "arcane-signet",
+      "chrome-mox",
+      "counterspell",
+      "cyclonic-rift",
+      "deflecting-swat",
+      "demonic-consultation",
+      "demonic-tutor",
+      "esper-sentinel",
+      "fierce-guardianship",
+      "force-of-will",
+      "lightning-greaves",
+      "mana-drain",
+      "mana-vault",
+      "mystic-remora",
+      "necropotence",
+      "orcish-bowmasters",
+      "smothering-tithe",
+      "sol-ring",
+      "the-great-henge",
+      "the-one-ring",
+      "urzas-saga",
+      "vampiric-tutor"
+    ],
+    "this is a dated shortlist": [
+      "bloodline-recollector",
+      "captain-james-t-kirk",
+      "sheoldred-the-apocalypse",
+      "smaug-the-magnificent"
+    ],
+    "use the curated shortlist for": [
+      "ancient-tomb",
+      "birds-of-paradise",
+      "black-lotus",
+      "cavern-of-souls",
+      "dockside-extortionist",
+      "doubling-season",
+      "gaeas-cradle",
+      "grim-monolith",
+      "jace-the-mind-sculptor",
+      "jeskas-will",
+      "lightning-bolt",
+      "mana-crypt",
+      "mox-diamond",
+      "mystic-sanctuary",
+      "path-to-exile",
+      "rhystic-study",
+      "smaug-wicked-worm",
+      "swords-to-plowshares",
+      "teferis-protection",
+      "the-theorist-jace-beleren"
+    ],
+    "use the shortlist for a": [
+      "brainstorm",
+      "command-tower",
+      "dark-ritual",
+      "edgar-markov",
+      "enlightened-tutor",
+      "jeweled-lotus",
+      "living-death",
+      "lotus-petal",
+      "mox-opal",
+      "mystical-tutor",
+      "senseis-divining-top",
+      "skullclamp",
+      "swan-song",
+      "thoughtseize",
+      "worldly-tutor"
+    ],
+    "wilds of eldraine enchanting tales": [
+      "doubling-season",
+      "necropotence",
+      "rhystic-study",
+      "smothering-tithe"
+    ]
+  },
+  "possible_filler": [],
+  "highly_similar_pairs": [],
+  "highest_pairs": [
+    {
+      "score": 0.091,
+      "guides": [
+        "mystic-sanctuary",
+        "smaug-wicked-worm"
+      ]
+    },
+    {
+      "score": 0.081,
+      "guides": [
+        "grim-monolith",
+        "smaug-wicked-worm"
+      ]
+    },
+    {
+      "score": 0.079,
+      "guides": [
+        "grim-monolith",
+        "mystic-sanctuary"
+      ]
+    },
+    {
+      "score": 0.078,
+      "guides": [
+        "smaug-wicked-worm",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "score": 0.078,
+      "guides": [
+        "jace-the-mind-sculptor",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "score": 0.078,
+      "guides": [
+        "captain-jean-luc-picard",
+        "mr-spock-science-officer"
+      ]
+    },
+    {
+      "score": 0.078,
+      "guides": [
+        "bloodline-recollector",
+        "smaug-the-magnificent"
+      ]
+    },
+    {
+      "score": 0.077,
+      "guides": [
+        "jeskas-will",
+        "smaug-wicked-worm"
+      ]
+    },
+    {
+      "score": 0.076,
+      "guides": [
+        "jeskas-will",
+        "mystic-sanctuary"
+      ]
+    },
+    {
+      "score": 0.076,
+      "guides": [
+        "captain-james-t-kirk",
+        "smaug-the-magnificent"
+      ]
+    },
+    {
+      "score": 0.075,
+      "guides": [
+        "mystic-sanctuary",
+        "the-theorist-jace-beleren"
+      ]
+    },
+    {
+      "score": 0.075,
+      "guides": [
+        "bloodline-recollector",
+        "captain-james-t-kirk"
+      ]
+    }
+  ]
+}
