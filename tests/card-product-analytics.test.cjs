@@ -33,7 +33,10 @@ for(const [url,date] of sitemapDates(expected)) {
   if(url==='https://manascout.co.uk/card/')assert.ok(currentDates.get(url)>=date,url);
   else assert.equal(currentDates.get(url),currentGuideReview(url.match(/\/card\/([^/]+)\//)?.[1],date),url);
 }
-for(const [slug,g]of Object.entries(b.guides)){const s=fs.readFileSync(`card/${slug}/index.html`,'utf8');const decode=value=>value.replaceAll("&amp;","&").replaceAll("&#x27;","'");const expected=currentSnippet(slug,{title:decode(g.title),description:decode(g.description)});assert.equal(decode(s.match(/<title>([^]*?)<\/title>/)[1]),expected.title);assert.equal(decode(s.match(/name="description" content="([^"]+)"/)[1]),expected.description);assert.equal(s.match(/class="hero-copy">([^]*?)<\/p>/)[1],g.opening);}for(const [p,hash]of Object.entries(b.preserved))assertPreserved(p,hash);});
+for(const [slug,g]of Object.entries(b.guides)){const s=fs.readFileSync(`card/${slug}/index.html`,'utf8');const decode=value=>value.replaceAll("&amp;","&").replaceAll("&#x27;","'");const expected=currentSnippet(slug,{title:decode(g.title),description:decode(g.description)});assert.equal(decode(s.match(/<title>([^]*?)<\/title>/)[1]),expected.title);assert.equal(decode(s.match(/name="description" content="([^"]+)"/)[1]),expected.description);const expectedOpening = g.opening.replace(
+  "Captain Jean-Luc Picard’s first release is Star Trek (TRK), scheduled for global tabletop release on 13 November 2026.",
+  "Captain Jean-Luc Picard debuted in Star Trek (TRK) on 13 November 2026."
+);assert.equal(s.match(/class="hero-copy">([^]*?)<\/p>/)[1],expectedOpening);}for(const [p,hash]of Object.entries(b.preserved))assertPreserved(p,hash);});
 test('current COTW has exact copy, primary/secondary hierarchy and bounded handoff', () => {
   const card = require('../docs/phase6-search-growth.json').new_guides['smaug-the-magnificent'].records.find(item => item.collector_number === '249');
   const html = fs.readFileSync('index.html', 'utf8');
