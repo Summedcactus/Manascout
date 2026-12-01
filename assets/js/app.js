@@ -2576,7 +2576,9 @@
       setSearchTitle(`${card.name} Printings, Foils & Art | ManaScout`);
 
       if (opts.userSearch) trackSearch(opts.searchType || (exact ? "exact_printing" : "name"), exact, 1);
-      if (opts.userSearch || opts.focusSelection) focusSelectedCard();
+      if (opts.userSearch || (opts.focusSelection && (!opts.focusFrom || document.activeElement === opts.focusFrom))) {
+        focusSelectedCard();
+      }
       return card;
 
     } catch (error) {
@@ -3380,8 +3382,10 @@
     event.preventDefault();
     if (url.href !== window.location.href) setSelectionUrl(url, false);
     const record = archive?.cards.find(card => card.id === state.printingId && sameName(card.name, state.query));
+    const focusSelection = url.hash === "#card-details";
+    if (url.hash && !focusSelection) scrollTo($(url.hash.slice(1)));
     void loadCard(state.query, {fromHistory: true, printingId: state.printingId, finish: state.finish,
-      record, focusSelection: Boolean(url.hash)});
+      record, focusSelection, focusFrom: link});
   });
 
 

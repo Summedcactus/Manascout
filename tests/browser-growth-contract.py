@@ -109,7 +109,10 @@ def audit(browser, base, width, artwork, screenshots):
             assert parse_qs(target.query) == {"searchString": ["Sol Ring"]}
         expect(merchant).to_have_attribute("rel", "noopener noreferrer")
         verification = page.get_by_role("link", name="Verify on Scryfall", exact=True)
+        expect(verification).to_be_hidden()
+        page.locator("#ms-card-information").get_by_text("Catalogue source", exact=True).press("Enter")
         expect(verification).to_be_visible()
+        assert urlsplit(verification.get_attribute("href")).hostname == "scryfall.com"
         assert verification.get_attribute("data-ms-merchant") is None
         assert page.get_by_role("link", name="Search Magic Madhouse").count() == 0
         assert page.get_by_role("link", name="Search Chaos Cards").count() == 0
