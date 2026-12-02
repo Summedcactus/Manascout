@@ -36,7 +36,7 @@ for(const g of guides){
   for(const section of ['quick','rules','history','shortlist','art','foil','choice','pick','printings','related','sources'])assert.ok(html.includes(`id="${g.key}-${section}-heading"`));assert.doesNotMatch(html,/serialized (?:Picard|Spock)|etched foil only|textured foil only/i);
  });
  test(`${g.name}: existing guide links and exact-printing Deck Studio handoff work from home/search/guide contexts`,()=>{
-  const guideLink=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace('));
+  const guideLink=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function retailerActions('));
   for(const pathname of ['/','/?q='+encodeURIComponent(g.name),`/card/${g.slug}/`]){const card={id:'11111111-1111-4111-8111-111111111111',name:g.name};const c={...exactNavigation.context(pathname),URLSearchParams,esc,selectedFinish:()=> 'foil'};vm.createContext(c);vm.runInContext(guideLink,c);const link=c.guideLink(card);if(pathname.startsWith('/card/'))assert.equal(link,'');else assert.ok(link.includes(`/card/${g.slug}/`));const href=c.deckLink(card).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&');const url=new URL(href,'https://manascout.co.uk');assert.equal(url.pathname,'/deck/');assert.equal(url.searchParams.get('printing'),card.id);assert.equal(url.searchParams.get('card'),g.name);assert.equal(url.searchParams.get('finish'),'foil');assert.equal(url.searchParams.get('guide'),`/card/${g.slug}/`);}
  });
  test(`${g.name}: shared loader uses exact name, existing containers and safe catalogue fallback links`,async()=>{

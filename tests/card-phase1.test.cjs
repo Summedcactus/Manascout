@@ -39,7 +39,7 @@ const retailers = require('../assets/js/retailers.js');
 function links(finish='foil'){
  const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},urlState,guidePath,window:{location:new URL('https://manascout.co.uk/')},URLSearchParams,
   esc:s=>String(s).replace(/&/g,'&amp;'),selectedFinish:()=>finish};
- vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace(')),c);return c;
+ vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function retailerActions(')),c);return c;
 }
 test('guide links carry the selected exact printing and finish without inventing unknown routes',()=>{
  for(const finish of ['foil','nonfoil','etched']){
@@ -77,7 +77,7 @@ test('guide overview follows the live selected identity, language and finish',()
  d.document.querySelector=s=>d.document.body.querySelector(s);
  d.document.body.innerHTML='<figure data-guide-reference><a data-guide-reference-link href="https://scryfall.com/card/pcy/45"><img src="https://cards.scryfall.io/original.jpg"></a><figcaption data-guide-reference-label>Original reference</figcaption><p class="guide-image-error">Unavailable</p></figure>';
  const c={presentation:{...require("../assets/js/printing-presentation.js"),enhance(){}},document:d.document,urlState,guidePath,window:{location:new URL('https://manascout.co.uk/card/sol-ring/'),ManaScoutRetailers:retailers},guideName:'Sol Ring',sameName:(a,b)=>a===b,safe:s=>s||'',img:c=>c.image_uris.normal,selectedFinish:()=> 'foil',finishLabel:()=> 'Foil',LANGS:{de:'German'}};
- vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function updateGuideReference('),app.indexOf('  function renderCard(')),c);
+ vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  function scryfallSourceUrl('),app.indexOf('  function renderCard(')),c);
  c.updateGuideReference({id:'11111111-1111-4111-8111-111111111111',name:'Sol Ring',set:'cmd',collector_number:'269',artist:'Synthetic artist',lang:'de',image_uris:{normal:'https://cards.scryfall.io/selected.jpg'},scryfall_uri:'https://scryfall.com/card/cmd/269/de'});
  assert.match(d.document.body.textContent,/Selected printing · CMD #269 · Synthetic artist · German · Foil/);
  assert.equal(d.document.body.querySelector('img').src,'https://cards.scryfall.io/selected.jpg');

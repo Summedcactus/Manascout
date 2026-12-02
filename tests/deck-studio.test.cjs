@@ -102,7 +102,7 @@ test('timeout aborts the request and offers a user-triggered retry', async () =>
 
 function rendererContext(card, pathname) {
   const source = fs.readFileSync(path.join(root, 'assets/js/app.js'), 'utf8');
-  const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function marketplace('));
+  const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function retailerActions('));
   const render = source.slice(source.indexOf('  function renderCard('), source.indexOf('  /* ========================================\n     CURRENCY AND PRICE DATA'));
   const blank = () => '';
   const information = { innerHTML: "" };
@@ -112,7 +112,7 @@ function rendererContext(card, pathname) {
     esc: x => String(x ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'),
     document: {body:{dataset:{}}}, presentation: require("../assets/js/printing-presentation.js"), guideDifferences: blank, selectedPrice: blank, showingExactResults: false,
     selectedFinish: c => c.testFinish, previewImage: blank, finishSelector: blank, activatePreview: blank, stat: blank, pretty: blank, finishText: blank, finishLabel: blank,
-    treatmentText: blank, legalFormats: blank, oracleHtml: blank, guideLink: blank, marketplace: blank, announce: blank, LANGS: {}, safe: blank };
+    treatmentText: blank, legalFormats: blank, oracleHtml: blank, guideLink: blank, retailerActions: blank, catalogueEvidence: blank, announce: blank, LANGS: {}, safe: blank };
   vm.createContext(c); vm.runInContext(deckLink + render + '\nrenderCard(card);', c); return c;
 }
 

@@ -1,0 +1,50 @@
+{
+  "captain-jean-luc-picard": [
+    {
+      "section": "picard-sources-heading",
+      "href": "https://www.cardtrader.com/en-US/cards/420113-captain-jean-luc-picard-borderless-autograph-card-star-trek-collectors",
+      "purpose": "TRK #1701D signed headliner and illustrator."
+    }
+  ],
+  "jeweled-lotus": [
+    {
+      "section": "jeweled-lotus-sources-heading",
+      "href": "https://facetofacegames.com/products/jeweled-lotus-319-commander-legends-non-foil",
+      "purpose": "CMR #319 identification of the nonfoil listing."
+    },
+    {
+      "section": "jeweled-lotus-sources-heading",
+      "href": "https://facetofacegames.com/products/jeweled-lotus-319-commander-legends-foil",
+      "purpose": "CMR #319 identification of the traditional foil listing."
+    }
+  ],
+  "mana-crypt": [
+    {
+      "section": "mana-crypt-sources-heading",
+      "href": "https://facetofacegames.com/en-us/products/mana-crypt-17a-neon-ink-showcase-rainbow-special-guests-foil",
+      "purpose": "SPG #17a rainbow neon ink identification."
+    },
+    {
+      "section": "mana-crypt-sources-heading",
+      "href": "https://facetofacegames.com/products/mana-crypt-17d-neon-ink-showcase-purple-special-guests-foil",
+      "purpose": "SPG #17d purple neon ink identification."
+    },
+    {
+      "section": "mana-crypt-sources-heading",
+      "href": "https://facetofacegames.com/en-eu/products/mana-crypt-17e-neon-ink-showcase-red-special-guests-foil",
+      "purpose": "SPG #17e red neon ink identification."
+    }
+  ],
+  "mr-spock-science-officer": [
+    {
+      "section": "spock-sources-heading",
+      "href": "https://www.cardtrader.com/en-US/cards/419871-mr-spock-science-officer-borderless-star-trek-collectors",
+      "purpose": "TRK #353 alternate scene and illustrator."
+    },
+    {
+      "section": "spock-sources-heading",
+      "href": "https://www.cardtrader.com/en-US/cards/420067-mr-spock-science-officer-borderless-autograph-card-star-trek-collectors",
+      "purpose": "TRK #1702 signed headliner and Gal Or credit."
+    }
+  ]
+}

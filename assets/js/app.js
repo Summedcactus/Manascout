@@ -560,15 +560,32 @@
     `;
   }
 
-  function marketplace(card) {
+  function retailerActions(card) {
     const retailers = window.ManaScoutRetailers;
     const links = retailers?.linksFor(card) || [];
+    if (!links.length) return "";
     const anchors = links.map(({ href, label, merchant, affiliate }) =>
       `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer${affiliate ? " sponsored" : ""}"${merchant ? ` data-ms-merchant="${esc(merchant)}"` : ""}>${esc(label)}${affiliate ? " (affiliate)" : ""}</a>`);
     if (links.some(link => link.affiliate)) anchors.push('<a href="/about/#affiliate-disclosure">Affiliate disclosure</a>');
-    const source = retailers?.verificationLink(card);
-    const evidence = source ? `<details><summary>Catalogue source</summary><a href="${esc(source.href)}" target="_blank" rel="noopener noreferrer">${esc(source.label)}</a></details>` : "";
-    return `${anchors.length ? `<div class="marketplace-links">${anchors.join("")}</div>` : ""}${evidence}`;
+    return `<details><summary>Purchase options</summary><div class="marketplace-links">${anchors.join("")}</div></details>`;
+  }
+
+  function scryfallSourceUrl(card) {
+    const raw = card?.scryfall_uri;
+    if (typeof raw !== "string" || !/^https:\/\//i.test(raw) || /[\\\u0000-\u0020\u007f]/.test(raw)) return "";
+    try {
+      const url = new URL(raw);
+      if (!["https://scryfall.com", "https://www.scryfall.com"].includes(url.origin) ||
+          url.username || url.password || !/^\/card\/[a-z0-9]+\/[^/]+(?:\/|$)/i.test(url.pathname)) return "";
+      return url.origin + url.pathname;
+    } catch {
+      return "";
+    }
+  }
+
+  function catalogueEvidence(card) {
+    const url = scryfallSourceUrl(card);
+    return url ? `<details><summary>Catalogue source</summary><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Verify on Scryfall</a></details>` : "";
   }
 
   function trackMerchantLink(event) {
@@ -597,7 +614,7 @@
     const image = figure.querySelector("img"), label = figure.querySelector("[data-guide-reference-label]");
     const link = figure.querySelector("[data-guide-reference-link]"), notice = figure.querySelector(".guide-image-error");
     const imageUrl = img(card);
-    const sourceUrl = window.ManaScoutRetailers?.verificationLink(card)?.href;
+    const sourceUrl = scryfallSourceUrl(card);
     const finish = selectedFinish(card);
     if (image && !imageUrl) {
       image.hidden = true;
@@ -790,7 +807,9 @@
 
           ${guideLink(card)}
 
-          ${marketplace(card)}
+          ${catalogueEvidence(card)}
+
+          ${retailerActions(card)}
 
           <div
             class="ms-card-actions"
@@ -3381,10 +3400,12 @@
     });
 
 
-  document.addEventListener("click", trackMerchantLink);
-  document.addEventListener("auxclick", event => {
-    if (event.button === 1) trackMerchantLink(event);
-  });
+  if (window.ManaScoutRetailers?.merchantIds?.length) {
+    document.addEventListener("click", trackMerchantLink);
+    document.addEventListener("auxclick", event => {
+      if (event.button === 1) trackMerchantLink(event);
+    });
+  }
   installGuideImages();
   updateSearchRobots();
 

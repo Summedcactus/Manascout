@@ -96,7 +96,7 @@ test('Guide catalogue, directory ItemList, registry, canonical URLs and sitemap 
 test('new registry entries use actual shared guide link and exact-printing/finish handoff helpers',()=>{
  const GUIDE_SLUGS=new Set(require("../assets/js/guide-catalogue.js").slugs);
  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
- const code=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace('));
+ const code=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function retailerActions('));
  for(const key of slugs.slice(0,4)){const name=expected[key][0];for(const pathname of ['/','/?q='+encodeURIComponent(name),`/card/${key}/`]){const c={...exactNavigation.context(pathname),URLSearchParams,esc,selectedFinish:()=> 'foil'};vm.createContext(c);vm.runInContext(code,c);const card={name,id:'11111111-1111-4111-8111-111111111111'};if(pathname.startsWith('/card/'))assert.equal(c.guideLink(card),'');else assert.ok(c.guideLink(card).includes(`/card/${key}/`));const href=c.deckLink(card).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),url=new URL(href,'https://manascout.co.uk');assert.equal(url.searchParams.get('printing'),card.id);assert.equal(url.searchParams.get('finish'),'foil');assert.equal(url.searchParams.get('card'),name);assert.equal(url.searchParams.get('guide'),`/card/${key}/`);}}
 });
 test('all ten headers retain working search toggle, submit, Escape and focus restoration',async()=>{

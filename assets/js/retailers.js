@@ -3,15 +3,6 @@
   "use strict";
 
   const retailers = Object.freeze({
-    cardmarket: Object.freeze({
-      label: "Cardmarket",
-      hosts: Object.freeze(["www.cardmarket.com", "cardmarket.com"]),
-      search: name => {
-        const url = new URL("https://www.cardmarket.com/en/Magic/Products/Search");
-        url.searchParams.set("searchString", name);
-        return url;
-      }
-    }),
     "magic-madhouse": Object.freeze({
       label: "Magic Madhouse",
       hosts: Object.freeze(["magicmadhouse.co.uk", "www.magicmadhouse.co.uk"]),
@@ -39,15 +30,6 @@
     }
   }
 
-  function catalogueProduct(card) {
-    const url = trustedUrl(card?.purchase_uris?.cardmarket, retailers.cardmarket.hosts);
-    if (!url || !/^\/[a-z]{2}\/Magic\/Products\/Singles\/[^/]+\/[^/]+\/?$/.test(url.pathname)) return null;
-    // A Scryfall-supplied product path is useful without its tracking parameters.
-    url.search = "";
-    url.hash = "";
-    return url;
-  }
-
   function appendAffiliateParameters(url, params) {
     if (!params || Object.getPrototypeOf(params) !== Object.prototype) return false;
     const entries = Object.entries(params);
@@ -60,26 +42,17 @@
 
   function linksFor(card, configured = affiliateParameters) {
     const name = typeof card?.name === "string" ? card.name.trim() : "";
+    if (!name) return [];
     return merchantIds.flatMap(merchant => {
       const retailer = retailers[merchant];
-      const product = merchant === "cardmarket" ? catalogueProduct(card) : null;
-      const url = product || (name && retailer.search(name));
-      if (!url || !trustedUrl(url.href, retailer.hosts)) return [];
+      const url = trustedUrl(retailer.search(name)?.href, retailer.hosts);
+      if (!url) return [];
       const affiliate = appendAffiliateParameters(url, configured?.[merchant]);
-      const label = product ? `View on ${retailer.label}` : `Search ${retailer.label}`;
-      return [{ merchant, href: url.href, label, affiliate }];
+      return [{ merchant, href: url.href, label: `Search ${retailer.label}`, affiliate }];
     });
   }
 
-  function verificationLink(card) {
-    const url = trustedUrl(card?.scryfall_uri, ["scryfall.com", "www.scryfall.com"]);
-    if (!url || !/^\/card\/[a-z0-9]+\/[^/]+(?:\/|$)/i.test(url.pathname)) return null;
-    url.search = "";
-    url.hash = "";
-    return { href: url.href, label: "Verify on Scryfall" };
-  }
-
-  const api = Object.freeze({ retailers, merchantIds, linksFor, verificationLink });
+  const api = Object.freeze({ retailers, merchantIds, linksFor });
   if (typeof module === "object" && module.exports) module.exports = api;
   else root.ManaScoutRetailers = api;
 })(typeof window === "undefined" ? globalThis : window);

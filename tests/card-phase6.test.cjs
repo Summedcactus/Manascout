@@ -38,13 +38,13 @@ test('selected printing keeps artwork internal and its separate source bound to 
   d.document.querySelector = q => d.document.body.querySelector(q);
   d.document.body.innerHTML = '<figure data-guide-reference><a data-guide-reference-link href="?printing=older"><img src="original"></a><figcaption><span data-guide-reference-label>Original</span><a class="guide-reference-source" href="https://scryfall.com/card/trk/142">Source record</a></figcaption><p class="guide-image-error" hidden>Unavailable</p></figure>';
   const origin = 'https://manascout.co.uk';
-  const c = {presentation: {...require('../assets/js/printing-presentation.js'), enhance() {}},
+  const c = {URL, presentation: {...require('../assets/js/printing-presentation.js'), enhance() {}},
     urlState, guidePath: name => urlState.guidePath(name, ['captain-james-t-kirk']),
     window: {location: new URL(origin + '/card/captain-james-t-kirk/'), ManaScoutRetailers: require('../assets/js/retailers.js')},
     document: d.document, guideName: 'Captain James T. Kirk', sameName: (a,b) => a === b,
     img: card => card.image_uris.normal, selectedFinish: () => 'foil', finishLabel: () => 'Foil'};
   const app = read('assets/js/app.js');
-  vm.runInNewContext(app.slice(app.indexOf('  function updateGuideReference('), app.indexOf('  function renderCard(')), c);
+  vm.runInNewContext(app.slice(app.indexOf('  function scryfallSourceUrl('), app.indexOf('  function renderCard(')), c);
   const card = {id:'11111111-1111-4111-8111-111111111111', name: c.guideName, set:'trk', collector_number:'542',
     artist:'Josh Newton', lang:'en', image_uris:{normal:'selected'}, scryfall_uri:'https://scryfall.com/card/trk/542'};
   const art = d.document.body.querySelector('[data-guide-reference-link]');

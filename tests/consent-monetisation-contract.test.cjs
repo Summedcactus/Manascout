@@ -145,7 +145,8 @@ test("Support leaves payments to the exact Ko-fi destination and bounds exit ana
 
 test("privacy distinguishes active consent, disabled ads, disabled analytics and external payment", () => {
   const policy = read("privacy/index.html");
-  for (const text of ["1 December 2026", "uses CookieYes", "Necessary.", "Analytics.", "Advertisement.",
+  assert.match(policy, /Last updated:\s+\d{1,2} [A-Z][a-z]+ \d{4}/);
+  for (const text of ["uses CookieYes", "Necessary.", "Analytics.", "Advertisement.",
     "Ad serving is disabled", "Google Analytics 4 are disabled", "does not collect card numbers"]) {
     assert.ok(policy.includes(text), text);
   }

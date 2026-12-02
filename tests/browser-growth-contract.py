@@ -1,4 +1,4 @@
-"""Check publisher navigation and live retailer actions at mobile and desktop sizes."""
+"""Check internal exploration, separate catalogue evidence and disabled purchases."""
 
 import argparse
 import json
@@ -19,10 +19,8 @@ RETAILER_PRODUCT = "https://www.cardmarket.com/en/Magic/Products/Singles/Alpha/S
 def audit(browser, base, width, artwork, screenshots):
     with browser.new_context(viewport={"width": width, "height": 900}, is_mobile=width <= 430,
                              has_touch=width <= 430, reduced_motion="reduce") as context:
-        # Exercise both the existing sourced product route and the name-search fallback.
-        direct = width >= 768
         card = {**SOL, "scryfall_uri": "https://scryfall.com/card/lea/269/sol-ring"}
-        if direct:
+        if width >= 768:
             card["purchase_uris"] = {"cardmarket": RETAILER_PRODUCT + "?referrer=external-fixture"}
         PRODUCT["install"](context, artwork, [card])
 
@@ -38,17 +36,23 @@ def audit(browser, base, width, artwork, screenshots):
 
         context.route("https://api.scryfall.com/**", exact_sol)
         page = context.new_page()
-        errors, provider_calls = [], []
+        errors, provider_calls, retailer_calls, research_calls = [], [], [], []
         page.on("pageerror", lambda error: errors.append(str(error)))
 
         def observe(request):
             host = urlsplit(request.url).hostname or ""
+            if host.removeprefix("www.") in ("cardmarket.com", "magicmadhouse.co.uk", "chaoscards.co.uk"):
+                retailer_calls.append(request.url)
             if host in ("plausible.io", "www.googletagmanager.com", "google-analytics.com") or host.endswith(
                 (".google-analytics.com", ".googlesyndication.com", ".doubleclick.net")
             ):
                 provider_calls.append(request.url)
 
-        page.on("request", observe)
+        context.on("request", observe)
+        def citation(route):
+            research_calls.append(route.request.url)
+            route.fulfill(body="Sol Ring catalogue evidence")
+        context.route("https://scryfall.com/**", citation)
 
         def visit(path):
             page.goto(base + path)
@@ -69,6 +73,7 @@ def audit(browser, base, width, artwork, screenshots):
         expect(heading).to_be_focused()
         expect(page.get_by_role("link", name="report it through Contact")).to_have_attribute("href", "/contact/")
         expect(page.get_by_role("heading", name="Retailer links and affiliate disclosure")).to_be_visible()
+        expect(page.get_by_text("Retailer purchase links are currently disabled.", exact=False)).to_be_visible()
         PRODUCT["no_overflow"](page, width)
 
         visit("/card/")
@@ -98,50 +103,42 @@ def audit(browser, base, width, artwork, screenshots):
         expect(page.get_by_role("table", name="Printing catalogue records")).to_be_visible()
         details = page.locator("#ms-card-information").get_by_text("Collector information", exact=True)
         details.press("Enter")
-        merchant = page.get_by_role("link", name="View on Cardmarket" if direct else "Search Cardmarket", exact=True)
-        expect(merchant).to_be_visible()
-        target = urlsplit(merchant.get_attribute("href"))
-        assert target.hostname == "www.cardmarket.com"
-        if direct:
-            assert merchant.get_attribute("href") == RETAILER_PRODUCT
-        else:
-            assert target.path == "/en/Magic/Products/Search"
-            assert parse_qs(target.query) == {"searchString": ["Sol Ring"]}
-        expect(merchant).to_have_attribute("rel", "noopener noreferrer")
+        expect(page.locator('[data-ms-merchant], .marketplace-links, a[href*="cardmarket.com"]')).to_have_count(0)
+        expect(page.get_by_text("Purchase options", exact=True)).to_have_count(0)
         verification = page.get_by_role("link", name="Verify on Scryfall", exact=True)
         expect(verification).to_be_hidden()
         page.locator("#ms-card-information").get_by_text("Catalogue source", exact=True).press("Enter")
         expect(verification).to_be_visible()
         assert urlsplit(verification.get_attribute("href")).hostname == "scryfall.com"
         assert verification.get_attribute("data-ms-merchant") is None
-        assert page.get_by_role("link", name="Search Magic Madhouse").count() == 0
-        assert page.get_by_role("link", name="Search Chaos Cards").count() == 0
         PRODUCT["no_overflow"](page, width)
+        assert not research_calls
+        if screenshots and width in (390, 1440):
+            page.locator("#ms-card-information").evaluate("""node =>
+                window.scrollTo({top: window.scrollY + node.getBoundingClientRect().top - 80, behavior: 'instant'})""")
+            page.screenshot(path=screenshots / f"catalogue-source-{width}.png")
 
-        # Observe analytics-bound arguments without opening an external retailer window.
         page.evaluate("""() => {
-          window.merchantFixture = [];
+          window.merchantFixture = 0;
           window.ManaScoutAnalytics = {
             ...window.ManaScoutAnalytics,
-            trackMerchantExit: event => window.merchantFixture.push(event)
+            trackMerchantExit: () => window.merchantFixture++
           };
-          document.addEventListener("click", event => {
-            if (event.target.closest("a[data-ms-merchant]")) event.preventDefault();
-          });
         }""")
-        merchant.press("Enter")
-        tracked = page.evaluate("window.merchantFixture")
-        assert tracked == [{
-            "merchant": "cardmarket", "guide": "none", "printingId": SOL["id"], "finish": "nonfoil"
-        }], (width, tracked)
+        with context.expect_page() as tab:
+            verification.press("Enter")
+        expect(tab.value.get_by_text("Sol Ring catalogue evidence")).to_be_visible()
+        tab.value.close()
+        assert research_calls == ["https://scryfall.com/card/lea/269/sol-ring"]
+        assert not page.evaluate("window.merchantFixture")
 
         page.locator("#card-details [data-build-deck]").click()
         page.wait_for_url(f"{base}/deck/**")
         expect(page.locator("#card-preview[open] #preview-id")).to_have_text(SOL["id"])
         expect(page.locator('link[rel="canonical"]')).to_have_attribute("href", "https://manascout.co.uk/deck/")
         PRODUCT["no_overflow"](page, width)
-        assert not provider_calls and not errors, (provider_calls, errors)
-        print(f"PASS {width}px homepage, About, archive, four guides, Search, retailer keyboard action and Deck handoff", flush=True)
+        assert not provider_calls and not errors and not retailer_calls, (provider_calls, errors, retailer_calls)
+        print(f"PASS {width}px homepage, About, archive, four guides, Search, research-only keyboard link and Deck handoff", flush=True)
 
 
 def main():

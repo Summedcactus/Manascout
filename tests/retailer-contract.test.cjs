@@ -2,60 +2,43 @@ const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
 const vm = require("node:vm");
-const { retailers, merchantIds, linksFor, verificationLink } = require("../assets/js/retailers.js");
-const { createTracker, createGA4Adapter, createPlausibleAdapter } = require("../assets/js/analytics.js");
+const { retailers, merchantIds, linksFor } = require("../assets/js/retailers.js");
+const productionAnalytics = require("../assets/js/analytics.js");
+
+// Keep the opt-in analytics schema covered with an isolated merchant allowlist.
+const analyticsModule = { exports: {} };
+const loadAnalytics = vm.runInThisContext(
+  "(function(module, require) { " + readFileSync("assets/js/analytics.js", "utf8") + "\n})"
+);
+loadAnalytics(analyticsModule, path => path === "./retailers.js"
+  ? { merchantIds: ["fixture-retailer"] } : require("../assets/js/" + path));
+const { createTracker, createGA4Adapter, createPlausibleAdapter } = analyticsModule.exports;
 
 const origin = "https://manascout.co.uk";
-const product = "https://www.cardmarket.com/en/Magic/Products/Singles/Revised/Sol-Ring";
-const card = { name: "Sol Ring", purchase_uris: { cardmarket: product + "?referrer=third-party&aff=unexpected" } };
 const id = "c4300d24-1cae-4dd5-be7e-38cc677cf5bd";
-const input = { merchant: "cardmarket", guide: "sol-ring", printingId: id, finish: "nonfoil" };
+const input = { merchant: "fixture-retailer", guide: "sol-ring", printingId: id, finish: "nonfoil" };
 
-test("a safe incoming catalogue link retains the retailer product path without tracking or an exact-match claim", () => {
-  assert.deepEqual(linksFor(card), [{
-    merchant: "cardmarket", label: "View on Cardmarket", href: product, affiliate: false
-  }]);
-  assert.deepEqual(merchantIds, ["cardmarket"]);
+test("unverified retailers and removed marketplace never create a purchase or affiliate action", () => {
+  assert.deepEqual(merchantIds, []);
+  assert.equal(Object.hasOwn(retailers, "cardmarket"), false);
   assert.equal(retailers["magic-madhouse"].search, null);
   assert.equal(retailers["chaos-cards"].search, null);
-});
-
-test("unsafe source URLs fall back to an encoded name search on the allowed Cardmarket hostname", () => {
-  const name = 'A "quoted" card & finish';
-  for (const address of [
-    "javascript:alert(1)", "data:text/html", "http://www.cardmarket.com/one",
-    "https://www.cardmarket.com.example.org/one", "https://www.cardmarket.com:444/one",
-    "https://user:pw@www.cardmarket.com/one", "https://www.cardmarket.com/Redirect",
-    "https://www.cardmarket.com\\@bad.example/one"
-  ]) {
-    const [link] = linksFor({ name, purchase_uris: { cardmarket: address } });
-    const url = new URL(link.href);
-    assert.equal(url.origin, "https://www.cardmarket.com");
-    assert.equal(url.pathname, "/en/Magic/Products/Search");
-    assert.equal(url.searchParams.get("searchString"), name);
-    assert.equal(link.label, "Search Cardmarket");
-    assert.equal(link.affiliate, false);
+  for (const uri of ["https://www.cardmarket.com/en/Magic/Products/Singles/Revised/Sol-Ring",
+    "https://magicmadhouse.co.uk/example", "https://www.chaoscards.co.uk/example",
+    "javascript:alert(1)", undefined]) {
+    const card = { name: 'A "quoted" card & finish', purchase_uris: { cardmarket: uri, retailer: uri } };
+    assert.deepEqual(linksFor(card, { cardmarket: { ref: "test-only" } }), []);
   }
   assert.deepEqual(linksFor({}), []);
 });
 
-test("only explicit valid affiliate parameters attach and they cannot replace the card-name query", () => {
-  const [plain] = linksFor({ name: "Sol Ring" });
-  assert.deepEqual([...new URL(plain.href).searchParams.keys()], ["searchString"]);
-  const [configured] = linksFor({ name: "Sol Ring" }, { cardmarket: { ref: "test-only" } });
-  assert.equal(new URL(configured.href).searchParams.get("ref"), "test-only");
-  assert.equal(configured.affiliate, true);
-  for (const params of [{ searchString: "Different" }, { ref: "https://example.org" }]) {
-    assert.deepEqual(linksFor({ name: "Sol Ring" }, { cardmarket: params }), [plain]);
+test("current merchant allowlist rejects all known retailers even with analytics consent", () => {
+  let calls = 0;
+  const tracker = productionAnalytics.createTracker({ adapter: () => calls++ });
+  for (const merchant of ["cardmarket", "magic-madhouse", "chaos-cards", "scryfall", "fixture-retailer"]) {
+    assert.equal(tracker.trackMerchantExit({ ...input, merchant }), false);
   }
-});
-
-test("Scryfall is a separate verification action with no merchant identity", () => {
-  const source = "https://scryfall.com/card/lea/269/sol-ring";
-  assert.deepEqual(verificationLink({ scryfall_uri: source + "?utm_source=api#other" }),
-    { href: source, label: "Verify on Scryfall" });
-  assert.equal(verificationLink({ scryfall_uri: "https://scryfall.com.example.org/card/lea/269" }), null);
-  assert.equal(verificationLink({ scryfall_uri: "data:text/html,invalid" }), null);
+  assert.equal(calls, 0);
 });
 
 test("merchant exit is shared with Plausible and only projects configured merchant and bounded properties", () => {
@@ -70,9 +53,9 @@ test("merchant exit is shared with Plausible and only projects configured mercha
   assert.equal(tracker.trackMerchantExit(input), true);
   assert.deepEqual(requests[0], { url: "https://plausible.io/api/event", body: {
     domain: "manascout.co.uk", name: "Merchant Exit", url: origin + "/card/sol-ring/",
-    props: { merchant: "cardmarket", guide: "sol-ring", exact_printing: true, finish: "nonfoil" }
+    props: { merchant: "fixture-retailer", guide: "sol-ring", exact_printing: true, finish: "nonfoil" }
   } });
-  for (const merchant of ["magic-madhouse", "chaos-cards", "scryfall", "unknown"]) {
+  for (const merchant of ["cardmarket", "magic-madhouse", "chaos-cards", "scryfall", "unknown"]) {
     assert.equal(tracker.trackMerchantExit({ ...input, merchant }), false);
   }
   assert.equal(tracker.trackMerchantExit({ ...input, printingId: "private card text" }), false);
@@ -124,7 +107,7 @@ test("consented GA4 receives canonical identity and validated fields and stops o
   assert.deepEqual(commands, [
     ["config", testId, { ...identity, send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false }],
     ["event", "page_view", { ...identity, send_to: testId }],
-    ["event", "merchant_exit", { ...identity, send_to: testId, merchant: "cardmarket", guide: "sol-ring", exact_printing: true, finish: "nonfoil" }]
+    ["event", "merchant_exit", { ...identity, send_to: testId, merchant: "fixture-retailer", guide: "sol-ring", exact_printing: true, finish: "nonfoil" }]
   ]);
   environment.location.pathname = "/about/";
   assert.equal(adapter.pageview(), false);

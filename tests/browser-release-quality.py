@@ -2,7 +2,6 @@
 import argparse
 from datetime import datetime, timezone
 from pathlib import Path
-import re
 import runpy
 from urllib.parse import parse_qs, urlencode, urlsplit
 
@@ -20,7 +19,8 @@ WHEN = datetime(2026, 12, 1, 16, tzinfo=timezone.utc)
 
 # Keep verified printing identities and finishes. Synthetic prices isolate the pricing policies.
 BASE = {**SPOCK[0], "prices": {"eur": "4.00", "usd": "5.00", "eur_foil": "90.00", "usd_foil": "80.00"}}
-ALTERNATE = {**SPOCK[1], "prices": {"eur": "40.00", "usd": "50.00", "eur_foil": None, "usd_foil": "3.00"}}
+ALTERNATE = {**SPOCK[1], "prices": {"eur": "40.00", "usd": "50.00", "eur_foil": None, "usd_foil": "3.00"},
+             "purchase_uris": {"cardmarket": "https://www.cardmarket.com/en/Magic/Products/Singles/Star-Trek/Mr-Spock"}}
 SURGE = {**SPOCK[3], "prices": {"eur": "3.00", "usd": "0", "eur_foil": "20.00", "usd_foil": "30.00"}}
 OTHER = [{**card, "prices": {}} for card in [SPOCK[2], SPOCK[4]]]
 CARDS = [BASE, ALTERNATE, SURGE, *OTHER, ALPHA]
@@ -244,14 +244,17 @@ def visitor_journey(browser, args, width):
         expect(page.locator(".cmp-grid article")).to_have_count(2)
         expect(page.locator(".cmp-status")).to_contain_text("restored after Deck Studio")
         page.locator("#ms-card-information").get_by_text("Collector information", exact=True).click()
-        retailer = page.get_by_role("link", name=re.compile(r"^(Search Cardmarket|View on Cardmarket)$"))
-        expect(retailer).to_be_visible()
-        assert urlsplit(retailer.get_attribute("href")).hostname == "www.cardmarket.com"
-        context.route("https://www.cardmarket.com/**", lambda route: route.fulfill(status=503, body="Retailer unavailable"))
+        expect(page.locator('a[href*="cardmarket.com"], [data-ms-merchant], .marketplace-links')).to_have_count(0)
+        expect(page.get_by_text("Purchase options", exact=True)).to_have_count(0)
+        page.locator("#ms-card-information").get_by_text("Catalogue source", exact=True).press("Enter")
+        source = page.get_by_role("link", name="Verify on Scryfall", exact=True)
+        expect(source).to_be_visible()
+        expect(source).to_have_attribute("href", ALTERNATE["scryfall_uri"].split("?", 1)[0])
+        context.route("https://scryfall.com/**", lambda route: route.fulfill(status=503, body="Catalogue source unavailable"))
         with context.expect_page() as tab:
-            retailer.click()
+            source.press("Enter")
         destination = tab.value
-        expect(destination.get_by_text("Retailer unavailable")).to_be_visible()
+        expect(destination.get_by_text("Catalogue source unavailable")).to_be_visible()
         destination.close()
         selected(page, ALTERNATE, "foil")
         expect(page.locator(".cmp-grid article")).to_have_count(2)
@@ -267,7 +270,7 @@ def visitor_journey(browser, args, width):
                 }));
             }""")
             page.screenshot(path=args.screenshots / f"returned-comparison-{width}.png")
-        print(f"PASS {width}px direct guide, artwork, finish, comparison, Deck reload and return, retailer outage", flush=True)
+        print(f"PASS {width}px direct guide, exact finish, comparison, Deck return, disabled purchases and source outage", flush=True)
 
 
 def initial_html(browser, args):

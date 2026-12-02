@@ -47,7 +47,7 @@ for (const [slug, guide] of Object.entries(evidence)) {
   });
 }
 
-test("the ongoing CTR experiment preserves the eight guide pages and both controls", () => {
+test("the ongoing CTR experiment preserves editorial content and approved navigation on all ten pages", () => {
   for (const slug of Object.keys(cohort)) {
     const page = read(slug === "home" ? "index.html" : `card/${slug}/index.html`)
       .replace('<script id="cookieyes" type="text/javascript" async ', '<script id="cookieyes" type="text/javascript" ')
