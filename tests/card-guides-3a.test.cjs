@@ -1,3 +1,4 @@
+const exactNavigation = require('./helpers/exact-navigation.cjs');
 const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const guideCount = require("../data/guides.json").length;
@@ -41,7 +42,7 @@ for(const slug of slugs){
  test(`${name}: independently scoped shortlist, artists and finish records agree with research ledger`,()=>{
   const rows=[...html.match(/<tbody>([^]*?)<\/tbody>/)[1].matchAll(/<tr>([^]*?)<\/tr>/g)].map(x=>x[1]);assert.equal(rows.length,count);assert.equal(g.records.length,count);
   for(const [i,r] of g.records.entries()){
-   assert.ok(rows[i].includes(`https://scryfall.com/card/${r.code.toLowerCase()}/${r.number}`));assert.ok(plain(rows[i]).includes(r.artist));assert.ok(plain(rows[i]).includes(r.finish));assert.ok(plain(rows[i]).includes(r.art));assert.ok(graph(html).find(x=>x['@type']==='Article').citation.includes(r.source));
+   exactNavigation.linkedPrinting(rows[i], `/card/${slug}/`, r.code, r.number);assert.ok(plain(rows[i]).includes(r.artist));assert.ok(plain(rows[i]).includes(r.finish));assert.ok(plain(rows[i]).includes(r.art));assert.ok(graph(html).find(x=>x['@type']==='Article').citation.includes(r.source));
   }
   for(const key of ['quick','rules','history','shortlist','art','foil','choice','pick','printings','related','sources'])assert.ok(html.includes(`id="${slug}-${key}-heading"`));
   assert.match(html,/<div class="table-wrap" role="region"[^>]+tabindex="0">/);assert.match(html,/<caption>/);assert.match(html,/<th scope="row">/);assert.match(html,/guide-editorial\.css\?v=1/);assert.match(html,/class="guide-jump-links"/);assert.match(html,/class="guide-sources"/);
@@ -94,9 +95,9 @@ test('Guide catalogue, directory ItemList, registry, canonical URLs and sitemap 
 });
 test('new registry entries use actual shared guide link and exact-printing/finish handoff helpers',()=>{
  const GUIDE_SLUGS=new Set(require("../assets/js/guide-catalogue.js").slugs);
- const slug=s=>s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
- const code=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace('));
- for(const key of slugs.slice(0,4)){const name=expected[key][0];for(const pathname of ['/','/?q='+encodeURIComponent(name),`/card/${key}/`]){const c={GUIDE_SLUGS,window:{location:{pathname}},URLSearchParams,slug,esc,selectedFinish:()=> 'foil'};vm.createContext(c);vm.runInContext(code,c);const card={name,id:'11111111-1111-4111-8111-111111111111'};if(pathname.startsWith('/card/'))assert.equal(c.guideLink(card),'');else assert.ok(c.guideLink(card).includes(`/card/${key}/`));const href=c.deckLink(card).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),url=new URL(href,'https://manascout.co.uk');assert.equal(url.searchParams.get('printing'),card.id);assert.equal(url.searchParams.get('finish'),'foil');assert.equal(url.searchParams.get('card'),name);assert.equal(url.searchParams.get('guide'),`/card/${key}/`);}}
+ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+ const code=app.slice(app.indexOf('  function guideLink('),app.indexOf('  function retailerActions('));
+ for(const key of slugs.slice(0,4)){const name=expected[key][0];for(const pathname of ['/','/?q='+encodeURIComponent(name),`/card/${key}/`]){const c={...exactNavigation.context(pathname),URLSearchParams,esc,selectedFinish:()=> 'foil'};vm.createContext(c);vm.runInContext(code,c);const card={name,id:'11111111-1111-4111-8111-111111111111'};if(pathname.startsWith('/card/'))assert.equal(c.guideLink(card),'');else assert.ok(c.guideLink(card).includes(`/card/${key}/`));const href=c.deckLink(card).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),url=new URL(href,'https://manascout.co.uk');assert.equal(url.searchParams.get('printing'),card.id);assert.equal(url.searchParams.get('finish'),'foil');assert.equal(url.searchParams.get('card'),name);assert.equal(url.searchParams.get('guide'),`/card/${key}/`);}}
 });
 test('all ten headers retain working search toggle, submit, Escape and focus restoration',async()=>{
  const {dom}=require('./helpers/card-dom.cjs');for(const slug of slugs){const d=dom();const make=(tag,id)=>{const x=new d.Element(tag);x.setAttribute('id',id);d.document.body.append(x);return x;};const toggle=make('button','guide-search-toggle'),panel=make('div','guide-search-panel'),form=make('form','guide-search-form'),input=make('input','guide-card-search');panel.hidden=true;const window={setTimeout:fn=>fn(),location:{href:''}},c={document:d.document,window,encodeURIComponent};vm.createContext(c);const code=[...read(`card/${slug}/index.html`).matchAll(/<script>([^]*?)<\/script>/g)].at(-1)[1];vm.runInContext(code,c);await toggle.emit('click');assert.equal(panel.hidden,false);assert.equal(d.document.activeElement,input);input.value=expected[slug][0];await form.emit('submit');assert.equal(window.location.href,'/?q='+encodeURIComponent(input.value));for(const fn of d.document.listeners.keydown)fn({key:'Escape'});assert.equal(panel.hidden,true);assert.equal(d.document.activeElement,toggle);}

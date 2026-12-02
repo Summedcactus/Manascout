@@ -1,3 +1,4 @@
+const exactNavigation = require('./helpers/exact-navigation.cjs');
 const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
 const guideCount = require("../data/guides.json").length;
@@ -35,7 +36,7 @@ for(const slug of slugs){
  });
  test(`${c.name}: one exact static image, useful alt, failure path and shared explorer remain`,()=>{
   const imageBlock=html.match(/<figure class="guide-static-art"[^>]*>[\s\S]*?<\/figure>/)[0],imgs=[...imageBlock.matchAll(/<img\b[^>]*>/g)];assert.equal(imgs.length,1);const image=slug==="sol-ring"?require("./fixtures/phase10-printings.json")[5].image_uris.normal:c.image;assert.ok(imgs[0][0].includes(`src="${image}"`));assert.match(imgs[0][0],/alt="[^"—]+ — [A-Z0-9]+ #[^",]+, illustrated by [^"]+"/);assert.match(imgs[0][0],/width="488" height="680"/);assert.match(html,/guide-image-error/);assert.ok(html.includes(`property="og:image" content="${image}"`));assert.ok(html.includes(`name="twitter:image" content="${image}"`));
-  for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);assert.ok(html.indexOf('/assets/js/app.js?v=seo-ctr1')<html.indexOf('/assets/js/card-page.js'));assert.match(html,/(?:animation|shimmer) is illustrative/);assert.match(html,/<noscript\b/);assert.match(html,/scryfall.com\/card\//);assert.match(html,/Cardmarket/);
+  for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);assert.ok(html.indexOf('/assets/js/app.js?v=seo-ctr1')<html.indexOf('/assets/js/card-page.js'));assert.match(html,/(?:animation|shimmer) is illustrative/);assert.match(html,/<noscript\b/);assert.match(html,/scryfall.com\/card\//);assert.doesNotMatch(html,/Cardmarket/);
  });
  test(`${c.name}: exact catalogue sources and contextual internal destinations exist`,()=>{
   const article=ld.find(n=>n['@type']==='Article');for(const source of c.sources){assert.ok(article.citation.includes(source),source);assert.ok(html.includes(`href="${source}"`),source);}assert.ok(html.includes('datetime="'+day+'"'));
@@ -74,7 +75,7 @@ test('registry cache refresh is loaded by the homepage and all eight explorer gu
 test('new guide names resolve through the existing shared exact-name search and guide/deck handoff',async()=>{
  const app=read('assets/js/app.js'),registry=new Set(require("../assets/js/guide-catalogue.js").slugs);for(const [slug,card]of Object.entries(ledger.new_guides)){
   const calls=[],c={API:'https://api.scryfall.com',encodeURIComponent,getScryfall:async u=>{calls.push(u);return{name:card.name};}};vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  async function namedCard('),app.indexOf('  async function cardId(')),c);assert.equal((await c.namedCard(card.name)).name,card.name);assert.equal(new URL(calls[0]).searchParams.get('exact'),card.name);
-  Object.assign(c,{GUIDE_SLUGS:registry,window:{location:{pathname:'/'}},URLSearchParams,slug:s=>s.toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9]+/g,'-'),esc:s=>s,selectedFinish:()=> 'foil'});vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function marketplace(')),c);const record={name:card.name,id:'11111111-1111-4111-8111-111111111111'};assert.ok(c.guideLink(record).includes('/card/'+slug+'/'));const url=new URL(c.deckLink(record).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),host);assert.equal(url.searchParams.get('printing'),record.id);assert.equal(url.searchParams.get('finish'),'foil');
+  Object.assign(c,{...exactNavigation.context(),URLSearchParams,esc:s=>s,selectedFinish:()=> 'foil'});vm.runInContext(app.slice(app.indexOf('  function guideLink('),app.indexOf('  function retailerActions(')),c);const record={name:card.name,id:'11111111-1111-4111-8111-111111111111'};assert.ok(c.guideLink(record).includes('/card/'+slug+'/'));const url=new URL(c.deckLink(record).match(/href="([^"]+)"/)[1].replace(/&amp;/g,'&'),host);assert.equal(url.searchParams.get('printing'),record.id);assert.equal(url.searchParams.get('finish'),'foil');
  }
 });
 

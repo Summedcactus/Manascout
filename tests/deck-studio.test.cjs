@@ -65,7 +65,13 @@ test('untrusted image, source and guide URLs are rejected', () => {
     const m = data.normaliseCard(record({ image_uris: { normal: url }, scryfall_uri: url }), { ...selected, guide: 'https://evil.example' });
     assert.deepEqual(m.images, []); assert.equal(m.sourceUrl, ''); assert.equal(m.guide, '');
   }
-  assert.equal(data.normaliseCard(record({ name: "Urza's Fixture" }), { ...selected, guide: '/card/urzas-fixture/' }).guide, '/card/urzas-fixture/');
+  assert.equal(data.normaliseCard(record({ name: "Urza's Fixture" }), { ...selected, cardName: "Urza’s Fixture", guide: '/card/urzas-fixture/' }).guide, '/card/urzas-fixture/');
+});
+
+test('Deck handoff rejects a conflicting card name and supports explicit printed names', async () => {
+  assert.throws(() => data.parseSelection('?printing=&finish=nonfoil'), data.SelectionError);
+  await assert.rejects(data.fetchPrinting({ ...selected, cardName: 'Another card' }, { fetchImpl: async () => response() }), /do not match/);
+  assert.equal(data.normaliseCard(record({ flavor_name: 'Variant Name' }), { ...selected, cardName: 'Variant Name' }).id, id);
 });
 
 test('one exact GET, no search fallback or automatic retry', async () => {
@@ -96,18 +102,17 @@ test('timeout aborts the request and offers a user-triggered retry', async () =>
 
 function rendererContext(card, pathname) {
   const source = fs.readFileSync(path.join(root, 'assets/js/app.js'), 'utf8');
-  const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function marketplace('));
+  const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function retailerActions('));
   const render = source.slice(source.indexOf('  function renderCard('), source.indexOf('  /* ========================================\n     CURRENCY AND PRICE DATA'));
-  const registry = new Set(require("../assets/js/guide-catalogue.js").slugs);
   const blank = () => '';
   const information = { innerHTML: "" };
-  const c = { card, URLSearchParams, GUIDE_SLUGS: registry, window: { location: { pathname } },
+  const c = { card, URLSearchParams, ...require("./helpers/exact-navigation.cjs").context(pathname),
     $: () => information, information, ui: { details: { innerHTML: "" }, printings: { closest: () => ({}) } },
     currentCard: null, currentPick: false, updateGuideReference: blank, slug: x => x.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
     esc: x => String(x ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'),
     document: {body:{dataset:{}}}, presentation: require("../assets/js/printing-presentation.js"), guideDifferences: blank, selectedPrice: blank, showingExactResults: false,
     selectedFinish: c => c.testFinish, previewImage: blank, finishSelector: blank, activatePreview: blank, stat: blank, pretty: blank, finishText: blank, finishLabel: blank,
-    treatmentText: blank, legalFormats: blank, oracleHtml: blank, guideLink: blank, marketplace: blank, announce: blank, LANGS: {}, safe: blank };
+    treatmentText: blank, legalFormats: blank, oracleHtml: blank, guideLink: blank, retailerActions: blank, catalogueEvidence: blank, announce: blank, LANGS: {}, safe: blank };
   vm.createContext(c); vm.runInContext(deckLink + render + '\nrenderCard(card);', c); return c;
 }
 

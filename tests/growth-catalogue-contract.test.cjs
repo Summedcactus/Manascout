@@ -12,6 +12,8 @@ const evidence = require("../docs/research/growth-31-printings.json").guides;
 const audit = require("../docs/research/growth-31-guide-audit.json");
 const similarity = require("../docs/research/growth-31-similarity.json");
 const cohort = require("./fixtures/ctr-editorial-2026-11.json");
+const navigation = require("./fixtures/ctr-navigation-2026-12.json");
+const hash = text => createHash("sha256").update(text).digest("hex");
 const allGuideHTML = guides.map(guide => read(`card/${guide.slug}/index.html`));
 const resource = slug => `https://manascout.co.uk/card/${slug}/`;
 
@@ -45,12 +47,20 @@ for (const [slug, guide] of Object.entries(evidence)) {
   });
 }
 
-test("the ongoing CTR experiment preserves the eight guide pages and both controls", () => {
-  for (const [slug, expected] of Object.entries(cohort)) {
+test("the ongoing CTR experiment preserves editorial content and approved navigation on all ten pages", () => {
+  for (const slug of Object.keys(cohort)) {
     const page = read(slug === "home" ? "index.html" : `card/${slug}/index.html`)
+      .replace('<script id="cookieyes" type="text/javascript" async ', '<script id="cookieyes" type="text/javascript" ')
+      .replace('\n  <script defer src="/assets/js/cookie-settings.js"></script>', '')
       .replace(/(['"])\/assets\/([^?'"\s]+)\?[^'"]+\1/g, "$1/assets/$2$1");
     const content = page.slice(page.indexOf("<head>"), page.lastIndexOf(slug === "home" ? "</head>" : "</main>"));
-    assert.equal(createHash("sha256").update(content).digest("hex"), expected, slug);
+    const reviewed = navigation[slug];
+    const originalCopy = content.replace(/<a\b[^>]*>/g, "<a>")
+      .replace(/(?:Check this exact catalogue record|Inspect this printing)/g, "[exact action]")
+      .replace(/(?:View this printing on Scryfall|(?:Scryfall|MTG\.wtf) catalogue source)/g, "[exact source]");
+    assert.equal(hash(page.match(/<head>[\s\S]*?<\/head>/)[0]), reviewed.head, slug);
+    assert.equal(hash(originalCopy), reviewed.originalCopy, slug);
+    assert.equal(hash(content), reviewed.approvedFull, slug);
   }
 });
 

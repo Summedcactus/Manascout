@@ -64,6 +64,7 @@ test("Week 009 refresh checks the exact catalogue profile and keeps the static f
   const image = new Element("img");
   const source = readFileSync("assets/js/scoutboard.js", "utf8");
   const context = vm.createContext({
+    urlState: require("../assets/js/url-state.js"),
     presentation: {...require("../assets/js/printing-presentation.js"),enhance(){}},
     weekly, URLSearchParams, API: "https://api.scryfall.com", weeklyImage: image,
     weeklyPrinting: new Element("p"), weeklyLink: new Element("a"),

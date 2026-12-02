@@ -5,6 +5,7 @@
 
   const { origin: API, get: getScryfall, searchPageUrl: printingSearchUrl } = window.ManaScoutScryfall;
   const urlState = window.ManaScoutURLState;
+  const guidePath = name => urlState.guidePath(name, window.ManaScoutGuideCatalogue?.slugs);
   const FX = "https://api.frankfurter.dev/v2/rate";
   const $ = id => document.getElementById(id);
 
@@ -20,8 +21,6 @@
   const guideName =
     document.body?.dataset?.cardName?.trim() || "";
 
-  const GUIDE_SLUGS = new Set(window.ManaScoutGuideCatalogue?.slugs || []);
-
   const presentation = window.ManaScoutPrinting;
   const LANGS = presentation.languages;
 
@@ -34,7 +33,7 @@
   let suggestTimer = 0;
   let generation = 0;
   let activeSuggestion = -1;
-  let fxPromise = null;
+  const fxRates = new Map();
   let currentCard = null;
   let currentPick = false;
   let archive = null;
@@ -81,14 +80,6 @@
     }
   };
 
-  const slug = x =>
-    norm(x)
-      .normalize("NFD")
-      .replace(/\p{M}/gu, "")
-      .replace(/['’]/g, "")
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-|-$/g, "");
-
   const img = (c, size = "normal") =>
     safe(
       c?.image_uris?.[size] ||
@@ -100,13 +91,6 @@
 
   const has = (c, finish) =>
     (c?.finishes || []).includes(finish);
-
-  const number = x =>
-    x == null || x === ""
-      ? null
-      : Number.isFinite(Number(x))
-        ? Number(x)
-        : null;
 
   const paper = c =>
     Array.isArray(c?.games) && c.games.includes("paper");
@@ -177,8 +161,7 @@
     document.querySelector('meta[name="robots"]')?.setAttribute("content", utility ? "noindex,follow" : "index,follow,max-image-preview:large");
   }
 
-  function startUrl(query, printingId, replace = false) {
-    const { finish } = urlState.parse(window.location.search);
+  function startUrl(query, printingId, finish, replace = false) {
     setSelectionUrl(urlState.selectionUrl(window.location.href, { query, printingId, finish, guideName }), replace);
   }
 
@@ -280,11 +263,14 @@
     announce("home");
   }
 
-  function guideFallback(message) {
+  function guideFallback(message, failed = false) {
     const fallback = guideName && ui.details?.querySelector("[data-guide-static]");
     if (!fallback) return false;
     const status = fallback.querySelector("[data-static-status]");
-    if (status) status.textContent = message;
+    if (status) {
+      status.textContent = message;
+      status.setAttribute("data-guide-live-error", String(failed));
+    }
     return true;
   }
 
@@ -306,8 +292,11 @@
     }
   }
 
-  function errorState(message) {
-    if (ui.details && !guideFallback(message + " The researched printing reference remains below.")) {
+  function errorState(message, retry) {
+    currentCard = null;
+    currentPick = false;
+    $("ms-card-information")?.remove();
+    if (ui.details && !guideFallback(message + " The researched printing reference remains available.", true)) {
       disposePreview();
       ui.details.innerHTML = `
         <div
@@ -317,6 +306,15 @@
           ${esc(message)}
         </div>
       `;
+    }
+    ui.details?.querySelector("[data-retry-exact]")?.remove();
+    if (retry && ui.details) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.retryExact = "";
+      button.textContent = "Retry this printing";
+      button.addEventListener("click", retry);
+      ui.details.append(button);
     }
 
     if (ui.status) {
@@ -427,8 +425,18 @@
     const session = { host, id: card.id, controller: new AbortController(), side: 0, ready: false, faces: reversibleFaces(card) };
     previewSession = session;
     const images = [...host.querySelectorAll(".ms-card-face img")], button = host.querySelector("[data-ms-flip]"), status = host.querySelector(".ms-face-status");
+    const artStatus = ui.details.querySelector("[data-ms-art-status]");
     const active = () => previewSession === session && host.isConnected;
-    if (images[0]) imageReady(images[0], session.controller.signal).then(() => { if (active()) host.dataset.msImageReady = "true"; }).catch(() => { if (active()) { host.dataset.msImageReady = "false"; showAction("Artwork could not load. The exact printing and card details remain available."); if (status) status.textContent = "Front artwork is unavailable; card details remain accessible."; } });
+    if (images[0]) imageReady(images[0], session.controller.signal).then(() => {
+      if (active()) host.dataset.msImageReady = "true";
+    }).catch(() => {
+      if (!active()) return;
+      host.dataset.msImageReady = "false";
+      if (artStatus) {
+        artStatus.hidden = false;
+        artStatus.textContent = "Artwork could not load. The exact printing remains selected. Reload this page to try the image again.";
+      }
+    });
     if (button && images.length === 2) Promise.all(images.map(image => imageReady(image, session.controller.signal))).then(() => {
       if (!active()) return;
       session.ready = true; button.disabled = false;
@@ -518,22 +526,14 @@
   }
 
   function guideLink(card) {
-    const path =
-      slug(card?.name?.split(" // ")[0]);
-
-    if (
-      !GUIDE_SLUGS.has(path) ||
-      window.location.pathname.replace(
-        /\/+$/,
-        ""
-      ) === `/card/${path}`
-    ) {
-      return "";
-    }
+    const path = guidePath(card?.name);
+    if (!path || window.location.pathname === path) return "";
+    const url = urlState.inspectionUrl(window.location.href, card, selectedFinish(card), path);
+    if (!url) return "";
 
     return `
       <div class="manascout-guide-link">
-        <a href="/card/${esc(path)}/${card?.id ? `?${esc(new URLSearchParams({printing: card.id, finish: selectedFinish(card)}).toString())}` : ""}">
+        <a href="${esc(url.pathname + url.search + url.hash)}">
           ◇ View this printing in the guide →
         </a>
       </div>
@@ -542,14 +542,14 @@
 
   function deckLink(card) {
     if (!card?.id) return "";
-    const path = slug(card.name?.split(" // ")[0]);
+    const path = guidePath(card.name);
     const query = new URLSearchParams({
       card: card.name || "",
       printing: card.id,
       finish: selectedFinish(card),
       source: window.location?.pathname?.startsWith("/card/") ? "guide" : "home"
     });
-    if (GUIDE_SLUGS.has(path)) query.set("guide", `/card/${path}/`);
+    if (path) query.set("guide", path);
     return `
       <div class="manascout-guide-link">
         <a data-build-deck href="/deck/?${esc(query.toString())}"
@@ -560,16 +560,32 @@
     `;
   }
 
-  function marketplace(card) {
+  function retailerActions(card) {
     const retailers = window.ManaScoutRetailers;
     const links = retailers?.linksFor(card) || [];
-    const source = retailers?.verificationLink(card);
-    if (source) links.push(source);
     if (!links.length) return "";
     const anchors = links.map(({ href, label, merchant, affiliate }) =>
       `<a href="${esc(href)}" target="_blank" rel="noopener noreferrer${affiliate ? " sponsored" : ""}"${merchant ? ` data-ms-merchant="${esc(merchant)}"` : ""}>${esc(label)}${affiliate ? " (affiliate)" : ""}</a>`);
     if (links.some(link => link.affiliate)) anchors.push('<a href="/about/#affiliate-disclosure">Affiliate disclosure</a>');
-    return `<div class="marketplace-links">${anchors.join("")}</div>`;
+    return `<details><summary>Purchase options</summary><div class="marketplace-links">${anchors.join("")}</div></details>`;
+  }
+
+  function scryfallSourceUrl(card) {
+    const raw = card?.scryfall_uri;
+    if (typeof raw !== "string" || !/^https:\/\//i.test(raw) || /[\\\u0000-\u0020\u007f]/.test(raw)) return "";
+    try {
+      const url = new URL(raw);
+      if (!["https://scryfall.com", "https://www.scryfall.com"].includes(url.origin) ||
+          url.username || url.password || !/^\/card\/[a-z0-9]+\/[^/]+(?:\/|$)/i.test(url.pathname)) return "";
+      return url.origin + url.pathname;
+    } catch {
+      return "";
+    }
+  }
+
+  function catalogueEvidence(card) {
+    const url = scryfallSourceUrl(card);
+    return url ? `<details><summary>Catalogue source</summary><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Verify on Scryfall</a></details>` : "";
   }
 
   function trackMerchantLink(event) {
@@ -597,7 +613,9 @@
     if (!figure) return;
     const image = figure.querySelector("img"), label = figure.querySelector("[data-guide-reference-label]");
     const link = figure.querySelector("[data-guide-reference-link]"), notice = figure.querySelector(".guide-image-error");
-    const imageUrl = img(card), sourceUrl = safe(card.scryfall_uri);
+    const imageUrl = img(card);
+    const sourceUrl = scryfallSourceUrl(card);
+    const finish = selectedFinish(card);
     if (image && !imageUrl) {
       image.hidden = true;
       if (notice) notice.hidden = false;
@@ -609,8 +627,14 @@
     if (image) image.alt = `${card.name} — ${presentation.setCode(card.set)} #${card.collector_number}, ${finishLabel(selectedFinish(card), card)}`;
     presentation.enhance(image, card, selectedFinish(card));
     if (label) label.textContent = `Selected printing · ${presentation.setCode(card.set)} #${card.collector_number} · ${card.artist || "Artist not listed"} · ${presentation.language(card.lang)} · ${finishLabel(selectedFinish(card), card)}. Catalogue image; physical finishes vary.`;
-    for (const sourceLink of [link, figure.querySelector(".guide-reference-source")]) {
-      if (!sourceLink) continue;
+    if (link) {
+      const url = urlState.inspectionUrl(window.location.href, card, finish, guidePath(card.name));
+      if (url) link.href = url.pathname + url.search + url.hash;
+      else link.removeAttribute("href");
+      if (image) link.setAttribute("aria-label", `Inspect ${image.alt}`);
+    }
+    const sourceLink = figure.querySelector(".guide-reference-source");
+    if (sourceLink) {
       if (sourceUrl) sourceLink.href = sourceUrl;
       else sourceLink.removeAttribute("href");
     }
@@ -676,6 +700,7 @@
 
         <div class="card-image-wrap">
           ${previewImage(card)}
+          <p class="ms-note" data-ms-art-status role="status" hidden></p>
         </div>
 
         <div class="card-text-details">
@@ -782,7 +807,9 @@
 
           ${guideLink(card)}
 
-          ${marketplace(card)}
+          ${catalogueEvidence(card)}
+
+          ${retailerActions(card)}
 
           <div
             class="ms-card-actions"
@@ -846,95 +873,50 @@
       });
       if (!response.ok) throw new Error("FX rate unavailable");
       const data = await response.json();
-      const rate = Number(data?.rate);
-      if (!Number.isFinite(rate) || rate <= 0) throw new Error("FX rate invalid");
+      const { base, quote, date, rate } = data || {};
+      const dateValue = /^\d{4}-\d{2}-\d{2}$/.test(date) ? Date.parse(date) : NaN;
+      const age = Date.now() - dateValue;
+      if (base !== currency || quote !== "GBP" || !Number.isFinite(rate) || rate <= 0 ||
+          !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 ||
+          new Date(dateValue).toISOString().slice(0, 10) !== date) throw new Error("FX rate invalid");
       return rate;
     } finally {
       clearTimeout(timer);
     }
   }
 
+  function cachedRate(currency) {
+    const cached = fxRates.get(currency);
+    if (cached && Date.now() < cached.expires) return cached.promise;
+    const entry = { expires: Infinity, promise: null };
+    entry.promise = fetchRate(currency).catch(() => null).then(rate => {
+      entry.expires = Date.now() + (rate === null ? 60_000 : 3_600_000);
+      return rate;
+    });
+    fxRates.set(currency, entry);
+    return entry.promise;
+  }
+
   function exchangeRates() {
-    if (!fxPromise) {
-      fxPromise = Promise.all([
-        fetchRate("EUR"),
-        fetchRate("USD")
-      ])
-        .then(
-          ([eur, usd]) => ({
-            eur,
-            usd
-          })
-        )
-        .catch(
-          error => {
-            fxPromise = null;
-            throw error;
-          }
-        );
-    }
-
-    return fxPromise;
+    const available = {};
+    const pending = ["EUR", "USD"].map(async currency => {
+      const rate = await cachedRate(currency);
+      if (rate !== null) available[currency] = rate;
+    });
+    return {
+      ready: Promise.race([Promise.all(pending), delay(750)]),
+      snapshot: () => ({...available})
+    };
   }
 
-  function gbp(
-    c,
-    finish,
-    rates
-  ) {
-    if (!rates) {
-      return null;
+  function priceValue(card, finish, rates) {
+    for (const currency of ["EUR", "USD"]) {
+      const raw = presentation.referencePrice(card, finish, currency);
+      if (raw === null || !rates?.[currency]) continue;
+      const converted = Number(raw) * rates[currency];
+      if (Number.isFinite(converted) && converted > 0) return converted;
     }
-
-    const prices =
-      c?.prices || {};
-
-    const eur =
-      number(
-        prices[
-          finish === "foil"
-            ? "eur_foil"
-            : "eur"
-        ]
-      );
-
-    const usd =
-      number(
-        prices[
-          finish === "foil"
-            ? "usd_foil"
-            : finish === "etched"
-              ? "usd_etched"
-              : "usd"
-        ]
-      );
-
-    if (
-      finish !== "etched" &&
-      eur !== null &&
-      rates.eur
-    ) {
-      return eur * rates.eur;
-    }
-
-    return usd !== null &&
-      rates.usd
-        ? usd * rates.usd
-        : null;
-  }
-
-  function priceValue(
-    c,
-    finish,
-    rates
-  ) {
-    const value =
-      gbp(c, finish, rates);
-
-    return value !== null &&
-      value > 0
-        ? value
-        : null;
+    return null;
   }
 
   /* ========================================
@@ -1458,14 +1440,10 @@
     `;
   }
 
-  function snapshotMarkup(
-    cards,
-    rates,
-    s
-  ) {
+  function snapshotMarkup(cards, s) {
     const fmt = x =>
       x
-        ? `£${x.price.toFixed(2)}`
+        ? x.price < .01 ? "<£0.01" : `≈£${x.price.toFixed(2)}`
         : "—";
 
     return `
@@ -1505,14 +1483,14 @@
           ${snapshotButton(
             "cheapest",
             fmt(s.cheapest),
-            "Cheapest",
+            "Cheapest nonfoil",
             !s.cheapest
           )}
 
           ${snapshotButton(
             "most-expensive",
             fmt(s["most-expensive"]),
-            "Most expensive",
+            "Most expensive nonfoil",
             !s["most-expensive"]
           )}
 
@@ -1562,9 +1540,9 @@
 
         <p class="snapshot-note">
           Tap a tile to explore matching printings.
-          GBP prices are approximate conversions
-          from available Scryfall data,
-          not live shop quotations.
+          GBP estimates use available EUR or USD Scryfall
+          references for that finish. Price dates, UK retailer
+          stock and delivery costs are unverified.
         </p>
       </section>
     `;
@@ -1680,6 +1658,7 @@
     const cards =
       result.cards;
 
+    const hasRates = Boolean(rates?.EUR || rates?.USD);
     const s =
       snapshot(
         cards.filter(card => card.lang === "en" && paper(card)),
@@ -1845,11 +1824,11 @@
             <option value="oldest">
               Oldest
             </option>
-            <option value="price-asc">
-              £ Low → High
+            <option value="price-asc"${hasRates ? "" : " disabled"}>
+              Est. GBP · Low → High
             </option>
-            <option value="price-desc">
-              £ High → Low
+            <option value="price-desc"${hasRates ? "" : " disabled"}>
+              Est. GBP · High → Low
             </option>
             <option value="name">
               Set A–Z
@@ -1869,6 +1848,7 @@
 
       </div>
 
+      ${hasRates ? "" : '<p class="ms-note">GBP estimates are unavailable. EUR and USD references are shown where supplied.</p>'}
       </details>
 
       <div class="ms-live-printings">
@@ -1887,7 +1867,7 @@
       <p id="ms-archive-request" class="ms-note" role="status"></p>
       <details class="ms-printing-notes ms-snapshot-options">
         <summary>English printing highlights</summary>
-        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), rates, s)}
+        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), s)}
       </details>
       <details class="ms-printing-notes"><summary>About printing records and prices</summary><p class="ms-help">
         Each row is a catalogue record for a set, collector number and language;
@@ -2063,29 +2043,9 @@
               "price-desc"
             ].includes(c.sort.value)
           ) {
-            const aPrice =
-              priceValue(
-                a,
-                "nonfoil",
-                rates
-              ) ??
-              priceValue(
-                a,
-                "foil",
-                rates
-              );
-
-            const bPrice =
-              priceValue(
-                b,
-                "nonfoil",
-                rates
-              ) ??
-              priceValue(
-                b,
-                "foil",
-                rates
-              );
+            const finish = card => c.finish.value === "all" ? selectedFinish(card) : c.finish.value;
+            const aPrice = priceValue(a, finish(a), rates);
+            const bPrice = priceValue(b, finish(b), rates);
 
             if (aPrice == null) {
               return bPrice == null
@@ -2268,7 +2228,7 @@
             : null;
 
           if (chosen && filtered().some(card => card.id === chosen.id)) {
-            selectCard(chosen, state.snapshot.includes("foil") ? "foil" : "", false);
+            selectCard(chosen, state.snapshot.endsWith("-foil") ? "foil" : "nonfoil", false);
           } else {
             update();
           }
@@ -2372,6 +2332,12 @@
 
     cancelActive();
 
+    const invalidLink = opts.fromHistory && urlState.exactLinkError(window.location.search);
+    if (invalidLink) {
+      errorState(invalidLink);
+      return null;
+    }
+
     const token =
       generation;
 
@@ -2386,6 +2352,7 @@
       startUrl(
         query,
         requestedId,
+        requestedFinish,
         Boolean(opts.replace)
       );
     }
@@ -2448,7 +2415,10 @@
 
         } catch (error) {
           if (error.name === "AbortError" || error.exactPrinting) throw error;
-          throw Object.assign(new Error("The requested printing could not be loaded. Your exact link has been kept; please retry."), {exactPrinting: true});
+          const message = error.status === 429
+            ? "Scryfall is rate limiting requests. Your exact link has been kept. Wait a moment and retry."
+            : "The requested printing could not be loaded. Your exact link has been kept; please retry.";
+          throw Object.assign(new Error(message), {exactPrinting: true});
         }
       }
 
@@ -2467,6 +2437,9 @@
       }
 
       if (!validSearchCard(card)) throw new Error("Incomplete physical card response.");
+      if (requestedId && norm(card.id) !== requestedId) {
+        throw Object.assign(new Error("The requested printing could not be verified. Your exact link has been kept."), {exactPrinting: true});
+      }
 
       if (
         exact &&
@@ -2485,7 +2458,7 @@
       );
       if (exact && opts.userSearch) trackExact(card, "search");
 
-      const rateRequest = Promise.race([exchangeRates(), delay(750).then(() => null)]).catch(() => null);
+      const rateRequest = exchangeRates();
       let result;
 
       try {
@@ -2523,7 +2496,8 @@
         return null;
       }
 
-      const rates = await rateRequest;
+      await rateRequest.ready;
+      const rates = rateRequest.snapshot();
 
       if (
         signal.aborted || token !== generation
@@ -2574,7 +2548,9 @@
       setSearchTitle(`${card.name} Printings, Foils & Art | ManaScout`);
 
       if (opts.userSearch) trackSearch(opts.searchType || (exact ? "exact_printing" : "name"), exact, 1);
-      if (opts.userSearch || opts.focusSelection) focusSelectedCard();
+      if (opts.userSearch || (opts.focusSelection && (!opts.focusFrom || document.activeElement === opts.focusFrom))) {
+        focusSelectedCard();
+      }
       return card;
 
     } catch (error) {
@@ -2593,7 +2569,9 @@
       errorState(
         error.exactPrinting ? error.message : error.status === 429 ? searchError(error) : error.status === 404
           ? `No card matched “${query}”. Check the spelling and try again.`
-          : "Scryfall could not be reached. Please try again."
+          : "Scryfall could not be reached. Please try again.",
+        error.exactPrinting ? () => void loadCard(query, {fromHistory: true, printingId: requestedId,
+          finish: requestedFinish, focusSelection: true}) : undefined
       );
 
       return null;
@@ -3347,14 +3325,18 @@
      ======================================== */
 
   function restoreSelection(state) {
-    if (state.kind === "home") {
+    if (state.kind === "invalid") {
+      cancelActive();
+      errorState(state.message);
+    } else if (state.kind === "home") {
       setHome();
     } else if (state.kind === "search" && intentEngine && ui.input) {
       ui.input.value = state.query;
       void submitSearch(state.query, state.filters, true);
     } else {
       void loadCard(state.query, {
-        fromHistory: true, printingId: state.printingId, finish: state.finish
+        fromHistory: true, printingId: state.printingId, finish: state.finish,
+        focusSelection: Boolean(state.printingId && window.location.hash === "#card-details")
       });
     }
   }
@@ -3362,6 +3344,23 @@
   window.addEventListener("popstate", event => {
     updateSearchRobots();
     restoreSelection(urlState.restore(window.location.search, event.state, guideName));
+  });
+
+  document.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const link = event.target.closest?.('a[href*="printing="]');
+    if (!link || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
+    const url = new URL(link.href, window.location.href);
+    if (url.origin !== window.location.origin || url.pathname !== window.location.pathname) return;
+    const state = urlState.restore(url.search, null, guideName);
+    if (!state.printingId || state.kind !== "card") return;
+    event.preventDefault();
+    if (url.href !== window.location.href) setSelectionUrl(url, false);
+    const record = archive?.cards.find(card => card.id === state.printingId && sameName(card.name, state.query));
+    const focusSelection = url.hash === "#card-details";
+    if (url.hash && !focusSelection) scrollTo($(url.hash.slice(1)));
+    void loadCard(state.query, {fromHistory: true, printingId: state.printingId, finish: state.finish,
+      record, focusSelection, focusFrom: link});
   });
 
 
@@ -3378,10 +3377,7 @@
         exact: cardId,
         image: img
       }),
-      guidePath: name => {
-        const path = slug(name);
-        return GUIDE_SLUGS.has(path) ? `/card/${path}/` : "";
-      },
+      guidePath,
 
       scoutRandom: async () => {
         const result =
@@ -3404,14 +3400,16 @@
     });
 
 
-  document.addEventListener("click", trackMerchantLink);
-  document.addEventListener("auxclick", event => {
-    if (event.button === 1) trackMerchantLink(event);
-  });
+  if (window.ManaScoutRetailers?.merchantIds?.length) {
+    document.addEventListener("click", trackMerchantLink);
+    document.addEventListener("auxclick", event => {
+      if (event.button === 1) trackMerchantLink(event);
+    });
+  }
   installGuideImages();
   updateSearchRobots();
 
-  if (urlState.parse(window.location.search).query) {
+  if (urlState.parse(window.location.search).query || !guideName && new URLSearchParams(window.location.search).has("printing")) {
     restoreSelection(urlState.restore(window.location.search, null, guideName));
   }
 

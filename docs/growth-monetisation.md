@@ -74,7 +74,7 @@ Record the actual release date and check discovery and snippet changes after 7 d
 
 All 68 guides use an organisational ManaScout byline linked to About and show their existing Article modification date. Existing review copy, citations and date evidence remain intact. About houses the editorial identity, method, corrections route and retailer disclosure. If the owner confirms a public personal identity in a later release, add it to About as operator information. Article authorship should reflect who actually wrote and reviewed the guide.
 
-Retailer intent is the first revenue opportunity because someone verifying a printing can already be near a purchase decision. Cardmarket remains a plain outbound destination and Scryfall remains verification. Magic Madhouse and Chaos Cards are affiliate application candidates with disabled retailer entries pending verified search or product destinations. Measurement and provider activation steps are recorded in [monetisation setup](monetisation-setup.md).
+In this historical phase, Cardmarket was a plain outbound destination and Scryfall served as verification. Growth 3.5 subsequently removed retailer purchase actions. Magic Madhouse and Chaos Cards remain disabled pending verified destinations. [Current monetisation status](monetisation-setup.md)
 
 ### Engineering boundary and next growth phase
 

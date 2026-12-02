@@ -1,3 +1,4 @@
+const exactNavigation = require('./helpers/exact-navigation.cjs');
 const assert = require('node:assert/strict');
 const { readFileSync } = require('node:fs');
 const { test } = require('node:test');
@@ -28,7 +29,14 @@ test('static reference pairs distinguish release, catalogue number and physical 
   for (const [slug, name, number, date, artist] of examples) {
     const [detail] = [...page.matchAll(/<dt>.*?<\/dd>/gs)].map(m => m[0]).filter(example => example.split('</dt>')[0].includes(name));
     assert.ok(detail);
-    for (const value of [`https://scryfall.com/card/${number}`, `datetime="${date}"`, artist, 'Nonfoil']) {
+    const [set, collector] = number.split('/');
+    const {url, card} = exactNavigation.linkedPrinting(detail, '/original-mtg-printings/', set, collector);
+    assert.equal(url.pathname, `/card/${slug}/`);
+    assert.equal(card.name, name);
+    assert.equal(card.artist, artist);
+    assert.equal(url.searchParams.get('finish'), 'nonfoil');
+    assert.match(page, new RegExp(`https://scryfall.com/card/${number}"`));
+    for (const value of [`datetime="${date}"`, artist, 'Nonfoil']) {
       assert.ok(detail.includes(value), `${slug}: ${value}`);
     }
     assert.ok(read(`card/${slug}/index.html`).includes(artist));

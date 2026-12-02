@@ -41,7 +41,15 @@ test("clear and invalid state discard printing, invalid finish and malformed sea
   assert.equal(state.parse(`?printing=${id}&finish=galaxy`).finish, "");
   assert.equal(state.parse("?q=Sol+Ring&finish=foil").finish, "");
   const old = state.restore("?q=Sol+Ring&printing=bad&finish=foil", { search: { query: 123 } });
-  assert.deepEqual(old, { kind: "search", query: "Sol Ring", filters: {} });
+  assert.equal(old.kind, "invalid");
+  assert.match(old.message, /invalid printing ID/);
+});
+
+test("malformed exact finish, ambiguous exact input and missing homepage name are recoverable errors", () => {
+  assert.match(state.restore(`?printing=${id}&finish=surgefoil`, null, "Sol Ring").message, /unrecognised finish/);
+  assert.match(state.restore(`?printing=${id}&printing=${id}`, null, "Sol Ring").message, /invalid printing ID/);
+  assert.match(state.restore(`?printing=${id}`).message, /missing the card name/);
+  assert.deepEqual(state.restore("?q=Sol+Ring&finish=foil"), { kind: "search", query: "Sol Ring", filters: {} });
 });
 
 test("list results keep the existing back/forward payload and clean home URL", () => {
@@ -60,4 +68,25 @@ test("utility query presence remains distinct from the canonical homepage", () =
   assert.ok(state.isVariant("?printing=malformed"));
   assert.ok(state.isVariant("?collector_number=269"));
   assert.ok(!state.isVariant("?utm_source=foo"));
+});
+
+test("inspection uses the registry for accented and two-part guide names", () => {
+  const { slugs } = require("../assets/js/guide-catalogue.js");
+  for (const [name, slug] of [["Nazgûl", "nazgul"], ["Bloodline Recollector // Ancestral Craving", "bloodline-recollector"]]) {
+    const path = state.guidePath(name, slugs);
+    assert.equal(path, `/card/${slug}/`);
+    const url = state.inspectionUrl(home + "?q=older#compare=one", { name, id }, "foil", path);
+    assert.equal(url.hash, "#card-details");
+    assert.deepEqual(state.parse(url.search), { query: "", printingId: id, finish: "foil" });
+  }
+});
+
+test("unguided exact inspection stays same-origin and deduces no unknown UUID or finish", () => {
+  const holiday = { name: "Snow Mercy", id };
+  const url = state.inspectionUrl(home, holiday, "foil", "https://example.com/card/");
+  assert.equal(url.origin, new URL(home).origin);
+  assert.equal(url.pathname, "/");
+  assert.deepEqual(state.restore(url.search), { kind: "card", query: holiday.name, printingId: id, finish: "foil" });
+  assert.equal(state.inspectionUrl(home, { ...holiday, id: "unknown" }, "foil"), null);
+  assert.equal(state.inspectionUrl(home, holiday, "surgefoil").searchParams.has("finish"), false);
 });

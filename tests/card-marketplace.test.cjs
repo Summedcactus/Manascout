@@ -1,8 +1,72 @@
-const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
-const app=fs.readFileSync('assets/js/app.js','utf8'),code=app.slice(app.indexOf('  function marketplace('),app.indexOf('  function stat('));
-const context={URL,window:{ManaScoutRetailers:require("../assets/js/retailers.js")},esc:x=>String(x).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')};vm.createContext(context);vm.runInContext(code,context);
-test('Cardmarket retains its exact safe destination and Scryfall verification link',()=>{const s=context.marketplace({name:'Synthetic Card',purchase_uris:{cardmarket:'https://www.cardmarket.com/en/Magic/Products/Singles/Test/Card'},scryfall_uri:'https://scryfall.com/card/test/1'});assert.match(s,/>View on Cardmarket<\/a>/);assert.match(s,/Products\/Singles\/Test\/Card/);assert.match(s,/Verify on Scryfall/);assert.doesNotMatch(s,/sponsored|affiliate/i);assert.equal((s.match(/<a /g)||[]).length,2);});
-test('missing Cardmarket destination uses a card-name search, never an empty button',()=>{const s=context.marketplace({name:'A "quoted" card'});assert.match(s,/Search Cardmarket/);assert.match(s,/searchString=A\+%22quoted%22\+card/);assert.doesNotMatch(s,/href=""/);assert.equal((s.match(/<a /g)||[]).length,1);});
-for(const url of ['javascript:alert(1)','http://www.cardmarket.com/card','https://www.cardmarket.com.evil.example/card','https://user:secret@www.cardmarket.com/card'])test('unsafe destination falls back safely: '+url.split(':')[0],()=>{const s=context.marketplace({name:'Card',purchase_uris:{cardmarket:url},scryfall_uri:'https://evil.example/card'});assert.match(s,/Search Cardmarket/);assert.doesNotMatch(s,/Verify on Scryfall|secret@|javascript:|evil\.example/);});
-test('all repository site, test and research files are free of the removed marketplace name',()=>{const forbidden=new RegExp('tcg'+'[ ]?player','i'),found=[];function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){if(e.name==='.git')continue;const f=path.join(dir,e.name);if(e.isDirectory())walk(f);else if(/\.(?:html|js|cjs|py|css|json|xml|md|txt)$/i.test(e.name)&&forbidden.test(fs.readFileSync(f,'utf8')))found.push(f);}}walk('.');assert.deepEqual(found,[]);});
-test('Terms, Privacy and three citation updates preserve independent external-source support',()=>{for(const f of ['terms/index.html','privacy/index.html'])assert.match(fs.readFileSync(f,'utf8'),/Cardmarket/);assert.match(fs.readFileSync('privacy/index.html','utf8'),/you leave ManaScout/);for(const [slug,url]of [['mana-vault','https://mtg.wtf/card/availability/5ed/388'],['mana-drain','https://magic.wizards.com/en/news/card-image-gallery/iconic-masters'],['demonic-consultation','https://mtg.wtf/card/mb2/181/Demonic-Consultation']]){const s=fs.readFileSync('card/'+slug+'/index.html','utf8');assert.ok(s.includes(url));assert.match(s,/Source links updated/);}});
+const { test } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const retailers = require('../assets/js/retailers.js');
+const app = fs.readFileSync('assets/js/app.js', 'utf8');
+const context = { URL, window: { ManaScoutRetailers: retailers },
+  esc: value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;') };
+vm.runInNewContext(app.slice(app.indexOf('  function retailerActions('), app.indexOf('  function stat(')), context);
+
+test('catalogue purchase links produce no retail UI while source verification remains available', () => {
+  const card = {
+    name: 'Sol Ring', purchase_uris: { cardmarket: 'https://www.cardmarket.com/en/Magic/Products/Singles/Test/Card' },
+    scryfall_uri: 'https://scryfall.com/card/lea/269/sol-ring?utm_source=api#other'
+  };
+  assert.equal(context.retailerActions(card), '');
+  const evidence = context.catalogueEvidence(card);
+  assert.match(evidence, /<summary>Catalogue source<\/summary>/);
+  assert.match(evidence, /href="https:\/\/scryfall.com\/card\/lea\/269\/sol-ring" target="_blank" rel="noopener noreferrer">Verify on Scryfall/);
+  assert.doesNotMatch(evidence, /data-ms-merchant|affiliate|sponsored|cardmarket|Purchase options/i);
+});
+
+test('verification stays available independently of retailer configuration', () => {
+  const independent = { ...context, window: {} };
+  vm.runInNewContext(app.slice(app.indexOf('  function retailerActions('), app.indexOf('  function stat(')), independent);
+  const card = { name: 'Fixture', scryfall_uri: 'https://scryfall.com/card/trk/535' };
+  assert.equal(independent.retailerActions(card), '');
+  assert.match(independent.catalogueEvidence(card), /Verify on Scryfall/);
+});
+
+for (const url of ['javascript:alert(1)', 'http://scryfall.com/card/lea/269',
+  'https://scryfall.com.example.org/card/lea/269', 'https://user:secret@scryfall.com/card/lea/269',
+  'https://scryfall.com:444/card/lea/269', 'https://scryfall.com/search?q=Sol+Ring', 'https://']) {
+  test(`invalid catalogue sources produce no navigation (${url})`, () => {
+    assert.equal(context.catalogueEvidence({ scryfall_uri: url }), '');
+  });
+}
+
+test('all repository site, test and research files are free of the previously removed marketplace name', () => {
+  const forbidden = new RegExp('tcg' + '[ ]?player', 'i'), found = [];
+  function walk(dir) {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (entry.name === '.git') continue;
+      const file = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(file);
+      else if (/\.(?:html|js|cjs|py|css|json|xml|md|txt)$/i.test(entry.name) &&
+               forbidden.test(fs.readFileSync(file, 'utf8'))) found.push(file);
+    }
+  }
+  walk('.');
+  assert.deepEqual(found, []);
+});
+
+test('public disclosures reflect disabled purchases and representative research citations are retained', () => {
+  for (const file of ['about/index.html', 'terms/index.html', 'privacy/index.html']) {
+    const html = fs.readFileSync(file, 'utf8');
+    assert.match(html, /Retailer purchase links are currently disabled/);
+    assert.doesNotMatch(html, /Cardmarket/);
+  }
+  assert.match(fs.readFileSync('privacy/index.html', 'utf8'), /you leave ManaScout/);
+  for (const [slug, url] of [
+    ['mana-vault', 'https://mtg.wtf/card/availability/5ed/388'],
+    ['mana-drain', 'https://magic.wizards.com/en/news/card-image-gallery/iconic-masters'],
+    ['demonic-consultation', 'https://mtg.wtf/card/mb2/181/Demonic-Consultation']
+  ]) {
+    const html = fs.readFileSync(`card/${slug}/index.html`, 'utf8');
+    assert.ok(html.includes(url), slug);
+    assert.match(html, /Source links updated/);
+  }
+});

@@ -4,6 +4,7 @@
   const formats = typeof module === "object" && module.exports ? require("./deck-formats.js") : root.ManaScoutDeckFormats;
 
   const transport = typeof module === "object" && module.exports ? require("./scryfall-client.js") : root.ManaScoutScryfall;
+  const presentation = typeof module === "object" && module.exports ? require("./printing-presentation.js") : root.ManaScoutPrinting;
 
   const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   const finishLabels = { nonfoil: "Nonfoil", foil: "Foil", etched: "Etched foil" };
@@ -21,7 +22,7 @@
     const params = new URLSearchParams(search);
     const id = (params.get("printing") || "").trim().toLowerCase();
     const cardName = (params.get("card") || "").trim().slice(0, 200);
-    if (!id && !cardName) return null;
+    if (!params.has("printing") && !cardName) return null;
     if (!uuid.test(id)) throw new SelectionError("Choose an exact printing in ManaScout Search, then use Build a Deck to open it here.");
     return { id, cardName, requestedFinish: params.get("finish") || "", guide: params.get("guide") || "" };
   }
@@ -37,6 +38,10 @@
     if (card?.object !== "card" || card.id?.toLowerCase() !== selection.id || typeof card.name !== "string" || !card.name.trim()) {
       throw new SelectionError("Scryfall did not return the requested printing. Return to Search to choose it again.");
     }
+    const normalName = value => typeof value === "string" ? value.normalize("NFC").trim().replace(/[’]/g, "'").toLowerCase() : "";
+    if (selection.cardName && ![card.name, card.printed_name, card.flavor_name].some(name => normalName(name) === normalName(selection.cardName))) {
+      throw new SelectionError("The card name and printing ID in this link do not match. Choose the exact printing again in ManaScout Search.");
+    }
     const finishes = [...new Set((Array.isArray(card.finishes) ? card.finishes : []).filter(f => Object.hasOwn(finishLabels, f)))];
     const finish = finishes.includes(selection.requestedFinish) ? selection.requestedFinish : finishes.includes("nonfoil") ? "nonfoil" : finishes[0] || "";
     const imageFaces = card.image_uris ? [card] : (card.card_faces || []);
@@ -50,7 +55,10 @@
     return {
       id: selection.id, name: card.name, type: card.type_line || "Type not supplied",
       manaCost: typeof front.mana_cost === "string" ? front.mana_cost : "",
-      pricesEUR: Object.fromEntries([["nonfoil", card.prices?.eur], ["foil", card.prices?.eur_foil], ["etched", card.prices?.eur_etched]].map(([finish, value]) => [finish, typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value) && Number.isFinite(Number(value)) && Number(value) > 0 ? Number(value) : null])),
+      pricesEUR: Object.fromEntries(Object.keys(finishLabels).map(finish => {
+        const value = presentation.referencePrice(card, finish, "EUR");
+        return [finish, value === null ? null : Number(value)];
+      })),
       edhrecRank: Number.isSafeInteger(card.edhrec_rank) && card.edhrec_rank > 0 ? card.edhrec_rank : null,
       oracleId: uuid.test(card.oracle_id || "") ? card.oracle_id.toLowerCase() : "",
       frontType: card.card_faces?.[0]?.type_line || card.type_line || "",

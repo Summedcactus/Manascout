@@ -420,7 +420,7 @@
          */
         const hasError =
           details?.querySelector(
-            ".error-state, .ms-guide-error"
+            '.error-state, .ms-guide-error, [data-guide-live-error="true"]'
           );
 
         if (!hasError) {

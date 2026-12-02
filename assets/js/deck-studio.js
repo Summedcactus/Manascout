@@ -256,7 +256,8 @@
     $("preview-finish").hidden = !$("preview-finish-control").hidden;
     setImage($("selection-thumb"), card.images[0], "");
     showFace();
-    for (const [id, href] of [["preview-guide", card.guide], ["preview-source", card.sourceUrl]]) {
+    const inspect = finish && window.ManaScoutURLState?.inspectionUrl(window.location.href, card, finish);
+    for (const [id, href] of [["preview-guide", inspect?.href], ["preview-source", card.sourceUrl]]) {
       $(id).hidden = !href;
       if (href) $(id).href = href;
       else $(id).removeAttribute("href");

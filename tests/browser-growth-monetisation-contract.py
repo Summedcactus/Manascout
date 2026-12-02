@@ -32,7 +32,7 @@ window.setTestConsent = choices => {
     detail: {rejected: choices.ads ? [] : ['advertisement']}
   }));
 };
-document.addEventListener('DOMContentLoaded', () => {
+function mountPreferences() {
   const dialog = document.createElement('dialog');
   dialog.id = 'cookieyes-fixture';
   dialog.style.cssText = 'inset:auto 0 12px;margin:0 auto;width:calc(100% - 32px);max-width:500px;' +
@@ -44,7 +44,12 @@ document.addEventListener('DOMContentLoaded', () => {
     button.addEventListener('click', () => dialog.showModal());
   }
   document.dispatchEvent(new CustomEvent('cookieyes_banner_load'));
-});
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', mountPreferences, {once: true});
+} else {
+  mountPreferences();
+}
 """
 
 
