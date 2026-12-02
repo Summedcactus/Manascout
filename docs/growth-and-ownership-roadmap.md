@@ -27,7 +27,7 @@ Audit baseline: DEVELOPMENT 3cd9b4b49c03e5416d8816bd9fda03323b073d5e; main c2c70
 - Confirmed classifier defect: production deck-identity.js classifies Underworld Breach as landPayoff because its regex matches "land card in your graveyard" inside "nonland card in your graveyard".
 - A generated Goblin sample included spell-trigger payoffs such as Fiery Inscription and Guttersnipe with five instants/sorceries. Review dependency/enabler density rather than accepting role counts as strategy proof.
 - Deck persistence is browser-local. Standard decklist import/export and public deck sharing were not implemented in the audited surface.
-- No visitor analytics or verified ManaScout-specific commission tracking/paid checkout was found. Ordinary Cardmarket links do not establish an earning arrangement.
+- The baseline identified no active visitor analytics, verified commission tracking or paid checkout. Growth 3.5 subsequently removed Cardmarket purchase links. [Current monetisation status](monetisation-setup.md)
 - AdSense publisher meta and ads.txt are live and agree. No ad-serving script was found on sampled pages. Private review status/setup tasks are unavailable; do not invent the reason for delay.
 - HTTP returned 200 without an HTTPS redirect through the audit connection; www HTTPS redirected to the apex. Verify enforce-HTTPS settings. HTTP and HTTPS localStorage are separate origins, so any existing HTTP drafts need an export/recovery path before a redirect change.
 - Search surfaced another MTG service using ManaScout at mtg-manascout.seoultra.id. Relationship/ownership and impact are unverified. Investigate brand confusion before expanding branding investment.
@@ -144,7 +144,7 @@ Phase 1 implementation is committed on DEVELOPMENT; publication remains manual. 
 - [x] T15 Growth Prompt 2 adds the Support page and owner’s public Ko-fi link. ManaScout remains free. Ko-fi handles any payment externally.
 - [ ] T16 CookieYes and the updated Privacy Policy are ready to go live with Growth Prompt 2. Infolinks is consent-gated and serving remains disabled pending approval. AdSense is not serving. See [monetisation setup](monetisation-setup.md).
 - [ ] T17 Prepare a truthful sponsor offering with actual audience metrics when available, a single labelled placement and written boundaries on editorial independence. Do not contact prospects without authorization.
-- [ ] T18 Record actual partner terms and tracking before treating Cardmarket or other outbound links as income-producing. Preserve the owner's vendor preferences.
+- [ ] T18 Record approved partner terms and verify actual tracking before reporting retailer income. Preserve the owner's vendor preferences.
 
 ### Release and ownership
 

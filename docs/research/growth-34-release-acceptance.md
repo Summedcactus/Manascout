@@ -1,5 +1,7 @@
 # Growth 3.4 release acceptance
 
+This page records the Growth 3.4 candidate. The consolidated checklist reflects the later removal of Cardmarket purchase actions. [Growth 3.5 release checks](growth-35-release.md)
+
 **Public production acceptance is pending.** The verification below distinguishes staged rendering with controlled service responses from the owner’s checks after an authorised manual release. Record the exact DEVELOPMENT revision accepted for release and the GitHub Pages revision that serves it.
 
 ## Release-quality audit
