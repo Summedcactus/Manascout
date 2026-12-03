@@ -76,3 +76,5 @@ The current browser suites exercised the stage with fixture art and catalogue da
 | Publishing artifact | The production-equivalent static artifact matched all expected HTTP statuses, content types and fingerprints locally. |
 | Owner | Pending review and approval. |
 | Public production | Pending authorised manual release and a public smoke check. |
+
+The reviewed candidate was also served using the raw branch-published asset references. The read-only verifier matched all 14 responses against the authored-source fingerprint, independently of the deterministic staging rewrite. The protected CTR fixture keeps its previous fingerprints and now independently hashes every byte outside the one approved primary-navigation block. The permanent navigation contract covers that block across the site.

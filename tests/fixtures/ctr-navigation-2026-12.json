@@ -2,51 +2,61 @@
   "the-one-ring": {
     "approvedFull": "34570002ff82a8f9da066daa861299b7dbaa3b312d13af737d9259a415c86b8b",
     "head": "c84b341c17b5ed6c4c9fa4af2237229a5328a9fad45395444fc618f727e83e67",
-    "originalCopy": "2796220ded01254a488185ea49ca095837fc6450d0ce22ecd15ae2477d6784b6"
+    "originalCopy": "2796220ded01254a488185ea49ca095837fc6450d0ce22ecd15ae2477d6784b6",
+    "approvedOutsidePrimaryNavigation": "67a5de4c7ca7dbcff2ce2c32c600be73aa3fc2f6e98768523057ead7e083fdf4"
   },
   "mr-spock-science-officer": {
     "approvedFull": "e3aaa8c9d120fd58e3067ffce40d3f3e191ccfe3fed00b18def34b5581725591",
     "head": "f787d1f67fda5d034319c539d1d3016203aab58642215cd5f8ace8c7219c7d80",
-    "originalCopy": "bb2a46eec7f8507f35f41d4d3be19e4091a6fc933c30225c8017ce123d24ca70"
+    "originalCopy": "bb2a46eec7f8507f35f41d4d3be19e4091a6fc933c30225c8017ce123d24ca70",
+    "approvedOutsidePrimaryNavigation": "d57cfca576ad450f0145318a8239d379ba6adcbb4534352f5e6ec1dcbfd08491"
   },
   "sol-ring": {
     "approvedFull": "ef96d0c8729f4d4f74b8e6cf9ebef74d3d1504c441379821d81b742c5fa514bc",
     "head": "d504d3236ba053bf7e6f48c97af3d3f11c19ddda639fd61d8a8bc3a2a5bf42a3",
-    "originalCopy": "219f36fa73ff9126def064b39df7ea58444c5f7bbcbb15a4a642b9adbd118d37"
+    "originalCopy": "219f36fa73ff9126def064b39df7ea58444c5f7bbcbb15a4a642b9adbd118d37",
+    "approvedOutsidePrimaryNavigation": "7d46a885b048190b22727dc7c3a71b04d3f54ef36015e50b711c73d3b57390ac"
   },
   "arcane-signet": {
     "approvedFull": "c5b30112fc929f8ad8dd8af457d1ceedc32cfcb3ee96142ec7efbd190a3545b6",
     "head": "378dfce843d0a4e308eb8590cee1e5400d0c7012c59614345e7cfe0589cb2f9f",
-    "originalCopy": "c264900aa5cb56927b14dc3d8af79ad5ec45647140d330a3772d3b78b9f56f00"
+    "originalCopy": "c264900aa5cb56927b14dc3d8af79ad5ec45647140d330a3772d3b78b9f56f00",
+    "approvedOutsidePrimaryNavigation": "682de29f3c377c5a10a14b42f2095fc028e295f6a9d67ce461098d5ecbefc8a2"
   },
   "deflecting-swat": {
     "approvedFull": "6df0da16ad5e1e230f9fe5edb3c2f5d5935ae83457e0e5668a4bda4d8538b246",
     "head": "6d050647a755c02575554fd998973fe6c6f1e9e4a7519676fc0da780de5be729",
-    "originalCopy": "e61f1e46e1d55520e70eb442f969c4524e6e43870a4fce04e1422af56b317476"
+    "originalCopy": "e61f1e46e1d55520e70eb442f969c4524e6e43870a4fce04e1422af56b317476",
+    "approvedOutsidePrimaryNavigation": "01d3d416a3a29e6450d66302a5834180eac0ee55a31f43e339a28a69f046fa5c"
   },
   "mana-crypt": {
     "approvedFull": "5dcecc38c559515d9264aa2c188512f2e81d03f6e0c59a8f9f0a9c3b51796a3e",
     "head": "dccab40e07c3d5fe802a13707c43c96e5574a79edf0fee36a4cfaf206348c925",
-    "originalCopy": "034aed0bdb285095b0f48521be5e39548a5c87928f1f6d31b41f526cf5d8dc24"
+    "originalCopy": "034aed0bdb285095b0f48521be5e39548a5c87928f1f6d31b41f526cf5d8dc24",
+    "approvedOutsidePrimaryNavigation": "757b3cb6e3507e3e2449a4131c1792c8f313a4e6c71cf91ad0ca426342ff35aa"
   },
   "demonic-tutor": {
     "approvedFull": "74a0dadff9b0b09bbf50e12dbf1857a1387571772d6ea8bc3c2afd1b07357d9a",
     "head": "ba20cc392aa69640c4b056841ae8345f6436b9d22342a807e4d43ef534d236b2",
-    "originalCopy": "c76ffafa4e264038f744a3fb126af01cb71d327786251d52a3be311168703a4e"
+    "originalCopy": "c76ffafa4e264038f744a3fb126af01cb71d327786251d52a3be311168703a4e",
+    "approvedOutsidePrimaryNavigation": "8961a847fdf8769a60657fa79801d14d23f586413a87220ed46111b70ae3887a"
   },
   "dockside-extortionist": {
     "approvedFull": "9c3d64d04f09fab008ee87a5fad0d49d6d71d736e973ebc35458260e9a917f6d",
     "head": "720930f3100ffa3d314506cc0a4b0a09da8d7a94246a57ec34fdeb019b5848e9",
-    "originalCopy": "6b8461292acef8276a7cebceab8d9d68e8fdfff77dd70cddb2d51c71f6efbe84"
+    "originalCopy": "6b8461292acef8276a7cebceab8d9d68e8fdfff77dd70cddb2d51c71f6efbe84",
+    "approvedOutsidePrimaryNavigation": "5ac35627797e95a744c6694e465b4ec915b420458530c5340cd217e7f5c8aa2f"
   },
   "rhystic-study": {
     "approvedFull": "2d0af1458b4fea805723d0b6bd7d23994006f93f39bed9feb47a1f6ded51e215",
     "head": "a018df399d206ce347638f4196c57ac4bd90cd1f853368d8900c7c79ed4e4c0c",
-    "originalCopy": "38630b2adfd5f573e0be2d44ca517c27741c58ee30d2e63b527c8881e127b244"
+    "originalCopy": "38630b2adfd5f573e0be2d44ca517c27741c58ee30d2e63b527c8881e127b244",
+    "approvedOutsidePrimaryNavigation": "0a279342af71e3ef6d5e38a356da42e6567d803063a6bd72a85d6c1544d952de"
   },
   "home": {
     "approvedFull": "aeba6eb22b5f5be92aff3c3b43b8ddcd0c3c4787a6a454da55c1382eec7e7cbf",
     "head": "24d63dab8c69dbc4662a45e4b29ab44b1a1b30f9d27e26d9b203f020d0ee2590",
-    "originalCopy": "aeba6eb22b5f5be92aff3c3b43b8ddcd0c3c4787a6a454da55c1382eec7e7cbf"
+    "originalCopy": "aeba6eb22b5f5be92aff3c3b43b8ddcd0c3c4787a6a454da55c1382eec7e7cbf",
+    "approvedOutsidePrimaryNavigation": "aeba6eb22b5f5be92aff3c3b43b8ddcd0c3c4787a6a454da55c1382eec7e7cbf"
   }
 }
