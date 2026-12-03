@@ -14,7 +14,7 @@ test('material verification does not alter exact selected finish or serialized a
     wildfire: ['nonfoil', 'nonfoil', null], 'spider-week-nine': ['foil', 'foil', null],
     'sol-surge': ['foil', 'surgefoil', 'surgefoil'], 'lotus-etched': ['etched', 'etched', null],
     'smaug-gleaming': ['foil', 'gleaminggold', 'gleaminggold'], 'enduring-fracture': ['foil', 'fracturefoil', 'fracturefoil'],
-    'facet-colossus': ['foil', 'facetfoil', 'facetfoil'], 'soul-stone-cosmic': ['foil', 'unavailable', 'cosmicfoil'],
+    'facet-colossus': ['foil', 'facetfoil', 'facetfoil'], 'soul-stone-cosmic': ['foil', 'cosmicfoil', 'cosmicfoil'],
     'ulamog-double-rainbow': ['foil', 'doublerainbow', 'doublerainbow'], 'ring-one-of-one': ['foil', 'foil', null]
   };
   for (const [key, expected] of Object.entries(cases)) {
@@ -24,6 +24,7 @@ test('material verification does not alter exact selected finish or serialized a
   }
   assert.equal(renderer.material(...fixture('wildfire')).optics, 'control');
   assert.equal(renderer.material(...fixture('soul-stone-cosmic')).label, 'Cosmic Foil');
+  assert.equal(renderer.material(...fixture('soul-stone-cosmic')).optics, 'illustrative');
 });
 
 test('unresolved and conflicting material data retains honest names and no speculative foil map', () => {

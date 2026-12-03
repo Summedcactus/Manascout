@@ -196,7 +196,7 @@ def audit(browser, width, base, artwork, screenshots):
     if width == 390:
         table.get_by_role("button", name="Mr. Spock, Science Officer Star Trek · TRK #411", exact=True).click()
         expect(selected.locator("[data-ms-physical]")).to_have_attribute("data-surface", "nonfoil")
-        selected.get_by_label("Selected Finish").select_option("foil")
+        selected.get_by_label("Selected finish").select_option("foil")
         expect(selected.locator("[data-ms-physical]")).to_have_attribute("data-surface", "foil")
         expect(page.locator(".printings-section")).to_be_hidden()
         assert "finish=foil" in page.url
@@ -209,7 +209,7 @@ def audit(browser, width, base, artwork, screenshots):
     expect(compare).to_be_visible()
     expect(compare.locator(".cmp-grid article")).to_have_count(2)
     diffs = compare.get_by_role("region", name="Differences")
-    expect(diffs.get_by_text("Selected Finish", exact=True)).to_be_visible()
+    expect(diffs.get_by_text("Selected finish", exact=True)).to_be_visible()
     expect(diffs.get_by_text("Artwork", exact=True)).to_have_count(0)
     expect(compare.get_by_text(SPOCK[2]["id"], exact=True)).to_be_hidden()
     expect(compare.get_by_role("button", name="Remove Star Trek · TRK #535, English, Surge Foil from comparison")).to_have_text("Remove")

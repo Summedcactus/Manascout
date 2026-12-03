@@ -70,15 +70,36 @@ def validated_catalogue():
                         'url': link_to(card, finish, guides), 'catalogue': paper['catalogueSource'], 'publisher': publisher}
     presets = content['presets']
     assert len({preset['id'] for preset in presets}) == len(presets)
-    assert content['default'] in {preset['id'] for preset in presets}
+    by_preset = {preset['id']: preset for preset in presets}
+    assert content['default'] in by_preset
     assert len({item['id'] for item in treatments}) == len(treatments)
+    pairs = set()
+    combinations = set()
     for preset in presets:
         left, right = (entries[key] for key in preset['examples'])
+        pair = frozenset((entry['card']['id'], entry['finish']) for entry in (left, right))
+        assert len(pair) == 2 and pair not in pairs, preset['id']
+        pairs.add(pair)
+        assert left['profile'] != right['profile'] or (
+            left['profile'] == 'unavailable' and left['label'] != right['label']
+        ), preset['id']
+        combination = frozenset(entry['profile'] if entry['profile'] != 'unavailable' else entry['label']
+                                for entry in (left, right))
+        assert combination not in combinations, preset['id']
+        combinations.add(combination)
         same_art = left['illustration'] == right['illustration']
         assert same_art == (preset['kind'] == 'matched'), preset['id']
         if same_art:
             assert left['oracle'] == right['oracle'] and left['language'] == right['language'], preset['id']
             assert left['frame'] == right['frame'] or 'border' in preset['note'].lower(), preset['id']
+    for item in treatments:
+        preferred = item['preferredComparison']
+        if item['example'] is None:
+            assert preferred is None, item['id']
+            continue
+        target = item.get('comparisonExample', item['example'])
+        assert target in by_preset[preferred]['examples'], item['id']
+        assert entries[target]['label'] == item['name'], item['id']
     return content, entries
 
 
@@ -90,6 +111,7 @@ def alt(entry):
 def specimen(entry, slot):
     card = entry['card']
     e = escape
+    plain = entry['profile'] == 'unavailable'
     return f'''        <article class="foil-specimen" data-slot="{slot}">
           <p class="foil-specimen-finish" data-field="label">{e(entry['label'])}</p>
           <div class="foil-specimen-art" data-field="art">
@@ -97,11 +119,12 @@ def specimen(entry, slot):
           </div>
           <h3 data-field="name">{e(card['name'])}</h3>
           <p class="foil-specimen-set" data-field="set">{e(card['set_name'])} · {card['set'].upper()} #{e(card['collector_number'])}</p>
-          <p class="foil-specimen-credit" data-field="credit">{e(card['artist'])} · {e(entry['language'])} · <time datetime="{entry['date']}">{entry['date'][:4]}</time></p>
-          <p class="foil-specimen-status"><span data-field="finish">Physical finish · {entry['finishName']}</span><span data-field="status">{entry['status']}</span></p>
+          <p class="foil-specimen-status" data-field="preview"{'' if plain else ' hidden'}>Plain preview · simulation unavailable</p>
           <a class="foil-inspect" data-field="inspect" href="{e(entry['url'])}" aria-label="Inspect this printing of {e(card['name'])}, {card['set'].upper()} #{e(card['collector_number'])}, {e(entry['label'])}">Inspect this printing →</a>
           <details class="foil-specimen-evidence">
             <summary>Printing evidence</summary>
+            <p class="foil-specimen-credit" data-field="credit">{e(card['artist'])} · {e(entry['language'])} · <time datetime="{entry['date']}">{entry['date'][:4]}</time></p>
+            <p class="foil-specimen-status"><span data-field="finish">Physical finish · {entry['finishName']}</span> · <span data-field="status">{entry['status']}</span></p>
             <p data-field="evidence">{entry['evidence']}</p>
             <a data-field="catalogue" href="{e(entry['catalogue'])}">Catalogue record</a>
             <a data-field="publisher"{f' href="{e(entry["publisher"])}"' if entry['publisher'] else ' hidden'}>Publisher documentation</a>
@@ -120,20 +143,27 @@ def directory(content, entries):
             card = entry['card']
             sample = (f'<a href="{e(entry["url"])}" title="Inspect this exact printing">'
                       f'{e(card["name"])} · {card["set"].upper()} #{e(card["collector_number"])}</a>')
-            source = entry['publisher'] or entry['catalogue']
-            label = 'Publisher documentation' if entry['publisher'] else 'Catalogue record'
-            sample += f'<a class="foil-directory-source" href="{e(source)}">{label}</a>'
-            # Use the chosen finish for Nonfoil even though the directory highlights Wildfire separately.
-            desired = 'rhystic-regular:nonfoil' if item['id'] == 'nonfoil' else item['example']
-            preset = next(p for p in content['presets'] if desired in p['examples'])
-            compare = f'<button type="button" data-preset="{preset["id"]}" class="foil-directory-compare" hidden>Compare {e(item["name"])} ↑</button>'
+            sample += f'<a href="{e(entry["catalogue"])}">Catalogue record</a>'
+            if entry['publisher']:
+                sample += f'<a href="{e(entry["publisher"])}">Publisher documentation</a>'
+            compare = (f'<button type="button" data-preset="{e(item["preferredComparison"])}" '
+                       f'class="foil-directory-compare" aria-label="Compare {e(item["name"])}" hidden>Compare <span aria-hidden="true">↑</span></button>')
+        links = f'<div class="foil-treatment-links">{sample}</div>' if sample else ''
+        note = item.get('limitation') or ('Plain preview' if item['status'] == 'plain' else '')
+        note_text = f'<p class="foil-treatment-status">{e(note)}</p>' if note else ''
         pieces.append(f'''      <article class="foil-treatment" id="{item['id']}">
-        <header><h3>{e(item['name'])}</h3><span>{STATUS[item['status']]}</span></header>
-        <p>{e(item['description'])}</p>
-        <p><strong>What to inspect</strong> {e(item['inspect'])}</p>
-        <div class="foil-treatment-links">{sample}{compare}</div>
+        <h3>{e(item['name'])}</h3>
+        <p class="foil-treatment-summary">{e(item['summary'])}</p>
+        {note_text}
+        <div class="foil-treatment-actions">{compare}</div>
+        <details name="foil-treatment-details">
+          <summary>Identification details</summary>
+          <p>{e(item['description'])}</p>
+          <p><strong>What to inspect</strong> {e(item['inspect'])}</p>
+          {links}
+        </details>
       </article>''')
-    return '\n'.join(pieces)
+    return '\n'.join(line.rstrip() for piece in pieces for line in piece.splitlines())
 
 
 def replace(html, section, body):

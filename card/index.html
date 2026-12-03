@@ -66,8 +66,8 @@
     content="Explore 75 Magic card guides covering printings, reprints, foils and collector artwork."
   >
 
-  <link rel="stylesheet" href="/assets/css/style.css?v=c33001399c9179ea">
-  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=9cc8bf2c1145c953">
+  <link rel="stylesheet" href="/assets/css/style.css?v=756af07745882a11">
+  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=d7bb1115cd9a2784">
 
   <!-- Structured data -->
 
@@ -591,12 +591,12 @@
     }
 
     .hub-hero {
-      padding: 4rem 0 2.8rem;
+      padding: clamp(1.65rem, 4vw, 3rem) 0 1.35rem;
       max-width: 850px;
     }
 
     .hub-hero h1 {
-      margin: .75rem 0 1.1rem;
+      margin: .55rem 0 .8rem;
       font-size: clamp(2.8rem,7vw,5rem);
       line-height: 1;
       letter-spacing: -.065em;
@@ -609,14 +609,14 @@
     .hub-hero > p:last-of-type {
       max-width: 740px;
       color: #b7afb2;
-      line-height: 1.8;
+      line-height: 1.6;
       font-size: .94rem;
     }
 
     .hub-filters {
       display: flex;
       gap: .65rem;
-      margin-top: 1.5rem;
+      margin-top: .9rem;
       padding: .3rem;
       max-width: 100%;
       overflow-x: auto;
@@ -833,8 +833,8 @@
     .hub-feature p {
       margin: 0;
       color: #b3a8ac;
-      font-size: .75rem;
-      line-height: 1.7;
+      font-size: .82rem;
+      line-height: 1.55;
     }
 
     .hub-feature span {
@@ -913,13 +913,13 @@
     .hub-guide p {
       margin: .6rem 0 0;
       color: #a79ba1;
-      font-size: .72rem;
-      line-height: 1.65;
+      font-size: .81rem;
+      line-height: 1.5;
     }
 
     .hub-guide span {
       margin-top: auto;
-      padding-top: .9rem;
+      padding-top: .65rem;
       color: #e5aab4;
       font-size: .65rem;
       font-weight: 850;
@@ -1029,7 +1029,7 @@
 
     @media(max-width:600px) {
       .hub-hero {
-        padding: 2.8rem 0 1.8rem;
+        padding: 1.55rem 0 1.05rem;
       }
 
       .hub-hero h1 {
@@ -1051,11 +1051,11 @@
       }
 
       .hub-feature {
-        min-height: 160px;
+        min-height: 0;
       }
 
       .hub-guide {
-        min-height: 125px;
+        min-height: 0;
       }
 
       .hub-panel {
@@ -2179,7 +2179,7 @@
     })();
   </script>
 
-<script src="/assets/js/printing-presentation.js?v=2edda656c6aefa84"></script>
+<script src="/assets/js/printing-presentation.js?v=3c51b90aa9344738"></script>
 <script src="/assets/js/analytics-config.js?v=phase61&amp;growth1=1"></script>
 <script src="/assets/js/guide-catalogue.js?catalogue=75"></script>
 <script src="/assets/js/analytics.js?v=stability1&amp;growth1=1&amp;cmp=1"></script>

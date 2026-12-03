@@ -8,7 +8,7 @@ from playwright.sync_api import expect, sync_playwright
 
 ROUTE = '/foil-lab/'
 CANONICAL = 'https://manascout.co.uk/foil-lab/'
-WIDTHS = ((320, 760), (390, 844), (430, 900), (768, 1024), (1024, 768),
+WIDTHS = ((320, 760), (360, 800), (390, 844), (430, 900), (768, 1024), (1024, 768),
           (1280, 800), (1366, 768), (1440, 900), (1920, 1080))
 HOST = '#foil-specimens .ms-physical'
 READ_POSE = '''hosts => hosts.map(host => ['--rx', '--ry', '--px', '--py'].map(
@@ -31,7 +31,7 @@ def install(context, origin, artwork, failed=None, broken_preset=False):
         external.append(route.request.url)
         if address.hostname == 'cards.scryfall.io':
             file = artwork / Path(address.path).name
-            if file.is_file() and (failed is None or file.stem not in failed):
+            if file.is_file() and (failed is None or file.stem not in failed or 'retry' in parse_qs(address.query)):
                 route.fulfill(path=file, content_type='image/jpeg')
                 return
         route.abort()
@@ -72,6 +72,10 @@ def selection(page, id):
         assert abs(box[0] / box[1] - 488 / 680) < .02 and box[2].startswith('inset('), box
         if sample['profile'] in ('nonfoil', 'unavailable'):
             expect(stage.locator('.ms-physical-reflection')).to_have_css('display', 'none')
+        if sample['profile'] == 'unavailable':
+            expect(card.locator('[data-field="preview"]')).to_be_visible()
+        else:
+            expect(card.locator('[data-field="preview"]')).to_be_hidden()
     return examples
 
 
@@ -89,8 +93,14 @@ def responsive(browser, base, art, frames):
             page.goto(base + ROUTE)
             selection(page, 'surge')
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
-            for name in ('Horizontal card tilt', 'Vertical card tilt', 'Horizontal light direction', 'Vertical light direction'):
+            for name in ('Viewing angle, horizontal', 'Move the light horizontally'):
                 expect(page.get_by_role('slider', name=name)).to_be_visible()
+            expect(page.get_by_role('slider', name='Vertical light direction')).to_be_hidden()
+            page.get_by_text('Fine adjustments', exact=True).click()
+            for name in ('Vertical card tilt', 'Vertical light direction'):
+                expect(page.get_by_role('slider', name=name)).to_be_visible()
+            page.get_by_text('Fine adjustments', exact=True).click()
+            page.evaluate('scrollTo({top:0,behavior:"instant"})')
             if width < 500:
                 boxes = page.locator(HOST).evaluate_all('els => els.map(e => [e.offsetWidth, e.getBoundingClientRect().top])')
                 assert abs(boxes[0][0] - boxes[1][0]) < 2 and abs(boxes[0][1] - boxes[1][1]) < 3, boxes
@@ -98,8 +108,8 @@ def responsive(browser, base, art, frames):
             assert not any('api.scryfall.com' in uri for uri in traffic)
             screenshot(page, frames, f'entry-{width}')
             if width == 390:
-                page.get_by_role('slider', name='Move the light').press('End')
-                expect(page.get_by_role('slider', name='Horizontal light direction')).to_have_value('100')
+                page.get_by_role('slider', name='Move the light', exact=True).press('End')
+                expect(page.get_by_role('slider', name='Move the light horizontally')).to_have_value('100')
                 assert poses(page)[0] == poses(page)[1]
                 page.get_by_role('button', name='Larger cards').click()
                 expect(page.get_by_role('button', name='Larger cards')).to_have_attribute('aria-pressed', 'true')
@@ -124,20 +134,24 @@ def comparisons(browser, base, art, frames):
         page.get_by_role('button', name='Reset lighting').click()
         assert poses(page)[0] == poses(page)[1]
         before = poses(page)[0]
-        slider = page.get_by_role('slider', name='Horizontal card tilt')
+        slider = page.get_by_role('slider', name='Viewing angle, horizontal')
         slider.focus()
         slider.press('End')
         angle = poses(page)
         assert angle[0] == angle[1] and angle[0][1] != before[1]
+        page.get_by_text('Fine adjustments', exact=True).click()
         page.get_by_role('slider', name='Vertical card tilt').press('Home')
-        page.get_by_role('slider', name='Horizontal light direction').press('End')
+        page.get_by_role('slider', name='Move the light horizontally').press('End')
         page.get_by_role('slider', name='Vertical light direction').press('Home')
         after = poses(page)
         assert after[0] == after[1] and all(a != b for a,b in zip(after[0], before))
         assert after[0][:2] == ['11deg', '14deg']
         for id in ids:
+            old_hosts = page.locator(HOST).element_handles()
             page.locator('#foil-preset').select_option(id)
             examples = selection(page, id)
+            if id != 'surge':
+                assert all(not host.evaluate('e => e.isConnected') for host in old_hosts), id
             if frames:
                 page.evaluate("scrollTo({top:0,behavior:'instant'})")
                 page.locator('#foil-specimens').scroll_into_view_if_needed()
@@ -175,6 +189,26 @@ def comparisons(browser, base, art, frames):
         selection(page, 'galaxy')
         expect(page.locator('#foil-comparison-heading')).to_be_focused()
         screenshot(page, frames, 'filtered-to-comparison')
+        field.fill('')
+        actions = page.locator('.foil-treatment [data-preset]')
+        choices = actions.evaluate_all('nodes => nodes.map(n => [n.closest("article").id, n.dataset.preset])')
+        assert len(choices) == 17
+        for treatment, expected_id in choices:
+            page.locator(f'#{treatment} [data-preset]').click()
+            selection(page, expected_id)
+        page.get_by_role('button', name='Compare Confetti Foil').click()
+        samples = selection(page, 'confetti')
+        assert [s['card']['collector_number'] for s in samples] == ['71', '91']
+        assert samples[0]['illustration'] == samples[1]['illustration']
+        assert poses(page)[0] == poses(page)[1]
+        details = page.locator('#confetti details')
+        expect(details).not_to_have_attribute('open', '')
+        details.locator('summary').press('Enter')
+        expect(details).to_have_attribute('open', '')
+        expect(details.get_by_role('link', name='Catalogue record')).to_be_visible()
+        details.locator('summary').press('Space')
+        expect(details).not_to_have_attribute('open', '')
+        print('PASS all 17 directory comparison actions and keyboard disclosure', flush=True)
         assert not errors, errors
         assert all(not re.search(r'api\.scryfall|plausible|infolinks|googlesyndication|cardmarket', url) for url in traffic)
         print('PASS synchronized keyboard controls, motion pause, exact rapid transitions, history, clipboard, canonical state, directory search and providers off', flush=True)
@@ -209,7 +243,7 @@ def lifecycle(browser, base, art, frames):
         expect(page.get_by_role('button', name='Resume motion')).to_be_disabled()
         expect(page.locator('#foil-gallery')).not_to_have_attribute('data-auto-playing', '')
         before = poses(page)
-        page.get_by_role('slider', name='Horizontal light direction').press('End')
+        page.get_by_role('slider', name='Move the light horizontally').press('End')
         assert before != poses(page) and poses(page)[0] == poses(page)[1]
         page.evaluate('scrollTo({top:0,behavior:"instant"})')
         screenshot(page, frames, 'reduced-390')
@@ -254,6 +288,9 @@ def outages(browser, base, art, frames):
         expect(page.locator('.foil-treatment')).to_have_count(18)
         expect(page.locator('.foil-specimen [data-field="inspect"]')).to_have_count(2)
         expect(page.locator('#foil-controls')).to_be_hidden()
+        expect(page.locator('#confetti details p').first).to_be_hidden()
+        page.locator('#confetti summary').press('Enter')
+        expect(page.locator('#confetti details p').first).to_be_visible()
         screenshot(page, frames, 'static-education')
     with browser.new_context(viewport={'width': 1366, 'height': 768}) as ctx:
         unavailable = {'06be8262-4636-4a2c-a0c8-de741cf45aed'}
@@ -265,9 +302,10 @@ def outages(browser, base, art, frames):
         expect(second.locator('[data-field="inspect"]')).to_have_attribute('href', re.compile('printing=06be8262'))
         expect(second.locator('[data-field="label"]')).to_have_text('Surge Foil')
         screenshot(page, frames, 'artwork-unavailable')
-        unavailable.clear()
         second.get_by_role('button', name='Retry artwork').click()
         selection(page, 'surge')
+        assert any('06be8262' in uri and 'retry=' in uri for uri in traffic)
+        unavailable.clear()
         page.goto(base + ROUTE + '?preset=galaxy')
         selection(page, 'surge')
         expect(page.locator('#foil-status')).to_contain_text('unavailable')

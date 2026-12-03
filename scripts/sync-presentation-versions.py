@@ -10,6 +10,7 @@ ASSETS = {
     "assets/css/printing-presentation.css",
     "assets/css/style.css",
     "assets/css/home.css",
+    "assets/css/guide-editorial.css",
     "assets/css/deck-studio.css",
     "assets/js/app.js",
     "assets/js/scoutboard.js",

@@ -31,7 +31,7 @@
   const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
     neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
     raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil" });
-  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil", "doublerainbow"]);
+  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil", "doublerainbow", "cosmicfoil"]);
   const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil", "doublerainbow"]);
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
@@ -149,10 +149,10 @@
         return versions.map(({card}) => artwork(card) ? "Artwork " + (families.indexOf(artwork(card)) + 1) : "");
       }],
       ["Artist", c => c.artist],
-      ["Set / Collector Number", c => c.collector_number && printing(c)],
-      ["Frame / Treatment", c => [frame(c), ...treatments(c)].filter(Boolean).sort().join(" · "), (_, compared) => distinctTreatments(compared)],
-      ["Selected Finish", (c, f) => available(c).includes(f) && finishLabel(f, c)],
-      ["Release Date", c => c.released_at],
+      ["Set and collector number", c => c.collector_number && printing(c)],
+      ["Frame and treatment", c => [frame(c), ...treatments(c)].filter(Boolean).sort().join(" · "), (_, compared) => distinctTreatments(compared)],
+      ["Selected finish", (c, f) => available(c).includes(f) && finishLabel(f, c)],
+      ["Release date", c => c.released_at],
       ["Language", c => lookup(languages, c.lang)],
       ["Gameplay text", c => rules(c), (_, versions) => versions.map(({card}) => rules(card))]
     ];
@@ -295,7 +295,7 @@
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
     surface, materialVersion, material, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
-    referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, artworkReady, winterActive };
+    referencePrice, priceSnapshot, prices, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 

@@ -108,8 +108,8 @@
 .ms-physical[data-surface="galaxyfoil"] .ms-physical-reflection {
   --sweep-duration: 11.5s;
   --pattern-content: "";
-  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23eef8ff%22 stroke-linecap=%22round%22 stroke-width=%22.9%22 d=%22M34 244h.01M216 59h.01M135 37h.01M150 321h.01M130 282h.01M74 248h.01M56 142h.01M56 49h.01M188 29h.01M102 96h.01M93 285h.01M38 113h.01M23 211h.01M104 239h.01M121 166h.01M42 285h.01M59 49h.01M204 258h.01M145 26h.01M129 96h.01M75 220h.01M89 167h.01M19 233h.01M213 190h.01M19 121h.01M155 324h.01M198 74h.01M130 244h.01M41 62h.01M222 148h.01M130 30h.01M154 283h.01M78 116h.01M219 50h.01M23 30h.01M29 158h.01M116 91h.01M55 261h.01M224 177h.01M70 122h.01M186 164h.01M77 38h.01M56 232h.01M26 144h.01M201 149h.01M95 17h.01M31 18h.01M111 312h.01M73 294h.01M206 240h.01M56 311h.01M95 93h.01M225 251h.01M44 220h.01M104 11h.01M206 161h.01M40 72h.01M113 89h.01M85 312h.01M205 124h.01M123 205h.01M169 313h.01M45 100h.01M92 111h.01M53 41h.01M166 193h.01M161 127h.01M50 62h.01M43 36h.01M64 91h.01M123 44h.01M26 224h.01M90 292h.01M161 208h.01M211 72h.01M35 297h.01M149 82h.01M74 204h.01M72 261h.01M179 250h.01M73 10h.01M22 10h.01M100 88h.01M15 210h.01M180 45h.01M198 198h.01M175 105h.01M69 174h.01M21 273h.01M25 119h.01M66 294h.01M194 232h.01M80 268h.01M195 25h.01M86 306h.01%22/%3E%3Cpath fill=%22none%22 stroke=%22%23c6ddff%22 stroke-linecap=%22round%22 stroke-width=%221.55%22 d=%22M124 86h.01M202 92h.01M114 96h.01M171 298h.01M165 237h.01M133 235h.01M221 54h.01M81 167h.01M148 280h.01M185 74h.01M146 66h.01M78 266h.01M61 81h.01M217 272h.01M143 222h.01M57 224h.01M26 278h.01M98 246h.01M55 108h.01M13 191h.01M69 93h.01M198 128h.01M98 65h.01M62 271h.01M12 140h.01M91 186h.01M224 183h.01M17 203h.01M133 207h.01M223 193h.01%22/%3E%3C/svg%3E");
-  --pattern-gain: .77;
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23eef8ff%22 stroke-linecap=%22round%22 stroke-width=%221.12%22 d=%22M34 244h.01M216 59h.01M135 37h.01M150 321h.01M130 282h.01M74 248h.01M56 142h.01M56 49h.01M188 29h.01M102 96h.01M93 285h.01M38 113h.01M23 211h.01M104 239h.01M121 166h.01M42 285h.01M59 49h.01M204 258h.01M145 26h.01M129 96h.01M75 220h.01M89 167h.01M19 233h.01M213 190h.01M19 121h.01M155 324h.01M198 74h.01M130 244h.01M41 62h.01M222 148h.01M130 30h.01M154 283h.01M78 116h.01M219 50h.01M23 30h.01M29 158h.01M116 91h.01M55 261h.01M224 177h.01M70 122h.01M186 164h.01M77 38h.01M56 232h.01M26 144h.01M201 149h.01M95 17h.01M31 18h.01M111 312h.01M73 294h.01M206 240h.01M56 311h.01M95 93h.01M225 251h.01M44 220h.01M104 11h.01M206 161h.01M40 72h.01M113 89h.01M85 312h.01M205 124h.01M123 205h.01M169 313h.01M45 100h.01M92 111h.01M53 41h.01M166 193h.01M161 127h.01M50 62h.01M43 36h.01M64 91h.01M123 44h.01M26 224h.01M90 292h.01M161 208h.01M211 72h.01M35 297h.01M149 82h.01M74 204h.01M72 261h.01M179 250h.01M73 10h.01M22 10h.01M100 88h.01M15 210h.01M180 45h.01M198 198h.01M175 105h.01M69 174h.01M21 273h.01M25 119h.01M66 294h.01M194 232h.01M80 268h.01M195 25h.01M86 306h.01%22/%3E%3Cpath fill=%22none%22 stroke=%22%23c6ddff%22 stroke-linecap=%22round%22 stroke-width=%222.05%22 d=%22M124 86h.01M202 92h.01M114 96h.01M171 298h.01M165 237h.01M133 235h.01M221 54h.01M81 167h.01M148 280h.01M185 74h.01M146 66h.01M78 266h.01M61 81h.01M217 272h.01M143 222h.01M57 224h.01M26 278h.01M98 246h.01M55 108h.01M13 191h.01M69 93h.01M198 128h.01M98 65h.01M62 271h.01M12 140h.01M91 186h.01M224 183h.01M17 203h.01M133 207h.01M223 193h.01%22/%3E%3C/svg%3E");
+  --pattern-gain: .94;
   background: radial-gradient(ellipse 51% 60% at var(--lit-x) var(--lit-y), #b4b9f82c, #96b5fa16 35%, transparent 84%);
 }
 .ms-physical[data-surface="halofoil"] .ms-physical-reflection {
@@ -121,9 +121,10 @@
 .ms-physical[data-surface="confettifoil"] .ms-physical-reflection {
   --sweep-duration: 9.8s;
   --pattern-content: "";
-  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22%23ffe8fb%22 d=%22M64 33l4 -1-1 3zM184 12l5 1-1 3zM102 236l2 1-1 3zM13 149l3 -1-1 3zM169 90l2 -1-1 3zM34 82l5 -3-1 3zM28 94l2 -3-1 3zM167 255l2 -3-1 3zM124 244l5 -3-1 3zM164 167l5 -3-1 3zM231 130l5 -1-1 3zM211 276l2 -3-1 3zM136 311l4 -1-1 3zM148 141l4 -3-1 3zM131 41l2 -1-1 3zM22 298l5 1-1 3zM40 137l4 -3-1 3zM106 311l2 1-1 3zM84 89l3 -1-1 3zM154 103l5 1-1 3zM118 261l5 -3-1 3zM107 68l2 1-1 3zM226 68l3 -3-1 3zM79 287l3 1-1 3zM193 73l5 -1-1 3zM10 316l3 -3-1 3zM17 286l4 -1-1 3zM78 126l5 1-1 3zM177 133l2 -1-1 3zM225 182l3 -3-1 3zM105 182l5 -1-1 3zM104 77l4 -1-1 3zM56 88l2 -3-1 3zM121 305l5 -3-1 3zM128 44l4 -3-1 3zM136 169l3 -3-1 3zM224 183l5 -3-1 3zM123 169l5 -1-1 3zM44 68l4 1-1 3zM86 117l5 1-1 3zM31 38l2 -3-1 3zM45 155l5 -3-1 3zM163 41l4 -3-1 3zM11 162l2 -1-1 3z%22/%3E%3Cpath fill=%22%23d8edff%22 d=%22M24 289l2 -5 2 4-2 2zM39 71l2 -5 2 4-2 2zM37 182l2 -3 2 4-2 2zM119 252l2 -2 2 4-2 2zM164 142l2 -3 2 4-2 2zM45 271l2 -5 2 4-2 2zM89 255l2 -3 2 4-2 2zM41 205l2 -2 2 4-2 2zM169 278l2 -3 2 4-2 2zM32 83l2 -5 2 4-2 2zM29 65l2 -5 2 4-2 2zM124 134l2 -3 2 4-2 2zM120 197l2 -3 2 4-2 2zM108 147l2 -5 2 4-2 2zM10 89l2 -5 2 4-2 2zM207 37l2 -5 2 4-2 2zM89 65l2 -5 2 4-2 2zM123 268l2 -3 2 4-2 2zM172 154l2 -3 2 4-2 2zM203 215l2 -5 2 4-2 2zM121 132l2 -3 2 4-2 2zM59 50l2 -5 2 4-2 2zM173 304l2 -5 2 4-2 2zM79 133l2 -3 2 4-2 2zM230 212l2 -3 2 4-2 2zM136 97l2 -5 2 4-2 2zM118 204l2 -5 2 4-2 2zM33 317l2 -2 2 4-2 2zM229 226l2 -5 2 4-2 2z%22/%3E%3C/svg%3E");
-  --pattern-gain: .69;
-  background: radial-gradient(ellipse 58% 57% at var(--lit-x) var(--lit-y), #f0b5cb32, #add7f619 61%, transparent 88%);
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22%23ffe6fc%22 d=%22M31 42l9-4-3 7z M94 79l7 1-6 7z M171 31l8 3-6 4z M189 101l11-3-5 6z M38 134l7-5 1 7z M144 163l10-3-7 8z M206 166l5-4 2 6z M69 203l11-4-7 8z M171 235l8-3-2 7z M205 279l5-6 3 7z M30 290l9-3-5 7z M137 312l9-4-4 7z M178 300l5-4-1 6z M50 248l7-6 3 6z%22%2F%3E%3Cpath fill=%22%23c5edff%22 d=%22M56 62l4-7 4 2-2 6z M122 39l4-5 3 4-4 4z M213 44l3-7 5 2-3 6z M72 116l5-7 4 3-3 5z M154 115l6-8 4 6-5 2z M105 154l4-7 4 3-4 7z M27 193l4-7 4 3-2 5z M198 201l4-6 4 4-3 5z M119 234l3-7 7 2-6 5z M70 268l2-8 6 4-5 6z M157 266l4-6 5 3-5 5z M92 301l7-6 3 4-5 4z M213 318l3-7 6 3-4 6z%22%2F%3E%3Cpath fill=%22%23fff1ba%22 d=%22M129 68l8-4-3 8z M22 73l6-1-1 4z M218 129l6 2-3 4z M56 163l8-4-2 6z M96 208l6-2-1 5z M153 204l7-5-2 7z M217 240l5-3-1 7z M20 263l6-2-2 6z M109 274l5-5 3 3z M183 270l7-4-3 6z M66 323l7-3-3 6z%22%2F%3E%3C%2Fsvg%3E");
+  --pattern-gain: .94;
+  --beam: radial-gradient(ellipse 53% 48% at var(--lit-x) var(--lit-y), #000 10%, #000c 44%, #0005 72%, transparent 97%);
+  background: radial-gradient(ellipse 58% 57% at var(--lit-x) var(--lit-y), #eed2f52b, #add7f614 55%, transparent 88%);
 }
 .ms-physical[data-surface="textured"] .ms-physical-reflection {
   --sweep-duration: 12.7s;
@@ -135,6 +136,17 @@
 .ms-physical[data-surface="rainbowfoil"] .ms-physical-reflection {
   --sweep-duration: 9.1s;
   background: radial-gradient(ellipse 57% 69% at var(--lit-x) var(--lit-y), #ffcade42, #ffd39539 22%, #aadfbd39 40%, #8ec4ff46 56%, #d9a5ff26 68%, transparent 87%);
+}
+.ms-physical[data-surface="cosmicfoil"] .ms-physical-reflection {
+  --sweep-duration: 6.6s;
+  --pattern-content: "";
+  /* Illustrative interference texture, fixed to the surface. No measured pattern is asserted. */
+  --pattern: repeating-radial-gradient(ellipse 140% 75% at 13% 91%, #d9f9ff75 0 1px, #cdadff22 1.4px 2px, transparent 2.5px 6px);
+  --pattern-gain: .80;
+  --beam: radial-gradient(ellipse 41% 47% at var(--lit-x) var(--lit-y), #000 6%, #000b 42%, #0003 66%, transparent 88%);
+  background:
+    radial-gradient(ellipse 18% 52% at calc(var(--lit-x) - 9%) calc(var(--lit-y) + 9%), #c6feff86, #68dce748 34%, #789cde27 54%, transparent 82%),
+    radial-gradient(ellipse 52% 26% at calc(var(--lit-x) + 12%) calc(var(--lit-y) - 13%), #e1b2fb60, #7c9dec3d 37%, transparent 90%);
 }
 .ms-physical[data-surface="doublerainbow"] .ms-physical-reflection {
   --sweep-duration: 8.6s;
@@ -158,8 +170,8 @@
 .ms-physical[data-surface="fracturefoil"] .ms-physical-reflection {
   --sweep-duration: 10.6s;
   --pattern-content: "";
-  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23e8ebff%22 stroke-width=%221.1%22 d=%22M0 80l49-9 25 21 51-34 30 22 89-29M0 239l35-15 23 7 68-76 39 18 79-36M24 340l41-47 26 3 51-56 37 8 65-36M19 5l28 66-17 59 32 61-3 41M158 9l-24 71 20 41-28 34M230 330l-51-82 34-44-6-45%22/%3E%3Cpath fill=%22none%22 stroke=%22%23eeccff%22 stroke-width=%222.5%22 d=%22M49 71l25 21 51-34M94 191l32-36 39 18M142 240l37 8 29-16%22/%3E%3C/svg%3E");
-  --pattern-gain: .77;
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23e8ebff%22 stroke-width=%221.5%22 d=%22M0 80l49-9 25 21 51-34 30 22 89-29M0 239l35-15 23 7 68-76 39 18 79-36M24 340l41-47 26 3 51-56 37 8 65-36M19 5l28 66-17 59 32 61-3 41M158 9l-24 71 20 41-28 34M230 330l-51-82 34-44-6-45%22/%3E%3Cpath fill=%22none%22 stroke=%22%23eeccff%22 stroke-width=%223.1%22 d=%22M49 71l25 21 51-34M94 191l32-36 39 18M142 240l37 8 29-16%22/%3E%3C/svg%3E");
+  --pattern-gain: .92;
   background: radial-gradient(ellipse 50% 52% at var(--lit-x) var(--lit-y), #d0b7ea3a, #c5e4ff22 40%, transparent 86%);
 }
 .ms-physical[data-mask="border"] .ms-physical-reflection {
