@@ -17,7 +17,7 @@ PROFILES = {
     'rhystic-confetti': 'confettifoil', 'liliana-textured': 'textured',
     'norn-step-phyrexian': 'stepandcompleat', 'smaug-gleaming': 'gleaminggold',
     'enduring-fracture': 'fracturefoil', 'abyssal-mana': 'unavailable', 'facet-colossus': 'facetfoil',
-    'ulamog-double-rainbow': 'unavailable', 'mana-crypt-neon': 'unavailable',
+    'ulamog-double-rainbow': 'doublerainbow', 'mana-crypt-neon': 'unavailable',
     'ral-raised': 'unavailable', 'soul-stone-cosmic': 'unavailable', 'spider-week-nine': 'foil',
 }
 PAIRS = {'sol-surge': 'sol-traditional', 'unfinity-galaxy': 'unfinity-traditional',

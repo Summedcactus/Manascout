@@ -1,0 +1,14 @@
+{
+  "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add {C}{C}.",
+  "cmc": 1.0,
+  "color_identity": [],
+  "oversized": false,
+  "layout": "normal",
+  "border_color": "black",
+  "legalities": {
+    "commander": "legal",
+    "standard": "not_legal"
+  }
+}

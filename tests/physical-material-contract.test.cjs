@@ -15,7 +15,7 @@ test('material verification does not alter exact selected finish or serialized a
     'sol-surge': ['foil', 'surgefoil', 'surgefoil'], 'lotus-etched': ['etched', 'etched', null],
     'smaug-gleaming': ['foil', 'gleaminggold', 'gleaminggold'], 'enduring-fracture': ['foil', 'fracturefoil', 'fracturefoil'],
     'facet-colossus': ['foil', 'facetfoil', 'facetfoil'], 'soul-stone-cosmic': ['foil', 'unavailable', 'cosmicfoil'],
-    'ulamog-double-rainbow': ['foil', 'unavailable', 'doublerainbow'], 'ring-one-of-one': ['foil', 'foil', null]
+    'ulamog-double-rainbow': ['foil', 'doublerainbow', 'doublerainbow'], 'ring-one-of-one': ['foil', 'foil', null]
   };
   for (const [key, expected] of Object.entries(cases)) {
     const received = renderer.material(...fixture(key));
@@ -63,4 +63,25 @@ test('independent manual viewing and lighting inputs share a bounded response', 
   const html = renderer.markup({ card, finish, src });
   assert.match(html, /data-surface="gleaminggold" data-optics="illustrative"/);
   assert.doesNotMatch(renderer.markup({ card, finish, src: '' }), /ms-physical-reflection/);
+});
+
+test('decoded cached artwork enables the face, while failures and obsolete sources hide it', () => {
+  const attributes = new Map();
+  const image = {
+    complete: true,
+    naturalWidth: 488,
+    src: 'https://cards.scryfall.io/normal/front/exact.jpg',
+    currentSrc: 'https://cards.scryfall.io/normal/front/exact.jpg',
+    closest: () => ({ toggleAttribute: (name, value) => attributes.set(name, value) })
+  };
+  assert.equal(renderer.artworkReady(image), true);
+  assert.equal(attributes.get('data-art-ready'), true);
+  image.src = 'https://cards.scryfall.io/normal/front/other.jpg';
+  assert.equal(renderer.artworkReady(image), false);
+  assert.equal(attributes.get('data-art-ready'), false);
+  image.currentSrc = image.src;
+  image.naturalWidth = 0;
+  assert.equal(renderer.artworkReady(image), false);
+  image.naturalWidth = 488;
+  assert.equal(renderer.artworkReady(image), true);
 });

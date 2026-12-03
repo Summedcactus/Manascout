@@ -61,7 +61,8 @@ for (const slug of names) test(`${slug} presents its verified exact first printi
   assert.match(html, /og:image:alt[^\n]+illustrated by/);
   assert.match(html, /src="\/assets\/js\/printing-presentation\.js\?v=[^"]+"/);
   assert.ok(html.match(/<tbody>([\s\S]*?)<\/tbody>/)[1].match(/<tr>/g).length === guide.curated.length);
-  assert.ok([...html.matchAll(/href="\/card\/([a-z0-9-]+)\/"/g)].length >= 2);
+  assert.match(html, /<a href="\/card\/" aria-current="location">Card Guides<\/a>/);
+  assert.ok([...html.matchAll(/href="\/card\/([a-z0-9-]+)\/"/g)].some(([, linked]) => linked !== slug));
   assert.doesNotMatch(html, /AggregateRating|hreflang|application\/ld\+json[^<]+Offer/);
 });
 

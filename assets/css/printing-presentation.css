@@ -46,6 +46,7 @@
 .ms-physical-face > img[hidden], .ms-physical:has(.ms-physical-face > img[hidden]) { display: none; }
 .ms-physical-edge, .ms-physical-reflection {
   position: absolute;
+  z-index: 2;
   inset: 0;
   border-radius: inherit;
   pointer-events: none;
@@ -86,7 +87,7 @@
   /* A broad spectrum and a softer offset specular lobe. Neither layer moves the artwork. */
   background:
     radial-gradient(ellipse 29% 51% at calc(var(--lit-x) + 7%) calc(var(--lit-y) - 10%), #ffebc446, #dfecff28 29%, transparent 87%),
-    radial-gradient(ellipse 55% 73% at var(--lit-x) var(--lit-y), #d8ecfb50 0%, #95c4fa3b 19%, #af99e440 40%, #ffd29c29 57%, transparent 83%);
+    radial-gradient(ellipse 55% 73% at var(--lit-x) var(--lit-y), #e2f2ff78 0%, #91c6ff62 17%, #bc9cfa65 35%, #ffdca846 53%, #dd9dab24 68%, transparent 83%);
 }
 .ms-physical[data-surface="etched"] .ms-physical-reflection {
   --sweep-duration: 12.3s;
@@ -100,8 +101,9 @@
   --sweep-duration: 9.5s;
   --pattern-content: "";
   --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cg fill=%22none%22 stroke-linecap=%22round%22%3E%3Cpath stroke=%22%23d2e8ff%22 stroke-width=%222.2%22 d=%22M-25 264C31 224 53 219 121 135S193 42 249 22M-10 300C36 257 68 252 131 168S201 83 256 57M-3 317C39 277 75 269 147 178S216 96 253 80M28 348C69 307 96 298 166 223S218 154 252 135%22/%3E%3Cpath stroke=%22%23b5cafa%22 stroke-width=%22.85%22 d=%22M-10 275C39 230 51 233 124 143S196 57 251 38M-13 209C31 169 43 175 106 103S187 25 228-4M57 353C88 320 125 305 188 225S226 180 255 158M-7 331C33 295 91 266 137 210S198 130 255 103%22/%3E%3C/g%3E%3C/svg%3E");
-  --pattern-gain: .64;
-  background: radial-gradient(ellipse 62% 39% at var(--lit-x) var(--lit-y), #cdeaff35, #8babef21 49%, transparent 84%);
+  --pattern-gain: .93;
+  --beam: radial-gradient(ellipse 56% 61% at var(--lit-x) var(--lit-y), #000 15%, #000b 45%, #0003 69%, transparent 89%);
+  background: radial-gradient(ellipse 62% 39% at var(--lit-x) var(--lit-y), #cdeaff42, #8babef26 49%, transparent 84%);
 }
 .ms-physical[data-surface="galaxyfoil"] .ms-physical-reflection {
   --sweep-duration: 11.5s;
@@ -114,7 +116,7 @@
   --sweep-duration: 10.9s;
   background:
     radial-gradient(ellipse 87% 57% at calc(var(--lit-x) + 21%) calc(var(--lit-y) - 40%), transparent 37%, #a4cef315 47%, #a3c1fa58 57%, #dabbea44 63%, transparent 81%),
-    radial-gradient(ellipse 54% 43% at var(--lit-x) var(--lit-y), #f1d1a824, transparent 82%);
+    radial-gradient(ellipse 29% 68% at calc(var(--lit-x) - 15%) calc(var(--lit-y) + 8%), #fbdbbd5e, #d990ca27 38%, transparent 84%);
 }
 .ms-physical[data-surface="confettifoil"] .ms-physical-reflection {
   --sweep-duration: 9.8s;
@@ -134,11 +136,19 @@
   --sweep-duration: 9.1s;
   background: radial-gradient(ellipse 57% 69% at var(--lit-x) var(--lit-y), #ffcade42, #ffd39539 22%, #aadfbd39 40%, #8ec4ff46 56%, #d9a5ff26 68%, transparent 87%);
 }
-.ms-physical[data-surface="gleaminggold"] .ms-physical-reflection {
-  --sweep-duration: 8.3s;
+.ms-physical[data-surface="doublerainbow"] .ms-physical-reflection {
+  --sweep-duration: 8.6s;
+  /* Two illustrative spectral lobes. The physical spacing and coverage are uncalibrated. */
   background:
-    radial-gradient(ellipse 21% 68% at calc(var(--lit-x) + 4%) var(--lit-y), #fff1b96f, #f4d68c47 28%, #ae793411 67%, transparent 94%),
-    radial-gradient(ellipse 66% 63% at var(--lit-x) var(--lit-y), #d3963e46, #bd78302f 47%, transparent 83%);
+    radial-gradient(ellipse 26% 49% at calc(var(--lit-x) - 14%) calc(var(--lit-y) + 9%), #ffe7a077, #ffa0bc3e 35%, #aab1ff50 52%, transparent 93%),
+    radial-gradient(ellipse 28% 51% at calc(var(--lit-x) + 15%) calc(var(--lit-y) - 9%), #f9cad667, #f4df9458 25%, #94efe74b 46%, #a48bff38 66%, transparent 94%);
+}
+.ms-physical[data-surface="gleaminggold"] .ms-physical-reflection {
+  --sweep-duration: 5.6s;
+  /* Champagne specular light separates from the printed gold. The warm field is broader and dimmer. */
+  background:
+    radial-gradient(ellipse 15% 64% at calc(var(--lit-x) + 5%) calc(var(--lit-y) - 6%), #fff9e4be, #fff2c870 23%, #efd59a39 48%, transparent 90%),
+    radial-gradient(ellipse 58% 54% at var(--lit-x) var(--lit-y), #e2b77552, #b97b3428 56%, transparent 88%);
 }
 .ms-physical[data-surface="stepandcompleat"] .ms-physical-reflection {
   --sweep-duration: 10.2s;

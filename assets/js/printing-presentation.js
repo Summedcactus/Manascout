@@ -31,8 +31,8 @@
   const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
     neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
     raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil" });
-  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil"]);
-  const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil"]);
+  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil", "doublerainbow"]);
+  const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil", "doublerainbow"]);
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
   const available = card => card?.availableFinishes || (Array.isArray(card?.finishes) ? card.finishes : []);
@@ -206,12 +206,19 @@
     else if (!host.hasAttribute("data-compact")) host.insertAdjacentHTML("beforeend", materialNotice(value));
   }
 
+  function artworkReady(image) {
+    const ready = Boolean(image?.complete && image.naturalWidth &&
+      (image.srcset || !image.currentSrc || image.currentSrc === image.src));
+    image?.closest?.(".ms-physical-face")?.toggleAttribute("data-art-ready", ready);
+    return ready;
+  }
+
   function enhance(image, card, finish, { compact = false, host, shell, face, mask } = {}) {
     if (!image) return;
     const existing = image.closest("[data-ms-physical]");
     if (existing) {
       applyMaterial(existing, card, finish, mask);
-      image.closest(".ms-physical-face")?.toggleAttribute("data-art-ready", image.complete && !!image.naturalWidth);
+      artworkReady(image);
       return;
     }
     // Static scenes can supply their existing geometry. Other surfaces wrap their existing image.
@@ -238,7 +245,7 @@
     if (compact) host.setAttribute("data-compact", "");
     applyMaterial(host, card, finish, mask);
     face.insertAdjacentHTML("beforeend", decoration);
-    face.toggleAttribute("data-art-ready", image.complete && !!image.naturalWidth);
+    artworkReady(image);
   }
 
   const bound = value => Number.isFinite(value) ? Math.max(-1, Math.min(1, value)) : 0;
@@ -288,7 +295,7 @@
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
     surface, materialVersion, material, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
-    referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, winterActive };
+    referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 
@@ -479,13 +486,24 @@
   if (reduced.addEventListener) reduced.addEventListener("change", reset);
   else reduced.addListener(reset);
 
-  function imageState(event) {
-    const image = event.target;
-    if (image.tagName === "IMG") {
-      const face = image.closest(".ms-physical-face");
-      if (face) face.toggleAttribute("data-art-ready", event.type === "load" && !!image.naturalWidth);
-    }
+  const faceImage = ".ms-physical-face > img";
+  function inspectArtwork(container) {
+    if (container.matches?.(faceImage)) artworkReady(container);
+    container.querySelectorAll?.(faceImage).forEach(artworkReady);
+  }
+  function imageState({ target }) {
+    if (target.matches?.(faceImage)) artworkReady(target);
   }
   document.addEventListener("load", imageState, true);
   document.addEventListener("error", imageState, true);
+  inspectArtwork(document);
+  root.addEventListener("pageshow", () => inspectArtwork(document));
+  if (typeof MutationObserver === "function") {
+    new MutationObserver(records => {
+      for (const record of records) {
+        if (record.type === "attributes") imageState(record);
+        else for (const node of record.addedNodes) if (node.nodeType === 1) inspectArtwork(node);
+      }
+    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["src", "srcset"] });
+  }
 })(typeof window === "undefined" ? globalThis : window);

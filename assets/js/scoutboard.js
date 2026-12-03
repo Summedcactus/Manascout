@@ -28,6 +28,7 @@
     document.getElementById(id);
 
   const root = $("scoutboard");
+  const labFeature = $("home-foil-lab");
 
   const cardSection =
     $("card-details-section");
@@ -147,6 +148,8 @@
     if (root) {
       root.hidden = !home;
     }
+
+    if (labFeature) labFeature.hidden = !home;
 
     if (editorial) {
       editorial.hidden = !home;
@@ -1029,10 +1032,7 @@
         weeklyImage &&
         art
       ) {
-        if (weeklyImage.src !== art) weekly.dataset.weeklyArtReady = "false";
-        weeklyImage.src =
-          art;
-        weekly.dataset.weeklyArtReady = String(!!(weeklyImage.complete && weeklyImage.naturalWidth));
+        if (weeklyImage.src !== art) weeklyImage.src = art;
 
         const finish = weekly.dataset.weeklyFinish;
         weeklyImage.alt = `${card.name} — ${presentation.printing(card)} · ${card.artist} · ${presentation.finishLabel(finish, card)}`;
@@ -1452,7 +1452,8 @@
     let visible = false;
     let homeVisible = !initialQuery?.trim();
     const syncEffects = () => {
-      weekly.dataset.weeklyEffectsPaused = String(!visible || !homeVisible || document.hidden || reducedMotion.matches);
+      weekly.dataset.weeklyEffectsPaused = String(!visible || !homeVisible || document.hidden ||
+        reducedMotion.matches || weekly.dataset.weeklyArtReady === "false");
     };
     const reset = (immediate = false) => {
       if (!immediate && weekly.dataset.weeklyPresentation === "returning" && handoff) return;
@@ -1493,13 +1494,27 @@
       if (!visible) reset(true);
       syncEffects();
     };
+    const retryArtwork = document.getElementById("card-week-art-retry");
     const artReady = () => {
-      if (weeklyImage?.complete && weeklyImage.naturalWidth) weeklyImage.style.visibility = "visible";
-      weekly.dataset.weeklyArtReady = String(!!(weeklyImage?.complete && weeklyImage.naturalWidth));
+      const ready = presentation.artworkReady(weeklyImage);
+      weekly.dataset.weeklyArtReady = String(ready);
+      if (retryArtwork) {
+        const focused = document.activeElement === retryArtwork;
+        retryArtwork.disabled = !weeklyImage.complete;
+        retryArtwork.hidden = ready || !weeklyImage.complete && retryArtwork.hidden;
+        if (ready && focused) weeklyLink?.focus({ preventScroll: true });
+      }
       checkVisibility();
     };
     weeklyImage?.addEventListener("load", artReady);
-    weeklyImage?.addEventListener("error", () => { weekly.dataset.weeklyArtReady = "false"; weeklyImage.style.visibility = "hidden"; });
+    weeklyImage?.addEventListener("error", artReady);
+    retryArtwork?.addEventListener("click", () => {
+      retryArtwork.disabled = true;
+      const src = new URL(weeklyImage.src);
+      src.searchParams.set("retry", Date.now());
+      weeklyImage.src = src.href;
+      artReady();
+    });
     artReady();
     if (typeof IntersectionObserver === "function") {
       // Observer notifications can be queued before a panel/layout change. Measure
