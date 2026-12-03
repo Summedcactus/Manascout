@@ -1,0 +1,360 @@
+{
+  "default": "surge",
+  "sets": {
+    "usg": "Urza’s Saga",
+    "who": "Doctor Who",
+    "unf": "Unfinity",
+    "wot": "Wilds of Eldraine: Enchanting Tales",
+    "p30m": "30th Anniversary Play Promos",
+    "mul": "Multiverse Legends",
+    "2x2": "Double Masters 2022",
+    "one": "Phyrexia: All Will Be One",
+    "hob": "The Hobbit",
+    "dsk": "Duskmourn: House of Horror",
+    "fra": "Reality Fracture",
+    "fdn": "Magic: The Gathering Foundations",
+    "blb": "Bloomburrow",
+    "spm": "Marvel’s Spider-Man",
+    "mh3": "Modern Horizons 3",
+    "spg": "Special Guests"
+  },
+  "treatments": [
+    {
+      "id": "nonfoil",
+      "name": "Nonfoil",
+      "example": "wildfire",
+      "status": "control",
+      "description": "Plain stock is the comparison control. Under a tilted light the card can still catch an ordinary reflection, while the foil layer stays absent.",
+      "inspect": "Use a known nonfoil copy of the same release when possible. Wildfire USG #228 is a separate historical example. Ordinary gloss alone does not identify a foil.",
+      "aliases": [
+        "non-foil",
+        "regular card"
+      ]
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional Foil",
+      "example": "rhystic-regular",
+      "status": "animated",
+      "description": "Traditional foil is the ordinary foil finish within a release. In the model a broad highlight travels across the face as the light direction changes.",
+      "inspect": "Check the set and number first. Rhystic Study WOT #71 supports both traditional foil and nonfoil, so the catalogue number alone cannot distinguish those two copies.",
+      "aliases": [
+        "regular foil",
+        "standard foil"
+      ]
+    },
+    {
+      "id": "etched",
+      "name": "Etched Foil",
+      "example": "lotus-etched",
+      "status": "animated",
+      "description": "Etched is an explicitly separate physical finish. The model uses a fine metallic grain and a compact highlight, distinct from the broader traditional sweep.",
+      "inspect": "Tilt under directional light and compare how the frame and text area respond. Coverage varies by release. Match the exact etched listing before judging the grain.",
+      "aliases": [
+        "foil etched",
+        "etched"
+      ]
+    },
+    {
+      "id": "surge",
+      "name": "Surge Foil",
+      "example": "sol-surge",
+      "status": "animated",
+      "description": "The Doctor Who release identifies Surge as a separate variant. The model uses fixed directional bands revealed by a moving highlight.",
+      "inspect": "Use WHO #245 and #836 to compare the same illustration. Watch which direction the bright bands travel and confirm the collector number. The exact band geometry is uncalibrated.",
+      "aliases": []
+    },
+    {
+      "id": "galaxy",
+      "name": "Galaxy Foil",
+      "example": "unfinity-galaxy",
+      "status": "animated",
+      "description": "Unfinity’s Galaxy listings distinguish their foil treatment from ordinary foil. The point-like shimmer can be compared against the same Island illustration in the Lab.",
+      "inspect": "Look for small highlights that brighten in place as you turn the card. The test Island changes from borderless to black border across the pair, so compare the artwork region separately.",
+      "aliases": []
+    },
+    {
+      "id": "halo",
+      "name": "Halo Foil",
+      "example": "atraxa-halo",
+      "status": "animated",
+      "description": "Wizards lists Halo Foil on the planar frames of Multiverse Legends. The arc in this digital model is illustrative.",
+      "inspect": "Match the set, collector number and frame variant before using reflected light. Use the Halo and Confetti comparison to see the two model responses under equal inputs. The cards have different art.",
+      "aliases": []
+    },
+    {
+      "id": "confetti",
+      "name": "Confetti Foil",
+      "example": "rhystic-confetti",
+      "status": "animated",
+      "description": "The Enchanting Tales Confetti printing is separate from traditional foil. The model holds small angular fragments in place while the light moves over them.",
+      "inspect": "Compare WOT #91 with WOT #71 and check the number and art. The browser fragments illustrate the idea. Actual fragment dimensions and spacing still need physical reference footage.",
+      "aliases": [
+        "confetti"
+      ]
+    },
+    {
+      "id": "textured",
+      "name": "Textured Foil",
+      "example": "liliana-textured",
+      "status": "animated",
+      "description": "Double Masters 2022 lists Textured Foil separately. The model shows a directional surface response and cannot reproduce texture to the touch.",
+      "inspect": "Look at the artwork and border separately under low side light. Compare the exact Double Masters 2022 printing with the Raised example. The cards differ in artwork, frame and treatment.",
+      "aliases": [
+        "texture foil"
+      ]
+    },
+    {
+      "id": "step",
+      "name": "Step-and-Compleat Foil",
+      "example": "norn-step-phyrexian",
+      "status": "animated",
+      "description": "Wizards documents a laminate that highlights the Phyrexian symbol. The current model shows a soft sweep; the symbol layout is still unrendered.",
+      "inspect": "Check the language and paper record. This Elesh Norn example is in Phyrexian. The real symbol placement, orientation and scale need exact reference footage.",
+      "aliases": [
+        "step and compleat",
+        "step and complete",
+        "phyrexian foil"
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gleaming Gold Foil",
+      "example": "smaug-gleaming",
+      "status": "animated",
+      "description": "Gleaming Gold identifies the HOB #249 Smaug printing. The model reveals a narrow warm highlight beside a broader metallic field.",
+      "inspect": "Compare the text and picture as well as the gold field. HOB #110 uses different art. Gold colour, Headliner status and the physical finish tell you different things.",
+      "aliases": [
+        "gold foil",
+        "smaug foil"
+      ]
+    },
+    {
+      "id": "fracture",
+      "name": "Fracture Foil",
+      "example": "enduring-fracture",
+      "status": "animated",
+      "description": "Duskmourn documents Fracture as a separate Japan Showcase finish. The model uses fixed irregular seams under moving illumination.",
+      "inspect": "Find DSK #396 and check its language. The English comparison with DSK #386 uses the same illustration and different border colours. Seam geometry and real light response remain unmeasured.",
+      "aliases": []
+    },
+    {
+      "id": "facet",
+      "name": "Facet Foil",
+      "example": "facet-colossus",
+      "status": "animated",
+      "description": "Wizards describes Facet Foil on Reality Fracture’s shattered-mirror treatment. The model brings irregular, fixed areas into the light at different positions.",
+      "inspect": "Match the exact collector number before judging the shards. The comparison card has different artwork. Shard placement and reflectivity still need physical footage.",
+      "aliases": [
+        "shattered mirror"
+      ]
+    },
+    {
+      "id": "mana",
+      "name": "Mana Foil",
+      "example": "abyssal-mana",
+      "status": "plain",
+      "description": "Foundations documents an overlay of the five mana symbols on these foil cards. Exact placement on Abyssal Harvester FDN #381 remains unverified.",
+      "inspect": "Check the English collector record and look for symbols under raking light. This is a plain preview. A border-only mask would suggest coverage the reference does not establish.",
+      "aliases": [
+        "mana symbols"
+      ]
+    },
+    {
+      "id": "raised",
+      "name": "Raised Foil",
+      "example": "ral-raised",
+      "status": "plain",
+      "description": "Wizards documents a raised treatment for the listed Bloomburrow variants. Ral BLB #353 is the representative physical printing.",
+      "inspect": "Use low side light to locate raised areas on the real card. The plain preview gives the artwork and identity while exact relief and coverage remain under study.",
+      "aliases": [
+        "raised"
+      ]
+    },
+    {
+      "id": "cosmic",
+      "name": "Cosmic Foil",
+      "example": "soul-stone-cosmic",
+      "status": "plain",
+      "description": "The Soul Stone SPM #242 has the Cosmic Foil catalogue treatment. Space-themed art and the Cosmic Spider-Man card name alone provide no evidence of this finish.",
+      "inspect": "Look up the exact Marvel’s Spider-Man record first. The Soul Stone shows a plain preview until its verified physical light response can be calibrated.",
+      "aliases": []
+    },
+    {
+      "id": "double-rainbow",
+      "name": "Double Rainbow Foil",
+      "example": "ulamog-double-rainbow",
+      "status": "plain",
+      "description": "Wizards documents Double Rainbow for the serialized Modern Horizons 3 concept Eldrazi. The serial marking and the foil treatment are separate attributes.",
+      "inspect": "Confirm MH3 #383z and the product release when identifying Ulamog. Ordinary rainbow-like glare on another card does not identify Double Rainbow. This example has a plain preview.",
+      "aliases": [
+        "double rainbow"
+      ]
+    },
+    {
+      "id": "neon",
+      "name": "Neon Ink Foil",
+      "example": "mana-crypt-neon",
+      "status": "plain",
+      "description": "Neon ink distinguishes variants such as Mana Crypt SPG #17a. The visible ink colour and the reflected finish are separate observations.",
+      "inspect": "Match the printed colour and exact collector number. The plain preview avoids inventing an ink-region reflection map.",
+      "aliases": [
+        "neon ink"
+      ]
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow Foil",
+      "example": null,
+      "status": "unresolved",
+      "description": "Rainbow is also used informally to describe a spectral sheen. Double Rainbow is a documented treatment name for specific releases.",
+      "inspect": "An independent verified exact printing is needed before this Lab enables a Rainbow example. Check the publisher terminology and the collector listing before relying on the name.",
+      "aliases": [
+        "rainbow",
+        "rainbow sheen"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "id": "surge",
+      "name": "Traditional vs Surge",
+      "examples": [
+        "sol-traditional",
+        "sol-surge"
+      ],
+      "kind": "matched",
+      "note": "The catalogue frame attributes match. Follow the fixed bands as the light moves."
+    },
+    {
+      "id": "galaxy",
+      "name": "Traditional vs Galaxy",
+      "examples": [
+        "unfinity-traditional",
+        "unfinity-galaxy"
+      ],
+      "kind": "matched",
+      "note": "Same Island illustration. The traditional example is borderless and the Galaxy example has a black border. Compare the art area."
+    },
+    {
+      "id": "fracture",
+      "name": "Traditional vs Fracture",
+      "examples": [
+        "enduring-traditional",
+        "enduring-fracture"
+      ],
+      "kind": "matched",
+      "note": "Same English Japan Showcase illustration. DSK #386 has a black border. DSK #396 has a white border."
+    },
+    {
+      "id": "nonfoil",
+      "name": "Traditional vs Nonfoil",
+      "examples": [
+        "rhystic-regular",
+        "rhystic-regular:nonfoil"
+      ],
+      "kind": "matched",
+      "note": "The same WOT #71 printing supports both finishes. This comparison holds artwork, frame, collector number and language constant."
+    },
+    {
+      "id": "etched",
+      "name": "Traditional vs Etched",
+      "examples": [
+        "rhystic-regular",
+        "lotus-etched"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. Compare the broad sweep with the model’s finer metallic response."
+    },
+    {
+      "id": "halo-confetti",
+      "name": "Halo vs Confetti",
+      "examples": [
+        "atraxa-halo",
+        "rhystic-confetti"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. Follow the illustrative light across the arc model and the set of fixed fragments."
+    },
+    {
+      "id": "textured-raised",
+      "name": "Textured vs Raised",
+      "examples": [
+        "liliana-textured",
+        "ral-raised"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. Raised has a plain preview while its relief and coverage remain uncalibrated."
+    },
+    {
+      "id": "gold",
+      "name": "Traditional vs Gleaming Gold",
+      "examples": [
+        "smaug-regular",
+        "smaug-gleaming"
+      ],
+      "kind": "educational",
+      "note": "Same card name with different illustrations and frames. Compare the modeled highlights independently of the printed colour."
+    },
+    {
+      "id": "facet",
+      "name": "Traditional vs Facet",
+      "examples": [
+        "rhystic-regular",
+        "facet-colossus"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. The glass-like shards show a feature of the illustrative material profile."
+    },
+    {
+      "id": "step",
+      "name": "Traditional vs Step-and-Compleat",
+      "examples": [
+        "rhystic-regular",
+        "norn-step-phyrexian"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork, frames and languages. The Phyrexian symbol pattern is documented, with exact optics unresolved."
+    },
+    {
+      "id": "mana",
+      "name": "Traditional vs Mana",
+      "examples": [
+        "rhystic-regular",
+        "abyssal-mana"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. Mana Foil uses a plain preview while the exact coverage is unverified."
+    },
+    {
+      "id": "cosmic",
+      "name": "Traditional vs Cosmic",
+      "examples": [
+        "rhystic-regular",
+        "soul-stone-cosmic"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. The Soul Stone example has a plain preview while its optical characteristics are unverified."
+    },
+    {
+      "id": "double-rainbow",
+      "name": "Traditional vs Double Rainbow",
+      "examples": [
+        "rhystic-regular",
+        "ulamog-double-rainbow"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frames. Double Rainbow uses a plain preview. The visible serial marking identifies a separate characteristic."
+    },
+    {
+      "id": "neon",
+      "name": "Traditional vs Neon Ink",
+      "examples": [
+        "rhystic-regular",
+        "mana-crypt-neon"
+      ],
+      "kind": "educational",
+      "note": "Different cards, artwork and frame details. Neon Ink uses a plain preview and retains the exact printed variant."
+    }
+  ]
+}

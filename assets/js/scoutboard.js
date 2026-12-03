@@ -1534,7 +1534,6 @@
     stage.addEventListener("ms:physical-angle", event => {
       if (!event.detail) { reset(); return; }
       if (reducedMotion.matches || document.hidden || !homeVisible) return;
-      artReady();
       if (!visible) return;
       const { x, y, isTouch } = event.detail;
       takeControl();

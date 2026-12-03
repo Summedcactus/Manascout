@@ -26,6 +26,13 @@
   });
   const special = ["surgefoil", "galaxyfoil", "halofoil", "confettifoil", "textured", "rainbowfoil", "stepandcompleat", "gleaminggold"];
   const aliases = Object.freeze({ texturedfoil: "textured", rainbow: "rainbowfoil", etchedfoil: "etched" });
+  // Material profiles v1. Finish values and legacy surface keys remain stable.
+  const materialVersion = 1;
+  const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
+    neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
+    raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil" });
+  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil"]);
+  const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil"]);
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
   const available = card => card?.availableFinishes || (Array.isArray(card?.finishes) ? card.finishes : []);
@@ -40,7 +47,7 @@
   };
   const frameNames = Object.freeze({ 1993: "Original frame", 1997: "Classic frame", 2003: "Modern frame", 2015: "Modern frame (2015)", future: "Future Sight frame" });
   const frame = card => lookup(frameNames, card?.frame);
-  const treatmentLabel = token => lookup(treatmentNames, token);
+  const treatmentLabel = token => lookup(treatmentNames, token) || lookup(materialNames, token);
   function treatments(card = {}) {
     return [...new Set([
       (card.border_color || card.borderColor) === "borderless" && "Borderless",
@@ -57,9 +64,44 @@
     const verified = [...new Set(tokens(card).map(token => lookup(aliases, token) || token).filter(token => special.includes(token) || token === "etched" && !available(card).includes("etched")))];
     return verified.length === 1 ? verified[0] : "foil";
   }
+
+  function material(card, finish) {
+    const choose = (label, profile, evidence, optics, token = null, notice = "") =>
+      ({ version: materialVersion, finish, token, label, profile, evidence, optics, notice });
+    if (!["nonfoil", "foil", "etched"].includes(finish) || !available(card).includes(finish)) {
+      return choose("Finish not supplied", "unavailable", "insufficient", "unavailable");
+    }
+    if (finish === "nonfoil") return choose("Nonfoil", "nonfoil", "catalogue", "control");
+    if (finish === "etched") return choose("Etched Foil", "etched", "catalogue", "illustrative");
+
+    const selected = [...new Set(tokens(card).map(token => lookup(aliases, token) || token).filter(token =>
+      typeof token === "string" && (token === "etched" ? !available(card).includes("etched") :
+        token !== "foil" && (Object.hasOwn(materialNames, token) || /(?:foil|etched)$/.test(token)))))];
+    if (!selected.length) return choose("Traditional Foil", "foil", "catalogue", "illustrative");
+    if (selected.length > 1) return choose("Foil · Treatment uncertain", "unavailable", "insufficient", "unavailable",
+      null, "Specialist preview unavailable because catalogue treatments conflict.");
+    const [token] = selected;
+    const label = lookup(materialNames, token) || "Foil · Specialist treatment";
+    const evidence = documentedPatterns.has(token) ? "publisher" : lookup(materialNames, token) ? "catalogue" : "insufficient";
+    return illustrated.has(token)
+      ? choose(label, token, evidence, "illustrative", token)
+      : choose(label, "unavailable", evidence, "unavailable", token, "Specialist preview unavailable for this printing.");
+  }
+
+  // A caller may supply reviewed material coverage. No physical coverage mask is approved in v1.
+  function borderMask(card, finish, mask) {
+    const language = String(card.lang || card.language || "").toLowerCase();
+    if (mask?.version !== materialVersion || mask.kind !== "border" || !card.id || mask.printingId !== card.id ||
+        mask.finish !== finish || !language || mask.language !== language || material(card, finish).optics !== "illustrative" ||
+        !Array.isArray(mask.inset) || mask.inset.length !== 4 ||
+        !mask.inset.every(value => Number.isFinite(value) && value >= 1 && value <= 35)) return "";
+    return mask.inset.map(value => `${value}%`).join(" ");
+  }
+
   function finishLabel(finish, card) {
     const key = lookup(aliases, finish) || finish;
-    return (card && lookup(finishNames, surface(card, finish))) || lookup(finishNames, key) || "Finish not supplied";
+    return card && available(card).includes(finish) && ["nonfoil", "foil", "etched"].includes(finish)
+      ? material(card, finish).label : lookup(materialNames, key) || "Finish not supplied";
   }
   const finishList = card => available(card).map(finish => finishLabel(finish, card)).join(" · ") || "Finishes not supplied";
 
@@ -129,21 +171,46 @@
     } catch { return ""; }
   }
   const decoration = '<span class="ms-physical-reflection" aria-hidden="true"></span><span class="ms-physical-edge" aria-hidden="true"></span>';
-  function markup({ card, finish, src, alt = "", compact = false, lazy = false, imageClass = "" }) {
+  const materialTitle = value => value.optics === "illustrative" ? `${value.label} · Illustrative lighting` : value.notice;
+  const materialNotice = value => value.notice ? `<span class="ms-material-notice">${escape(value.notice)}</span>` : "";
+  function markup({ card, finish, src, alt = "", compact = false, lazy = false, imageClass = "", mask } = {}) {
     const url = imageUrl(src);
     if (!url) return '<span class="ms-physical-missing">Artwork unavailable</span>';
+    const value = material(card, finish);
+    const border = borderMask(card, finish, mask);
     const shell = `<span class="ms-physical-shell"><span class="ms-physical-face"><img class="${escape(imageClass)}" src="${escape(url)}" alt="${escape(alt)}" width="488" height="680" decoding="async"${lazy ? ' loading="lazy"' : ""}>${decoration}</span></span>`;
-    return `<span class="ms-physical" data-ms-physical="${escape(card.id || "")}" data-surface="${surface(card, finish)}"${compact ? ' data-compact' : ""}>
-      ${compact ? shell : `<span class="ms-physical-drift">${shell}</span>`}
+    return `<span class="ms-physical" data-ms-physical="${escape(card.id || "")}" data-surface="${value.profile}" data-optics="${value.optics}"${border ? ` data-mask="border" style="--ms-mask-inset:${border}"` : ""}${materialTitle(value) ? ` title="${escape(materialTitle(value))}"` : ""}${compact ? ' data-compact' : ""}>
+      ${compact ? shell : `<span class="ms-physical-drift">${shell}</span>${materialNotice(value)}`}
     </span>`;
   }
 
-  function enhance(image, card, finish, { compact = false, host, shell, face } = {}) {
+  function applyMaterial(host, card, finish, mask) {
+    const value = material(card, finish);
+    host.dataset.msPhysical = card.id || "";
+    host.dataset.surface = value.profile;
+    host.dataset.optics = value.optics;
+    const border = borderMask(card, finish, mask);
+    if (border) {
+      host.dataset.mask = "border";
+      host.style.setProperty("--ms-mask-inset", border);
+    } else if (host.dataset.mask) {
+      delete host.dataset.mask;
+      host.style.removeProperty("--ms-mask-inset");
+    }
+    const title = materialTitle(value);
+    if (title) host.title = title;
+    else host.removeAttribute("title");
+    const notice = host.querySelector(".ms-material-notice");
+    if (!value.notice) notice?.remove();
+    else if (notice) notice.textContent = value.notice;
+    else if (!host.hasAttribute("data-compact")) host.insertAdjacentHTML("beforeend", materialNotice(value));
+  }
+
+  function enhance(image, card, finish, { compact = false, host, shell, face, mask } = {}) {
     if (!image) return;
     const existing = image.closest("[data-ms-physical]");
     if (existing) {
-      existing.dataset.msPhysical = card.id || "";
-      existing.dataset.surface = surface(card, finish);
+      applyMaterial(existing, card, finish, mask);
       image.closest(".ms-physical-face")?.toggleAttribute("data-art-ready", image.complete && !!image.naturalWidth);
       return;
     }
@@ -168,11 +235,47 @@
     host.classList.add("ms-physical");
     shell.classList.add("ms-physical-shell");
     face.classList.add("ms-physical-face");
-    host.dataset.msPhysical = card.id || "";
-    host.dataset.surface = surface(card, finish);
     if (compact) host.setAttribute("data-compact", "");
+    applyMaterial(host, card, finish, mask);
     face.insertAdjacentHTML("beforeend", decoration);
     face.toggleAttribute("data-art-ready", image.complete && !!image.naturalWidth);
+  }
+
+  const bound = value => Number.isFinite(value) ? Math.max(-1, Math.min(1, value)) : 0;
+  function lightResponse(view = [], light = []) {
+    const x = bound(view[0]), y = bound(view[1]);
+    return { x: Math.max(7, Math.min(93, 50 + x * 34 + bound(light[0]) * 23)),
+      y: Math.max(7, Math.min(93, 50 + y * 34 + bound(light[1]) * 23)),
+      incidence: Math.min(1, Math.hypot(x + bound(light[0]) * .4, y + bound(light[1]) * .4) / Math.SQRT2) };
+  }
+
+  function setLight(host, view, light, touch = false) {
+    const x = bound(view[0]), y = bound(view[1]);
+    const strength = host.hasAttribute("data-compact") ? .28 : 1;
+    const response = lightResponse(view, light);
+    const properties = {
+      "--rx": `${-y * (touch ? 6 : 11) * strength}deg`, "--ry": `${x * (touch ? 7 : 14) * strength}deg`,
+      "--px": `${response.x}%`, "--py": `${response.y}%`, "--sx": `${-x * 12 * strength}px`,
+      "--sy": `${-y * 8 * strength}px`, "--incidence": response.incidence
+    };
+    for (const [name, value] of Object.entries(properties)) host.style.setProperty(name, value);
+  }
+
+  function resetLighting(host) {
+    if (!host?.hasAttribute("data-material-controlled")) return;
+    host.removeAttribute("data-material-controlled");
+    host.removeAttribute("data-material-paused");
+    host.removeAttribute("data-tilting");
+  }
+
+  // Future comparisons can pass the same input to two hosts without sharing DOM or card state.
+  function setLighting(host, { view, light, paused = false } = {}) {
+    if (!host?.hasAttribute("data-ms-physical")) return;
+    const controlled = Array.isArray(view) || Array.isArray(light);
+    if (controlled) setLight(host, Array.isArray(view) ? view : [], Array.isArray(light) ? light : []);
+    host.toggleAttribute("data-tilting", controlled);
+    host.toggleAttribute("data-material-controlled", controlled || paused);
+    host.toggleAttribute("data-material-paused", !!paused);
   }
 
   // Release-wide override: "auto", "off" or "on". London uses GMT at both boundaries.
@@ -184,7 +287,8 @@
   }
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
-    surface, finishLabel, finishList, referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, winterActive };
+    surface, materialVersion, material, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
+    referencePrice, priceSnapshot, prices, artwork, rules, differences, markup, enhance, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 
@@ -257,18 +361,25 @@
   // Observe only the floating wrapper. Exact-printing changes can replace its host.
   if (typeof IntersectionObserver === "function") {
     const floating = new Set();
+    const forget = target => {
+      viewport.unobserve(target);
+      floating.delete(target);
+    };
     const viewport = new IntersectionObserver(entries => {
       for (const { target, isIntersecting } of entries) {
-        target.toggleAttribute("data-idle-offscreen", !isIntersecting);
+        if (target.isConnected) target.toggleAttribute("data-idle-offscreen", !isIntersecting);
+        else forget(target);
       }
+    });
+    const removed = new MutationObserver(records => {
+      if (records.some(record => record.removedNodes.length)) {
+        for (const wrap of floating) if (!wrap.isConnected) forget(wrap);
+      }
+      if (!floating.size) removed.disconnect();
     });
     document.addEventListener("animationstart", event => {
       if (event.animationName !== "ms-card-idle") return;
-      for (const wrap of floating) {
-        if (wrap.isConnected) continue;
-        viewport.unobserve(wrap);
-        floating.delete(wrap);
-      }
+      if (!floating.size) removed.observe(document.body, { childList: true, subtree: true });
       floating.add(event.target);
       viewport.observe(event.target);
     });
@@ -279,7 +390,6 @@
   const idleReturnMs = 500;
 
   function holdIdle(host) {
-    if (!host.querySelector(".ms-physical-drift")) return;
     clearTimeout(idleReturns.get(host));
     host.setAttribute("data-idle-held", "");
   }
@@ -294,6 +404,8 @@
     else idleReturns.set(host, setTimeout(resume, idleReturnMs));
   }
   let active = null;
+  let activeBounds = null;
+  const boundsObserver = typeof ResizeObserver === "function" ? new ResizeObserver(() => { activeBounds = null; }) : null;
   let touch = null;
   let pending = null;
   let request = 0;
@@ -303,43 +415,40 @@
   function reset() {
     if (active) {
       active.removeAttribute("data-tilting");
-      for (const key of ["--rx", "--ry", "--px", "--py", "--sx", "--sy", "--incidence"]) active.style.removeProperty(key);
       returnToIdle(active);
       scene(active, null);
+      boundsObserver?.unobserve(active);
     }
     active = pending = null;
+    activeBounds = null;
     touch = null;
   }
   function render() {
     request = 0;
     if (!pending || !active?.isConnected) { reset(); return; }
     const { clientX, clientY, pointerType } = pending;
-    const rect = active.getBoundingClientRect();
+    const rect = activeBounds || (activeBounds = active.getBoundingClientRect());
     if (!rect.width || !rect.height) { reset(); return; }
     const x = Math.max(-1, Math.min(1, (clientX - rect.left) / rect.width * 2 - 1));
     const y = Math.max(-1, Math.min(1, (clientY - rect.top) / rect.height * 2 - 1));
     const isTouch = pointerType === "touch";
-    const strength = active.hasAttribute("data-compact") ? .28 : 1;
-    const angle = Math.min(1, Math.hypot(x, y) / Math.SQRT2);
-    const properties = {
-      "--rx": `${-y * (isTouch ? 6 : 11) * strength}deg`,
-      "--ry": `${x * (isTouch ? 7 : 14) * strength}deg`,
-      "--px": `${50 + x * 43}%`, "--py": `${50 + y * 43}%`,
-      "--sx": `${-x * 12 * strength}px`, "--sy": `${-y * 8 * strength}px`, "--incidence": angle
-    };
     active.setAttribute("data-tilting", "");
-    for (const [name, value] of Object.entries(properties)) active.style.setProperty(name, value);
+    setLight(active, [x, y], [-.22, -.31], isTouch);
     scene(active, { x, y, isTouch });
   }
   function move(event) {
     if (reduced.matches || document.hidden || !event.isPrimary || (event.pointerType === "touch" && touch !== event.pointerId)) return;
-    const host = event.target.closest?.("[data-ms-physical]");
+    const candidate = event.target.closest?.("[data-ms-physical]");
+    const host = candidate?.hasAttribute("data-material-controlled") ? null : candidate;
     if (host !== active) {
       const pointer = touch;
       reset();
       active = host;
       touch = pointer;
-      if (host) holdIdle(host);
+      if (host) {
+        holdIdle(host);
+        boundsObserver?.observe(host);
+      }
     }
     if (!host) return;
     pending = event;
@@ -358,7 +467,15 @@
     if (event.pointerId === touch) reset();
   }, { passive: true });
   root.addEventListener("blur", reset);
-  document.addEventListener("visibilitychange", reset);
+  // Stationary host bounds remain valid between pointer moves, and are refreshed after layout moves.
+  root.addEventListener("scroll", () => { activeBounds = null; }, { passive: true, capture: true });
+  root.addEventListener("resize", () => { activeBounds = null; }, { passive: true });
+  function syncVisibility() {
+    document.documentElement.toggleAttribute("data-ms-material-hidden", document.hidden);
+    reset();
+  }
+  syncVisibility();
+  document.addEventListener("visibilitychange", syncVisibility);
   if (reduced.addEventListener) reduced.addEventListener("change", reset);
   else reduced.addListener(reset);
 

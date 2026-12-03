@@ -1,0 +1,128 @@
+/* Exhibition layout and controls. Card geometry and material paint are shared. */
+.ms-foil-lab {
+  --lab-panel: #17171c;
+  --lab-line: #383439;
+  --lab-muted: #c1b8b7;
+  --lab-gold: #e4c58b;
+  --lab-focus: #f0c58d;
+}
+.ms-foil-lab [hidden] { display: none !important; }
+.ms-foil-lab :focus-visible { outline: 2px solid var(--lab-focus); outline-offset: 4px; }
+.ms-foil-lab :is(h1, h2, h3, p, figure) { margin: 0; }
+.ms-foil-lab :is(h2, article[id]) { scroll-margin-top: 85px; }
+.ms-foil-lab h2 { font-size: clamp(1.35rem, 3vw, 1.85rem); letter-spacing: -.025em; line-height: 1.2; }
+.ms-foil-lab .site-header a[aria-current="page"] { color: #f3d3a1; text-decoration: underline; text-underline-offset: 5px; }
+.foil-skip { position: absolute; z-index: 100; top: 8px; left: 12px; padding: 10px 14px; background: #f0c58d; color: #1b1511; transform: translateY(-150%); }
+.foil-skip:focus { transform: none; }
+.foil-main { width: min(calc(100% - clamp(24px, 6vw, 88px)), 1280px); margin-inline: auto; padding-bottom: clamp(3rem, 7vw, 6rem); }
+.foil-hero { display: flex; align-items: end; justify-content: space-between; gap: 14px 28px; padding: clamp(18px, 2.7vw, 34px) 0 clamp(16px, 2vw, 24px); }
+.foil-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: clamp(2.18rem, 5.6vw, 4.5rem); letter-spacing: -.055em; line-height: 1.02; color: #f8ede1; }
+.foil-hero p { max-width: 68ch; margin-top: 9px; color: var(--lab-muted); font-size: clamp(.93rem, 1.45vw, 1.1rem); }
+.foil-hero-links { display: flex; gap: 8px 17px; flex-wrap: wrap; }
+#foil-control-jump { display: none; }
+.foil-jump { flex: none; color: var(--lab-gold); font-size: .9rem; padding-block: 10px; text-underline-offset: 4px; }
+.foil-exhibition { border: 1px solid #563f40; border-radius: 19px; overflow: clip; background: #121216; }
+.foil-exhibition-top { display: flex; align-items: baseline; justify-content: space-between; gap: 9px 22px; padding: 12px clamp(12px, 2vw, 26px); border-bottom: 1px solid var(--lab-line); }
+#foil-simulation { font-size: .84rem; color: var(--lab-muted); max-width: 58ch; }
+.foil-comparison-row { display: grid; grid-template-columns: minmax(0, 1fr) clamp(251px, 27%, 302px); }
+.foil-gallery { min-width: 0; background: radial-gradient(ellipse at 50% 42%, #3a2b30 0, #242126 46%, #151519 83%); }
+.foil-gallery-mode { min-width: 0; display: flex; align-items: start; justify-content: space-between; gap: 8px; padding: 14px clamp(9px, 2vw, 24px) 0; }
+#foil-pair { color: #d8cec9; font-size: .81rem; line-height: 1.38; }
+#foil-pair-kind { color: var(--lab-gold); font-weight: 700; display: inline-block; margin-right: 6px; }
+.foil-specimens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 3.3vw, 58px); width: min(100%, 729px); margin-inline: auto; padding: clamp(9px, 1.15vw, 16px) clamp(8px, 2.5vw, 34px) 19px; }
+.foil-specimen { min-width: 0; }
+.foil-specimen-finish { min-height: 1.25em; margin-bottom: 10px !important; font-weight: 740; color: #fae6ca; font-size: clamp(.89rem, 1.6vw, 1.28rem); line-height: 1.24; }
+.foil-specimen-art { display: grid; align-items: start; position: relative; width: 100%; aspect-ratio: 488 / 680; margin-bottom: 16px; }
+.foil-specimen-art > img { width: 100%; height: 100%; display: block; object-fit: contain; border-radius: 4.2% / 3%; box-shadow: 0 14px 20px #06040670; }
+.foil-specimen-art .ms-physical, .foil-art-unavailable { grid-area: 1 / 1; }
+.foil-gallery[data-auto-playing] .ms-physical-shell { transition: none; }
+.foil-art-unavailable { align-self: stretch; display: grid; align-content: center; justify-items: center; gap: 12px; text-align: center; padding: 10px; font-size: .82rem; border: 1px solid #594349; border-radius: 4.2% / 3%; background: #1d171b; color: #fbeee3; }
+.foil-specimen h3 { font-size: clamp(.96rem, 1.7vw, 1.29rem); line-height: 1.24; overflow-wrap: anywhere; }
+.foil-specimen-set, .foil-specimen-credit, .foil-specimen-status { margin-top: 4px !important; color: #ded3ce; font-size: .81rem; line-height: 1.35; }
+.foil-specimen-credit { color: var(--lab-muted); }
+.foil-specimen-status { display: flex; flex-wrap: wrap; gap: 2px 12px; }
+.foil-specimen-status span:last-child { color: #eed4a7; }
+.foil-inspect { display: inline-flex; align-items: center; min-height: 44px; color: #ffe1aa; font-size: .87rem; font-weight: 650; text-underline-offset: 3px; }
+.foil-specimen-evidence { color: #d4c7c3; font-size: .81rem; }
+.foil-specimen-evidence summary { cursor: pointer; padding-block: 5px; }
+.foil-specimen-evidence a { display: inline-block; padding: 4px 8px 4px 0; text-underline-offset: 3px; }
+.foil-controls { min-width: 0; align-self: stretch; border-left: 1px solid var(--lab-line); padding: 16px clamp(12px, 1.8vw, 23px); background: #17171c; scroll-margin-top: 80px; }
+.foil-controls > label, .foil-directory-filter label { display: block; color: #faeee2; font-weight: 650; font-size: .88rem; }
+.foil-controls select, .foil-controls input:not([type="range"]), .foil-directory-filter input { border: 1px solid #62545a; border-radius: 8px; background: #101014; color: #f8eee7; min-height: 43px; padding-inline: 8px; width: 100%; margin-top: 4px; }
+.foil-controls select { text-overflow: ellipsis; }
+.foil-controls fieldset { border: 0; border-top: 1px solid #453a40; margin: 15px 0 0; padding: 6px 0 0; min-width: 0; }
+.foil-controls legend { font-size: .91rem; padding-right: 8px; font-weight: 670; }
+.foil-range { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 8px; font-size: .8rem; color: #dbcfc9; }
+.foil-range output { color: var(--lab-gold); font-variant-numeric: tabular-nums; }
+.foil-range input { grid-column: 1 / -1; width: 100%; accent-color: #dfb88a; margin: 0; min-height: 30px; }
+.foil-control-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 13px; }
+.ms-foil-lab button:not(.cky-banner-element) { font-weight: 630; color: #fbede2; min-height: 42px; border: 1px solid #68545c; border-radius: 8px; background: #252026; padding: 5px 9px; cursor: pointer; line-height: 1.2; font-size: .82rem; }
+.ms-foil-lab button:not(.cky-banner-element):hover { background: #3d2c34; }
+.ms-foil-lab button:not(.cky-banner-element):disabled { opacity: .73; cursor: default; }
+#foil-play:not(:disabled) { color: #211912; background: #e4c08d; border-color: #dfb17c; }
+#foil-motion-note { font-size: .79rem; line-height: 1.35; color: var(--lab-muted); }
+#foil-motion-note:not(:empty), #foil-copy-fallback { margin-top: 11px; }
+#foil-card-size { display: none; flex: none; }
+.foil-light-scrub { display: none; }
+.foil-status:not(:empty), .foil-noscript { padding: 9px clamp(12px, 2vw, 23px); background: #211d25; color: #fae4c8; font-size: .85rem; }
+.foil-method { display: grid; grid-template-columns: 1fr minmax(230px, .75fr); align-items: center; gap: clamp(14px, 4vw, 58px); margin-block: clamp(31px, 6vw, 72px); padding: clamp(16px, 3.2vw, 33px); border: 1px solid var(--lab-line); border-radius: 14px; background: var(--lab-panel); }
+.foil-method h2 { margin-bottom: 9px; }
+.foil-method ol { margin: 0 0 9px; padding-left: 1.35em; color: #ddd2ce; }
+.foil-method li + li { margin-top: 4px; }
+.foil-method a, .foil-evidence-notes a { color: var(--lab-gold); text-underline-offset: 4px; }
+.foil-method figure img { display: block; width: 100%; height: auto; }
+.foil-method figcaption { color: var(--lab-muted); font-size: .78rem; margin-top: 7px; }
+.foil-directory-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; align-items: start; margin-bottom: 16px; }
+.foil-directory-top p { color: var(--lab-muted); margin-top: 6px; }
+.foil-directory-filter { width: min(100%, 254px); }
+#foil-match-count { font-size: .8rem; }
+.foil-treatment-jumps { display: flex; flex-wrap: wrap; gap: 5px 8px; margin-bottom: 16px; }
+.foil-treatment-jumps a { display: inline-flex; align-items: center; min-height: 39px; border-radius: 7px; padding: 4px 9px; color: #e9d5bd; border: 1px solid #433944; font-size: .8rem; text-decoration: none; }
+.foil-treatment-jumps a:hover { text-decoration: underline; }
+.foil-treatment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.foil-treatment { display: flex; flex-direction: column; background: #161519; border-radius: 10px; border: 1px solid var(--lab-line); padding: clamp(12px, 2.1vw, 26px); }
+.foil-treatment:target { outline: 2px solid var(--lab-focus); }
+.foil-treatment header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 13px; margin-bottom: 11px; }
+.foil-treatment h3 { color: #f5eadf; font-size: 1.13rem; }
+.foil-treatment header span { font-size: .78rem; color: var(--lab-gold); }
+.foil-treatment p { font-size: .89rem; color: #e5dad5; line-height: 1.5; margin-bottom: 9px; }
+.foil-treatment p strong { color: #f9e5cd; }
+.foil-treatment-links { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; margin-top: auto; padding-top: 5px; font-size: .81rem; }
+.foil-treatment-links a { padding-block: 5px; color: #eed2a5; text-underline-offset: 3px; }
+.foil-treatment-links a.foil-directory-source { color: #cfc0c0; }
+.foil-evidence-notes { margin-top: 35px; border-top: 1px solid var(--lab-line); padding-top: 20px; font-size: .9rem; }
+.foil-evidence-notes dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 25px; }
+.foil-evidence-notes dd { margin: 2px 0; color: #d5c9c5; }
+.foil-evidence-notes dt { font-weight: 700; }
+@media (max-width: 840px) {
+  #foil-control-jump { display: inline-flex; }
+  .foil-light-scrub { display: flex; align-items: center; gap: 10px; padding: 2px clamp(9px, 2vw, 24px) 0; color: #eddbcf; font-size: .81rem; }
+  .foil-light-scrub input { flex: 1; min-width: 60px; min-height: 32px; max-width: 240px; accent-color: #dfb88a; }
+  .foil-comparison-row { grid-template-columns: minmax(0, 1fr); }
+  .foil-specimens { width: min(100%, 620px); }
+  .foil-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 15px; border-left: 0; border-top: 1px solid var(--lab-line); }
+  .foil-controls > :is(label, select, p, .foil-control-actions) { grid-column: 1 / -1; }
+  .foil-controls fieldset { margin-top: 12px; }
+  .foil-control-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+  .ms-foil-lab .header-inner { width: calc(100% - 20px); padding-inline: 0; column-gap: 8px; }
+  .ms-foil-lab .brand { font-size: clamp(16px, 4.7vw, 20px); }
+  .ms-foil-lab .nav { column-gap: clamp(5px, 2vw, 9px); }
+  .ms-foil-lab .nav a { font-size: .71rem; white-space: nowrap; }
+  .foil-hero { display: block; }
+  .foil-jump { padding: 4px 0 0; display: inline-block; }
+  .foil-exhibition-top { display: block; padding-block: 11px; }
+  #foil-simulation { margin-top: 5px; }
+  .foil-gallery-mode { padding-top: 8px; align-items: center; }
+  #foil-card-size { display: block; max-width: 91px; }
+  .foil-specimens { padding-top: 11px; }
+  .foil-gallery[data-large-cards] .foil-specimens { grid-template-columns: 1fr; max-width: 325px; gap: 23px; }
+  .foil-controls { gap: 0 10px; }
+  .foil-control-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .foil-method, .foil-treatment-grid, .foil-evidence-notes dl { grid-template-columns: 1fr; }
+  .foil-specimen-status { gap: 1px 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ms-foil-lab { scroll-behavior: auto; }
+}

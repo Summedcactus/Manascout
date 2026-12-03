@@ -1,7 +1,7 @@
 .ms-physical {
   --card-radius: 4.2% / 3%;
-  --card-x: var(--px, 44%);
-  --card-y: var(--py, 34%);
+  --card-x: 44%;
+  --card-y: 34%;
   display: block;
   position: relative;
   width: 100%;
@@ -14,12 +14,14 @@
   position: relative;
   width: 100%;
   border-radius: var(--card-radius);
-  transform: translateZ(0) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-  box-shadow: 0 1px 1px #ffffff35, 1px 3px 0 #09090b, var(--sx, 0px) calc(12px + var(--sy, 0px)) 24px #0009;
+  transform: translateZ(0);
+  box-shadow: 0 1px 1px #ffffff35, 1px 3px 0 #09090b, 0 12px 24px #0009;
   transition: transform .48s cubic-bezier(.19,.76,.28,1), box-shadow .35s ease;
 }
+.ms-physical[data-tilting] { --card-x: var(--px, 44%); --card-y: var(--py, 34%); }
 .ms-physical[data-tilting] .ms-physical-shell {
   transform: translateZ(12px) rotateX(var(--rx)) rotateY(var(--ry));
+  box-shadow: 0 1px 1px #ffffff35, 1px 3px 0 #09090b, var(--sx, 0px) calc(11px + var(--sy, 0px)) 24px #0009;
   transition-duration: .13s, .18s;
 }
 .ms-physical-face {
@@ -51,73 +53,127 @@
 .ms-physical-edge {
   box-shadow: inset 0 1px 0 #e9e5ee60, inset 1px 0 0 #ded7e52a, inset -1px -1px 0 #0008;
   background: radial-gradient(ellipse at var(--card-x) var(--card-y), transparent 56%, #f1e9ea12 100%);
-  opacity: calc(.45 + var(--incidence, 0) * .48);
+  opacity: .51;
   transition: opacity .28s ease;
 }
+/* Material v1. The light moves in face coordinates. Fixed structures never translate. */
+@property --ms-idle-x { syntax: "<percentage>"; inherits: false; initial-value: 29%; }
+@property --ms-idle-y { syntax: "<percentage>"; inherits: false; initial-value: 37%; }
+@property --ms-view-mix { syntax: "<number>"; inherits: false; initial-value: 0; }
 .ms-physical-reflection {
+  --lit-x: calc(var(--ms-idle-x, 29%) * (1 - var(--ms-view-mix, 0)) + var(--px, 50%) * var(--ms-view-mix, 0));
+  --lit-y: calc(var(--ms-idle-y, 37%) * (1 - var(--ms-view-mix, 0)) + var(--py, 50%) * var(--ms-view-mix, 0));
+  --beam: radial-gradient(ellipse 55% 69% at var(--lit-x) var(--lit-y), #000 4%, #0009 38%, #0002 67%, transparent 87%);
+  --material-gain: 1;
+  --sweep-duration: 8.6s;
   mix-blend-mode: screen;
-  opacity: calc(.57 + var(--incidence, 0) * .35);
-  transition: opacity .28s ease;
+  opacity: calc(var(--material-gain) * (.79 + var(--ms-view-mix, 0) * var(--incidence, 0) * .20));
+  transition: --ms-view-mix .39s cubic-bezier(.19,.76,.28,1);
 }
+.ms-physical[data-tilting] .ms-physical-reflection { --ms-view-mix: 1; transition-duration: .16s; }
+.ms-physical-reflection::after {
+  content: var(--pattern-content, none);
+  position: absolute;
+  inset: 0;
+  background: var(--pattern) center / 100% 100% no-repeat;
+  mask-image: var(--beam);
+  opacity: var(--pattern-gain, .72);
+}
+.ms-physical[data-tilting] .ms-physical-edge { opacity: calc(.48 + var(--incidence, 0) * .39); }
 .ms-physical-face:not([data-art-ready]) :is(.ms-physical-reflection, .ms-physical-edge) { visibility: hidden; }
 .ms-physical:is([data-surface="nonfoil"], [data-surface="unavailable"]) .ms-physical-reflection { display: none; }
 .ms-physical[data-surface="foil"] .ms-physical-reflection {
-  background: radial-gradient(ellipse 77% 73% at var(--card-x) var(--card-y), #f0eed347, #a3c9ef2f 31%, #b893d325 47%, #c1819919 57%, transparent 78%);
+  /* A broad spectrum and a softer offset specular lobe. Neither layer moves the artwork. */
+  background:
+    radial-gradient(ellipse 29% 51% at calc(var(--lit-x) + 7%) calc(var(--lit-y) - 10%), #ffebc446, #dfecff28 29%, transparent 87%),
+    radial-gradient(ellipse 55% 73% at var(--lit-x) var(--lit-y), #d8ecfb50 0%, #95c4fa3b 19%, #af99e440 40%, #ffd29c29 57%, transparent 83%);
 }
 .ms-physical[data-surface="etched"] .ms-physical-reflection {
-  background:
-    repeating-conic-gradient(from 24deg, #d8c5a25c 0% 21%, #7e838033 21% 50%) 0 0 / 3px 4px,
-    linear-gradient(120deg, #565e6c, #cad9e6 44%, #faf1bc 54%, transparent 74%) var(--card-x) var(--card-y) / 185% 160%;
-  mask-image: radial-gradient(ellipse 55% 68% at var(--card-x) var(--card-y), #000 5%, #0007 50%, transparent 81%);
-  opacity: calc(.30 + var(--incidence, 0) * .23);
+  --sweep-duration: 12.3s;
+  --pattern-content: "";
+  --pattern: repeating-conic-gradient(from 20deg, #b3aa964a 0% 17%, #e8dfbc55 17% 31%, transparent 31% 50%);
+  --pattern-gain: .44;
+  background: radial-gradient(ellipse 56% 44% at var(--lit-x) var(--lit-y), #e3ddc64f, #878d9c32 39%, transparent 84%);
 }
+.ms-physical[data-surface="etched"] .ms-physical-reflection::after { background-size: 3px 4px; background-repeat: repeat; }
 .ms-physical[data-surface="surgefoil"] .ms-physical-reflection {
-  background: repeating-linear-gradient(128deg, transparent 0 5%, #99b9ec2d 7%, #e9f8ff66 8%, #9cc1e329 9%, transparent 12%) var(--card-x) var(--card-y) / 210% 160%;
-  mask-image: radial-gradient(ellipse 77% 63% at var(--card-x) var(--card-y), #000, #0008 51%, transparent 87%);
+  --sweep-duration: 9.5s;
+  --pattern-content: "";
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cg fill=%22none%22 stroke-linecap=%22round%22%3E%3Cpath stroke=%22%23d2e8ff%22 stroke-width=%222.2%22 d=%22M-25 264C31 224 53 219 121 135S193 42 249 22M-10 300C36 257 68 252 131 168S201 83 256 57M-3 317C39 277 75 269 147 178S216 96 253 80M28 348C69 307 96 298 166 223S218 154 252 135%22/%3E%3Cpath stroke=%22%23b5cafa%22 stroke-width=%22.85%22 d=%22M-10 275C39 230 51 233 124 143S196 57 251 38M-13 209C31 169 43 175 106 103S187 25 228-4M57 353C88 320 125 305 188 225S226 180 255 158M-7 331C33 295 91 266 137 210S198 130 255 103%22/%3E%3C/g%3E%3C/svg%3E");
+  --pattern-gain: .64;
+  background: radial-gradient(ellipse 62% 39% at var(--lit-x) var(--lit-y), #cdeaff35, #8babef21 49%, transparent 84%);
 }
 .ms-physical[data-surface="galaxyfoil"] .ms-physical-reflection {
-  background:
-    radial-gradient(circle at 23% 32%, #f2edffd9 0 1px, transparent 2px) 0 0 / 47px 61px,
-    radial-gradient(circle at 76% 63%, #bcdaffc9 0 1px, transparent 2px) 0 0 / 71px 43px,
-    radial-gradient(circle at 43% 81%, #ead0ffad 0 .8px, transparent 2px) 0 0 / 83px 79px,
-    radial-gradient(ellipse at var(--card-x) var(--card-y), #b3adde31, transparent 65%);
-  mask-image: radial-gradient(ellipse 63% 62% at var(--card-x) var(--card-y), #000, #0005 53%, transparent 87%);
+  --sweep-duration: 11.5s;
+  --pattern-content: "";
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23eef8ff%22 stroke-linecap=%22round%22 stroke-width=%22.9%22 d=%22M34 244h.01M216 59h.01M135 37h.01M150 321h.01M130 282h.01M74 248h.01M56 142h.01M56 49h.01M188 29h.01M102 96h.01M93 285h.01M38 113h.01M23 211h.01M104 239h.01M121 166h.01M42 285h.01M59 49h.01M204 258h.01M145 26h.01M129 96h.01M75 220h.01M89 167h.01M19 233h.01M213 190h.01M19 121h.01M155 324h.01M198 74h.01M130 244h.01M41 62h.01M222 148h.01M130 30h.01M154 283h.01M78 116h.01M219 50h.01M23 30h.01M29 158h.01M116 91h.01M55 261h.01M224 177h.01M70 122h.01M186 164h.01M77 38h.01M56 232h.01M26 144h.01M201 149h.01M95 17h.01M31 18h.01M111 312h.01M73 294h.01M206 240h.01M56 311h.01M95 93h.01M225 251h.01M44 220h.01M104 11h.01M206 161h.01M40 72h.01M113 89h.01M85 312h.01M205 124h.01M123 205h.01M169 313h.01M45 100h.01M92 111h.01M53 41h.01M166 193h.01M161 127h.01M50 62h.01M43 36h.01M64 91h.01M123 44h.01M26 224h.01M90 292h.01M161 208h.01M211 72h.01M35 297h.01M149 82h.01M74 204h.01M72 261h.01M179 250h.01M73 10h.01M22 10h.01M100 88h.01M15 210h.01M180 45h.01M198 198h.01M175 105h.01M69 174h.01M21 273h.01M25 119h.01M66 294h.01M194 232h.01M80 268h.01M195 25h.01M86 306h.01%22/%3E%3Cpath fill=%22none%22 stroke=%22%23c6ddff%22 stroke-linecap=%22round%22 stroke-width=%221.55%22 d=%22M124 86h.01M202 92h.01M114 96h.01M171 298h.01M165 237h.01M133 235h.01M221 54h.01M81 167h.01M148 280h.01M185 74h.01M146 66h.01M78 266h.01M61 81h.01M217 272h.01M143 222h.01M57 224h.01M26 278h.01M98 246h.01M55 108h.01M13 191h.01M69 93h.01M198 128h.01M98 65h.01M62 271h.01M12 140h.01M91 186h.01M224 183h.01M17 203h.01M133 207h.01M223 193h.01%22/%3E%3C/svg%3E");
+  --pattern-gain: .77;
+  background: radial-gradient(ellipse 51% 60% at var(--lit-x) var(--lit-y), #b4b9f82c, #96b5fa16 35%, transparent 84%);
 }
 .ms-physical[data-surface="halofoil"] .ms-physical-reflection {
-  background: radial-gradient(ellipse 76% 61% at var(--card-x) var(--card-y), transparent 27%, #8fe2e830 36%, #a5b3fa71 42%, #f1b2d464 48%, #f1dd8c36 54%, transparent 65%, #9cbfe33a 73%, transparent 83%);
+  --sweep-duration: 10.9s;
+  background:
+    radial-gradient(ellipse 87% 57% at calc(var(--lit-x) + 21%) calc(var(--lit-y) - 40%), transparent 37%, #a4cef315 47%, #a3c1fa58 57%, #dabbea44 63%, transparent 81%),
+    radial-gradient(ellipse 54% 43% at var(--lit-x) var(--lit-y), #f1d1a824, transparent 82%);
 }
 .ms-physical[data-surface="confettifoil"] .ms-physical-reflection {
-  background:
-    radial-gradient(ellipse 2px 5px at 26% 44%, #e9b4e6d9 45%, transparent 75%) 0 0 / 37px 51px,
-    radial-gradient(ellipse 4px 2px at 68% 29%, #a9e0fac9 45%, transparent 75%) 0 0 / 61px 39px,
-    radial-gradient(ellipse 2px 4px at 33% 77%, #e9dbaead 45%, transparent 75%) 0 0 / 79px 83px;
-  mask-image: radial-gradient(ellipse 57% 55% at var(--card-x) var(--card-y), #000 8%, #0007 59%, transparent 83%);
+  --sweep-duration: 9.8s;
+  --pattern-content: "";
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22%23ffe8fb%22 d=%22M64 33l4 -1-1 3zM184 12l5 1-1 3zM102 236l2 1-1 3zM13 149l3 -1-1 3zM169 90l2 -1-1 3zM34 82l5 -3-1 3zM28 94l2 -3-1 3zM167 255l2 -3-1 3zM124 244l5 -3-1 3zM164 167l5 -3-1 3zM231 130l5 -1-1 3zM211 276l2 -3-1 3zM136 311l4 -1-1 3zM148 141l4 -3-1 3zM131 41l2 -1-1 3zM22 298l5 1-1 3zM40 137l4 -3-1 3zM106 311l2 1-1 3zM84 89l3 -1-1 3zM154 103l5 1-1 3zM118 261l5 -3-1 3zM107 68l2 1-1 3zM226 68l3 -3-1 3zM79 287l3 1-1 3zM193 73l5 -1-1 3zM10 316l3 -3-1 3zM17 286l4 -1-1 3zM78 126l5 1-1 3zM177 133l2 -1-1 3zM225 182l3 -3-1 3zM105 182l5 -1-1 3zM104 77l4 -1-1 3zM56 88l2 -3-1 3zM121 305l5 -3-1 3zM128 44l4 -3-1 3zM136 169l3 -3-1 3zM224 183l5 -3-1 3zM123 169l5 -1-1 3zM44 68l4 1-1 3zM86 117l5 1-1 3zM31 38l2 -3-1 3zM45 155l5 -3-1 3zM163 41l4 -3-1 3zM11 162l2 -1-1 3z%22/%3E%3Cpath fill=%22%23d8edff%22 d=%22M24 289l2 -5 2 4-2 2zM39 71l2 -5 2 4-2 2zM37 182l2 -3 2 4-2 2zM119 252l2 -2 2 4-2 2zM164 142l2 -3 2 4-2 2zM45 271l2 -5 2 4-2 2zM89 255l2 -3 2 4-2 2zM41 205l2 -2 2 4-2 2zM169 278l2 -3 2 4-2 2zM32 83l2 -5 2 4-2 2zM29 65l2 -5 2 4-2 2zM124 134l2 -3 2 4-2 2zM120 197l2 -3 2 4-2 2zM108 147l2 -5 2 4-2 2zM10 89l2 -5 2 4-2 2zM207 37l2 -5 2 4-2 2zM89 65l2 -5 2 4-2 2zM123 268l2 -3 2 4-2 2zM172 154l2 -3 2 4-2 2zM203 215l2 -5 2 4-2 2zM121 132l2 -3 2 4-2 2zM59 50l2 -5 2 4-2 2zM173 304l2 -5 2 4-2 2zM79 133l2 -3 2 4-2 2zM230 212l2 -3 2 4-2 2zM136 97l2 -5 2 4-2 2zM118 204l2 -5 2 4-2 2zM33 317l2 -2 2 4-2 2zM229 226l2 -5 2 4-2 2z%22/%3E%3C/svg%3E");
+  --pattern-gain: .69;
+  background: radial-gradient(ellipse 58% 57% at var(--lit-x) var(--lit-y), #f0b5cb32, #add7f619 61%, transparent 88%);
 }
 .ms-physical[data-surface="textured"] .ms-physical-reflection {
-  background: repeating-linear-gradient(34deg, #0000 0 2px, #ead5aa55 3px, #6b563922 4px, #0000 5px),
-    repeating-linear-gradient(126deg, transparent 0 9px, #d5e4f357 10px, transparent 12px);
-  mask-image: radial-gradient(ellipse 65% 68% at var(--card-x) var(--card-y), #000, #0005 57%, transparent 88%);
+  --sweep-duration: 12.7s;
+  --pattern-content: "";
+  --pattern: repeating-linear-gradient(118deg, #fff0cd22 0 .65px, transparent 1px 3.5px);
+  --pattern-gain: .46;
+  background: radial-gradient(ellipse 31% 66% at var(--lit-x) var(--lit-y), #f1dfc449, #dcccbc29 33%, transparent 91%);
 }
 .ms-physical[data-surface="rainbowfoil"] .ms-physical-reflection {
-  background: linear-gradient(115deg, transparent 19%, #f68c9e6b 31%, #f7d58157 40%, #aceba95c 48%, #85dcf579 55%, #c3a2f866 63%, transparent 76%) var(--card-x) var(--card-y) / 160% 155%;
+  --sweep-duration: 9.1s;
+  background: radial-gradient(ellipse 57% 69% at var(--lit-x) var(--lit-y), #ffcade42, #ffd39539 22%, #aadfbd39 40%, #8ec4ff46 56%, #d9a5ff26 68%, transparent 87%);
 }
 .ms-physical[data-surface="gleaminggold"] .ms-physical-reflection {
+  --sweep-duration: 8.3s;
   background:
-    linear-gradient(116deg, transparent 22%, #a46a302f 36%, #eebb6566 47%, #ffebac90 52%, #c68b4345 59%, transparent 73%) var(--card-x) var(--card-y) / 185% 155%,
-    radial-gradient(ellipse 62% 70% at var(--card-x) var(--card-y), #dab36c33, transparent 82%);
-  opacity: calc(.56 + var(--incidence, 0) * .28);
+    radial-gradient(ellipse 21% 68% at calc(var(--lit-x) + 4%) var(--lit-y), #fff1b96f, #f4d68c47 28%, #ae793411 67%, transparent 94%),
+    radial-gradient(ellipse 66% 63% at var(--lit-x) var(--lit-y), #d3963e46, #bd78302f 47%, transparent 83%);
 }
 .ms-physical[data-surface="stepandcompleat"] .ms-physical-reflection {
-  background:
-    repeating-conic-gradient(from 45deg, #cfb1d84d 0% 10%, #0000 10% 33%, #efc0c356 33% 42%, #0000 42% 50%) 0 0 / 24px 34px,
-    linear-gradient(113deg, transparent 30%, #dba8cd55 47%, #b8caef55 54%, transparent 73%) var(--card-x) var(--card-y) / 150% 150%;
-  mask-image: radial-gradient(ellipse 62% 66% at var(--card-x) var(--card-y), #000, #0007 54%, transparent 85%);
+  --sweep-duration: 10.2s;
+  /* The publisher documents a symbol laminate. Exact pattern geometry awaits approved evidence. */
+  background: radial-gradient(ellipse 43% 58% at var(--lit-x) var(--lit-y), #f8d2e359, #a6b9ed2a 29%, #eed7df17 56%, transparent 82%);
+}
+.ms-physical[data-surface="fracturefoil"] .ms-physical-reflection {
+  --sweep-duration: 10.6s;
+  --pattern-content: "";
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22none%22 stroke=%22%23e8ebff%22 stroke-width=%221.1%22 d=%22M0 80l49-9 25 21 51-34 30 22 89-29M0 239l35-15 23 7 68-76 39 18 79-36M24 340l41-47 26 3 51-56 37 8 65-36M19 5l28 66-17 59 32 61-3 41M158 9l-24 71 20 41-28 34M230 330l-51-82 34-44-6-45%22/%3E%3Cpath fill=%22none%22 stroke=%22%23eeccff%22 stroke-width=%222.5%22 d=%22M49 71l25 21 51-34M94 191l32-36 39 18M142 240l37 8 29-16%22/%3E%3C/svg%3E");
+  --pattern-gain: .77;
+  background: radial-gradient(ellipse 50% 52% at var(--lit-x) var(--lit-y), #d0b7ea3a, #c5e4ff22 40%, transparent 86%);
+}
+.ms-physical[data-mask="border"] .ms-physical-reflection {
+  /* Optional reviewed printing coverage. Both layers are flat in the rounded face. */
+  box-sizing: border-box;
+  mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+  mask-clip: content-box, border-box;
+  mask-composite: exclude;
+  padding: var(--ms-mask-inset);
+}
+.ms-physical[data-surface="facetfoil"] .ms-physical-reflection {
+  --sweep-duration: 11.7s;
+  --pattern-content: "";
+  --pattern: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 244 340%22%3E%3Cpath fill=%22%23e6faff%22 opacity=%22.5%22 d=%22M0 0l89 0-22 64-67 20zM67 64l58 47-98 63zM244 17l-44 79 44 28zM200 96l-51 73 64 26zM0 247l72-23 32 116H0zM244 241l-88 30 21 69h67z%22/%3E%3Cpath fill=%22%23ead9ff%22 opacity=%22.6%22 d=%22M89 0h88l-52 111-58-47zM149 169l-77 55 84 47zM125 111l75-15-51 73z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23f9ffff%22 stroke-width=%221.35%22 d=%22M89 0L67 64 0 84M67 64l58 47 75-15L244 17M125 111l24 58 64 26 31-71M0 190l27-16 122-5-77 55L0 247M72 224l84 47 88-30M156 271l21 69M149 169l7 102%22/%3E%3C/svg%3E");
+  --pattern-gain: .49;
+  background: radial-gradient(ellipse 47% 52% at var(--lit-x) var(--lit-y), #e7effb37, #ccc0eb19 62%, transparent 87%);
 }
 .ms-physical[data-compact] { perspective: 430px; }
-.ms-physical[data-compact] .ms-physical-shell { box-shadow: var(--sx, 0px) calc(3px + var(--sy, 0px)) 6px #0008; }
+.ms-physical[data-compact] .ms-physical-shell { box-shadow: 0 3px 6px #0008; }
 .ms-physical[data-compact][data-tilting] .ms-physical-shell { transform: translateZ(2px) rotateX(var(--rx)) rotateY(var(--ry)); }
-.ms-physical[data-compact] .ms-physical-reflection { opacity: .27; }
-.ms-physical-missing { display: block; padding: .5rem; font-size: .8rem; }
+.ms-physical[data-compact] .ms-physical-reflection { opacity: .37; }
+.ms-physical[data-compact] .ms-physical-reflection::after { content: none; }
+.ms-physical-missing, .ms-material-notice { display: block; padding: .5rem; font-size: .8rem; }
+.ms-material-notice { line-height: 1.35; color: inherit; }
 
 body.ms-home:has(#ms-search-results:not([hidden]) .ms-printing-table, .printings-section:not([hidden]) .ms-printing-table, .cmp-current:not([hidden])) > main.container,
 body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-printing-table, .printings-section:not([hidden]) .ms-printing-table, .cmp-current:not([hidden])) {
@@ -226,35 +282,41 @@ body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-pr
   animation: ms-card-idle 16s ease-in-out infinite;
   animation-play-state: var(--idle-play);
 }
-.ms-physical[data-idle-held] .ms-physical-drift,
-.ms-physical-drift[data-idle-offscreen] { --idle-play: paused; }
-@supports (animation-composition: add) {
-  .ms-physical-drift .ms-physical-reflection {
-    animation: ms-foil-idle 19s ease-in-out infinite;
-    animation-composition: add;
-    animation-play-state: var(--idle-play);
-  }
+/* Pause out of view, during takeover, and while the document is hidden. */
+.ms-physical:is([data-idle-held], [data-material-controlled]) .ms-physical-drift,
+.ms-physical-drift[data-idle-offscreen],
+[data-ms-material-hidden] .ms-physical-drift { --idle-play: paused; }
+.ms-physical-drift .ms-physical-reflection,
+.ms-physical[data-ms-physical-scene] .ms-physical-reflection {
+  animation: ms-foil-idle var(--sweep-duration) cubic-bezier(.43,.12,.48,.94) infinite alternate;
+  animation-play-state: var(--idle-play, running);
 }
+.ms-physical:is([data-idle-held], [data-material-paused], [data-material-controlled]) .ms-physical-reflection,
+.ms-physical-face:not([data-art-ready]) .ms-physical-reflection,
+[data-ms-material-hidden] .ms-physical-reflection { animation-play-state: paused; }
 @keyframes ms-card-idle {
   0%, 100% { transform: translateY(0) rotateX(0) rotateY(0); }
-  33% { transform: translateY(calc(-2.5px * var(--idle-intensity))) rotateX(calc(.7deg * var(--idle-intensity))) rotateY(calc(-.9deg * var(--idle-intensity))); }
-  70% { transform: translateY(calc(-1px * var(--idle-intensity))) rotateX(calc(-.55deg * var(--idle-intensity))) rotateY(calc(.6deg * var(--idle-intensity))); }
+  33% { transform: translateY(calc(-3.4px * var(--idle-intensity))) rotateX(calc(1.1deg * var(--idle-intensity))) rotateY(calc(-1.6deg * var(--idle-intensity))); }
+  70% { transform: translateY(calc(-1.2px * var(--idle-intensity))) rotateX(calc(-.75deg * var(--idle-intensity))) rotateY(calc(1deg * var(--idle-intensity))); }
 }
 @keyframes ms-foil-idle {
-  0%, 100% { opacity: 0; }
-  42% { opacity: .07; }
-  73% { opacity: .025; }
+  0% { --ms-idle-x: 25%; --ms-idle-y: 29%; }
+  52% { --ms-idle-x: 52%; --ms-idle-y: 42%; }
+  100% { --ms-idle-x: 78%; --ms-idle-y: 61%; }
 }
 @media (max-width: 620px) {
-  .ms-physical-drift { --idle-intensity: .36; }
-  .ms-physical-drift .ms-physical-reflection { animation: none; }
+  .ms-physical-drift { --idle-intensity: .63; }
+  .ms-physical-reflection { --material-gain: .91; }
 }
 @media (max-width: 430px) {
   body.ms-home:has(#ms-search-results:not([hidden]) .ms-printing-table, .printings-section:not([hidden]) .ms-printing-table, .cmp-current:not([hidden])) > main.container,
   body.printing-guide > main.container:has(#ms-search-results:not([hidden]) .ms-printing-table, .printings-section:not([hidden]) .ms-printing-table, .cmp-current:not([hidden])) { width: calc(100% - 1rem); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ms-edge-atmosphere > span, .ms-physical-drift, .ms-physical-drift .ms-physical-reflection { animation: none; }
+  .ms-edge-atmosphere > span { animation: none; }
+  .ms-physical-drift,
+  .ms-physical-drift .ms-physical-reflection,
+  .ms-physical[data-ms-physical-scene] .ms-physical-reflection { animation: none; }
   .ms-physical .ms-physical-shell, .ms-physical[data-tilting] .ms-physical-shell { transform: none; transition: none; }
   .ms-physical-edge, .ms-physical-reflection { transition: none; }
 }

@@ -1,0 +1,253 @@
+{
+  "source": "Windsor.ai read-only Google Search Console Search Analytics",
+  "property": "https://manascout.co.uk/",
+  "retrieved": "2026-12-03",
+  "weeks": [
+    {
+      "from": "2026-11-17",
+      "to": "2026-11-23",
+      "web": {
+        "impressions": 1294,
+        "clicks": 17,
+        "ctr": 1.314,
+        "position": 8.917
+      },
+      "image": {
+        "impressions": 74,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 52.824
+      }
+    },
+    {
+      "from": "2026-11-24",
+      "to": "2026-11-30",
+      "web": {
+        "impressions": 2137,
+        "clicks": 16,
+        "ctr": 0.749,
+        "position": 9.022
+      },
+      "image": {
+        "impressions": 61,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 40.23
+      }
+    }
+  ],
+  "latestRows": [
+    {
+      "date": "2026-12-01",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 47.7143
+    },
+    {
+      "date": "2026-12-01",
+      "search_type": "web",
+      "clicks": 1,
+      "impressions": 313,
+      "position": 9.3099
+    }
+  ],
+  "regional": [
+    {
+      "country": "United Kingdom",
+      "type": "image",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 50.2
+    },
+    {
+      "country": "United States",
+      "type": "image",
+      "impressions": 15,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 38.667
+    },
+    {
+      "country": "United Kingdom",
+      "type": "web",
+      "impressions": 351,
+      "clicks": 4,
+      "ctr": 1.14,
+      "position": 13.094
+    },
+    {
+      "country": "United States",
+      "type": "web",
+      "impressions": 812,
+      "clicks": 4,
+      "ctr": 0.493,
+      "position": 6.425
+    }
+  ],
+  "topPages": [
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "clicks": 0,
+      "impressions": 400,
+      "position": 9.3125
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 173,
+      "position": 14.0347
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 1,
+      "impressions": 165,
+      "position": 5.1333
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "clicks": 1,
+      "impressions": 153,
+      "position": 8.4444
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 0,
+      "impressions": 134,
+      "position": 6.8881
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "clicks": 1,
+      "impressions": 71,
+      "position": 5.8169
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "clicks": 0,
+      "impressions": 64,
+      "position": 5.9375
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "clicks": 1,
+      "impressions": 53,
+      "position": 7.0566
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "clicks": 1,
+      "impressions": 51,
+      "position": 7.6275
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "clicks": 0,
+      "impressions": 50,
+      "position": 6.66
+    }
+  ],
+  "parameterised": [],
+  "examples": [
+    {
+      "query": "etched foil lotus petal",
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "query": "all sol ring printings",
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 8
+    },
+    {
+      "query": "arcane signet first printing",
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 5.1667
+    },
+    {
+      "query": "birds of paradise mtg art",
+      "page": "https://manascout.co.uk/card/birds-of-paradise/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "query": "black lotus release date",
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7
+    },
+    {
+      "query": "brainstorm japanese art",
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 26
+    },
+    {
+      "query": "can deflecting swat counter a board wipe",
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 4.4444
+    },
+    {
+      "query": "mr spock science officer mtg signed",
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    }
+  ],
+  "crossCheckNov4to30": [
+    {
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 276,
+      "position": 40.7717
+    },
+    {
+      "search_type": "web",
+      "clicks": 49,
+      "impressions": 4752,
+      "position": 9.2134
+    }
+  ],
+  "spockLandingNov4to30": [
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "queryparams": "",
+      "clicks": 1,
+      "impressions": 266,
+      "position": 6.1992
+    }
+  ],
+  "devicesNov24to30": [
+    {
+      "device": "MOBILE",
+      "clicks": 11,
+      "impressions": 1345,
+      "position": 9.5926
+    },
+    {
+      "device": "DESKTOP",
+      "clicks": 5,
+      "impressions": 781,
+      "position": 8.0512
+    },
+    {
+      "device": "TABLET",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 8.1818
+    }
+  ]
+}

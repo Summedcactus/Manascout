@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 255" width="600" height="255">
+  <defs>
+    <pattern id="marks" x="0" y="0" width="17" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <path d="M3 2v13m7 3v5" stroke="#b8a7c0" stroke-width="1.2" opacity=".65"/>
+    </pattern>
+    <radialGradient id="lamp-left" cx="27%" cy="42%" r="60%">
+      <stop offset="0" stop-color="#fee3a5" stop-opacity=".92"/><stop offset=".42" stop-color="#c498b7" stop-opacity=".44"/><stop offset="1" stop-color="#b686ad" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lamp-right" cx="73%" cy="54%" r="62%">
+      <stop offset="0" stop-color="#fee3a5" stop-opacity=".92"/><stop offset=".42" stop-color="#c498b7" stop-opacity=".44"/><stop offset="1" stop-color="#b686ad" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x=".5" y=".5" width="599" height="254" rx="15" fill="#151318" stroke="#543f4d"/>
+  <g stroke="#715966" stroke-width="2" fill="#2c232b">
+    <rect x="26" y="50" width="222" height="152" rx="13"/>
+    <rect x="352" y="50" width="222" height="152" rx="13"/>
+  </g>
+  <rect x="26" y="50" width="222" height="152" rx="13" fill="url(#marks)"/>
+  <rect x="352" y="50" width="222" height="152" rx="13" fill="url(#marks)"/>
+  <rect x="26" y="50" width="222" height="152" rx="13" fill="url(#lamp-left)"/>
+  <rect x="352" y="50" width="222" height="152" rx="13" fill="url(#lamp-right)"/>
+  <path d="M269 126h62m-12-10 12 10-12 10" fill="none" stroke="#edcba2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#ead9ce" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">
+    <text x="137" y="31">Light from the left</text><text x="463" y="31">Light from the right</text>
+    <text x="300" y="233" fill="#c5abb7">Same fixed pattern</text>
+  </g>
+</svg>

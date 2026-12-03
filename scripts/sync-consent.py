@@ -46,7 +46,7 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     pages = [ROOT / "index.html", ROOT / "404.html"]
-    for section in ("about", "card", "contact", "deck", "original-mtg-printings", "privacy", "support", "terms"):
+    for section in ("about", "card", "contact", "deck", "foil-lab", "original-mtg-printings", "privacy", "support", "terms"):
         pages.extend(sorted((ROOT / section).rglob("index.html")))
     stale = []
     for page in pages:

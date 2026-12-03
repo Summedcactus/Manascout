@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Build the published Foil Laboratory content from the reviewed evidence ledger."""
+import argparse
+from hashlib import sha256
+from html import escape
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlencode, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGE = ROOT / 'foil-lab/index.html'
+FINISHES = {'nonfoil': 'Nonfoil', 'foil': 'Foil', 'etched': 'Etched'}
+LANGUAGES = {'en': 'English', 'ph': 'Phyrexian'}
+STATUS = {'control': 'Nonfoil control', 'animated': 'Illustrative simulation',
+          'plain': 'Plain preview', 'unresolved': 'Exact example unverified'}
+
+
+def read(path):
+    return json.loads((ROOT / path).read_text())
+
+
+def link_to(card, finish, guides):
+    guide = guides.get(card['name'])
+    query = {'printing': card['id'], 'finish': finish}
+    if not guide:
+        query = {'q': card['name'], **query}
+    return (f'/card/{guide}/' if guide else '/') + '?' + urlencode(query) + '#card-details'
+
+
+def validated_catalogue():
+    research = read('docs/research/collector-evidence-v1.json')
+    content = read('data/foil-lab.json')
+    guides = {g['name']: g['slug'] for g in read('data/guides.json')}
+    evidence = {entry['key']: entry for entry in research['examples']}
+    treatments = content['treatments']
+    by_example = {item['example']: item for item in treatments if item['example']}
+    keys = {key for preset in content['presets'] for key in preset['examples']} | set(by_example)
+    entries = {}
+    for key in sorted(keys):
+        source, _, extra_finish = key.partition(':')
+        item = evidence[source]
+        paper = item['printing']
+        finish = extra_finish or item['finish']
+        assert finish in paper['finishes'] and finish in FINISHES, key
+        assert paper['id'] and paper['oracleId'] and paper['illustration']['id'], key
+        scan = paper['illustration']['scan']
+        assert urlsplit(scan).netloc == 'cards.scryfall.io' and scan.startswith('https://'), key
+        material = by_example.get(source)
+        if finish == 'nonfoil':
+            material = by_example['wildfire']
+        status = material['status'] if material else 'animated'
+        label = material['name'] if material else 'Traditional Foil'
+        if status == 'plain':
+            profile = 'unavailable'
+        elif item['catalogueTreatment'] and finish == 'foil':
+            profile = item['catalogueTreatment']
+        else:
+            profile = finish
+        card = {'id': paper['id'], 'name': paper['name'], 'set': paper['set'],
+                'set_name': content['sets'][paper['set']], 'collector_number': paper['collectorNumber'],
+                'lang': paper['language'], 'artist': paper['illustration']['artist'], 'finishes': paper['finishes'],
+                'promo_types': paper['promo']['types'] or [], 'frame_effects': paper['frame']['effects'] or []}
+        publisher = next((claim['sourceUrl'] for claim in item['claims'] if claim['quality'] == 'publisher'), None)
+        entries[key] = {'card': card, 'oracle': paper['oracleId'], 'frame': paper['frame'],
+                        'illustration': paper['illustration']['id'], 'scan': scan, 'date': paper['releaseDate'],
+                        'finish': finish, 'finishName': FINISHES[finish], 'label': label, 'profile': profile,
+                        'language': LANGUAGES[paper['language']], 'status': STATUS[status],
+                        'evidence': 'Publisher documentation and catalogue identity' if publisher else 'Catalogue identity',
+                        'url': link_to(card, finish, guides), 'catalogue': paper['catalogueSource'], 'publisher': publisher}
+    presets = content['presets']
+    assert len({preset['id'] for preset in presets}) == len(presets)
+    assert content['default'] in {preset['id'] for preset in presets}
+    assert len({item['id'] for item in treatments}) == len(treatments)
+    for preset in presets:
+        left, right = (entries[key] for key in preset['examples'])
+        same_art = left['illustration'] == right['illustration']
+        assert same_art == (preset['kind'] == 'matched'), preset['id']
+        if same_art:
+            assert left['oracle'] == right['oracle'] and left['language'] == right['language'], preset['id']
+            assert left['frame'] == right['frame'] or 'border' in preset['note'].lower(), preset['id']
+    return content, entries
+
+
+def alt(entry):
+    card = entry['card']
+    return f"{card['name']}, {card['set'].upper()} #{card['collector_number']}, illustrated by {card['artist']}"
+
+
+def specimen(entry, slot):
+    card = entry['card']
+    e = escape
+    return f'''        <article class="foil-specimen" data-slot="{slot}">
+          <p class="foil-specimen-finish" data-field="label">{e(entry['label'])}</p>
+          <div class="foil-specimen-art" data-field="art">
+            <img src="{e(entry['scan'])}" width="488" height="680" decoding="async" alt="{e(alt(entry))}">
+          </div>
+          <h3 data-field="name">{e(card['name'])}</h3>
+          <p class="foil-specimen-set" data-field="set">{e(card['set_name'])} · {card['set'].upper()} #{e(card['collector_number'])}</p>
+          <p class="foil-specimen-credit" data-field="credit">{e(card['artist'])} · {e(entry['language'])} · <time datetime="{entry['date']}">{entry['date'][:4]}</time></p>
+          <p class="foil-specimen-status"><span data-field="finish">Physical finish · {entry['finishName']}</span><span data-field="status">{entry['status']}</span></p>
+          <a class="foil-inspect" data-field="inspect" href="{e(entry['url'])}" aria-label="Inspect this printing of {e(card['name'])}, {card['set'].upper()} #{e(card['collector_number'])}, {e(entry['label'])}">Inspect this printing →</a>
+          <details class="foil-specimen-evidence">
+            <summary>Printing evidence</summary>
+            <p data-field="evidence">{entry['evidence']}</p>
+            <a data-field="catalogue" href="{e(entry['catalogue'])}">Catalogue record</a>
+            <a data-field="publisher"{f' href="{e(entry["publisher"])}"' if entry['publisher'] else ' hidden'}>Publisher documentation</a>
+          </details>
+        </article>'''
+
+
+def directory(content, entries):
+    e = escape
+    pieces = []
+    for item in content['treatments']:
+        entry = entries.get(item['example'])
+        sample = ''
+        compare = ''
+        if entry:
+            card = entry['card']
+            sample = (f'<a href="{e(entry["url"])}" title="Inspect this exact printing">'
+                      f'{e(card["name"])} · {card["set"].upper()} #{e(card["collector_number"])}</a>')
+            source = entry['publisher'] or entry['catalogue']
+            label = 'Publisher documentation' if entry['publisher'] else 'Catalogue record'
+            sample += f'<a class="foil-directory-source" href="{e(source)}">{label}</a>'
+            # Use the chosen finish for Nonfoil even though the directory highlights Wildfire separately.
+            desired = 'rhystic-regular:nonfoil' if item['id'] == 'nonfoil' else item['example']
+            preset = next(p for p in content['presets'] if desired in p['examples'])
+            compare = f'<button type="button" data-preset="{preset["id"]}" class="foil-directory-compare" hidden>Compare {e(item["name"])} ↑</button>'
+        pieces.append(f'''      <article class="foil-treatment" id="{item['id']}">
+        <header><h3>{e(item['name'])}</h3><span>{STATUS[item['status']]}</span></header>
+        <p>{e(item['description'])}</p>
+        <p><strong>What to inspect</strong> {e(item['inspect'])}</p>
+        <div class="foil-treatment-links">{sample}{compare}</div>
+      </article>''')
+    return '\n'.join(pieces)
+
+
+def replace(html, section, body):
+    pattern = re.compile(rf'(<!-- BEGIN {section} -->\n)(.*?)(^[ \t]*<!-- END {section} -->)', re.S | re.M)
+    html, matches = pattern.subn(lambda match: match[1] + body + '\n' + match[3], html)
+    assert matches == 1, section
+    return html
+
+
+def render(html):
+    content, entries = validated_catalogue()
+    e = escape
+    preset = next(item for item in content['presets'] if item['id'] == content['default'])
+    html = replace(html, 'TREATMENT JUMPS', '\n'.join(f'        <a href="#{item["id"]}">{e(item["name"])}</a>' for item in content['treatments']))
+    html = replace(html, 'PRESET OPTIONS', '\n'.join(f'            <option value="{item["id"]}">{e(item["name"])}</option>' for item in content['presets']))
+    html = replace(html, 'COMPARISON NOTE', f'        <span id="foil-pair-kind">Same illustration</span> <span id="foil-pair-note">{e(preset["note"])}</span>')
+    html = replace(html, 'DEFAULT SPECIMENS', '\n'.join(specimen(entries[key], index) for index, key in enumerate(preset['examples'])))
+    html = replace(html, 'TREATMENT DIRECTORY', directory(content, entries))
+    data = {'default': content['default'], 'presets': content['presets'], 'examples': entries,
+            'search': {item['id']: item['aliases'] for item in content['treatments']}}
+    html = replace(html, 'LAB DATA', '  <script type="application/json" id="foil-lab-data">\n    ' +
+                   json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + '\n  </script>')
+    assets = ('assets/css/foil-lab.css', 'assets/js/foil-lab.js')
+    for name in assets:
+        hash16 = sha256((ROOT / name).read_bytes()).hexdigest()[:16]
+        html, matches = re.subn(rf'/{re.escape(name)}(?:\?v=[^"<>]*)?', f'/{name}?v={hash16}', html)
+        assert matches == 1, name
+    return html
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    old = PAGE.read_text()
+    new = render(old)
+    if args.check and new != old:
+        parser.exit(1, 'Foil Laboratory content or asset hashes need synchronisation.\n')
+    if not args.check and new != old:
+        PAGE.write_text(new)
+    print('Foil Laboratory matches the reviewed catalogue.' if args.check else 'Foil Laboratory content synchronised.')
+
+
+if __name__ == '__main__':
+    main()

@@ -44,7 +44,7 @@ const consent = (advertisement, analytics = false, acted = true) => ({
 
 test("each public page has exactly one approved CMP tag first and one native settings button", () => {
   const pages = ["index.html", "404.html",
-    ...["about", "card", "contact", "deck", "original-mtg-printings", "privacy", "support", "terms"].map(dir => `${dir}/index.html`),
+    ...["about", "card", "contact", "deck", "foil-lab", "original-mtg-printings", "privacy", "support", "terms"].map(dir => `${dir}/index.html`),
     ...catalogue.slugs.map(slug => `card/${slug}/index.html`)];
   for (const path of pages) {
     const html = read(path);

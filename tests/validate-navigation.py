@@ -12,6 +12,12 @@ HOST = "https://manascout.co.uk"
 GUIDES = json.loads((ROOT / "data/guides.json").read_text())
 LEDGER = json.loads((ROOT / "docs/research/growth-34-printings.json").read_text())
 RECORDS = {card["id"]: card for card in LEDGER}
+LAB_EVIDENCE = json.loads((ROOT / "docs/research/collector-evidence-v1.json").read_text())["examples"]
+LAB_RECORDS = {
+    card["id"]: {"name": card["name"], "oracle_id": card["oracleId"], "lang": card["language"],
+                 "finishes": card["finishes"], "games": ["paper"]}
+    for entry in LAB_EVIDENCE for card in [entry["printing"]]
+}
 EVIDENCE = json.loads((ROOT / "docs/research/growth-35-marketplace-evidence.json").read_text())
 MARKETPLACE_EVIDENCE = {
     (f"/card/{slug}/", record["section"], record["href"]): record["purpose"]
@@ -59,10 +65,10 @@ class Links(HTMLParser):
             self.current["label"] += data
 
 
-def verify_printing(uri):
+def verify_printing(uri, records):
     query = parse_qs(uri.query)
     assert len(query["printing"]) == 1, uri.geturl()
-    record = RECORDS[query["printing"][0]]
+    record = records[query["printing"][0]]
     finish = query.get("finish")
     assert finish and len(finish) == 1 and finish[0] in record["finishes"], uri.geturl()
     assert "paper" in record["games"] and record["oracle_id"] and record["lang"], record
@@ -70,7 +76,8 @@ def verify_printing(uri):
 
 
 guide_names = {"/card/" + item["slug"] + "/": item["name"] for item in GUIDES}
-stats = dict(pages=0, guides=0, exact_links=0)
+stats = dict(pages=0, guides=0, exact_links=0, lab_exact_links=0)
+lab_ids = set()
 outbound = []
 seen_evidence = Counter()
 assert len(RECORDS) == len(LEDGER)
@@ -107,8 +114,12 @@ for file in sorted(ROOT.rglob("*.html")):
                                  purpose=MARKETPLACE_EVIDENCE.get(evidence_key, "")))
         if dest.hostname != "manascout.co.uk" or "printing" not in parse_qs(dest.query):
             continue
-        record = verify_printing(dest)
+        is_lab = path == "/foil-lab/"
+        record = verify_printing(dest, LAB_RECORDS if is_lab else RECORDS)
         stats["exact_links"] += 1
+        if is_lab:
+            stats["lab_exact_links"] += 1
+            lab_ids.add(parse_qs(dest.query)["printing"][0])
         if dest.path in guide_names:
             expected = guide_names[dest.path]
             assert record["name"].split(" // ")[0] == expected, (file, href, record)
@@ -118,11 +129,15 @@ for file in sorted(ROOT.rglob("*.html")):
                     internal_art.append(link)
         elif dest.path == "/":
             assert parse_qs(dest.query).get("q") == [record["name"]], (file, href)
+        elif is_lab:
+            raise AssertionError((file, href, "Foil Laboratory must lead to an exact guide or Search route"))
     if path in guide_names:
         assert names and internal_art, (path, "missing accessible exact artwork route")
         stats["guides"] += 1
 
-assert stats["pages"] == 85 and stats["guides"] == len(GUIDES) == 75, stats
+assert stats["pages"] == 86 and stats["guides"] == len(GUIDES) == 75, stats
+assert stats["exact_links"] - stats["lab_exact_links"] >= 783 and len(RECORDS) >= 536, stats
+assert stats["lab_exact_links"] > 0, stats
 assert seen_evidence == Counter(MARKETPLACE_EVIDENCE.keys()), seen_evidence
 homepage = (ROOT / "index.html").read_text()
 weekly = json.loads(re.search(r'id="card-week-archive-data"\s+type="application/json"\s*>(.*?)</script>', homepage, re.S)[1])
@@ -134,6 +149,7 @@ for entry in weekly["entries"]:
     assert entry["finish"] in card["finishes"], entry
 assert weekly["entries"][-1]["printingId"] == "43c56e15-ba46-4a27-b9b0-55cde9f8c933"
 print(f"PASS {stats['pages']} public pages, {stats['guides']} guide routes, {stats['exact_links']} exact HTML links, {len(LEDGER)} verified records and 10 weekly identities")
+print(f"PASS Foil Laboratory adds {stats['lab_exact_links']} exact HTML links from {len(lab_ids)} exact identities, including {len(lab_ids - RECORDS.keys())} identities beyond the original ledger")
 print(f"PASS {len(outbound)} external anchors, zero external artwork links, zero purchase actions and {len(seen_evidence)} scoped marketplace citations")
 
 parser = argparse.ArgumentParser(description=__doc__)
