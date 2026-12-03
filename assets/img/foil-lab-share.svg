@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="ambient" cx="84%" cy="38%" r="71%"><stop stop-color="#4b303b"/><stop offset="1" stop-color="#141117"/></radialGradient>
+    <radialGradient id="glass" cx="44%" cy="32%" r="80%"><stop stop-color="#b47367"/><stop offset=".47" stop-color="#584452"/><stop offset="1" stop-color="#261d29"/></radialGradient>
+    <linearGradient id="beam" x2="1" y2="1"><stop stop-color="#e6ad80" stop-opacity="0"/><stop offset=".54" stop-color="#f8d2ab" stop-opacity=".88"/><stop offset="1" stop-color="#9c91d1" stop-opacity="0"/></linearGradient>
+    <pattern id="bands" width="16" height="29" patternUnits="userSpaceOnUse" patternTransform="rotate(34)"><path d="M0 0q8 7 0 15t0 15M8 0q8 7 0 15t0 15" fill="none" stroke="#dbbbba" stroke-width="1.7" opacity=".65"/></pattern>
+    <clipPath id="a"><rect x="648" y="103" width="205" height="317" rx="15"/></clipPath>
+    <clipPath id="b"><rect x="899" y="144" width="205" height="317" rx="15"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ambient)"/>
+  <path d="M74 82h1052M74 548h1052" stroke="#b9958b" opacity=".45"/>
+  <g fill="#f5d9b4" font-family="DejaVu Sans,sans-serif" font-size="22"><text x="79" y="147" letter-spacing="3">MANASCOUT</text></g>
+  <g fill="#fff2e5" font-family="DejaVu Serif,serif" font-size="67">
+    <text x="76" y="255">MTG Foil</text><text x="76" y="339">Laboratory</text>
+  </g>
+  <g fill="#e3c7bb" font-family="DejaVu Sans,sans-serif" font-size="24">
+    <text x="79" y="409">Same light. Exact printings.</text><text x="79" y="453">Interactive treatment comparison.</text>
+  </g>
+  <g transform="rotate(-8 750 262)">
+    <rect x="654" y="111" width="205" height="317" rx="15" fill="#100d12" opacity=".72"/>
+    <rect x="648" y="103" width="205" height="317" rx="15" fill="url(#glass)" stroke="#e9be9b" stroke-width="2"/>
+    <g clip-path="url(#a)"><path d="M647 216L863 122l28 100-230 112z" fill="url(#beam)" opacity=".9"/><circle cx="740" cy="257" r="57" fill="none" stroke="#f5d2ac" stroke-width="1.5" opacity=".65"/></g>
+  </g>
+  <g transform="rotate(8 1002 301)">
+    <rect x="905" y="153" width="205" height="317" rx="15" fill="#100d12" opacity=".72"/>
+    <rect x="899" y="144" width="205" height="317" rx="15" fill="url(#glass)" stroke="#e9be9b" stroke-width="2"/>
+    <g clip-path="url(#b)"><rect x="899" y="144" width="205" height="317" fill="url(#bands)"/><path d="M909 249l208 -96 24 115-245 104z" fill="url(#beam)" opacity=".75"/></g>
+  </g>
+  <g fill="#edcfaf" font-family="DejaVu Sans,sans-serif" font-size="18"><text x="714" y="490">Traditional</text><text x="978" y="512">Surge</text><text x="78" y="585" letter-spacing="1">ILLUSTRATIVE LIGHTING</text></g>
+</svg>

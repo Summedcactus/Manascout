@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript" async src="https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js"></script>
+  <script defer src="/assets/js/cookie-settings.js"></script>
+  <!-- End cookieyes banner -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MTG Foil Types and Comparisons | ManaScout Foil Lab</title>
+  <meta name="description" content="Compare traditional, Surge, Galaxy and other MTG foils under the same simulated light. Learn what to look for and inspect verified exact printings.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <script>
+    if (location.search) document.querySelector('meta[name="robots"]').content = 'noindex,follow';
+  </script>
+  <meta name="theme-color" content="#101114">
+  <link rel="canonical" href="https://manascout.co.uk/foil-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ManaScout">
+  <meta property="og:title" content="MTG Foil Types and Comparisons | ManaScout Foil Lab">
+  <meta property="og:description" content="Move the same light across two exact Magic printings and see how their modeled foil treatments differ.">
+  <meta property="og:url" content="https://manascout.co.uk/foil-lab/">
+  <meta property="og:image" content="https://manascout.co.uk/assets/img/foil-lab-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ManaScout Foil Laboratory with a broad light sweep and fixed directional foil bands shown on two schematic cards.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MTG Foil Types and Comparisons | ManaScout Foil Lab">
+  <meta name="twitter:description" content="Compare exact Magic printings under equal simulated light and learn how to identify their foil treatments.">
+  <meta name="twitter:image" content="https://manascout.co.uk/assets/img/foil-lab-share.png">
+  <meta name="twitter:image:alt" content="Two schematic cards illustrating a broad traditional foil sweep and directional Surge bands.">
+  <link rel="stylesheet" href="/assets/css/style.css?consent=1">
+  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=7083544bbe226b5d">
+  <link rel="stylesheet" href="/assets/css/foil-lab.css?v=b973380a7a733954">
+  <script type="application/ld+json">
+    {
+      "@context":"https://schema.org", "@type":"WebPage", "@id":"https://manascout.co.uk/foil-lab/#webpage",
+      "url":"https://manascout.co.uk/foil-lab/", "name":"MTG Foil Types and Comparisons | ManaScout Foil Lab",
+      "description":"Compare MTG foil treatments under equal simulated light and inspect exact physical printing examples.",
+      "inLanguage":"en-GB", "isPartOf":{"@id":"https://manascout.co.uk/#website"},
+      "breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"ManaScout","item":"https://manascout.co.uk/"},
+        {"@type":"ListItem","position":2,"name":"Foil Laboratory","item":"https://manascout.co.uk/foil-lab/"}
+      ]}
+    }
+  </script>
+</head>
+<body class="ms-foil-lab">
+  <a class="foil-skip" href="#foil-heading">Skip to Foil Laboratory</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="ManaScout home">Mana<span>Scout</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="/">Search</a>
+        <a href="/card/">Card Guides</a>
+        <a href="/foil-lab/" aria-current="page">Foil Lab</a>
+        <a href="/deck/?source=nav">Deck Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main class="foil-main">
+    <div class="foil-hero">
+      <div>
+        <h1 id="foil-heading" tabindex="-1">MTG Foil Laboratory</h1>
+        <p>Compare Magic foil treatments under the same light, learn what to look for on your card and inspect the exact printings.</p>
+      </div>
+      <div class="foil-hero-links">
+        <a class="foil-jump" id="foil-control-jump" href="#foil-controls" hidden>Lighting controls ↓</a>
+        <a class="foil-jump" href="#treatment-directory">Browse foil types ↓</a>
+      </div>
+    </div>
+
+    <section class="foil-exhibition" aria-labelledby="foil-comparison-heading">
+      <div class="foil-exhibition-top">
+        <h2 id="foil-comparison-heading" tabindex="-1">Compare foil treatments</h2>
+        <p id="foil-simulation">Digital lighting simulation. Catalogue scans show artwork and printed details. Physical reflectivity varies by release and angle.</p>
+      </div>
+      <div class="foil-comparison-row">
+        <div class="foil-gallery" id="foil-gallery">
+          <div class="foil-gallery-mode">
+            <p id="foil-pair">
+              <!-- BEGIN COMPARISON NOTE -->
+        <span id="foil-pair-kind">Same illustration</span> <span id="foil-pair-note">The catalogue frame attributes match. Follow the fixed bands as the light moves.</span>
+              <!-- END COMPARISON NOTE -->
+            </p>
+            <button type="button" id="foil-card-size" aria-pressed="false" hidden>Larger cards</button>
+          </div>
+          <div class="foil-light-scrub" id="foil-light-scrub" hidden>
+            <label for="foil-quick-light">Move the light</label>
+            <input type="range" id="foil-quick-light" min="-100" max="100" value="0">
+          </div>
+          <div id="foil-specimens" class="foil-specimens">
+            <!-- BEGIN DEFAULT SPECIMENS -->
+        <article class="foil-specimen" data-slot="0">
+          <p class="foil-specimen-finish" data-field="label">Traditional Foil</p>
+          <div class="foil-specimen-art" data-field="art">
+            <img src="https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593" width="488" height="680" decoding="async" alt="Sol Ring, WHO #245, illustrated by Kekai Kotaki">
+          </div>
+          <h3 data-field="name">Sol Ring</h3>
+          <p class="foil-specimen-set" data-field="set">Doctor Who · WHO #245</p>
+          <p class="foil-specimen-credit" data-field="credit">Kekai Kotaki · English · <time datetime="2023-10-13">2023</time></p>
+          <p class="foil-specimen-status"><span data-field="finish">Physical finish · Foil</span><span data-field="status">Illustrative simulation</span></p>
+          <a class="foil-inspect" data-field="inspect" href="/card/sol-ring/?printing=0f44a54b-512e-45ef-80ee-7982d2eaf762&amp;finish=foil#card-details" aria-label="Inspect this printing of Sol Ring, WHO #245, Traditional Foil">Inspect this printing →</a>
+          <details class="foil-specimen-evidence">
+            <summary>Printing evidence</summary>
+            <p data-field="evidence">Publisher documentation and catalogue identity</p>
+            <a data-field="catalogue" href="https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762">Catalogue record</a>
+            <a data-field="publisher" href="https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who">Publisher documentation</a>
+          </details>
+        </article>
+        <article class="foil-specimen" data-slot="1">
+          <p class="foil-specimen-finish" data-field="label">Surge Foil</p>
+          <div class="foil-specimen-art" data-field="art">
+            <img src="https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359" width="488" height="680" decoding="async" alt="Sol Ring, WHO #836, illustrated by Kekai Kotaki">
+          </div>
+          <h3 data-field="name">Sol Ring</h3>
+          <p class="foil-specimen-set" data-field="set">Doctor Who · WHO #836</p>
+          <p class="foil-specimen-credit" data-field="credit">Kekai Kotaki · English · <time datetime="2023-10-13">2023</time></p>
+          <p class="foil-specimen-status"><span data-field="finish">Physical finish · Foil</span><span data-field="status">Illustrative simulation</span></p>
+          <a class="foil-inspect" data-field="inspect" href="/card/sol-ring/?printing=06be8262-4636-4a2c-a0c8-de741cf45aed&amp;finish=foil#card-details" aria-label="Inspect this printing of Sol Ring, WHO #836, Surge Foil">Inspect this printing →</a>
+          <details class="foil-specimen-evidence">
+            <summary>Printing evidence</summary>
+            <p data-field="evidence">Publisher documentation and catalogue identity</p>
+            <a data-field="catalogue" href="https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed">Catalogue record</a>
+            <a data-field="publisher" href="https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who">Publisher documentation</a>
+          </details>
+        </article>
+            <!-- END DEFAULT SPECIMENS -->
+          </div>
+        </div>
+      <div class="foil-controls" id="foil-controls" tabindex="-1" hidden>
+          <label for="foil-preset">Comparison</label>
+          <select id="foil-preset">
+            <!-- BEGIN PRESET OPTIONS -->
+            <option value="surge">Traditional vs Surge</option>
+            <option value="galaxy">Traditional vs Galaxy</option>
+            <option value="fracture">Traditional vs Fracture</option>
+            <option value="nonfoil">Traditional vs Nonfoil</option>
+            <option value="etched">Traditional vs Etched</option>
+            <option value="halo-confetti">Halo vs Confetti</option>
+            <option value="textured-raised">Textured vs Raised</option>
+            <option value="gold">Traditional vs Gleaming Gold</option>
+            <option value="facet">Traditional vs Facet</option>
+            <option value="step">Traditional vs Step-and-Compleat</option>
+            <option value="mana">Traditional vs Mana</option>
+            <option value="cosmic">Traditional vs Cosmic</option>
+            <option value="double-rainbow">Traditional vs Double Rainbow</option>
+            <option value="neon">Traditional vs Neon Ink</option>
+            <!-- END PRESET OPTIONS -->
+          </select>
+          <fieldset>
+            <legend>Card tilt</legend>
+            <div class="foil-range"><label for="foil-view-x">Horizontal</label><output for="foil-view-x" id="foil-view-x-value">0</output><input type="range" id="foil-view-x" aria-label="Horizontal card tilt" min="-100" max="100" value="0"></div>
+            <div class="foil-range"><label for="foil-view-y">Vertical</label><output for="foil-view-y" id="foil-view-y-value">0</output><input type="range" id="foil-view-y" aria-label="Vertical card tilt" min="-100" max="100" value="0"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Light direction</legend>
+            <div class="foil-range"><label for="foil-light-x">Horizontal</label><output for="foil-light-x" id="foil-light-x-value">0</output><input type="range" id="foil-light-x" aria-label="Horizontal light direction" min="-100" max="100" value="0"></div>
+            <div class="foil-range"><label for="foil-light-y">Vertical</label><output for="foil-light-y" id="foil-light-y-value">0</output><input type="range" id="foil-light-y" aria-label="Vertical light direction" min="-100" max="100" value="0"></div>
+          </fieldset>
+          <div class="foil-control-actions">
+            <button type="button" id="foil-play">Pause motion</button>
+            <button type="button" id="foil-reset">Reset lighting</button>
+            <button type="button" id="foil-copy">Copy comparison link</button>
+            <button type="button" id="foil-default">Default comparison</button>
+          </div>
+          <label id="foil-copy-fallback" hidden>Comparison link <input id="foil-share-url" readonly></label>
+          <p id="foil-motion-note"></p>
+        </div>
+      </div>
+      <p class="foil-status" id="foil-status" role="status"></p>
+      <noscript><p class="foil-noscript">The Sol Ring pair remains available as a still comparison. Enable JavaScript to change the lighting or choose a different preset.</p></noscript>
+    </section>
+
+    <section class="foil-method" aria-labelledby="foil-method-heading">
+      <div>
+        <h2 id="foil-method-heading">How to identify a foil treatment</h2>
+        <ol>
+          <li>Match the set code, collector number and language to a verified printing.</li>
+          <li>Tilt the card under one directional light. Compare the artwork, frame and text regions separately.</li>
+          <li>Check a known copy from the same release where possible. A frame, serial number or ink colour can identify a variant independently of its foil.</li>
+        </ol>
+        <p>See <a href="/original-mtg-printings/">how to identify an original MTG printing</a> for release and edition clues.</p>
+      </div>
+      <figure>
+        <img src="/assets/img/foil-lab-light.svg" width="600" height="255" loading="lazy" alt="Two drawings of the same patterned surface. The light moves from left to right while the short lines on the surface stay fixed.">
+        <figcaption>Illustrative diagram. The patterned surface stays fixed while the reflected highlight moves.</figcaption>
+      </figure>
+    </section>
+
+    <section class="foil-directory" aria-labelledby="treatment-directory">
+      <div class="foil-directory-top">
+        <div>
+          <h2 id="treatment-directory">MTG foil treatment directory</h2>
+          <p>Find the treatment, then check the exact printing and the evidence for its finish.</p>
+        </div>
+        <div class="foil-directory-filter" id="foil-directory-filter" hidden>
+          <label for="foil-filter">Find a treatment</label>
+          <input id="foil-filter" type="search" placeholder="Try Galaxy or etched" autocomplete="off">
+          <p id="foil-match-count" role="status"></p>
+        </div>
+      </div>
+      <nav class="foil-treatment-jumps" aria-label="Foil treatment sections">
+        <!-- BEGIN TREATMENT JUMPS -->
+        <a href="#nonfoil">Nonfoil</a>
+        <a href="#traditional">Traditional Foil</a>
+        <a href="#etched">Etched Foil</a>
+        <a href="#surge">Surge Foil</a>
+        <a href="#galaxy">Galaxy Foil</a>
+        <a href="#halo">Halo Foil</a>
+        <a href="#confetti">Confetti Foil</a>
+        <a href="#textured">Textured Foil</a>
+        <a href="#step">Step-and-Compleat Foil</a>
+        <a href="#gold">Gleaming Gold Foil</a>
+        <a href="#fracture">Fracture Foil</a>
+        <a href="#facet">Facet Foil</a>
+        <a href="#mana">Mana Foil</a>
+        <a href="#raised">Raised Foil</a>
+        <a href="#cosmic">Cosmic Foil</a>
+        <a href="#double-rainbow">Double Rainbow Foil</a>
+        <a href="#neon">Neon Ink Foil</a>
+        <a href="#rainbow">Rainbow Foil</a>
+        <!-- END TREATMENT JUMPS -->
+      </nav>
+      <div class="foil-treatment-grid">
+        <!-- BEGIN TREATMENT DIRECTORY -->
+      <article class="foil-treatment" id="nonfoil">
+        <header><h3>Nonfoil</h3><span>Nonfoil control</span></header>
+        <p>Plain stock is the comparison control. Under a tilted light the card can still catch an ordinary reflection, while the foil layer stays absent.</p>
+        <p><strong>What to inspect</strong> Use a known nonfoil copy of the same release when possible. Wildfire USG #228 is a separate historical example. Ordinary gloss alone does not identify a foil.</p>
+        <div class="foil-treatment-links"><a href="/?q=Wildfire&amp;printing=72d50972-4549-40cd-9c33-4b341333803f&amp;finish=nonfoil#card-details" title="Inspect this exact printing">Wildfire · USG #228</a><a class="foil-directory-source" href="https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f">Catalogue record</a><button type="button" data-preset="nonfoil" class="foil-directory-compare" hidden>Compare Nonfoil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="traditional">
+        <header><h3>Traditional Foil</h3><span>Illustrative simulation</span></header>
+        <p>Traditional foil is the ordinary foil finish within a release. In the model a broad highlight travels across the face as the light direction changes.</p>
+        <p><strong>What to inspect</strong> Check the set and number first. Rhystic Study WOT #71 supports both traditional foil and nonfoil, so the catalogue number alone cannot distinguish those two copies.</p>
+        <div class="foil-treatment-links"><a href="/card/rhystic-study/?printing=e6a06aad-6073-465b-89d0-8c4ae4307aff&amp;finish=foil#card-details" title="Inspect this exact printing">Rhystic Study · WOT #71</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine">Publisher documentation</a><button type="button" data-preset="nonfoil" class="foil-directory-compare" hidden>Compare Traditional Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="etched">
+        <header><h3>Etched Foil</h3><span>Illustrative simulation</span></header>
+        <p>Etched is an explicitly separate physical finish. The model uses a fine metallic grain and a compact highlight, distinct from the broader traditional sweep.</p>
+        <p><strong>What to inspect</strong> Tilt under directional light and compare how the frame and text area respond. Coverage varies by release. Match the exact etched listing before judging the grain.</p>
+        <div class="foil-treatment-links"><a href="/card/lotus-petal/?printing=2a7a63b4-2946-4a25-acd4-742fec197ec0&amp;finish=etched#card-details" title="Inspect this exact printing">Lotus Petal · P30M #2</a><a class="foil-directory-source" href="https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0">Catalogue record</a><button type="button" data-preset="etched" class="foil-directory-compare" hidden>Compare Etched Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="surge">
+        <header><h3>Surge Foil</h3><span>Illustrative simulation</span></header>
+        <p>The Doctor Who release identifies Surge as a separate variant. The model uses fixed directional bands revealed by a moving highlight.</p>
+        <p><strong>What to inspect</strong> Use WHO #245 and #836 to compare the same illustration. Watch which direction the bright bands travel and confirm the collector number. The exact band geometry is uncalibrated.</p>
+        <div class="foil-treatment-links"><a href="/card/sol-ring/?printing=06be8262-4636-4a2c-a0c8-de741cf45aed&amp;finish=foil#card-details" title="Inspect this exact printing">Sol Ring · WHO #836</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who">Publisher documentation</a><button type="button" data-preset="surge" class="foil-directory-compare" hidden>Compare Surge Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="galaxy">
+        <header><h3>Galaxy Foil</h3><span>Illustrative simulation</span></header>
+        <p>Unfinity’s Galaxy listings distinguish their foil treatment from ordinary foil. The point-like shimmer can be compared against the same Island illustration in the Lab.</p>
+        <p><strong>What to inspect</strong> Look for small highlights that brighten in place as you turn the card. The test Island changes from borderless to black border across the pair, so compare the artwork region separately.</p>
+        <div class="foil-treatment-links"><a href="/?q=Island&amp;printing=38e083ce-0f15-4ff0-8af1-747565f2d0d8&amp;finish=foil#card-details" title="Inspect this exact printing">Island · UNF #487</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20">Publisher documentation</a><button type="button" data-preset="galaxy" class="foil-directory-compare" hidden>Compare Galaxy Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="halo">
+        <header><h3>Halo Foil</h3><span>Illustrative simulation</span></header>
+        <p>Wizards lists Halo Foil on the planar frames of Multiverse Legends. The arc in this digital model is illustrative.</p>
+        <p><strong>What to inspect</strong> Match the set, collector number and frame variant before using reflected light. Use the Halo and Confetti comparison to see the two model responses under equal inputs. The cards have different art.</p>
+        <div class="foil-treatment-links"><a href="/?q=Atraxa%2C+Praetors%27+Voice&amp;printing=20e44330-f880-455e-852c-16d0a985cdf0&amp;finish=foil#card-details" title="Inspect this exact printing">Atraxa, Praetors&#x27; Voice · MUL #163</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-march-of-the-machine">Publisher documentation</a><button type="button" data-preset="halo-confetti" class="foil-directory-compare" hidden>Compare Halo Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="confetti">
+        <header><h3>Confetti Foil</h3><span>Illustrative simulation</span></header>
+        <p>The Enchanting Tales Confetti printing is separate from traditional foil. The model holds small angular fragments in place while the light moves over them.</p>
+        <p><strong>What to inspect</strong> Compare WOT #91 with WOT #71 and check the number and art. The browser fragments illustrate the idea. Actual fragment dimensions and spacing still need physical reference footage.</p>
+        <div class="foil-treatment-links"><a href="/card/rhystic-study/?printing=8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7&amp;finish=foil#card-details" title="Inspect this exact printing">Rhystic Study · WOT #91</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine">Publisher documentation</a><button type="button" data-preset="halo-confetti" class="foil-directory-compare" hidden>Compare Confetti Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="textured">
+        <header><h3>Textured Foil</h3><span>Illustrative simulation</span></header>
+        <p>Double Masters 2022 lists Textured Foil separately. The model shows a directional surface response and cannot reproduce texture to the touch.</p>
+        <p><strong>What to inspect</strong> Look at the artwork and border separately under low side light. Compare the exact Double Masters 2022 printing with the Raised example. The cards differ in artwork, frame and treatment.</p>
+        <div class="foil-treatment-links"><a href="/?q=Liliana%2C+the+Last+Hope&amp;printing=d5e2a410-fca6-4d3d-9b6b-519a968e5e86&amp;finish=foil#card-details" title="Inspect this exact printing">Liliana, the Last Hope · 2X2 #573</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-double-masters-2022-and-product-overview">Publisher documentation</a><button type="button" data-preset="textured-raised" class="foil-directory-compare" hidden>Compare Textured Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="step">
+        <header><h3>Step-and-Compleat Foil</h3><span>Illustrative simulation</span></header>
+        <p>Wizards documents a laminate that highlights the Phyrexian symbol. The current model shows a soft sweep; the symbol layout is still unrendered.</p>
+        <p><strong>What to inspect</strong> Check the language and paper record. This Elesh Norn example is in Phyrexian. The real symbol placement, orientation and scale need exact reference footage.</p>
+        <div class="foil-treatment-links"><a href="/?q=Elesh+Norn%2C+Mother+of+Machines&amp;printing=f813e5db-dad1-4544-a9c5-8a4a29327265&amp;finish=foil#card-details" title="Inspect this exact printing">Elesh Norn, Mother of Machines · ONE #418</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-phyrexia-all-will-be-one">Publisher documentation</a><button type="button" data-preset="step" class="foil-directory-compare" hidden>Compare Step-and-Compleat Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="gold">
+        <header><h3>Gleaming Gold Foil</h3><span>Illustrative simulation</span></header>
+        <p>Gleaming Gold identifies the HOB #249 Smaug printing. The model reveals a narrow warm highlight beside a broader metallic field.</p>
+        <p><strong>What to inspect</strong> Compare the text and picture as well as the gold field. HOB #110 uses different art. Gold colour, Headliner status and the physical finish tell you different things.</p>
+        <div class="foil-treatment-links"><a href="/card/smaug-the-magnificent/?printing=43c56e15-ba46-4a27-b9b0-55cde9f8c933&amp;finish=foil#card-details" title="Inspect this exact printing">Smaug the Magnificent · HOB #249</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-the-hobbit">Publisher documentation</a><button type="button" data-preset="gold" class="foil-directory-compare" hidden>Compare Gleaming Gold Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="fracture">
+        <header><h3>Fracture Foil</h3><span>Illustrative simulation</span></header>
+        <p>Duskmourn documents Fracture as a separate Japan Showcase finish. The model uses fixed irregular seams under moving illumination.</p>
+        <p><strong>What to inspect</strong> Find DSK #396 and check its language. The English comparison with DSK #386 uses the same illustration and different border colours. Seam geometry and real light response remain unmeasured.</p>
+        <div class="foil-treatment-links"><a href="/?q=Enduring+Innocence&amp;printing=dc36adbc-544c-46a1-9e99-92cc7b2b2af1&amp;finish=foil#card-details" title="Inspect this exact printing">Enduring Innocence · DSK #396</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-duskmourn">Publisher documentation</a><button type="button" data-preset="fracture" class="foil-directory-compare" hidden>Compare Fracture Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="facet">
+        <header><h3>Facet Foil</h3><span>Illustrative simulation</span></header>
+        <p>Wizards describes Facet Foil on Reality Fracture’s shattered-mirror treatment. The model brings irregular, fixed areas into the light at different positions.</p>
+        <p><strong>What to inspect</strong> Match the exact collector number before judging the shards. The comparison card has different artwork. Shard placement and reflectivity still need physical footage.</p>
+        <div class="foil-treatment-links"><a href="/?q=Craterclaw+Colossus&amp;printing=3b67dc41-1157-47eb-b126-0149b477d551&amp;finish=foil#card-details" title="Inspect this exact printing">Craterclaw Colossus · FRA #455</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-reality-fracture">Publisher documentation</a><button type="button" data-preset="facet" class="foil-directory-compare" hidden>Compare Facet Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="mana">
+        <header><h3>Mana Foil</h3><span>Plain preview</span></header>
+        <p>Foundations documents an overlay of the five mana symbols on these foil cards. Exact placement on Abyssal Harvester FDN #381 remains unverified.</p>
+        <p><strong>What to inspect</strong> Check the English collector record and look for symbols under raking light. This is a plain preview. A border-only mask would suggest coverage the reference does not establish.</p>
+        <div class="foil-treatment-links"><a href="/?q=Abyssal+Harvester&amp;printing=a8aeaa6f-984a-4e8d-a934-547c95f0b482&amp;finish=foil#card-details" title="Inspect this exact printing">Abyssal Harvester · FDN #381</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-foundations">Publisher documentation</a><button type="button" data-preset="mana" class="foil-directory-compare" hidden>Compare Mana Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="raised">
+        <header><h3>Raised Foil</h3><span>Plain preview</span></header>
+        <p>Wizards documents a raised treatment for the listed Bloomburrow variants. Ral BLB #353 is the representative physical printing.</p>
+        <p><strong>What to inspect</strong> Use low side light to locate raised areas on the real card. The plain preview gives the artwork and identity while exact relief and coverage remain under study.</p>
+        <div class="foil-treatment-links"><a href="/?q=Ral%2C+Crackling+Wit&amp;printing=af6c496c-c70e-46f0-b161-661620767de5&amp;finish=foil#card-details" title="Inspect this exact printing">Ral, Crackling Wit · BLB #353</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-bloomburrow">Publisher documentation</a><button type="button" data-preset="textured-raised" class="foil-directory-compare" hidden>Compare Raised Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="cosmic">
+        <header><h3>Cosmic Foil</h3><span>Plain preview</span></header>
+        <p>The Soul Stone SPM #242 has the Cosmic Foil catalogue treatment. Space-themed art and the Cosmic Spider-Man card name alone provide no evidence of this finish.</p>
+        <p><strong>What to inspect</strong> Look up the exact Marvel’s Spider-Man record first. The Soul Stone shows a plain preview until its verified physical light response can be calibrated.</p>
+        <div class="foil-treatment-links"><a href="/?q=The+Soul+Stone&amp;printing=2c3df372-09d5-42fb-9357-3f97745e07c4&amp;finish=foil#card-details" title="Inspect this exact printing">The Soul Stone · SPM #242</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-marvels-spider-man">Publisher documentation</a><button type="button" data-preset="cosmic" class="foil-directory-compare" hidden>Compare Cosmic Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="double-rainbow">
+        <header><h3>Double Rainbow Foil</h3><span>Plain preview</span></header>
+        <p>Wizards documents Double Rainbow for the serialized Modern Horizons 3 concept Eldrazi. The serial marking and the foil treatment are separate attributes.</p>
+        <p><strong>What to inspect</strong> Confirm MH3 #383z and the product release when identifying Ulamog. Ordinary rainbow-like glare on another card does not identify Double Rainbow. This example has a plain preview.</p>
+        <div class="foil-treatment-links"><a href="/card/ulamog-the-defiler/?printing=ab8edf1e-1892-49d4-8612-0208b41bc97e&amp;finish=foil#card-details" title="Inspect this exact printing">Ulamog, the Defiler · MH3 #383z</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3">Publisher documentation</a><button type="button" data-preset="double-rainbow" class="foil-directory-compare" hidden>Compare Double Rainbow Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="neon">
+        <header><h3>Neon Ink Foil</h3><span>Plain preview</span></header>
+        <p>Neon ink distinguishes variants such as Mana Crypt SPG #17a. The visible ink colour and the reflected finish are separate observations.</p>
+        <p><strong>What to inspect</strong> Match the printed colour and exact collector number. The plain preview avoids inventing an ink-region reflection map.</p>
+        <div class="foil-treatment-links"><a href="/card/mana-crypt/?printing=b3ce1be9-8ee7-4956-a895-ca22759ccf65&amp;finish=foil#card-details" title="Inspect this exact printing">Mana Crypt · SPG #17a</a><a class="foil-directory-source" href="https://magic.wizards.com/en/news/feature/collecting-the-lost-caverns-of-ixalan">Publisher documentation</a><button type="button" data-preset="neon" class="foil-directory-compare" hidden>Compare Neon Ink Foil ↑</button></div>
+      </article>
+      <article class="foil-treatment" id="rainbow">
+        <header><h3>Rainbow Foil</h3><span>Exact example unverified</span></header>
+        <p>Rainbow is also used informally to describe a spectral sheen. Double Rainbow is a documented treatment name for specific releases.</p>
+        <p><strong>What to inspect</strong> An independent verified exact printing is needed before this Lab enables a Rainbow example. Check the publisher terminology and the collector listing before relying on the name.</p>
+        <div class="foil-treatment-links"></div>
+      </article>
+        <!-- END TREATMENT DIRECTORY -->
+      </div>
+    </section>
+
+    <section class="foil-evidence-notes" aria-labelledby="foil-evidence-heading">
+      <h2 id="foil-evidence-heading">How the evidence is labelled</h2>
+      <dl>
+        <div><dt>Catalogue identity</dt><dd>An exact record confirms the printing and supported finish. It can identify the image, frame and printed markings.</dd></div>
+        <div><dt>Publisher documentation</dt><dd>Product guides verify their stated claims, such as the name of a variant or the presence of a symbol layer.</dd></div>
+        <div><dt>Illustrative simulation</dt><dd>The cards share digital lighting. The Lab has no calibrated physical footage for these exact samples, so the light patterns illustrate comparisons.</dd></div>
+        <div><dt>Plain or unverified preview</dt><dd>A plain preview retains the confirmed printing while its material response awaits footage. Rainbow retains a directory entry while an independent exact example is unverified.</dd></div>
+      </dl>
+      <p>Read the <a href="https://scryfall.com/docs/api">Scryfall catalogue and artwork attribution</a>. Card artwork belongs to the respective rights holders. The Lab’s diagrams and simulations support collector education.</p>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Magic: The Gathering is a trademark of Wizards of the Coast LLC.</p>
+      <nav aria-label="Footer navigation">
+        <a href="/card/">Card Guides</a><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/support/">Support ManaScout</a>
+      <button type="button" class="cky-banner-element">Cookie settings</button>
+      </nav>
+    </div>
+  </footer>
+  <!-- BEGIN LAB DATA -->
+  <script type="application/json" id="foil-lab-data">
+    {"default":"surge","presets":[{"id":"surge","name":"Traditional vs Surge","examples":["sol-traditional","sol-surge"],"kind":"matched","note":"The catalogue frame attributes match. Follow the fixed bands as the light moves."},{"id":"galaxy","name":"Traditional vs Galaxy","examples":["unfinity-traditional","unfinity-galaxy"],"kind":"matched","note":"Same Island illustration. The traditional example is borderless and the Galaxy example has a black border. Compare the art area."},{"id":"fracture","name":"Traditional vs Fracture","examples":["enduring-traditional","enduring-fracture"],"kind":"matched","note":"Same English Japan Showcase illustration. DSK #386 has a black border. DSK #396 has a white border."},{"id":"nonfoil","name":"Traditional vs Nonfoil","examples":["rhystic-regular","rhystic-regular:nonfoil"],"kind":"matched","note":"The same WOT #71 printing supports both finishes. This comparison holds artwork, frame, collector number and language constant."},{"id":"etched","name":"Traditional vs Etched","examples":["rhystic-regular","lotus-etched"],"kind":"educational","note":"Different cards, artwork and frames. Compare the broad sweep with the model’s finer metallic response."},{"id":"halo-confetti","name":"Halo vs Confetti","examples":["atraxa-halo","rhystic-confetti"],"kind":"educational","note":"Different cards, artwork and frames. Follow the illustrative light across the arc model and the set of fixed fragments."},{"id":"textured-raised","name":"Textured vs Raised","examples":["liliana-textured","ral-raised"],"kind":"educational","note":"Different cards, artwork and frames. Raised has a plain preview while its relief and coverage remain uncalibrated."},{"id":"gold","name":"Traditional vs Gleaming Gold","examples":["smaug-regular","smaug-gleaming"],"kind":"educational","note":"Same card name with different illustrations and frames. Compare the modeled highlights independently of the printed colour."},{"id":"facet","name":"Traditional vs Facet","examples":["rhystic-regular","facet-colossus"],"kind":"educational","note":"Different cards, artwork and frames. The glass-like shards show a feature of the illustrative material profile."},{"id":"step","name":"Traditional vs Step-and-Compleat","examples":["rhystic-regular","norn-step-phyrexian"],"kind":"educational","note":"Different cards, artwork, frames and languages. The Phyrexian symbol pattern is documented, with exact optics unresolved."},{"id":"mana","name":"Traditional vs Mana","examples":["rhystic-regular","abyssal-mana"],"kind":"educational","note":"Different cards, artwork and frames. Mana Foil uses a plain preview while the exact coverage is unverified."},{"id":"cosmic","name":"Traditional vs Cosmic","examples":["rhystic-regular","soul-stone-cosmic"],"kind":"educational","note":"Different cards, artwork and frames. The Soul Stone example has a plain preview while its optical characteristics are unverified."},{"id":"double-rainbow","name":"Traditional vs Double Rainbow","examples":["rhystic-regular","ulamog-double-rainbow"],"kind":"educational","note":"Different cards, artwork and frames. Double Rainbow uses a plain preview. The visible serial marking identifies a separate characteristic."},{"id":"neon","name":"Traditional vs Neon Ink","examples":["rhystic-regular","mana-crypt-neon"],"kind":"educational","note":"Different cards, artwork and frame details. Neon Ink uses a plain preview and retains the exact printed variant."}],"examples":{"abyssal-mana":{"card":{"id":"a8aeaa6f-984a-4e8d-a934-547c95f0b482","name":"Abyssal Harvester","set":"fdn","set_name":"Magic: The Gathering Foundations","collector_number":"381","lang":"en","artist":"Aaron J. Riley","finishes":["foil"],"promo_types":["manafoil","boosterfun"],"frame_effects":["inverted"]},"oracle":"68cc5065-0514-4adf-885f-da554e1db00a","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"f13f17e1-da28-491a-a3ff-46d50fe1cfd0","scan":"https://cards.scryfall.io/normal/front/a/8/a8aeaa6f-984a-4e8d-a934-547c95f0b482.jpg?1783909006","date":"2024-11-15","finish":"foil","finishName":"Foil","label":"Mana Foil","profile":"unavailable","language":"English","status":"Plain preview","evidence":"Publisher documentation and catalogue identity","url":"/?q=Abyssal+Harvester&printing=a8aeaa6f-984a-4e8d-a934-547c95f0b482&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/a8aeaa6f-984a-4e8d-a934-547c95f0b482","publisher":"https://magic.wizards.com/en/news/feature/collecting-foundations"},"atraxa-halo":{"card":{"id":"20e44330-f880-455e-852c-16d0a985cdf0","name":"Atraxa, Praetors' Voice","set":"mul","set_name":"Multiverse Legends","collector_number":"163","lang":"en","artist":"Justin Hernandez & Alexis Hernandez","finishes":["foil"],"promo_types":["halofoil"],"frame_effects":["legendary","showcase","inverted"]},"oracle":"7e6b9b59-cd68-4e3c-827b-38833c92d6eb","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":["legendary","showcase","inverted"]},"illustration":"f846ba4b-38b3-4150-a9de-6e37faf5140e","scan":"https://cards.scryfall.io/normal/front/2/0/20e44330-f880-455e-852c-16d0a985cdf0.jpg?1783916802","date":"2023-04-21","finish":"foil","finishName":"Foil","label":"Halo Foil","profile":"halofoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Atraxa%2C+Praetors%27+Voice&printing=20e44330-f880-455e-852c-16d0a985cdf0&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/20e44330-f880-455e-852c-16d0a985cdf0","publisher":"https://magic.wizards.com/en/news/feature/collecting-march-of-the-machine"},"enduring-fracture":{"card":{"id":"dc36adbc-544c-46a1-9e99-92cc7b2b2af1","name":"Enduring Innocence","set":"dsk","set_name":"Duskmourn: House of Horror","collector_number":"396","lang":"en","artist":"Kawasumi","finishes":["foil"],"promo_types":["fracturefoil","japanshowcase","boosterfun"],"frame_effects":["showcase"]},"oracle":"98a389f4-2905-47f3-b60e-3d4afb3e5cb0","frame":{"code":"2015","borderColour":"white","fullArt":false,"textless":false,"effects":["showcase"]},"illustration":"fa5030a2-bf44-4388-962a-8e4cc576b71a","scan":"https://cards.scryfall.io/normal/front/d/c/dc36adbc-544c-46a1-9e99-92cc7b2b2af1.jpg?1783909387","date":"2024-09-27","finish":"foil","finishName":"Foil","label":"Fracture Foil","profile":"fracturefoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Enduring+Innocence&printing=dc36adbc-544c-46a1-9e99-92cc7b2b2af1&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/dc36adbc-544c-46a1-9e99-92cc7b2b2af1","publisher":"https://magic.wizards.com/en/news/feature/collecting-duskmourn"},"enduring-traditional":{"card":{"id":"7aca1ee8-c1ae-4052-b9d0-1a2903f61c88","name":"Enduring Innocence","set":"dsk","set_name":"Duskmourn: House of Horror","collector_number":"386","lang":"en","artist":"Kawasumi","finishes":["foil"],"promo_types":["japanshowcase","boosterfun"],"frame_effects":["showcase"]},"oracle":"98a389f4-2905-47f3-b60e-3d4afb3e5cb0","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":["showcase"]},"illustration":"fa5030a2-bf44-4388-962a-8e4cc576b71a","scan":"https://cards.scryfall.io/normal/front/7/a/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88.jpg?1783909389","date":"2024-09-27","finish":"foil","finishName":"Foil","label":"Traditional Foil","profile":"foil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Enduring+Innocence&printing=7aca1ee8-c1ae-4052-b9d0-1a2903f61c88&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88","publisher":"https://magic.wizards.com/en/news/feature/collecting-duskmourn"},"facet-colossus":{"card":{"id":"3b67dc41-1157-47eb-b126-0149b477d551","name":"Craterclaw Colossus","set":"fra","set_name":"Reality Fracture","collector_number":"455","lang":"en","artist":"Raluca Marinescu","finishes":["foil"],"promo_types":["facetfoil"],"frame_effects":["inverted"]},"oracle":"71355b51-e70e-47b0-8460-933af3567141","frame":{"code":"2015","borderColour":"borderless","fullArt":true,"textless":false,"effects":["inverted"]},"illustration":"bc1c4062-3aa8-4330-89a0-641b9913d9b5","scan":"https://cards.scryfall.io/normal/front/3/b/3b67dc41-1157-47eb-b126-0149b477d551.jpg?1790137592","date":"2026-10-02","finish":"foil","finishName":"Foil","label":"Facet Foil","profile":"facetfoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Craterclaw+Colossus&printing=3b67dc41-1157-47eb-b126-0149b477d551&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/3b67dc41-1157-47eb-b126-0149b477d551","publisher":"https://magic.wizards.com/en/news/feature/collecting-reality-fracture"},"liliana-textured":{"card":{"id":"d5e2a410-fca6-4d3d-9b6b-519a968e5e86","name":"Liliana, the Last Hope","set":"2x2","set_name":"Double Masters 2022","collector_number":"573","lang":"en","artist":"Scott M. Fischer","finishes":["foil"],"promo_types":["textured","boosterfun"],"frame_effects":["inverted"]},"oracle":"64a9a6b4-26b5-4d23-be86-85c54e9c4727","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"200cf618-f0c7-43f2-a054-ff29588ef50d","scan":"https://cards.scryfall.io/normal/front/d/5/d5e2a410-fca6-4d3d-9b6b-519a968e5e86.jpg?1783921685","date":"2022-07-08","finish":"foil","finishName":"Foil","label":"Textured Foil","profile":"textured","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Liliana%2C+the+Last+Hope&printing=d5e2a410-fca6-4d3d-9b6b-519a968e5e86&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/d5e2a410-fca6-4d3d-9b6b-519a968e5e86","publisher":"https://magic.wizards.com/en/news/feature/collecting-double-masters-2022-and-product-overview"},"lotus-etched":{"card":{"id":"2a7a63b4-2946-4a25-acd4-742fec197ec0","name":"Lotus Petal","set":"p30m","set_name":"30th Anniversary Play Promos","collector_number":"2","lang":"en","artist":"April Lee","finishes":["etched"],"promo_types":[],"frame_effects":["inverted","etched"]},"oracle":"32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":["inverted","etched"]},"illustration":"38487fd0-7791-4926-9b77-4d0d7675832c","scan":"https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732","date":"2023-08-03","finish":"etched","finishName":"Etched","label":"Etched Foil","profile":"etched","language":"English","status":"Illustrative simulation","evidence":"Catalogue identity","url":"/card/lotus-petal/?printing=2a7a63b4-2946-4a25-acd4-742fec197ec0&finish=etched#card-details","catalogue":"https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0","publisher":null},"mana-crypt-neon":{"card":{"id":"b3ce1be9-8ee7-4956-a895-ca22759ccf65","name":"Mana Crypt","set":"spg","set_name":"Special Guests","collector_number":"17a","lang":"en","artist":"Dominik Mayer","finishes":["foil"],"promo_types":["neonink","boosterfun"],"frame_effects":["inverted"]},"oracle":"2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"27b71ab5-c377-496a-ae45-d7b68fb128e0","scan":"https://cards.scryfall.io/normal/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617","date":"2023-11-17","finish":"foil","finishName":"Foil","label":"Neon Ink Foil","profile":"unavailable","language":"English","status":"Plain preview","evidence":"Publisher documentation and catalogue identity","url":"/card/mana-crypt/?printing=b3ce1be9-8ee7-4956-a895-ca22759ccf65&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65","publisher":"https://magic.wizards.com/en/news/feature/collecting-the-lost-caverns-of-ixalan"},"norn-step-phyrexian":{"card":{"id":"f813e5db-dad1-4544-a9c5-8a4a29327265","name":"Elesh Norn, Mother of Machines","set":"one","set_name":"Phyrexia: All Will Be One","collector_number":"418","lang":"ph","artist":"Martina Fačková","finishes":["foil"],"promo_types":["stepandcompleat","boosterfun"],"frame_effects":["showcase","legendary"]},"oracle":"5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":["showcase","legendary"]},"illustration":"3307a662-2303-4846-9e2f-21fdfb46c805","scan":"https://cards.scryfall.io/normal/front/f/8/f813e5db-dad1-4544-a9c5-8a4a29327265.jpg?1783917915","date":"2023-02-10","finish":"foil","finishName":"Foil","label":"Step-and-Compleat Foil","profile":"stepandcompleat","language":"Phyrexian","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Elesh+Norn%2C+Mother+of+Machines&printing=f813e5db-dad1-4544-a9c5-8a4a29327265&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/f813e5db-dad1-4544-a9c5-8a4a29327265","publisher":"https://magic.wizards.com/en/news/feature/collecting-phyrexia-all-will-be-one"},"ral-raised":{"card":{"id":"af6c496c-c70e-46f0-b161-661620767de5","name":"Ral, Crackling Wit","set":"blb","set_name":"Bloomburrow","collector_number":"353","lang":"en","artist":"Atsushi Furusawa","finishes":["foil"],"promo_types":["raisedfoil","boosterfun"],"frame_effects":["showcase","inverted"]},"oracle":"3c970f43-17da-4187-a084-efd53b579067","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["showcase","inverted"]},"illustration":"63424892-2cf6-432c-99b7-b51b8070daec","scan":"https://cards.scryfall.io/normal/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753","date":"2024-08-02","finish":"foil","finishName":"Foil","label":"Raised Foil","profile":"unavailable","language":"English","status":"Plain preview","evidence":"Publisher documentation and catalogue identity","url":"/?q=Ral%2C+Crackling+Wit&printing=af6c496c-c70e-46f0-b161-661620767de5&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5","publisher":"https://magic.wizards.com/en/news/feature/collecting-bloomburrow"},"rhystic-confetti":{"card":{"id":"8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7","name":"Rhystic Study","set":"wot","set_name":"Wilds of Eldraine: Enchanting Tales","collector_number":"91","lang":"en","artist":"Fuzichoco","finishes":["foil"],"promo_types":["confettifoil","boosterfun"],"frame_effects":["inverted"]},"oracle":"53236dd7-845a-444c-96d5-f41ed7325d8f","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"450c8b78-49b4-4b80-b9b7-c5d390b4eeb3","scan":"https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908","date":"2023-09-08","finish":"foil","finishName":"Foil","label":"Confetti Foil","profile":"confettifoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/rhystic-study/?printing=8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7","publisher":"https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine"},"rhystic-regular":{"card":{"id":"e6a06aad-6073-465b-89d0-8c4ae4307aff","name":"Rhystic Study","set":"wot","set_name":"Wilds of Eldraine: Enchanting Tales","collector_number":"71","lang":"en","artist":"Fuzichoco","finishes":["nonfoil","foil"],"promo_types":["boosterfun"],"frame_effects":["inverted"]},"oracle":"53236dd7-845a-444c-96d5-f41ed7325d8f","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"450c8b78-49b4-4b80-b9b7-c5d390b4eeb3","scan":"https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913","date":"2023-09-08","finish":"foil","finishName":"Foil","label":"Traditional Foil","profile":"foil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/rhystic-study/?printing=e6a06aad-6073-465b-89d0-8c4ae4307aff&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff","publisher":"https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine"},"rhystic-regular:nonfoil":{"card":{"id":"e6a06aad-6073-465b-89d0-8c4ae4307aff","name":"Rhystic Study","set":"wot","set_name":"Wilds of Eldraine: Enchanting Tales","collector_number":"71","lang":"en","artist":"Fuzichoco","finishes":["nonfoil","foil"],"promo_types":["boosterfun"],"frame_effects":["inverted"]},"oracle":"53236dd7-845a-444c-96d5-f41ed7325d8f","frame":{"code":"2015","borderColour":"borderless","fullArt":false,"textless":false,"effects":["inverted"]},"illustration":"450c8b78-49b4-4b80-b9b7-c5d390b4eeb3","scan":"https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913","date":"2023-09-08","finish":"nonfoil","finishName":"Nonfoil","label":"Nonfoil","profile":"nonfoil","language":"English","status":"Nonfoil control","evidence":"Publisher documentation and catalogue identity","url":"/card/rhystic-study/?printing=e6a06aad-6073-465b-89d0-8c4ae4307aff&finish=nonfoil#card-details","catalogue":"https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff","publisher":"https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine"},"smaug-gleaming":{"card":{"id":"43c56e15-ba46-4a27-b9b0-55cde9f8c933","name":"Smaug the Magnificent","set":"hob","set_name":"The Hobbit","collector_number":"249","lang":"en","artist":"Ted Nasmith","finishes":["foil"],"promo_types":["poster","headliner","gleaminggold","universesbeyond"],"frame_effects":["legendary"]},"oracle":"c53b7602-5e36-4900-896c-844bf6eac22e","frame":{"code":"2015","borderColour":"black","fullArt":true,"textless":true,"effects":["legendary"]},"illustration":"bafb9359-8180-4ba3-89be-087059b6b6bb","scan":"https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205","date":"2026-08-14","finish":"foil","finishName":"Foil","label":"Gleaming Gold Foil","profile":"gleaminggold","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/smaug-the-magnificent/?printing=43c56e15-ba46-4a27-b9b0-55cde9f8c933&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933","publisher":"https://magic.wizards.com/en/news/feature/collecting-the-hobbit"},"smaug-regular":{"card":{"id":"6a5d8fad-2ffd-4645-8c49-907999b6cecf","name":"Smaug the Magnificent","set":"hob","set_name":"The Hobbit","collector_number":"110","lang":"en","artist":"Francisco Miyara","finishes":["nonfoil","foil"],"promo_types":["universesbeyond"],"frame_effects":["legendary"]},"oracle":"c53b7602-5e36-4900-896c-844bf6eac22e","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":["legendary"]},"illustration":"1b1e2fcb-3ae2-4f4c-af08-dced4e4ff6a2","scan":"https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784","date":"2026-08-14","finish":"foil","finishName":"Foil","label":"Traditional Foil","profile":"foil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/smaug-the-magnificent/?printing=6a5d8fad-2ffd-4645-8c49-907999b6cecf&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf","publisher":"https://magic.wizards.com/en/news/feature/collecting-the-hobbit"},"sol-surge":{"card":{"id":"06be8262-4636-4a2c-a0c8-de741cf45aed","name":"Sol Ring","set":"who","set_name":"Doctor Who","collector_number":"836","lang":"en","artist":"Kekai Kotaki","finishes":["foil"],"promo_types":["surgefoil","universesbeyond","boosterfun"],"frame_effects":[]},"oracle":"6ad8011d-3471-4369-9d68-b264cc027487","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":null},"illustration":"39d5453c-e425-4ead-9d63-73be5404b59f","scan":"https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359","date":"2023-10-13","finish":"foil","finishName":"Foil","label":"Surge Foil","profile":"surgefoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/sol-ring/?printing=06be8262-4636-4a2c-a0c8-de741cf45aed&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed","publisher":"https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who"},"sol-traditional":{"card":{"id":"0f44a54b-512e-45ef-80ee-7982d2eaf762","name":"Sol Ring","set":"who","set_name":"Doctor Who","collector_number":"245","lang":"en","artist":"Kekai Kotaki","finishes":["nonfoil","foil"],"promo_types":["universesbeyond"],"frame_effects":[]},"oracle":"6ad8011d-3471-4369-9d68-b264cc027487","frame":{"code":"2015","borderColour":"black","fullArt":false,"textless":false,"effects":null},"illustration":"39d5453c-e425-4ead-9d63-73be5404b59f","scan":"https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593","date":"2023-10-13","finish":"foil","finishName":"Foil","label":"Traditional Foil","profile":"foil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/card/sol-ring/?printing=0f44a54b-512e-45ef-80ee-7982d2eaf762&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762","publisher":"https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who"},"soul-stone-cosmic":{"card":{"id":"2c3df372-09d5-42fb-9357-3f97745e07c4","name":"The Soul Stone","set":"spm","set_name":"Marvel’s Spider-Man","collector_number":"242","lang":"en","artist":"Madeline Boni","finishes":["foil"],"promo_types":["headliner","universesbeyond","cosmicfoil","boosterfun"],"frame_effects":["legendary"]},"oracle":"92cfba68-12f6-4f97-9187-0f6a39656a0f","frame":{"code":"2015","borderColour":"borderless","fullArt":true,"textless":true,"effects":["legendary"]},"illustration":"82c60cf3-b29f-47aa-a7c9-f92c64800c6f","scan":"https://cards.scryfall.io/normal/front/2/c/2c3df372-09d5-42fb-9357-3f97745e07c4.jpg?1783905279","date":"2025-09-26","finish":"foil","finishName":"Foil","label":"Cosmic Foil","profile":"unavailable","language":"English","status":"Plain preview","evidence":"Publisher documentation and catalogue identity","url":"/?q=The+Soul+Stone&printing=2c3df372-09d5-42fb-9357-3f97745e07c4&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/2c3df372-09d5-42fb-9357-3f97745e07c4","publisher":"https://magic.wizards.com/en/news/feature/collecting-marvels-spider-man"},"ulamog-double-rainbow":{"card":{"id":"ab8edf1e-1892-49d4-8612-0208b41bc97e","name":"Ulamog, the Defiler","set":"mh3","set_name":"Modern Horizons 3","collector_number":"383z","lang":"en","artist":"Vincent Proce","finishes":["foil"],"promo_types":["serialized","concept","doublerainbow"],"frame_effects":["legendary","inverted"]},"oracle":"97836c48-8777-4b4e-98fb-e99204f38bdd","frame":{"code":"2015","borderColour":"borderless","fullArt":true,"textless":false,"effects":["legendary","inverted"]},"illustration":"89ba78d0-120b-47ab-b0cc-30891593b217","scan":"https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183","date":"2024-06-14","finish":"foil","finishName":"Foil","label":"Double Rainbow Foil","profile":"unavailable","language":"English","status":"Plain preview","evidence":"Publisher documentation and catalogue identity","url":"/card/ulamog-the-defiler/?printing=ab8edf1e-1892-49d4-8612-0208b41bc97e&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e","publisher":"https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3"},"unfinity-galaxy":{"card":{"id":"38e083ce-0f15-4ff0-8af1-747565f2d0d8","name":"Island","set":"unf","set_name":"Unfinity","collector_number":"487","lang":"en","artist":"Adam Paquette","finishes":["foil"],"promo_types":["galaxyfoil","boosterfun"],"frame_effects":[]},"oracle":"b2c6aa39-2d2a-459c-a555-fb48ba993373","frame":{"code":"2015","borderColour":"black","fullArt":true,"textless":true,"effects":null},"illustration":"9b5f3940-aa23-453b-a181-b598a7e12da1","scan":"https://cards.scryfall.io/normal/front/3/8/38e083ce-0f15-4ff0-8af1-747565f2d0d8.jpg?1783920358","date":"2022-10-07","finish":"foil","finishName":"Foil","label":"Galaxy Foil","profile":"galaxyfoil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Island&printing=38e083ce-0f15-4ff0-8af1-747565f2d0d8&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/38e083ce-0f15-4ff0-8af1-747565f2d0d8","publisher":"https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20"},"unfinity-traditional":{"card":{"id":"1d018af9-dd14-46fa-8fd5-226defc9698f","name":"Island","set":"unf","set_name":"Unfinity","collector_number":"236","lang":"en","artist":"Adam Paquette","finishes":["nonfoil","foil"],"promo_types":[],"frame_effects":["inverted"]},"oracle":"b2c6aa39-2d2a-459c-a555-fb48ba993373","frame":{"code":"2015","borderColour":"borderless","fullArt":true,"textless":true,"effects":["inverted"]},"illustration":"9b5f3940-aa23-453b-a181-b598a7e12da1","scan":"https://cards.scryfall.io/normal/front/1/d/1d018af9-dd14-46fa-8fd5-226defc9698f.jpg?1783920467","date":"2022-10-07","finish":"foil","finishName":"Foil","label":"Traditional Foil","profile":"foil","language":"English","status":"Illustrative simulation","evidence":"Publisher documentation and catalogue identity","url":"/?q=Island&printing=1d018af9-dd14-46fa-8fd5-226defc9698f&finish=foil#card-details","catalogue":"https://api.scryfall.com/cards/1d018af9-dd14-46fa-8fd5-226defc9698f","publisher":"https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20"},"wildfire":{"card":{"id":"72d50972-4549-40cd-9c33-4b341333803f","name":"Wildfire","set":"usg","set_name":"Urza’s Saga","collector_number":"228","lang":"en","artist":"Carl Critchlow","finishes":["nonfoil"],"promo_types":[],"frame_effects":[]},"oracle":"0da68ca2-07fd-4359-95a9-fb2f815e6ed0","frame":{"code":"1997","borderColour":"black","fullArt":false,"textless":false,"effects":null},"illustration":"d1f393c2-d208-48bc-a795-3582efc23905","scan":"https://cards.scryfall.io/normal/front/7/2/72d50972-4549-40cd-9c33-4b341333803f.jpg?1783946323","date":"1998-10-12","finish":"nonfoil","finishName":"Nonfoil","label":"Nonfoil","profile":"nonfoil","language":"English","status":"Nonfoil control","evidence":"Catalogue identity","url":"/?q=Wildfire&printing=72d50972-4549-40cd-9c33-4b341333803f&finish=nonfoil#card-details","catalogue":"https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f","publisher":null}},"search":{"nonfoil":["non-foil","regular card"],"traditional":["regular foil","standard foil"],"etched":["foil etched","etched"],"surge":[],"galaxy":[],"halo":[],"confetti":["confetti"],"textured":["texture foil"],"step":["step and compleat","step and complete","phyrexian foil"],"gold":["gold foil","smaug foil"],"fracture":[],"facet":["shattered mirror"],"mana":["mana symbols"],"raised":["raised"],"cosmic":[],"double-rainbow":["double rainbow"],"neon":["neon ink"],"rainbow":["rainbow","rainbow sheen"]}}
+  </script>
+  <!-- END LAB DATA -->
+  <script src="/assets/js/printing-presentation.js?v=aa9e48515de65472"></script>
+  <script src="/assets/js/foil-lab.js?v=2a7cd7935b6623e4"></script>
+</body>
+</html>
