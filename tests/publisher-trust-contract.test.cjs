@@ -87,7 +87,7 @@ test("homepage and Rhystic Study keep the released snippet and social metadata",
 
 test("Public resources are explicitly listed in the sitemap, and the Google seller row is preserved", () => {
   const locations = [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map(location => location[1]);
-  const expected = ["/", "/about/", "/card/", "/deck/", "/support/", "/original-mtg-printings/", ...guides.map(({ slug }) => `/card/${slug}/`)];
+  const expected = ["/", "/about/", "/card/", "/deck/", "/support/", "/original-mtg-printings/", "/foil-lab/", ...guides.map(({ slug }) => `/card/${slug}/`)];
   assert.deepEqual(locations.sort(), expected.map(path => origin + path).sort());
   assert.equal(read("ads.txt"), "google.com, pub-2249291081711812, DIRECT, f08c47fec0942fa0\n");
 });

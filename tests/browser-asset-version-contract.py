@@ -17,7 +17,7 @@ SCOUT = runpy.run_path(str(ROOT / "tests/browser-scoutboard-contract.py"))
 PRODUCT = SCOUT["PRODUCT"]
 HEROIC = json.loads((ROOT / "docs/phase10-1-guides.json").read_text())["guides"]["heroic-intervention"]
 GUIDES = (("sol-ring", SCOUT["SOL"]), ("heroic-intervention", HEROIC["curated"][0]))
-ROUTES = ("/", "/card/", "/card/sol-ring/", "/card/heroic-intervention/", "/deck/", "/original-mtg-printings/")
+ROUTES = ("/", "/card/", "/card/sol-ring/", "/card/heroic-intervention/", "/deck/", "/original-mtg-printings/", "/foil-lab/")
 
 
 class StageHandler(SimpleHTTPRequestHandler):
@@ -109,12 +109,16 @@ def product_flows(browser, base, width, artwork, manifest):
         expect(page.get_by_role("heading", level=1)).to_have_text("Original MTG printings")
         expect(page.locator(".first-printings-records dt")).to_have_count(5)
         assert any("first-printings.css" in response.url for response in assets)
+        go("/foil-lab/")
+        expect(page.get_by_role("heading", level=1)).to_have_text("MTG Foil Laboratory")
+        expect(page.locator("#foil-specimens [data-surface=surgefoil]")).to_have_count(1)
+        assert any("foil-lab.js" in response.url for response in assets)
         assert not local_errors and not page_errors, (local_errors, page_errors)
         assert assets and any(response.request.resource_type == "stylesheet" for response in assets)
         for response in assets:
             assert response.ok, (response.status, response.url)
             assert_asset_url(response.url, manifest)
-    print(f"PASS staged Search, Scoutboard, COTW, archive, collector reference, two guides, comparison and Deck at {width}px", flush=True)
+    print(f"PASS staged Search, Scoutboard, COTW, archive, Foil Lab, collector reference, two guides, comparison and Deck at {width}px", flush=True)
 
 
 def warm_navigation(browser, base, server):

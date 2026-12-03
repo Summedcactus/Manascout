@@ -102,7 +102,10 @@
 
   function animate(now) {
     frame = 0;
-    if (!canAnimate()) return;
+    if (!canAnimate()) {
+      syncMotion();
+      return;
+    }
     if (previous !== null) playTime += Math.min(50, now - previous);
     previous = now;
     if (rendered === null || now - rendered >= tickMs - 1) {
@@ -114,6 +117,11 @@
   }
 
   function syncMotion() {
+    if (playing && reduced.matches) {
+      playing = false;
+      syncInputValues();
+      motionButton();
+    }
     const active = canAnimate();
     gallery.toggleAttribute('data-auto-playing', active);
     if (active) {
@@ -326,12 +334,14 @@
   }, { threshold: .08 }) : null;
   if (outside) outside.observe(specimens);
   // Older browsers without visibility observation still support both manual cards.
-  reduced.addEventListener('change', () => {
+  function preferenceChanged() {
     playing = false;
     syncInputValues();
     motionButton();
     syncMotion();
-  });
+  }
+  if (reduced.addEventListener) reduced.addEventListener('change', preferenceChanged);
+  else reduced.addListener(preferenceChanged);
   document.addEventListener('visibilitychange', syncMotion);
   root.addEventListener('pagehide', () => {
     leaving = true;
