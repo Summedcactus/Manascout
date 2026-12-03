@@ -1,0 +1,2250 @@
+{
+  "version": 1,
+  "verifiedOn": "2026-12-03",
+  "examples": [
+    {
+      "key": "wildfire",
+      "printing": {
+        "id": "72d50972-4549-40cd-9c33-4b341333803f",
+        "oracleId": "0da68ca2-07fd-4359-95a9-fb2f815e6ed0",
+        "name": "Wildfire",
+        "printedName": null,
+        "flavourName": null,
+        "set": "usg",
+        "collectorNumber": "228",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "1998-10-12",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Carl Critchlow",
+          "id": "d1f393c2-d208-48bc-a795-3582efc23905",
+          "scan": "https://cards.scryfall.io/normal/front/7/2/72d50972-4549-40cd-9c33-4b341333803f.jpg?1783946323"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil"
+        ],
+        "frame": {
+          "code": "1997",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f"
+      },
+      "finish": "nonfoil",
+      "catalogueTreatment": null,
+      "label": "Nonfoil",
+      "currentSurface": "nonfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Wildfire, USG #228 (en), lists nonfoil.",
+          "sourceUrl": "https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/7/2/72d50972-4549-40cd-9c33-4b341333803f.jpg?1783946323",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "This is the Week 3 printing. Animated embers are scene lighting."
+    },
+    {
+      "key": "thassa",
+      "printing": {
+        "id": "27b52628-de05-4ec1-9978-e998cf17bb26",
+        "oracleId": "2396299a-c031-4020-b13e-1f9bf9d64511",
+        "name": "Thassa, Deep-Dwelling",
+        "printedName": null,
+        "flavourName": null,
+        "set": "thb",
+        "collectorNumber": "261",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2020-01-24",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Jason A. Engle",
+          "id": "8a62fa06-28ae-412b-973f-ba1f9eb31555",
+          "scan": "https://cards.scryfall.io/normal/front/2/7/27b52628-de05-4ec1-9978-e998cf17bb26.jpg?1783931504"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "enchantment",
+            "showcase",
+            "legendary",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/27b52628-de05-4ec1-9978-e998cf17bb26"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Thassa, Deep-Dwelling, THB #261 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/27b52628-de05-4ec1-9978-e998cf17bb26",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/2/7/27b52628-de05-4ec1-9978-e998cf17bb26.jpg?1783931504",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Week 1 uses foil selection for a record available in both finishes. Constellation is authored lighting."
+    },
+    {
+      "key": "rhystic-regular",
+      "printing": {
+        "id": "e6a06aad-6073-465b-89d0-8c4ae4307aff",
+        "oracleId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+        "name": "Rhystic Study",
+        "printedName": null,
+        "flavourName": null,
+        "set": "wot",
+        "collectorNumber": "71",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-09-08",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Fuzichoco",
+          "id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+          "scan": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Rhystic Study, WOT #71 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Week 2 exact source. The finish is explicitly selected from this record."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Week 2 exact source. The finish is explicitly selected from this record."
+    },
+    {
+      "key": "lotus-etched",
+      "printing": {
+        "id": "2a7a63b4-2946-4a25-acd4-742fec197ec0",
+        "oracleId": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+        "name": "Lotus Petal",
+        "printedName": null,
+        "flavourName": null,
+        "set": "p30m",
+        "collectorNumber": "2",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-08-03",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "April Lee",
+          "id": "38487fd0-7791-4926-9b77-4d0d7675832c",
+          "scan": "https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732"
+        },
+        "faces": [],
+        "finishes": [
+          "etched"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted",
+            "etched"
+          ]
+        },
+        "promo": {
+          "flag": true,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0"
+      },
+      "finish": "etched",
+      "catalogueTreatment": null,
+      "label": "Etched Foil",
+      "currentSurface": "etched",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Lotus Petal, P30M #2 (en), lists etched.",
+          "sourceUrl": "https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "This catalogue row explicitly carries the etched finish. Do not treat all Lotus Petals as etched."
+    },
+    {
+      "key": "sol-surge",
+      "printing": {
+        "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "who",
+        "collectorNumber": "836",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-10-13",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Kekai Kotaki",
+          "id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+          "scan": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "surgefoil",
+            "universesbeyond",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "surgefoil",
+      "label": "Surge Foil",
+      "currentSurface": "surgefoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Sol Ring, WHO #836 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Surge Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Traditional WHO #245 uses the same illustration. Approximate colour and direction require physical evidence."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Traditional WHO #245 uses the same illustration. Approximate colour and direction require physical evidence."
+    },
+    {
+      "key": "sol-traditional",
+      "printing": {
+        "id": "0f44a54b-512e-45ef-80ee-7982d2eaf762",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "who",
+        "collectorNumber": "245",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-10-13",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Kekai Kotaki",
+          "id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+          "scan": "https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Sol Ring, WHO #245 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "A single printed illustration is available in foil and nonfoil on this record."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "A single printed illustration is available in foil and nonfoil on this record."
+    },
+    {
+      "key": "unfinity-galaxy",
+      "printing": {
+        "id": "38e083ce-0f15-4ff0-8af1-747565f2d0d8",
+        "oracleId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+        "name": "Island",
+        "printedName": null,
+        "flavourName": null,
+        "set": "unf",
+        "collectorNumber": "487",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2022-10-07",
+        "rarity": "common",
+        "illustration": {
+          "artist": "Adam Paquette",
+          "id": "9b5f3940-aa23-453b-a181-b598a7e12da1",
+          "scan": "https://cards.scryfall.io/normal/front/3/8/38e083ce-0f15-4ff0-8af1-747565f2d0d8.jpg?1783920358"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": true,
+          "textless": true,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "galaxyfoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/38e083ce-0f15-4ff0-8af1-747565f2d0d8"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "galaxyfoil",
+      "label": "Galaxy Foil",
+      "currentSurface": "galaxyfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Island, UNF #487 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/38e083ce-0f15-4ff0-8af1-747565f2d0d8",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Galaxy Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Full-art land; the published booster composition distinguishes traditional foil and galaxy foil."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/3/8/38e083ce-0f15-4ff0-8af1-747565f2d0d8.jpg?1783920358",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Full-art land; the published booster composition distinguishes traditional foil and galaxy foil."
+    },
+    {
+      "key": "unfinity-traditional",
+      "printing": {
+        "id": "1d018af9-dd14-46fa-8fd5-226defc9698f",
+        "oracleId": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+        "name": "Island",
+        "printedName": null,
+        "flavourName": null,
+        "set": "unf",
+        "collectorNumber": "236",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2022-10-07",
+        "rarity": "common",
+        "illustration": {
+          "artist": "Adam Paquette",
+          "id": "9b5f3940-aa23-453b-a181-b598a7e12da1",
+          "scan": "https://cards.scryfall.io/normal/front/1/d/1d018af9-dd14-46fa-8fd5-226defc9698f.jpg?1783920467"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": true,
+          "textless": true,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/1d018af9-dd14-46fa-8fd5-226defc9698f"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Island, UNF #236 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/1d018af9-dd14-46fa-8fd5-226defc9698f",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "UNF #236 shares the same Adam Paquette illustration as Galaxy #487."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/1/d/1d018af9-dd14-46fa-8fd5-226defc9698f.jpg?1783920467",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "UNF #236 shares the same Adam Paquette illustration as Galaxy #487."
+    },
+    {
+      "key": "atraxa-halo",
+      "printing": {
+        "id": "20e44330-f880-455e-852c-16d0a985cdf0",
+        "oracleId": "7e6b9b59-cd68-4e3c-827b-38833c92d6eb",
+        "name": "Atraxa, Praetors' Voice",
+        "printedName": null,
+        "flavourName": null,
+        "set": "mul",
+        "collectorNumber": "163",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-04-21",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Justin Hernandez & Alexis Hernandez",
+          "id": "f846ba4b-38b3-4150-a9de-6e37faf5140e",
+          "scan": "https://cards.scryfall.io/normal/front/2/0/20e44330-f880-455e-852c-16d0a985cdf0.jpg?1783916802"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary",
+            "showcase",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "halofoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/20e44330-f880-455e-852c-16d0a985cdf0"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "halofoil",
+      "label": "Halo Foil",
+      "currentSurface": "halofoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Atraxa, Praetors' Voice, MUL #163 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/20e44330-f880-455e-852c-16d0a985cdf0",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Halo Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-march-of-the-machine",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Multiverse Legends Halo record; coverage and moving bands are unmeasured."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/2/0/20e44330-f880-455e-852c-16d0a985cdf0.jpg?1783916802",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Multiverse Legends Halo record; coverage and moving bands are unmeasured."
+    },
+    {
+      "key": "rhystic-confetti",
+      "printing": {
+        "id": "8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+        "oracleId": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+        "name": "Rhystic Study",
+        "printedName": null,
+        "flavourName": null,
+        "set": "wot",
+        "collectorNumber": "91",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-09-08",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Fuzichoco",
+          "id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+          "scan": "https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "confettifoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "confettifoil",
+      "label": "Confetti Foil",
+      "currentSurface": "confettifoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Rhystic Study, WOT #91 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Confetti Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "An exact anime borderless example. The historical WOT #71 is a separate illustration."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "An exact anime borderless example. The historical WOT #71 is a separate illustration."
+    },
+    {
+      "key": "liliana-textured",
+      "printing": {
+        "id": "d5e2a410-fca6-4d3d-9b6b-519a968e5e86",
+        "oracleId": "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+        "name": "Liliana, the Last Hope",
+        "printedName": null,
+        "flavourName": null,
+        "set": "2x2",
+        "collectorNumber": "573",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2022-07-08",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Scott M. Fischer",
+          "id": "200cf618-f0c7-43f2-a054-ff29588ef50d",
+          "scan": "https://cards.scryfall.io/normal/front/d/5/d5e2a410-fca6-4d3d-9b6b-519a968e5e86.jpg?1783921685"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "textured",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/d5e2a410-fca6-4d3d-9b6b-519a968e5e86"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "textured",
+      "label": "Textured Foil",
+      "currentSurface": "textured",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Liliana, the Last Hope, 2X2 #573 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/d5e2a410-fca6-4d3d-9b6b-519a968e5e86",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Textured Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-double-masters-2022-and-product-overview",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "A 2X2 textured candidate. Its texture map cannot be applied to all later treatments."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/d/5/d5e2a410-fca6-4d3d-9b6b-519a968e5e86.jpg?1783921685",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "A 2X2 textured candidate. Its texture map cannot be applied to all later treatments."
+    },
+    {
+      "key": "norn-step-phyrexian",
+      "printing": {
+        "id": "f813e5db-dad1-4544-a9c5-8a4a29327265",
+        "oracleId": "5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f",
+        "name": "Elesh Norn, Mother of Machines",
+        "printedName": "|Ducg,norn wUDkJUKM.",
+        "flavourName": null,
+        "set": "one",
+        "collectorNumber": "418",
+        "language": "ph",
+        "layout": "normal",
+        "releaseDate": "2023-02-10",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Martina Fačková",
+          "id": "3307a662-2303-4846-9e2f-21fdfb46c805",
+          "scan": "https://cards.scryfall.io/normal/front/f/8/f813e5db-dad1-4544-a9c5-8a4a29327265.jpg?1783917915"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase",
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "stepandcompleat",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/f813e5db-dad1-4544-a9c5-8a4a29327265"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "stepandcompleat",
+      "label": "Step-and-Compleat Foil",
+      "currentSurface": "stepandcompleat",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Elesh Norn, Mother of Machines, ONE #418 (ph), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/f813e5db-dad1-4544-a9c5-8a4a29327265",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Step-and-Compleat Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-phyrexia-all-will-be-one",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Phyrexian-language fixture for language and the treatment distinction."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/f/8/f813e5db-dad1-4544-a9c5-8a4a29327265.jpg?1783917915",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Phyrexian-language fixture for language and the treatment distinction."
+    },
+    {
+      "key": "ulamog-double-rainbow",
+      "printing": {
+        "id": "ab8edf1e-1892-49d4-8612-0208b41bc97e",
+        "oracleId": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+        "name": "Ulamog, the Defiler",
+        "printedName": null,
+        "flavourName": null,
+        "set": "mh3",
+        "collectorNumber": "383z",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-06-14",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Vincent Proce",
+          "id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+          "scan": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": true,
+          "textless": false,
+          "effects": [
+            "legendary",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "serialized",
+            "concept",
+            "doublerainbow"
+          ]
+        },
+        "serializedTag": true,
+        "catalogueSource": "https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "doublerainbow",
+      "label": "Double Rainbow Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Ulamog, the Defiler, MH3 #383z (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Double Rainbow Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Scryfall tags doublerainbow. The current rainbowfoil alias does not recognise that token."
+        },
+        {
+          "kind": "production-total",
+          "statement": "Wizards specifies 250 serialized double rainbow printings for each of the three Modern Horizons 3 titans.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "The published quantity applies to this serialized concept edition, not regular #383.",
+          "count": 250,
+          "precision": "exact"
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Scryfall tags doublerainbow. The current rainbowfoil alias does not recognise that token."
+    },
+    {
+      "key": "mana-crypt-neon",
+      "printing": {
+        "id": "b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17a",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "27b71ab5-c377-496a-ae45-d7b68fb128e0",
+          "scan": "https://cards.scryfall.io/normal/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "label": "Neon Ink Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Mana Crypt, SPG #17a (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Neon Ink Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-lost-caverns-of-ixalan",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "The 17a rainbow neon ink version is separate from serialized Double Rainbow Foil."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "The 17a rainbow neon ink version is separate from serialized Double Rainbow Foil."
+    },
+    {
+      "key": "smaug-gleaming",
+      "printing": {
+        "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+        "oracleId": "c53b7602-5e36-4900-896c-844bf6eac22e",
+        "name": "Smaug the Magnificent",
+        "printedName": null,
+        "flavourName": null,
+        "set": "hob",
+        "collectorNumber": "249",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-08-14",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Ted Nasmith",
+          "id": "bafb9359-8180-4ba3-89be-087059b6b6bb",
+          "scan": "https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": true,
+          "textless": true,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "poster",
+            "headliner",
+            "gleaminggold",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "gleaminggold",
+      "label": "Gleaming Gold Foil",
+      "currentSurface": "gleaminggold",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Smaug the Magnificent, HOB #249 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Gleaming Gold Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-hobbit",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "English-only headliner. Production estimate does not establish serialization or copies found."
+        },
+        {
+          "kind": "production-total",
+          "statement": "Wizards announced approximately 500 English Gleaming Gold Smaug headliners.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-hobbit",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Publisher estimate; exact count and copies located are unknown.",
+          "count": 500,
+          "precision": "approximate"
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "English-only headliner. Production estimate does not establish serialization or copies found."
+    },
+    {
+      "key": "smaug-regular",
+      "printing": {
+        "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+        "oracleId": "c53b7602-5e36-4900-896c-844bf6eac22e",
+        "name": "Smaug the Magnificent",
+        "printedName": null,
+        "flavourName": null,
+        "set": "hob",
+        "collectorNumber": "110",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-08-14",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Francisco Miyara",
+          "id": "1b1e2fcb-3ae2-4f4c-af08-dced4e4ff6a2",
+          "scan": "https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Smaug the Magnificent, HOB #110 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-hobbit",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Different artwork than HOB #249. A gold-versus-traditional demo must acknowledge that difference."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Different artwork than HOB #249. A gold-versus-traditional demo must acknowledge that difference."
+    },
+    {
+      "key": "enduring-fracture",
+      "printing": {
+        "id": "dc36adbc-544c-46a1-9e99-92cc7b2b2af1",
+        "oracleId": "98a389f4-2905-47f3-b60e-3d4afb3e5cb0",
+        "name": "Enduring Innocence",
+        "printedName": null,
+        "flavourName": null,
+        "set": "dsk",
+        "collectorNumber": "396",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-09-27",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Kawasumi",
+          "id": "fa5030a2-bf44-4388-962a-8e4cc576b71a",
+          "scan": "https://cards.scryfall.io/normal/front/d/c/dc36adbc-544c-46a1-9e99-92cc7b2b2af1.jpg?1783909387"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "white",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "fracturefoil",
+            "japanshowcase",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/dc36adbc-544c-46a1-9e99-92cc7b2b2af1"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "fracturefoil",
+      "label": "Fracture Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Enduring Innocence, DSK #396 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/dc36adbc-544c-46a1-9e99-92cc7b2b2af1",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Fracture Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-duskmourn",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Use EN with EN #386. JA exists independently for both numbers."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/d/c/dc36adbc-544c-46a1-9e99-92cc7b2b2af1.jpg?1783909387",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Use EN with EN #386. JA exists independently for both numbers."
+    },
+    {
+      "key": "enduring-traditional",
+      "printing": {
+        "id": "7aca1ee8-c1ae-4052-b9d0-1a2903f61c88",
+        "oracleId": "98a389f4-2905-47f3-b60e-3d4afb3e5cb0",
+        "name": "Enduring Innocence",
+        "printedName": null,
+        "flavourName": null,
+        "set": "dsk",
+        "collectorNumber": "386",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-09-27",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Kawasumi",
+          "id": "fa5030a2-bf44-4388-962a-8e4cc576b71a",
+          "scan": "https://cards.scryfall.io/normal/front/7/a/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88.jpg?1783909389"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "japanshowcase",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Enduring Innocence, DSK #386 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-duskmourn",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Japanese Showcase frame, English copy. Frame is separate from the chosen finish."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/7/a/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88.jpg?1783909389",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Japanese Showcase frame, English copy. Frame is separate from the chosen finish."
+    },
+    {
+      "key": "abyssal-mana",
+      "printing": {
+        "id": "a8aeaa6f-984a-4e8d-a934-547c95f0b482",
+        "oracleId": "68cc5065-0514-4adf-885f-da554e1db00a",
+        "name": "Abyssal Harvester",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fdn",
+        "collectorNumber": "381",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-11-15",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Aaron J. Riley",
+          "id": "f13f17e1-da28-491a-a3ff-46d50fe1cfd0",
+          "scan": "https://cards.scryfall.io/normal/front/a/8/a8aeaa6f-984a-4e8d-a934-547c95f0b482.jpg?1783909006"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "manafoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/a8aeaa6f-984a-4e8d-a934-547c95f0b482"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "manafoil",
+      "label": "Mana Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Abyssal Harvester, FDN #381 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/a8aeaa6f-984a-4e8d-a934-547c95f0b482",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Mana Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-foundations",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Publisher describes a border treatment. A full-art highlight would misstate coverage."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/a/8/a8aeaa6f-984a-4e8d-a934-547c95f0b482.jpg?1783909006",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Publisher describes a border treatment. A full-art highlight would misstate coverage."
+    },
+    {
+      "key": "ral-raised",
+      "printing": {
+        "id": "af6c496c-c70e-46f0-b161-661620767de5",
+        "oracleId": "3c970f43-17da-4187-a084-efd53b579067",
+        "name": "Ral, Crackling Wit",
+        "printedName": null,
+        "flavourName": null,
+        "set": "blb",
+        "collectorNumber": "353",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-08-02",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Atsushi Furusawa",
+          "id": "63424892-2cf6-432c-99b7-b51b8070daec",
+          "scan": "https://cards.scryfall.io/normal/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "raisedfoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "raisedfoil",
+      "label": "Raised Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Ral, Crackling Wit, BLB #353 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Raised Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-bloomburrow",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "English and Japanese records share the catalogue number. Scope each claim to its language."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "English and Japanese records share the catalogue number. Scope each claim to its language."
+    },
+    {
+      "key": "soul-stone-cosmic",
+      "printing": {
+        "id": "2c3df372-09d5-42fb-9357-3f97745e07c4",
+        "oracleId": "92cfba68-12f6-4f97-9187-0f6a39656a0f",
+        "name": "The Soul Stone",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spm",
+        "collectorNumber": "242",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-09-26",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Madeline Boni",
+          "id": "82c60cf3-b29f-47aa-a7c9-f92c64800c6f",
+          "scan": "https://cards.scryfall.io/normal/front/2/c/2c3df372-09d5-42fb-9357-3f97745e07c4.jpg?1783905279"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": true,
+          "textless": true,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "headliner",
+            "universesbeyond",
+            "cosmicfoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/2c3df372-09d5-42fb-9357-3f97745e07c4"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "cosmicfoil",
+      "label": "Cosmic Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "The Soul Stone, SPM #242 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/2c3df372-09d5-42fb-9357-3f97745e07c4",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Cosmic Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-marvels-spider-man",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Cosmic Spider-Man is a different card. Its Week 9 environment is not a foil identification signal."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/2/c/2c3df372-09d5-42fb-9357-3f97745e07c4.jpg?1783905279",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Cosmic Spider-Man is a different card. Its Week 9 environment is not a foil identification signal."
+    },
+    {
+      "key": "spider-week-nine",
+      "printing": {
+        "id": "61b28030-6d05-429e-a4eb-fceead3f7b18",
+        "oracleId": "0334a2f8-a74a-44c9-ba64-d9b7fabe160c",
+        "name": "Cosmic Spider-Man",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spm",
+        "collectorNumber": "271",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-09-26",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Zoltan Boros",
+          "id": "06d2c5b8-be97-4d33-abcb-9b3cd0289791",
+          "scan": "https://cards.scryfall.io/normal/front/6/1/61b28030-6d05-429e-a4eb-fceead3f7b18.jpg?1783905267"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "extendedart",
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/61b28030-6d05-429e-a4eb-fceead3f7b18"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Cosmic Spider-Man, SPM #271 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/61b28030-6d05-429e-a4eb-fceead3f7b18",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-marvels-spider-man",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "No cosmicfoil tag on this printing. Week 9 cosmic lighting describes the scene."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/6/1/61b28030-6d05-429e-a4eb-fceead3f7b18.jpg?1783905267",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "No cosmicfoil tag on this printing. Week 9 cosmic lighting describes the scene."
+    },
+    {
+      "key": "facet-colossus",
+      "printing": {
+        "id": "3b67dc41-1157-47eb-b126-0149b477d551",
+        "oracleId": "71355b51-e70e-47b0-8460-933af3567141",
+        "name": "Craterclaw Colossus",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fra",
+        "collectorNumber": "455",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-10-02",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Raluca Marinescu",
+          "id": "bc1c4062-3aa8-4330-89a0-641b9913d9b5",
+          "scan": "https://cards.scryfall.io/normal/front/3/b/3b67dc41-1157-47eb-b126-0149b477d551.jpg?1790137592"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": true,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "facetfoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/3b67dc41-1157-47eb-b126-0149b477d551"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "facetfoil",
+      "label": "Facet Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Craterclaw Colossus, FRA #455 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/3b67dc41-1157-47eb-b126-0149b477d551",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Facet Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-reality-fracture",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Reality Fracture shattered mirror. Physical behaviour is an open research item."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/3/b/3b67dc41-1157-47eb-b126-0149b477d551.jpg?1790137592",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Reality Fracture shattered mirror. Physical behaviour is an open research item."
+    },
+    {
+      "key": "ring-one-of-one",
+      "printing": {
+        "id": "93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+        "oracleId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+        "name": "The One Ring",
+        "printedName": "  ",
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "0",
+        "language": "qya",
+        "layout": "normal",
+        "releaseDate": "2023-06-23",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Veli Nyström",
+          "id": "a6795e84-6dd5-4795-a481-bc26b0b13ca4",
+          "scan": "https://cards.scryfall.io/normal/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "serialized",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": true,
+        "catalogueSource": "https://api.scryfall.com/cards/93de9042-cc62-4ade-8d8d-68fdbc84bfae"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "The One Ring, LTR #0 (qya), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Traditional Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-lord-of-the-rings-tales-of-middle-earth",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "Unique Quenya record. Serialization is separate from the finish."
+        },
+        {
+          "kind": "production-total",
+          "statement": "Wizards describes one unique traditional foil serialized Ring in Quenya.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-lord-of-the-rings-tales-of-middle-earth",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "This claim is limited to LTR #0.",
+          "count": 1,
+          "precision": "exact"
+        },
+        {
+          "kind": "serial-range",
+          "statement": "The publisher identifies this version as 1:1.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-the-lord-of-the-rings-tales-of-middle-earth",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "The range applies only to LTR #0.",
+          "first": 1,
+          "last": 1
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Unique Quenya record. Serialization is separate from the finish."
+    },
+    {
+      "key": "spock-signed",
+      "printing": {
+        "id": "bd0c3372-4cc5-489c-b8fb-ea11e700fa16",
+        "oracleId": "869bde03-8813-43a9-9df5-a21c62511b4b",
+        "name": "Mr. Spock, Science Officer",
+        "printedName": null,
+        "flavourName": null,
+        "set": "trk",
+        "collectorNumber": "1702",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-11-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Gal Or",
+          "id": "332759d6-b61b-466c-b2c7-66228d86e28b",
+          "scan": "https://cards.scryfall.io/normal/front/b/d/bd0c3372-4cc5-489c-b8fb-ea11e700fa16.jpg?1792509230"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": true,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "headliner",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/bd0c3372-4cc5-489c-b8fb-ea11e700fa16"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "label": "Traditional Foil",
+      "currentSurface": "foil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Mr. Spock, Science Officer, TRK #1702 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/bd0c3372-4cc5-489c-b8fb-ea11e700fa16",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "promotional-identity",
+          "statement": "Wizards describes individually hand-signed Star Trek headliners.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-star-trek",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "No verified production total or serial range for Spock is recorded here."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/b/d/bd0c3372-4cc5-489c-b8fb-ea11e700fa16.jpg?1792509230",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Publisher documents hand-signed headliners. The catalogue row supplies foil and headliner fields."
+    },
+    {
+      "key": "spock-surge",
+      "printing": {
+        "id": "e855f782-9221-4b6f-a182-b738da4b7d48",
+        "oracleId": "869bde03-8813-43a9-9df5-a21c62511b4b",
+        "name": "Mr. Spock, Science Officer",
+        "printedName": null,
+        "flavourName": null,
+        "set": "trk",
+        "collectorNumber": "535",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-11-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Grant Griffin",
+          "id": "319ed962-68a5-4f77-ac4e-ab6b789f4a64",
+          "scan": "https://cards.scryfall.io/normal/front/e/8/e855f782-9221-4b6f-a182-b738da4b7d48.jpg?1792509132"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary",
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "surgefoil",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/e855f782-9221-4b6f-a182-b738da4b7d48"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "surgefoil",
+      "label": "Surge Foil",
+      "currentSurface": "surgefoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Mr. Spock, Science Officer, TRK #535 (en), lists foil.",
+          "sourceUrl": "https://api.scryfall.com/cards/e855f782-9221-4b6f-a182-b738da4b7d48",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        },
+        {
+          "kind": "treatment-association",
+          "statement": "Surge Foil for the selected exact record.",
+          "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-star-trek",
+          "verifiedOn": "2026-12-03",
+          "quality": "publisher",
+          "uncertainty": "The USS Enterprise scene does not by itself establish the finish."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/e/8/e855f782-9221-4b6f-a182-b738da4b7d48.jpg?1792509132",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "The USS Enterprise scene does not by itself establish the finish."
+    },
+    {
+      "key": "sheoldred-two-faces",
+      "printing": {
+        "id": "bf2249e6-af74-4b88-8eb7-144ce8fa7f6b",
+        "oracleId": "97652492-7906-4d79-983c-fa1dc1239eba",
+        "name": "Sheoldred // The True Scriptures",
+        "printedName": null,
+        "flavourName": null,
+        "set": "mom",
+        "collectorNumber": "125",
+        "language": "en",
+        "layout": "transform",
+        "releaseDate": "2023-04-21",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Ryan Pancoast",
+          "id": null,
+          "scan": null
+        },
+        "faces": [
+          {
+            "name": "Sheoldred",
+            "printedName": null,
+            "illustration": {
+              "artist": "Ryan Pancoast",
+              "id": "bedfa581-6523-4ca3-ba1a-d9feaf07fe75",
+              "scan": "https://cards.scryfall.io/normal/front/b/f/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b.jpg?1783917007"
+            }
+          },
+          {
+            "name": "The True Scriptures",
+            "printedName": null,
+            "illustration": {
+              "artist": "Ryan Pancoast",
+              "id": "bfe179a8-e107-4752-94ea-e195fc52071d",
+              "scan": "https://cards.scryfall.io/normal/back/b/f/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b.jpg?1783917007"
+            }
+          }
+        ],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b"
+      },
+      "finish": "nonfoil",
+      "catalogueTreatment": null,
+      "label": "Nonfoil",
+      "currentSurface": "nonfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Sheoldred // The True Scriptures, MOM #125 (en), lists nonfoil.",
+          "sourceUrl": "https://api.scryfall.com/cards/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/b/f/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b.jpg?1783917007",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        },
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/back/b/f/bf2249e6-af74-4b88-8eb7-144ce8fa7f6b.jpg?1783917007",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "The front and back retain ordered face metadata."
+    },
+    {
+      "key": "black-lotus-alpha",
+      "printing": {
+        "id": "b0faa7f2-b547-42c4-a810-839da50dadfe",
+        "oracleId": "5089ec1a-f881-4d55-af14-5d996171203b",
+        "name": "Black Lotus",
+        "printedName": null,
+        "flavourName": null,
+        "set": "lea",
+        "collectorNumber": "232",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "1993-08-05",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Christopher Rush",
+          "id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+          "scan": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil"
+        ],
+        "frame": {
+          "code": "1993",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/b0faa7f2-b547-42c4-a810-839da50dadfe"
+      },
+      "finish": "nonfoil",
+      "catalogueTreatment": null,
+      "label": "Nonfoil",
+      "currentSurface": "nonfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Black Lotus, LEA #232 (en), lists nonfoil.",
+          "sourceUrl": "https://api.scryfall.com/cards/b0faa7f2-b547-42c4-a810-839da50dadfe",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Catalogue number is an identifier and is not printed on the card."
+    },
+    {
+      "key": "sol-alpha",
+      "printing": {
+        "id": "c4300d24-1cae-4dd5-be7e-38cc677cf5bd",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "lea",
+        "collectorNumber": "269",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "1993-08-05",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Mark Tedin",
+          "id": "54462260-8d64-4ec2-bac7-f2d469f187f3",
+          "scan": "https://cards.scryfall.io/normal/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.jpg?1783948661"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil"
+        ],
+        "frame": {
+          "code": "1993",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/c4300d24-1cae-4dd5-be7e-38cc677cf5bd"
+      },
+      "finish": "nonfoil",
+      "catalogueTreatment": null,
+      "label": "Nonfoil",
+      "currentSurface": "nonfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Sol Ring, LEA #269 (en), lists nonfoil.",
+          "sourceUrl": "https://api.scryfall.com/cards/c4300d24-1cae-4dd5-be7e-38cc677cf5bd",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.jpg?1783948661",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "Catalogue numbers are modern identifiers; inspect the physical early-edition traits separately."
+    },
+    {
+      "key": "sol-beta",
+      "printing": {
+        "id": "c0fb91ec-20a8-4c13-9469-18885b1ecca3",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "leb",
+        "collectorNumber": "270",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "1993-10-04",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Mark Tedin",
+          "id": "54462260-8d64-4ec2-bac7-f2d469f187f3",
+          "scan": "https://cards.scryfall.io/normal/front/c/0/c0fb91ec-20a8-4c13-9469-18885b1ecca3.jpg?1783948600"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil"
+        ],
+        "frame": {
+          "code": "1993",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": null
+        },
+        "serializedTag": null,
+        "catalogueSource": "https://api.scryfall.com/cards/c0fb91ec-20a8-4c13-9469-18885b1ecca3"
+      },
+      "finish": "nonfoil",
+      "catalogueTreatment": null,
+      "label": "Nonfoil",
+      "currentSurface": "nonfoil",
+      "opticalReference": "unverified",
+      "claims": [
+        {
+          "kind": "catalogue-identity",
+          "statement": "Sol Ring, LEB #270 (en), lists nonfoil.",
+          "sourceUrl": "https://api.scryfall.com/cards/c0fb91ec-20a8-4c13-9469-18885b1ecca3",
+          "verifiedOn": "2026-12-03",
+          "quality": "catalogue",
+          "uncertainty": "Catalogue identity does not certify an individual copy."
+        }
+      ],
+      "visualReferences": [
+        {
+          "kind": "catalogue-scan",
+          "url": "https://cards.scryfall.io/normal/front/c/0/c0fb91ec-20a8-4c13-9469-18885b1ecca3.jpg?1783948600",
+          "treatmentEvidence": false,
+          "usage": "Reference only. A scan documents image and layout, not moving reflections."
+        }
+      ],
+      "notes": "The same Oracle identity persists across these early editions."
+    }
+  ]
+}
