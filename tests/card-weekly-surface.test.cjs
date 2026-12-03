@@ -33,7 +33,7 @@ test('etching, classic foil, unavailable finishes and conflicting metadata remai
 
 test('only differing verified collector attributes are shown and artwork IDs stay internal', () => {
   const result = printing.differences(cards.slice(2, 4).map(card => ({ card, finish: 'foil' })));
-  assert.deepEqual(result.map(({ label }) => label), ['Set / Collector Number', 'Selected Finish']);
+  assert.deepEqual(result.map(({ label }) => label), ['Set and collector number', 'Selected finish']);
   assert.deepEqual(result[1].values, ['Traditional Foil', 'Surge Foil']);
   const variations = printing.differences(cards.slice(1, 4).map(card => ({ card, finish: 'foil' })));
   assert.deepEqual(variations.find(({ label }) => label === 'Artwork').values, ['Artwork 1', 'Artwork 2', 'Artwork 2']);

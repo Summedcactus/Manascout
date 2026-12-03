@@ -90,6 +90,37 @@ test('share state accepts only curated presets, and only one query parameter', (
   assert.equal(lab.sharePath('galaxy', 'surge'), '/foil-lab/?preset=galaxy');
 });
 
+test('directory routes are explicit and Confetti compares matched verified printings', () => {
+  const pairs = new Set();
+  for (const preset of presets.values()) {
+    const subjects = preset.examples.map(key => payload.examples[key]);
+    assert.ok(lab.validPair(subjects, renderer), preset.id);
+    const identity = subjects.map(entry => entry.card.id + ':' + entry.finish).sort().join(' ');
+    assert.ok(!pairs.has(identity), preset.id);
+    pairs.add(identity);
+    assert.ok(!lab.validPair([subjects[0], subjects[0]], renderer));
+  }
+  for (const treatment of config.treatments) {
+    const tile = html.match(new RegExp(`<article class="foil-treatment" id="${treatment.id}">([^]*?)</article>`))[1];
+    assert.match(tile, /<details name="foil-treatment-details">/);
+    assert.equal(tile.includes('data-preset='), Boolean(treatment.example));
+    if (!treatment.example) continue;
+    const preferred = presets.get(treatment.preferredComparison);
+    const key = treatment.comparisonExample || treatment.example;
+    assert.ok(preferred.examples.includes(key), treatment.id);
+    assert.equal(payload.examples[key].label, treatment.name);
+    assert.ok(tile.includes(`data-preset="${preferred.id}"`), treatment.id);
+  }
+  const matched = presets.get('confetti').examples.map(key => payload.examples[key]);
+  assert.deepEqual(matched.map(entry => [entry.card.id, entry.finish, entry.profile]), [
+    ['e6a06aad-6073-465b-89d0-8c4ae4307aff', 'foil', 'foil'],
+    ['8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7', 'foil', 'confettifoil']
+  ]);
+  assert.deepEqual(matched[0].frame, matched[1].frame);
+  assert.ok(matched.every(entry => entry.illustration === '450c8b78-49b4-4b80-b9b7-c5d390b4eeb3'));
+  assert.ok(presets.has('halo-confetti'));
+});
+
 test('the shared path is bounded, deterministic and separate from treatment matching', () => {
   assert.deepEqual(lab.motionPose(4500), lab.motionPose(4500));
   assert.notDeepEqual(lab.motionPose(4500), lab.motionPose(8500));

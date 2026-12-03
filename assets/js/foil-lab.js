@@ -32,6 +32,7 @@
     if (!uuidPattern.test(example?.card?.id || '') || !renderer.available(example.card).includes(example.finish)) return false;
     const material = renderer.material(example.card, example.finish);
     if (material.profile !== example.profile || material.label !== example.label) return false;
+    if (!renderer.imageUrl(example.scan)) return false;
     if (typeof example.url !== 'string' || !/^\/(?:card\/[a-z0-9-]+\/)?\?/.test(example.url)) return false;
     const target = new URL(example.url, canonicalOrigin);
     const query = target.searchParams;
@@ -40,13 +41,20 @@
       ? query.get('q') === example.card.name : /^\/card\/[a-z0-9-]+\/$/.test(target.pathname));
   }
 
+  function validPair(entries, renderer) {
+    if (entries?.length !== 2 || !entries.every(entry => validExample(entry, renderer))) return false;
+    const [left, right] = entries;
+    if (left.card.id === right.card.id && left.finish === right.finish) return false;
+    return left.profile !== right.profile || (left.profile === 'unavailable' && left.label !== right.label);
+  }
+
   function directoryMatches(query, label, aliases) {
     const subject = fold([label, ...aliases].join(' '));
     return fold(query).split(' ').every(word => subject.includes(word));
   }
 
   if (typeof module === 'object' && module.exports) {
-    module.exports = { readPreset, sharePath, motionPose, validExample, directoryMatches };
+    module.exports = { readPreset, sharePath, motionPose, validExample, validPair, directoryMatches };
     return;
   }
 
@@ -154,6 +162,7 @@
     field('credit').replaceChildren(`${card.artist} · ${example.language} · `, date);
     field('finish').textContent = `Physical finish · ${example.finishName}`;
     field('status').textContent = example.status;
+    field('preview').hidden = example.profile !== 'unavailable';
     field('evidence').textContent = example.evidence;
     field('catalogue').href = example.catalogue;
     const publisher = field('publisher');
@@ -174,14 +183,18 @@
     fallback.className = 'foil-art-unavailable';
     fallback.hidden = true;
     const message = document.createElement('p');
+    message.setAttribute('role', 'status');
     message.textContent = 'Artwork unavailable. The exact printing link is below.';
     const retry = document.createElement('button');
     retry.type = 'button';
     retry.textContent = 'Retry artwork';
+    let retryAttempts = 0;
     retry.addEventListener('click', () => {
       retry.disabled = true;
       message.textContent = 'Loading artwork…';
-      image.src = example.scan;
+      const retryUrl = new URL(example.scan);
+      retryUrl.searchParams.set('retry', `${Date.now()}-${++retryAttempts}`);
+      image.src = retryUrl.href;
     });
     fallback.append(message, retry);
     art.append(fallback);
@@ -205,7 +218,7 @@
   function switchTo(id, updateUrl = false) {
     const preset = presets.get(id);
     const entries = preset?.examples.map(key => data.examples[key]);
-    if (entries?.length !== 2 || !entries.every(entry => validExample(entry, renderer))) {
+    if (!validPair(entries, renderer)) {
       status.textContent = 'That exact comparison is unavailable. Choose another preset or return to the default.';
       if (selected) selector.value = selected;
       return false;
@@ -225,10 +238,10 @@
       selected = id;
       $('pair-kind').textContent = preset.kind === 'matched' ? 'Same illustration' : 'Educational comparison';
       $('pair-note').textContent = preset.note;
-      status.textContent = '';
       $('copy-fallback').hidden = true;
-      selector.value = id;
     }
+    selector.value = id;
+    status.textContent = '';
     if (updateUrl && location.pathname + location.search + location.hash !== sharePath(id, data.default)) {
       history.pushState(null, '', sharePath(id, data.default));
     }
@@ -291,12 +304,16 @@
     $('card-size').setAttribute('aria-pressed', enabled);
   });
   $('copy').addEventListener('click', async () => {
-    const url = new URL(sharePath(selected, data.default), location.origin).href;
+    if (!selected) return;
+    const requested = selected;
+    const url = new URL(sharePath(requested, data.default), location.origin).href;
     try {
       await navigator.clipboard.writeText(url);
+      if (selected !== requested) return;
       $('copy-fallback').hidden = true;
       status.textContent = 'Comparison link copied.';
     } catch {
+      if (selected !== requested) return;
       const text = $('share-url');
       $('copy-fallback').hidden = false;
       text.value = url;

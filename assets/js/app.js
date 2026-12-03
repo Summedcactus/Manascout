@@ -375,8 +375,8 @@
 
   function finishSelector(card) {
     const available = finishes(card);
-    if (available.length < 2) return stat("Selected Finish", finishLabel(selectedFinish(card), card));
-    return `<div class="detail"><strong><label for="ms-selected-finish">Selected Finish</label></strong><select id="ms-selected-finish" data-ms-selected-finish="${esc(card.id)}">${available.map(finish => `<option value="${esc(finish)}"${finish === selectedFinish(card) ? " selected" : ""}>${esc(finishLabel(finish, card))}</option>`).join("")}</select></div>`;
+    if (available.length < 2) return stat("Selected finish", finishLabel(selectedFinish(card), card));
+    return `<div class="detail"><strong><label for="ms-selected-finish">Selected finish</label></strong><select id="ms-selected-finish" data-ms-selected-finish="${esc(card.id)}">${available.map(finish => `<option value="${esc(finish)}"${finish === selectedFinish(card) ? " selected" : ""}>${esc(finishLabel(finish, card))}</option>`).join("")}</select></div>`;
   }
 
   const labTreatment = Object.freeze({
@@ -724,7 +724,7 @@
           <p class="card-subtitle"><strong>${esc(presentation.printing(card))}</strong></p>
           <p class="card-subtitle">${esc([card.artist, presentation.language(card.lang)].filter(Boolean).join(" · "))}</p>
           <div class="ms-printing-facts">
-            ${stat("Frame / Treatment", treatmentText(card))}
+            ${stat("Frame and treatment", treatmentText(card))}
             ${finishSelector(card)}
             ${selectedPrice(card, selectedFinish(card))}
           </div>
@@ -758,12 +758,12 @@
             ${stat("Set", card.set_name)}
             ${stat("Set code", presentation.setCode(card.set))}
             ${stat("Collector number", card.collector_number)}
-            ${stat("Release Date", card.released_at)}
+            ${stat("Release date", card.released_at)}
             ${stat("Rarity", pretty(card.rarity))}
             ${stat("Artist", card.artist)}
             ${stat("Language", presentation.language(card.lang))}
-            ${stat("Available Finishes", finishText(card))}
-            ${stat("Frame / Treatment", treatmentText(card))}
+            ${stat("Available finishes", finishText(card))}
+            ${stat("Frame and treatment", treatmentText(card))}
           </div>
 
           <div class="ms-card-extra">

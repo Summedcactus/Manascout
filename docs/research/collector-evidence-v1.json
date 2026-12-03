@@ -705,7 +705,7 @@
           "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine",
           "verifiedOn": "2026-12-03",
           "quality": "publisher",
-          "uncertainty": "An exact anime borderless example. The historical WOT #71 is a separate illustration."
+          "uncertainty": "WOT #71 and WOT #91 share Fuzichoco’s illustration and catalogue frame. The fragment geometry and physical response remain uncalibrated."
         }
       ],
       "visualReferences": [
@@ -716,7 +716,7 @@
           "usage": "Reference only. A scan documents image and layout, not moving reflections."
         }
       ],
-      "notes": "An exact anime borderless example. The historical WOT #71 is a separate illustration."
+      "notes": "WOT #71 and WOT #91 share Fuzichoco’s illustration and catalogue frame. The fragment geometry and physical response remain uncalibrated."
     },
     {
       "key": "liliana-textured",
@@ -1570,7 +1570,7 @@
           "usage": "Reference only. A scan documents image and layout, not moving reflections."
         }
       ],
-      "notes": "Cosmic Spider-Man is a different card. Its Week 9 environment is not a foil identification signal."
+      "notes": "SPM #242 has the verified Cosmic Foil treatment. Its animated preview illustrates a directionally lit fine structure. Exact pattern, coverage and optical response remain uncalibrated. Cosmic Spider-Man SPM #271 remains Traditional Foil."
     },
     {
       "key": "spider-week-nine",
@@ -2403,10 +2403,10 @@
         "checkedOn": "2026-12-03"
       },
       "soul-stone-cosmic": {
-        "renderer": "Catalogue label and plain preview",
-        "level": "B / C",
-        "optics": "unavailable",
-        "pattern": "Unverified",
+        "renderer": "Fixed fine interference texture under a moving iridescent highlight",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Illustrative texture. Physical geometry is unverified.",
         "coverage": "Unverified",
         "lightResponse": "Unverified",
         "pendingReference": "SPM #242 exact directional footage under neutral light",

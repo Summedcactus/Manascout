@@ -29,7 +29,10 @@
       "aliases": [
         "non-foil",
         "regular card"
-      ]
+      ],
+      "summary": "Plain card stock catches ordinary light without a foil layer.",
+      "preferredComparison": "nonfoil",
+      "comparisonExample": "rhystic-regular:nonfoil"
     },
     {
       "id": "traditional",
@@ -41,7 +44,9 @@
       "aliases": [
         "regular foil",
         "standard foil"
-      ]
+      ],
+      "summary": "A smooth spectral highlight sweeps across the face as the light moves.",
+      "preferredComparison": "nonfoil"
     },
     {
       "id": "etched",
@@ -53,7 +58,9 @@
       "aliases": [
         "foil etched",
         "etched"
-      ]
+      ],
+      "summary": "Fine metallic grain catches a smaller, more restrained highlight under angled light.",
+      "preferredComparison": "etched"
     },
     {
       "id": "surge",
@@ -62,7 +69,9 @@
       "status": "animated",
       "description": "The Doctor Who release identifies Surge as a separate variant. The model uses fixed directional bands revealed by a moving highlight.",
       "inspect": "Use WHO #245 and #836 to compare the same illustration. Watch which direction the bright bands travel and confirm the collector number. The exact band geometry is uncalibrated.",
-      "aliases": []
+      "aliases": [],
+      "summary": "Directional bands brighten in place as the reflected light moves.",
+      "preferredComparison": "surge"
     },
     {
       "id": "galaxy",
@@ -71,7 +80,9 @@
       "status": "animated",
       "description": "Unfinity’s Galaxy listings distinguish their foil treatment from ordinary foil. The point-like shimmer can be compared against the same Island illustration in the Lab.",
       "inspect": "Look for small highlights that brighten in place as you turn the card. The test Island changes from borderless to black border across the pair, so compare the artwork region separately.",
-      "aliases": []
+      "aliases": [],
+      "summary": "Small, fixed reflective points brighten as the light moves across the face.",
+      "preferredComparison": "galaxy"
     },
     {
       "id": "halo",
@@ -80,18 +91,22 @@
       "status": "animated",
       "description": "Wizards lists Halo Foil on the planar frames of Multiverse Legends. The arc in this digital model is illustrative.",
       "inspect": "Match the set, collector number and frame variant before using reflected light. Use the Halo and Confetti comparison to see the two model responses under equal inputs. The cards have different art.",
-      "aliases": []
+      "aliases": [],
+      "summary": "The model follows an offset arc and a softer wash of light.",
+      "preferredComparison": "halo-confetti"
     },
     {
       "id": "confetti",
       "name": "Confetti Foil",
       "example": "rhystic-confetti",
       "status": "animated",
-      "description": "The Enchanting Tales Confetti printing is separate from traditional foil. The model holds small angular fragments in place while the light moves over them.",
-      "inspect": "Compare WOT #91 with WOT #71 and check the number and art. The browser fragments illustrate the idea. Actual fragment dimensions and spacing still need physical reference footage.",
+      "description": "Wizards documents Confetti Foil on anime borderless Enchanting Tales cards. This model uses fixed angular fragments that brighten under changing light.",
+      "inspect": "Compare Rhystic Study WOT #91 and WOT #71 under the same light. These records share Fuzichoco’s illustration, language and catalogue frame. Exact fragment spacing and coverage remain uncalibrated.",
       "aliases": [
         "confetti"
-      ]
+      ],
+      "summary": "Distinct angular fragments light up in place under a moving highlight.",
+      "preferredComparison": "confetti"
     },
     {
       "id": "textured",
@@ -102,7 +117,9 @@
       "inspect": "Look at the artwork and border separately under low side light. Compare the exact Double Masters 2022 printing with the Raised example. The cards differ in artwork, frame and treatment.",
       "aliases": [
         "texture foil"
-      ]
+      ],
+      "summary": "A directional grain gives the model a restrained, textured highlight.",
+      "preferredComparison": "textured-raised"
     },
     {
       "id": "step",
@@ -115,7 +132,10 @@
         "step and compleat",
         "step and complete",
         "phyrexian foil"
-      ]
+      ],
+      "summary": "The finish has a symbol laminate. The preview shows a light sweep.",
+      "preferredComparison": "step",
+      "limitation": "Symbol pattern omitted"
     },
     {
       "id": "gold",
@@ -127,7 +147,9 @@
       "aliases": [
         "gold foil",
         "smaug foil"
-      ]
+      ],
+      "summary": "A bright metallic highlight moves across a warmer reflective field.",
+      "preferredComparison": "gold"
     },
     {
       "id": "fracture",
@@ -136,7 +158,9 @@
       "status": "animated",
       "description": "Duskmourn documents Fracture as a separate Japan Showcase finish. The model uses fixed irregular seams under moving illumination.",
       "inspect": "Find DSK #396 and check its language. The English comparison with DSK #386 uses the same illustration and different border colours. Seam geometry and real light response remain unmeasured.",
-      "aliases": []
+      "aliases": [],
+      "summary": "Irregular seams catch light in segments as the card turns.",
+      "preferredComparison": "fracture"
     },
     {
       "id": "facet",
@@ -147,7 +171,9 @@
       "inspect": "Match the exact collector number before judging the shards. The comparison card has different artwork. Shard placement and reflectivity still need physical footage.",
       "aliases": [
         "shattered mirror"
-      ]
+      ],
+      "summary": "Uneven angular facets catch the light in separate patches.",
+      "preferredComparison": "facet"
     },
     {
       "id": "mana",
@@ -158,7 +184,9 @@
       "inspect": "Check the English collector record and look for symbols under raking light. This is a plain preview. A border-only mask would suggest coverage the reference does not establish.",
       "aliases": [
         "mana symbols"
-      ]
+      ],
+      "summary": "Wizards documents a five-symbol overlay. This printing has a plain preview.",
+      "preferredComparison": "mana"
     },
     {
       "id": "raised",
@@ -169,16 +197,20 @@
       "inspect": "Use low side light to locate raised areas on the real card. The plain preview gives the artwork and identity while exact relief and coverage remain under study.",
       "aliases": [
         "raised"
-      ]
+      ],
+      "summary": "Wizards identifies a raised treatment. This printing has a plain preview.",
+      "preferredComparison": "textured-raised"
     },
     {
       "id": "cosmic",
       "name": "Cosmic Foil",
       "example": "soul-stone-cosmic",
-      "status": "plain",
-      "description": "The Soul Stone SPM #242 has the Cosmic Foil catalogue treatment. Space-themed art and the Cosmic Spider-Man card name alone provide no evidence of this finish.",
-      "inspect": "Look up the exact Marvel’s Spider-Man record first. The Soul Stone shows a plain preview until its verified physical light response can be calibrated.",
-      "aliases": []
+      "status": "animated",
+      "description": "Wizards identifies the textless Soul Stone SPM #242 as Cosmic Foil. The preview illustrates an angled iridescent band over fixed fine texture. Its structure and coverage are uncalibrated.",
+      "inspect": "Confirm SPM #242 and the textless illustration before comparing. Cosmic Spider-Man SPM #271 is a separate Traditional Foil printing.",
+      "aliases": [],
+      "summary": "An illustrative band of iridescent light reveals a fine, fixed shimmer.",
+      "preferredComparison": "cosmic"
     },
     {
       "id": "double-rainbow",
@@ -189,7 +221,9 @@
       "inspect": "Confirm MH3 #383z and the product release when identifying Ulamog. The two bands illustrate the published distinction. Their shape, spacing and physical coverage are uncalibrated.",
       "aliases": [
         "double rainbow"
-      ]
+      ],
+      "summary": "Two offset spectra illustrate the treatment documented for serialized concept Eldrazi.",
+      "preferredComparison": "double-rainbow"
     },
     {
       "id": "neon",
@@ -200,7 +234,9 @@
       "inspect": "Match the printed colour and exact collector number. The plain preview avoids inventing an ink-region reflection map.",
       "aliases": [
         "neon ink"
-      ]
+      ],
+      "summary": "Look for the printed neon colour. This printing has a plain preview.",
+      "preferredComparison": "neon"
     },
     {
       "id": "rainbow",
@@ -212,7 +248,9 @@
       "aliases": [
         "rainbow",
         "rainbow sheen"
-      ]
+      ],
+      "summary": "An independently verified example for this name is still unavailable.",
+      "preferredComparison": null
     }
   ],
   "presets": [
@@ -255,6 +293,16 @@
       ],
       "kind": "matched",
       "note": "The same WOT #71 printing supports both finishes. This comparison holds artwork, frame, collector number and language constant."
+    },
+    {
+      "id": "confetti",
+      "name": "Traditional vs Confetti",
+      "examples": [
+        "rhystic-regular",
+        "rhystic-confetti"
+      ],
+      "kind": "matched",
+      "note": "Matching artwork, frame and language. Follow the smooth sweep on WOT #71 and fixed fragments on WOT #91."
     },
     {
       "id": "etched",
@@ -334,7 +382,7 @@
         "soul-stone-cosmic"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork and frames. The Soul Stone example has a plain preview while its optical characteristics are unverified."
+      "note": "Different cards and artwork. Compare the broad sweep with a narrow, textured band. The Cosmic optical model is illustrative."
     },
     {
       "id": "double-rainbow",
@@ -355,6 +403,26 @@
       ],
       "kind": "educational",
       "note": "Different cards, artwork and frame details. Neon Ink uses a plain preview and retains the exact printed variant."
+    },
+    {
+      "id": "confetti-galaxy",
+      "name": "Confetti vs Galaxy",
+      "examples": [
+        "rhystic-confetti",
+        "unfinity-galaxy"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Compare angular fragments with smaller, round points."
+    },
+    {
+      "id": "fracture-facet",
+      "name": "Fracture vs Facet",
+      "examples": [
+        "enduring-fracture",
+        "facet-colossus"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Compare narrow broken seams with individual reflecting facets."
     }
   ]
 }

@@ -18,9 +18,9 @@ PROFILES = {
     'norn-step-phyrexian': 'stepandcompleat', 'smaug-gleaming': 'gleaminggold',
     'enduring-fracture': 'fracturefoil', 'abyssal-mana': 'unavailable', 'facet-colossus': 'facetfoil',
     'ulamog-double-rainbow': 'doublerainbow', 'mana-crypt-neon': 'unavailable',
-    'ral-raised': 'unavailable', 'soul-stone-cosmic': 'unavailable', 'spider-week-nine': 'foil',
+    'ral-raised': 'unavailable', 'soul-stone-cosmic': 'cosmicfoil', 'spider-week-nine': 'foil',
 }
-PAIRS = {'sol-surge': 'sol-traditional', 'unfinity-galaxy': 'unfinity-traditional',
+PAIRS = {'sol-surge': 'sol-traditional', 'unfinity-galaxy': 'unfinity-traditional', 'rhystic-confetti': 'rhystic-regular',
          'enduring-fracture': 'enduring-traditional', 'smaug-gleaming': 'smaug-regular'}
 HARNESS = '''<!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -139,6 +139,36 @@ def inspect_profile(page, name, expected, frames, width):
         page.screenshot(path=frames / f'{full}-right.png')
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
     print(f'PASS {name} {width}px · {expected} · {moving_light:.1%} sampled pixels respond to simulated light', flush=True)
+
+
+def optical_controls(page, frames, width):
+    """Use one scan for both positions to isolate the renderer from print and scan differences."""
+    pairs = [
+        ('rhystic-regular', 'rhystic-confetti'), ('rhystic-regular', 'soul-stone-cosmic'),
+        ('rhystic-regular', 'sol-surge'), ('rhystic-regular', 'unfinity-galaxy'),
+        ('rhystic-regular', 'lotus-etched'), ('rhystic-regular', 'ulamog-double-rainbow'),
+        ('rhystic-confetti', 'unfinity-galaxy'), ('atraxa-halo', 'rhystic-confetti'),
+        ('enduring-fracture', 'facet-colossus'),
+    ]
+    flat = page.add_style_tag(content='.ms-physical-shell, .ms-physical-drift { transform: none !important; }')
+    for left, right in pairs:
+        first, second = fixture(left), fixture(right)
+        second['src'] = first['src']
+        render(page, [first, second])
+        faces = page.locator('.ms-physical-face')
+        page.locator('main').scroll_into_view_if_needed()
+        measurements = []
+        for light in ([-.87, -.65], [.9, .61]):
+            manual(page, [0, 0], light)
+            state = page.locator('.ms-physical').evaluate_all('''hosts => hosts.map(host =>
+              ['--rx', '--ry', '--px', '--py'].map(name => host.style.getPropertyValue(name)))''')
+            assert state[0] == state[1]
+            measurements.append(pixels_difference(faces.nth(0).screenshot(), faces.nth(1).screenshot()))
+        assert all(measurements), (left, right, width)
+        if frames:
+            page.screenshot(path=frames / f'control-{left}-{right}-{width}.png')
+        print(f'PASS {width}px same-scan {left} vs {right}: {measurements[0]:.1%}, {measurements[1]:.1%}', flush=True)
+    flat.evaluate('e => e.remove()')
 
 
 def lifecycle(context, page, frames, width):
@@ -279,6 +309,7 @@ def main():
                 page.goto(args.base_url + '/__material-review')
                 for key, profile in PROFILES.items():
                     inspect_profile(page, key, profile, args.frames, width)
+                optical_controls(page, args.frames, width)
                 lifecycle(context, page, args.frames, width)
                 assert not errors, errors
         landscape(browser, args.base_url, args.artwork, args.frames)
