@@ -33,7 +33,7 @@ All rows below track catalogue evidence and implemented paint separately. A dist
 | Step-and-Compleat | Elesh Norn ONE #418 Phyrexian. Repeated conic illustration and varying light mask. | Verify scale/orientation and coverage of the actual pattern. Keep the printed pattern anchored. |
 | Gleaming Gold | Smaug HOB #249. Warm angled broad highlight and radial relief. | Obtain exact footage to establish coverage, highlights and colours. |
 | Fracture | DSK #396 English Enduring Innocence. Catalogue token confirmed. Currently generic foil. | A pattern and mask from the matched #386/#396 English control pair. |
-| Mana | FDN #381 Abyssal Harvester. Publisher describes border placement. Currently generic foil. | Capture the actual border distribution with neutral light and validate a border mask. |
+| Mana | FDN #381 Abyssal Harvester. Publisher describes a five-symbol overlay, with no exact coverage specified for this printing. Generic foil in the Growth 4.1 renderer. | Capture symbol placement and the reflective boundaries under neutral light. [Publisher evidence](https://magic.wizards.com/en/news/feature/collecting-foundations) |
 | Raised | Ral BLB #353 English. Currently generic foil. | Measure location and look of relief compared with appropriate control, separately from Textured. |
 | Cosmic | The Soul Stone SPM #242. Currently generic foil. | Capture the verified treatment with exact print evidence. The Week 9 sky effect is unrelated optical evidence. |
 | Facet | Craterclaw Colossus FRA #455. Publisher-documented shattered mirror treatment currently generic foil. | Direction, scale and mask require physical footage. |

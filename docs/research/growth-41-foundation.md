@@ -48,7 +48,7 @@ The ledger is a small dated fixture for research and regression. Live card recor
 | Wilds of Eldraine | Rhystic Study WOT #71 and confetti #91 are different art presentations. | Map precise frame and collector-number differences and country/pack caveats. |
 | Phyrexia: All Will Be One | Phyrexian ONE #418 Step-and-Compleat is language-specific. | Separate title aliases, language and foil pattern. Get verified close-ups of the fixed pattern. |
 | The Hobbit and Star Trek | HOB #249 headliner estimate and TRK #1702 signed headliner identify different concepts. | Keep number, quantity scope, reports of sightings, label terms and localised products separate. |
-| Duskmourn, Foundations and Bloomburrow | DSK #386/#396, FDN #381 and BLB #353 distinguish Fracture, Mana and Raised. | Verify Japan Showcase language distribution, border-only evidence and variant-specific relief/coverage. |
+| Duskmourn, Foundations and Bloomburrow | DSK #386/#396, FDN #381 and BLB #353 distinguish Fracture, Mana and Raised. | Verify Japan Showcase language distribution, exact mana symbol placement and variant-specific relief and coverage. |
 | Marvel’s Spider-Man and Reality Fracture | SPM #242 Cosmic and FRA #455 Facet are distinct exact records. | Check official stock imagery and obtain optical reference before interactive accuracy claims. |
 
 ### Foil Laboratory comparison and control contract

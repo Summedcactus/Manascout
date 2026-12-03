@@ -1406,7 +1406,7 @@
           "sourceUrl": "https://magic.wizards.com/en/news/feature/collecting-foundations",
           "verifiedOn": "2026-12-03",
           "quality": "publisher",
-          "uncertainty": "Publisher describes a border treatment. A full-art highlight would misstate coverage."
+          "uncertainty": "Publisher describes an overlay of the five mana symbols. Coverage on FDN #381 and the light response are unverified."
         }
       ],
       "visualReferences": [
@@ -1417,7 +1417,7 @@
           "usage": "Reference only. A scan documents image and layout, not moving reflections."
         }
       ],
-      "notes": "Publisher describes a border treatment. A full-art highlight would misstate coverage."
+      "notes": "Growth 4.2 corrected the claimed border-only coverage after checking the publisher source. Use footage of this exact printing before establishing a mask."
     },
     {
       "key": "ral-raised",
@@ -2246,5 +2246,192 @@
       ],
       "notes": "The same Oracle identity persists across these early editions."
     }
-  ]
+  ],
+  "rendererReview": {
+    "materialVersion": 1,
+    "sourcesWithOpticalReusePermission": false,
+    "physicalValidation": "pending",
+    "examples": {
+      "wildfire": {
+        "renderer": "No specialist paint, restrained edge and ordinary lighting",
+        "level": "C",
+        "optics": "control",
+        "pattern": "None applies",
+        "coverage": "None applies",
+        "lightResponse": "No foil reflection",
+        "pendingReference": "Nonfoil image and film of diffuse control for calibration",
+        "checkedOn": "2026-12-03"
+      },
+      "rhystic-regular": {
+        "renderer": "Broad travelling spectral lobe and offset specular light",
+        "level": "C / D",
+        "optics": "illustrative",
+        "pattern": "Illustrative",
+        "coverage": "Unverified in stock",
+        "lightResponse": "Historical authored light only",
+        "pendingReference": "Neutral diffuse and directional tilt on WOT #71 and THB #261",
+        "checkedOn": "2026-12-03"
+      },
+      "lotus-etched": {
+        "renderer": "Fine neutral raster grain and smaller moving illumination",
+        "level": "C / D",
+        "optics": "illustrative",
+        "pattern": "Illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "Macro of P30M #2 with dark and light-on-edge views",
+        "checkedOn": "2026-12-03"
+      },
+      "sol-surge": {
+        "renderer": "Fixed irregular curved bands under revealed light",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Direction and density unverified",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "WHO #245/#836 matched full-face tilt, bands and density",
+        "checkedOn": "2026-12-03"
+      },
+      "unfinity-galaxy": {
+        "renderer": "Irregular fixed points, locally revealed with a moving glow",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Point-like character documented",
+        "coverage": "Exact spread unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "UNF #236/#487 matched light and angle series",
+        "checkedOn": "2026-12-03"
+      },
+      "atraxa-halo": {
+        "renderer": "Soft directional arc light on the planar frame",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Arc is illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "MUL #163 directional footage to settle structure and frame coverage",
+        "checkedOn": "2026-12-03"
+      },
+      "rhystic-confetti": {
+        "renderer": "Fixed angular fragments with a separate moving light",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Fragment geometry illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "WOT #91 fixed-camera macro with fragments lighting and fading",
+        "checkedOn": "2026-12-03"
+      },
+      "liliana-textured": {
+        "renderer": "Subdued directional texture without inferred tactile properties",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Fine marks illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "2X2 #573 raking light for relief scale and art boundaries",
+        "checkedOn": "2026-12-03"
+      },
+      "norn-step-phyrexian": {
+        "renderer": "Soft laminate-like sweep. Symbol reproduction is deferred",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Symbol laminate documented",
+        "coverage": "Exact placement unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "ONE #418 Phyrexian, symbol scale, rotation and approval to reproduce",
+        "checkedOn": "2026-12-03"
+      },
+      "ulamog-double-rainbow": {
+        "renderer": "Catalogue label and plain preview",
+        "level": "B / C",
+        "optics": "unavailable",
+        "pattern": "Unverified",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "MH3 #383z under two lights and comparable traditional foil",
+        "checkedOn": "2026-12-03"
+      },
+      "mana-crypt-neon": {
+        "renderer": "Catalogue label and plain preview",
+        "level": "B / C",
+        "optics": "unavailable",
+        "pattern": "Ink identity documented",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "SPG #17a angled macro with red ink and frame boundaries",
+        "checkedOn": "2026-12-03"
+      },
+      "smaug-gleaming": {
+        "renderer": "Narrow warm specular light plus a broader gold field",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "No texture claim",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "HOB #249 neutral and warm light to separate stock from scene tint",
+        "checkedOn": "2026-12-03"
+      },
+      "enduring-fracture": {
+        "renderer": "Irregular, anchored seams revealed through directional light",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Seams illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "DSK #386/#396 EN matched controls, seams and language variants",
+        "checkedOn": "2026-12-03"
+      },
+      "abyssal-mana": {
+        "renderer": "Catalogue label and plain preview",
+        "level": "B / C",
+        "optics": "unavailable",
+        "pattern": "Five-symbol motif documented",
+        "coverage": "No exact placement verified",
+        "lightResponse": "Unverified",
+        "pendingReference": "FDN #381 full symbol/coverage reference under two axes and opposite light",
+        "checkedOn": "2026-12-03"
+      },
+      "ral-raised": {
+        "renderer": "Catalogue label and plain preview",
+        "level": "B / C",
+        "optics": "unavailable",
+        "pattern": "Relief documented",
+        "coverage": "Exact region unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "BLB #353 side lighting and macro to locate relief",
+        "checkedOn": "2026-12-03"
+      },
+      "soul-stone-cosmic": {
+        "renderer": "Catalogue label and plain preview",
+        "level": "B / C",
+        "optics": "unavailable",
+        "pattern": "Unverified",
+        "coverage": "Unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "SPM #242 exact directional footage under neutral light",
+        "checkedOn": "2026-12-03"
+      },
+      "facet-colossus": {
+        "renderer": "Fixed unequal polygonal shards under a moving mask",
+        "level": "B / C / D",
+        "optics": "illustrative",
+        "pattern": "Shattered-mirror character documented",
+        "coverage": "Exact shards unverified",
+        "lightResponse": "Unverified",
+        "pendingReference": "FRA #455 confirm shape, scale, position and angular contrast",
+        "checkedOn": "2026-12-03"
+      },
+      "spider-week-nine": {
+        "renderer": "Shared traditional sweep with separate original cosmic setting",
+        "level": "C / D",
+        "optics": "illustrative",
+        "pattern": "Illustrative",
+        "coverage": "Unverified",
+        "lightResponse": "Scene has no physical bearing",
+        "pendingReference": "SPM #271 foil as a traditional control for SPM #242",
+        "checkedOn": "2026-12-03"
+      }
+    }
+  }
 }

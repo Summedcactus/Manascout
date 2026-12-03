@@ -152,7 +152,12 @@ def audit(browser, width, base, artwork, screenshots):
     assert SPOCK[3]["id"] in page.url
     surface = selected.locator("[data-ms-physical]")
     finish_paint = physical(surface, "surgefoil", artwork is not None)
-    assert "repeating-linear-gradient" in finish_paint
+    assert finish_paint != "none"
+    pattern = surface.locator(".ms-physical-reflection").evaluate("""e => {
+        const style = getComputedStyle(e, '::after');
+        return [style.backgroundImage, style.backgroundRepeat, style.maskImage];
+    }""")
+    assert pattern[0].startswith('url(') and pattern[1] == 'no-repeat' and 'radial-gradient' in pattern[2], pattern
     surface.scroll_into_view_if_needed()
     position = surface.bounding_box()
     x, y = position["x"] + position["width"] * .8, position["y"] + position["height"] * .25

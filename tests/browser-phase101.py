@@ -45,7 +45,7 @@ def verify_card_motion(context, page, surface, mobile):
     }""")
     initial = drift.evaluate("e => getComputedStyle(e).transform")
     reflection = surface.locator(".ms-physical-reflection")
-    rest_light = reflection.evaluate("e => getComputedStyle(e).backgroundPosition")
+    rest_light = reflection.evaluate("e => getComputedStyle(e, '::after').maskImage")
     page.wait_for_function("""before => getComputedStyle(document.querySelector('#card-details .ms-physical-drift')).transform !== before""", arg=initial)
     rect = surface.bounding_box()
     x, y = rect["x"] + rect["width"] * .72, rect["y"] + rect["height"] * .30
@@ -61,7 +61,11 @@ def verify_card_motion(context, page, surface, mobile):
     limits = (6, 7) if mobile else (11, 14)
     angles = surface.evaluate("e => [parseFloat(e.style.getPropertyValue('--rx')), parseFloat(e.style.getPropertyValue('--ry'))]")
     assert all(0 < abs(a) <= bound for a, bound in zip(angles, limits))
-    assert reflection.evaluate("e => getComputedStyle(e).backgroundPosition") != rest_light
+    page.wait_for_function("""before => {
+      const e = document.querySelector('#card-details .ms-physical-reflection');
+      return +getComputedStyle(e).getPropertyValue('--ms-view-mix') > .25 &&
+             getComputedStyle(e, '::after').maskImage !== before;
+    }""", arg=rest_light)
     page.wait_for_timeout(180)
     assert drift.evaluate("e => getComputedStyle(e).transform") == held
     assert shell.evaluate("e => getComputedStyle(e).transform") != "none"
@@ -167,8 +171,20 @@ def audit(browser, base, width, artwork, directory):
         after = Image.open(directory / "idle-card-3.4s.png").convert("RGB")
         assert ImageChops.difference(before, after).getbbox()
     reflection = surface.locator(".ms-physical-reflection")
-    assert "repeating-linear-gradient" in reflection.evaluate("e => getComputedStyle(e).backgroundImage")
-    assert reflection.evaluate("e => getComputedStyle(e).animationName") == ("none" if mobile else "ms-foil-idle")
+    # Surge now uses fixed, curved structure. The light crosses it on desktop and touch screens.
+    surface.evaluate("e => e.scrollIntoView({block:'center', behavior:'instant'})")
+    expect(reflection).to_have_css("animation-name", "ms-foil-idle")
+    phase = reflection.evaluate("""e => {
+      const animation = e.getAnimations().find(a => a.animationName === 'ms-foil-idle');
+      const paint = () => [getComputedStyle(e, '::after').backgroundImage,
+                           getComputedStyle(e, '::after').backgroundPosition,
+                           getComputedStyle(e, '::after').maskImage];
+      const start = paint();
+      animation.currentTime += 3000;
+      return [start, paint()];
+    }""")
+    assert phase[0][0].startswith('url(') and phase[0][:2] == phase[1][:2]
+    assert phase[0][2] != phase[1][2]
     page.emulate_media(reduced_motion="reduce")
     assert reflection.evaluate("e => e.getAnimations().length") == 0
     assert surface.locator(".ms-physical-drift").evaluate("e => e.getAnimations().length") == 0
