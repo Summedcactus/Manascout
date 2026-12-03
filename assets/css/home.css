@@ -2039,7 +2039,7 @@
 
 /* Week 010 — reflected gold and sparse embers behind the card. */
 .weekly-theme-hoard {
-  --weekly-idle-z: 16px;
+  --weekly-idle-z: 25px;
   background: radial-gradient(ellipse at 20% 59%, #302216, #18120f 51%, #0d0b0c 83%);
   border-color: #ae80524d;
 }
@@ -2058,10 +2058,15 @@
     radial-gradient(ellipse at 23% 71%, #b4753738, transparent 43%);
 }
 .weekly-theme-hoard .weekly-card-halo {
-  background: radial-gradient(ellipse, #b786476b, #8f633d33 51%, transparent 73%);
-  animation: none;
-  opacity: .56;
+  background: radial-gradient(ellipse at 52% 60%, #d29a5c63, #8f633d38 48%, transparent 74%);
+  animation: msHoardLight 17s ease-in-out infinite alternate;
+  opacity: .63;
 }
+@keyframes msHoardLight {
+  from { opacity: .48; transform: translate(-1.5%, 1%) scale(.98); }
+  to { opacity: .72; transform: translate(1.5%, -1%) scale(1.025); }
+}
+@media (max-width: 820px) { .weekly-theme-hoard { --weekly-idle-z: 20px; } }
 .weekly-theme-hoard .weekly-card-halo::after { content: none; }
 .weekly-theme-hoard .weekly-story h3 { color: #f7eadd; }
 .weekly-theme-hoard .weekly-story::before { background: linear-gradient(90deg, #d7a26085, transparent); }
@@ -2086,7 +2091,11 @@
 .weekly-theme-hoard .weekly-actions a:hover { border-color: #f4d7a5; }
 .weekly-theme-hoard .weekly-actions a:focus-visible { outline: 2px solid #f4d7a5; outline-offset: 3px; }
 
-.weekly-physical .ms-physical-shell { background: #08080c; }
+.weekly-physical .ms-physical-shell {
+  background: #08080c;
+  /* The stage owns the moving ground shadow. The shell only paints the lifted edge. */
+  box-shadow: 0 1px 1px #ffffff44, 1px 3px 1px #09090be6;
+}
 .weekly-physical .ms-physical-face > img { border-radius: inherit; }
 .weekly-physical[data-weekly-art-ready="false"] :is(.ms-physical-edge, .ms-physical-reflection) { visibility: hidden; }
 .scoutboard-feature-art > .ms-physical { width: min(100%, 180px); margin-inline: auto; }
