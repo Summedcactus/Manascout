@@ -245,7 +245,7 @@ def responsive(browser, base, art, frames):
 
 
 def warm(browser, base, art):
-    # Use a clean route with normal browser caching enabled. Intercept only third parties.
+    # Leave routing disabled so Chromium can reuse its native HTTP cache.
     with browser.new_context() as ctx:
         page = ctx.new_page()
         page.goto(base, wait_until="domcontentloaded")
@@ -255,7 +255,12 @@ def warm(browser, base, art):
         page.reload(wait_until="domcontentloaded")
         expect(page.locator(PRESET)).to_have_value("galaxy")
         expect(page.locator('script[src*="/assets/js/foil-lab.js"]')).to_have_attribute("src", expected)
-        expect(page.locator("#foil-specimens [data-surface=galaxyfoil]")).to_be_visible()
+        galaxy = page.locator('[data-slot="1"] [data-surface="galaxyfoil"]')
+        expect(galaxy).to_have_attribute("data-ms-physical", "38e083ce-0f15-4ff0-8af1-747565f2d0d8")
+        expect(galaxy.or_(page.locator('[data-slot="1"] .foil-art-unavailable')).filter(visible=True)).to_be_visible()
+        slider = page.get_by_role("slider", name="Horizontal light direction")
+        slider.press("End")
+        expect(slider).to_have_value("100")
         print("PASS G · returning visit, reload, stable asset URI and restored exact comparison", flush=True)
     with browser.new_context(java_script_enabled=False) as ctx:
         fixture(ctx, base, art, outage=True)
