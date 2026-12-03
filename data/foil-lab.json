@@ -184,9 +184,9 @@
       "id": "double-rainbow",
       "name": "Double Rainbow Foil",
       "example": "ulamog-double-rainbow",
-      "status": "plain",
-      "description": "Wizards documents Double Rainbow for the serialized Modern Horizons 3 concept Eldrazi. The serial marking and the foil treatment are separate attributes.",
-      "inspect": "Confirm MH3 #383z and the product release when identifying Ulamog. Ordinary rainbow-like glare on another card does not identify Double Rainbow. This example has a plain preview.",
+      "status": "animated",
+      "description": "Wizards describes the treatment on the serialized Modern Horizons 3 concept Eldrazi as a Double Rainbow version of traditional foil. The serial marking and the foil treatment are separate attributes.",
+      "inspect": "Confirm MH3 #383z and the product release when identifying Ulamog. The two bands illustrate the published distinction. Their shape, spacing and physical coverage are uncalibrated.",
       "aliases": [
         "double rainbow"
       ]
@@ -344,7 +344,7 @@
         "ulamog-double-rainbow"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork and frames. Double Rainbow uses a plain preview. The visible serial marking identifies a separate characteristic."
+      "note": "Different cards, artwork and frames. Two offset spectra illustrate the described treatment. The visible serial marking identifies a separate characteristic."
     },
     {
       "id": "neon",

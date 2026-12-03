@@ -66,8 +66,8 @@
     content="Explore 75 Magic card guides covering printings, reprints, foils and collector artwork."
   >
 
-  <link rel="stylesheet" href="/assets/css/style.css?consent=1">
-  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=7083544bbe226b5d">
+  <link rel="stylesheet" href="/assets/css/style.css?v=c33001399c9179ea">
+  <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=9cc8bf2c1145c953">
 
   <!-- Structured data -->
 
@@ -1077,18 +1077,6 @@
         transform: none !important;
       }
     }
-    .hub-collector-resource {
-      margin-block: 1rem 0;
-    }
-    .hub-collector-resource a {
-      color: #e6a9b2;
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-    .hub-collector-resource a:focus-visible {
-      outline: 2px solid #e6a9b2;
-      outline-offset: 3px;
-    }
     .hub-collector-questions ul {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
@@ -1129,14 +1117,8 @@
 
       <nav class="nav" aria-label="Primary navigation">
         <a href="/">Search</a>
-
-        <a
-          href="/card/"
-          class="active"
-          aria-current="page"
-        >
-          Card Guides
-        </a>
+        <a href="/card/" aria-current="page">Card Guides</a>
+        <a href="/foil-lab/">Foil Lab</a>
         <a href="/deck/">Deck Studio</a>
       </nav>
 
@@ -1177,9 +1159,29 @@
           <button type="button" class="hub-filter" data-guide-filter="artwork" aria-controls="hub-directory" aria-pressed="false">Artwork &amp; History<span aria-hidden="true">✓</span></button>
         </div>
         <a class="hub-filter-results" id="hub-filter-results" href="#hub-directory" hidden>View results</a>
-        <p class="hub-collector-resource"><a href="/original-mtg-printings/">How to identify an original MTG printing</a></p>
-        <p class="hub-collector-resource"><a href="/foil-lab/">Compare MTG foil treatments in the Foil Laboratory</a></p>
+      </section>
 
+      <section class="hub-collector-resources" aria-labelledby="hub-resources-heading">
+        <h2 id="hub-resources-heading">Collector resources</h2>
+        <div class="hub-resource-grid">
+          <a class="collector-entry" href="/foil-lab/">
+            <div class="collector-entry-copy">
+              <span class="collector-entry-kicker">Interactive comparison</span>
+              <strong>The Foil Laboratory</strong>
+              <span>Compare exact printings under the same simulated light and learn how to identify their finishes.</span>
+              <span class="collector-entry-action">Explore foil treatments <span aria-hidden="true">→</span></span>
+            </div>
+            <img src="/assets/img/foil-lab-light.svg" alt="" width="600" height="255" loading="lazy" decoding="async">
+          </a>
+          <a class="collector-entry original-collector-entry" href="/original-mtg-printings/">
+            <div class="collector-entry-copy">
+              <span class="collector-entry-kicker">Identification guide</span>
+              <strong>Original MTG Printings</strong>
+              <span>Check the frame, artwork and release history to identify a first printing.</span>
+              <span class="collector-entry-action">Identify a first printing <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </div>
       </section>
 
 
@@ -2177,7 +2179,7 @@
     })();
   </script>
 
-<script src="/assets/js/printing-presentation.js?v=aa9e48515de65472"></script>
+<script src="/assets/js/printing-presentation.js?v=2edda656c6aefa84"></script>
 <script src="/assets/js/analytics-config.js?v=phase61&amp;growth1=1"></script>
 <script src="/assets/js/guide-catalogue.js?catalogue=75"></script>
 <script src="/assets/js/analytics.js?v=stability1&amp;growth1=1&amp;cmp=1"></script>

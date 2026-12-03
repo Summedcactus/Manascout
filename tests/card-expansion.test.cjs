@@ -51,6 +51,7 @@ test('production load failure retains the static printing through asynchronous A
 });
 test('successful production card rendering replaces the static reference instead of creating a duplicate preview',()=>{
  const {c,details}=fallbackContext();Object.assign(c,{currentCard:null,currentPick:false,updateGuideReference:()=>{},LANGS:{},previewImage:()=>'<img src="https://cards.scryfall.io/accepted.jpg" alt="Accepted card">',esc:s=>String(s||''),stat:()=>'',guideLink:()=>'',deckLink:()=>'',retailerActions:()=>'',catalogueEvidence:()=>'',finishText:()=> 'Nonfoil',treatmentText:()=>'',legalFormats:()=> 'Commander',oracleHtml:()=>'',finishSelector:()=>'',activatePreview:()=>{},pretty:s=>s});
+ vm.runInContext(app.slice(app.indexOf('  const labTreatment ='),app.indexOf('  function previewImage(')),c);
  const code=app.slice(app.indexOf('  function renderCard('),app.indexOf('  /* ========================================\n     PRICES'));
  // Keep the actual renderer boundary; pricing helpers have their own suite.
  const end=code.indexOf('\n  async function ');vm.runInContext(end>0?code.slice(0,end):code,c);

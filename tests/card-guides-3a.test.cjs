@@ -1,3 +1,4 @@
+const appAsset = require('./helpers/asset-fingerprint.cjs')('assets/js/app.js');
 const exactNavigation = require('./helpers/exact-navigation.cjs');
 const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
@@ -49,7 +50,7 @@ for(const slug of slugs){
  });
  test(`${name}: shared explorer, precise name lookup and optional guide/deck links remain functional`,async()=>{
   for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp(`id="${id}"`,'g'))||[]).length,1);
-  assert.ok(html.includes('/assets/js/card-page.js'));assert.ok(html.includes('/assets/js/app.js?v='+ (revisions[slug]?'seo-ctr1':'eldrazi-guides1')));assert.match(html,/<noscript>/);assert.doesNotMatch(html,/data-ms-flip|data-ms-nonfoil/);assert.equal((html.match(/<figure class="guide-static-art"[^>]*>[\s\S]*?<\/figure>/)?.[0].match(/<img\b/g)||[]).length,1);
+  assert.ok(html.includes('/assets/js/card-page.js'));assert.ok(html.includes(appAsset));assert.match(html,/<noscript>/);assert.doesNotMatch(html,/data-ms-flip|data-ms-nonfoil/);assert.equal((html.match(/<figure class="guide-static-art"[^>]*>[\s\S]*?<\/figure>/)?.[0].match(/<img\b/g)||[]).length,1);
   for(const link of g.related)assert.ok(html.includes(`href="/card/${link}/"`));
   const calls=[],ctx={API:'https://api.scryfall.com',encodeURIComponent,getScryfall:async u=>{calls.push(u);return{name};}};vm.createContext(ctx);vm.runInContext(app.slice(app.indexOf('  async function namedCard('),app.indexOf('  async function cardId(')),ctx);assert.equal((await ctx.namedCard(name)).name,name);assert.equal(new URL(calls[0]).searchParams.get('exact'),name);assert.equal(calls.length,1);
  });

@@ -54,7 +54,7 @@ def static_resource(browser, base, shots, width):
         page.on("response", lambda response: local_assets.append((response.url, response.status))
                 if response.url.startswith(base + "/assets/") else None)
         page.goto(base + "/card/")
-        entry = page.get_by_role("link", name="How to identify an original MTG printing")
+        entry = page.get_by_role("region", name="Collector resources").get_by_role("link", name="Original MTG Printings")
         expect(entry).to_be_visible()
         entry.focus()
         entry.press("Enter")

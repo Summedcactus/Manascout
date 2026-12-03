@@ -1,3 +1,4 @@
+const appAsset = require('./helpers/asset-fingerprint.cjs')('assets/js/app.js');
 const exactNavigation = require('./helpers/exact-navigation.cjs');
 const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const currentSnippet = require("./helpers/current-guide-snippet.cjs");
@@ -36,7 +37,7 @@ for(const slug of slugs){
  });
  test(`${c.name}: one exact static image, useful alt, failure path and shared explorer remain`,()=>{
   const imageBlock=html.match(/<figure class="guide-static-art"[^>]*>[\s\S]*?<\/figure>/)[0],imgs=[...imageBlock.matchAll(/<img\b[^>]*>/g)];assert.equal(imgs.length,1);const image=slug==="sol-ring"?require("./fixtures/phase10-printings.json")[5].image_uris.normal:c.image;assert.ok(imgs[0][0].includes(`src="${image}"`));assert.match(imgs[0][0],/alt="[^"—]+ — [A-Z0-9]+ #[^",]+, illustrated by [^"]+"/);assert.match(imgs[0][0],/width="488" height="680"/);assert.match(html,/guide-image-error/);assert.ok(html.includes(`property="og:image" content="${image}"`));assert.ok(html.includes(`name="twitter:image" content="${image}"`));
-  for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);assert.ok(html.indexOf('/assets/js/app.js?v=seo-ctr1')<html.indexOf('/assets/js/card-page.js'));assert.match(html,/(?:animation|shimmer) is illustrative/);assert.match(html,/<noscript\b/);assert.match(html,/scryfall.com\/card\//);assert.doesNotMatch(html,/Cardmarket/);
+  for(const id of ['card-details','printings-status','printings-container'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);assert.ok(html.includes(appAsset) && html.indexOf(appAsset)<html.indexOf('/assets/js/card-page.js'));assert.match(html,/(?:animation|shimmer) is illustrative/);assert.match(html,/<noscript\b/);assert.match(html,/scryfall.com\/card\//);assert.doesNotMatch(html,/Cardmarket/);
  });
  test(`${c.name}: exact catalogue sources and contextual internal destinations exist`,()=>{
   const article=ld.find(n=>n['@type']==='Article');for(const source of c.sources){assert.ok(article.citation.includes(source),source);assert.ok(html.includes(`href="${source}"`),source);}assert.ok(html.includes('datetime="'+day+'"'));
@@ -71,7 +72,7 @@ test('Guide routes appear once in registry, directory and sitemap',()=>{
 test('new sitemap dates are limited to the editorial batch and the directory',()=>{
  const expected=new Set([... [host+'/card/',...slugs.map(s=>host+'/card/'+s+'/')]].filter(url=>!phase6.sitemap[url])),entries=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)];assert.deepEqual(new Set(entries.filter(x=>x[2]===day).map(x=>x[1])),new Set([...expected].filter(url=>!Object.values(phase5).some(g=>g.sitemap.url===url) && currentGuideReview(url.match(/\/card\/([^/]+)\//)?.[1], day) === day)));assert.equal(entries.find(x=>x[1]===host+'/')[2],'2026-11-17');assert.equal(entries.find(x=>x[1]===host+'/deck/')[2],'2026-11-22');assert.ok(!entries.some(x=>x[1]===host+'/contact/'));
 });
-test('registry cache refresh is loaded by the homepage and all eight explorer guides',()=>{for(const path of ['index.html',...slugs.map(s=>'card/'+s+'/index.html')])assert.match(read(path),/\/assets\/js\/app.js\?v=seo-ctr1/);});
+test('registry cache refresh is loaded by the homepage and all eight explorer guides',()=>{for(const path of ['index.html',...slugs.map(s=>'card/'+s+'/index.html')])assert.ok(read(path).includes(appAsset));});
 test('new guide names resolve through the existing shared exact-name search and guide/deck handoff',async()=>{
  const app=read('assets/js/app.js'),registry=new Set(require("../assets/js/guide-catalogue.js").slugs);for(const [slug,card]of Object.entries(ledger.new_guides)){
   const calls=[],c={API:'https://api.scryfall.com',encodeURIComponent,getScryfall:async u=>{calls.push(u);return{name:card.name};}};vm.createContext(c);vm.runInContext(app.slice(app.indexOf('  async function namedCard('),app.indexOf('  async function cardId(')),c);assert.equal((await c.namedCard(card.name)).name,card.name);assert.equal(new URL(calls[0]).searchParams.get('exact'),card.name);

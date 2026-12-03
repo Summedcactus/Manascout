@@ -1,4 +1,4 @@
-"""Synchronise the two shared presentation asset URLs used by branch-published HTML."""
+"""Synchronise the shared presentation and navigation asset URLs used by branch-published HTML."""
 import argparse
 from hashlib import sha256
 from pathlib import Path
@@ -8,6 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 STAGE = runpy.run_path(str(ROOT / "scripts/stage-asset-versions.py"))
 ASSETS = {
     "assets/css/printing-presentation.css",
+    "assets/css/style.css",
+    "assets/css/home.css",
+    "assets/css/deck-studio.css",
+    "assets/js/app.js",
+    "assets/js/scoutboard.js",
     "assets/js/printing-presentation.js",
 }
 
