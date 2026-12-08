@@ -20,6 +20,8 @@ test('material verification does not alter exact selected finish or serialized a
   for (const [key, expected] of Object.entries(cases)) {
     const received = renderer.material(...fixture(key));
     assert.deepEqual([received.finish, received.profile, received.token], expected, key);
+    assert.equal(renderer.surface(...fixture(key)), received.profile, key);
+    assert.equal(renderer.finishLabel(fixture(key)[1], fixture(key)[0]), received.label, key);
     assert.ok(['illustrative', 'unavailable', 'control'].includes(received.optics), key);
   }
   assert.equal(renderer.material(...fixture('wildfire')).optics, 'control');
@@ -43,7 +45,8 @@ test('unresolved and conflicting material data retains honest names and no specu
 test('Mana Foil is identified without a coverage claim, and reviewed masks require exact identity', () => {
   const [exact, finish] = fixture('abyssal-mana');
   assert.equal(renderer.material(exact, finish).label, 'Mana Foil');
-  assert.equal(renderer.material(exact, finish).profile, 'unavailable');
+  assert.equal(renderer.material(exact, finish).profile, 'manafoil');
+  assert.match(renderer.material(exact, finish).notice, /Exact placement is unverified/);
   const [control] = fixture('rhystic-regular');
   const mask = { version: 1, kind: 'border', printingId: control.id, finish: 'foil', language: 'en', inset: [7, 4, 7, 4] };
   assert.equal(renderer.borderMask(control, 'foil', mask), '7% 4% 7% 4%');

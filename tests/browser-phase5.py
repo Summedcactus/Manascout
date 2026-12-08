@@ -1,7 +1,7 @@
 """Native priority cohort and bounded event hooks. Synthetic catalogue/images, no provider.
 Run a local server on 8765; opt into environment-specific Chromium flags explicitly.
 """
-import argparse,asyncio,base64,json,subprocess
+import argparse,asyncio,base64,json,re,subprocess
 from pathlib import Path
 from urllib.parse import urlsplit,parse_qs
 from playwright.async_api import async_playwright
@@ -23,8 +23,9 @@ async def main():
    variant={**card,'id':'99999999-1111-4111-8111-111111111111','collector_number':'2'}
    async def catalogue(route):
     u=urlsplit(route.request.url);q=parse_qs(u.query)
-    if 'Missing' in u.query:await route.fulfill(status=404,json={'object':'error'});return
-    if u.path=='/cards/autocomplete':payload={'data':[card['name']]}
+    if 'missing' in u.query.lower():await route.fulfill(status=404,json={'object':'error'});return
+    if u.path=='/sets':payload={'data':[]}
+    elif u.path=='/cards/autocomplete':payload={'data':[card['name']]}
     elif u.path=='/cards/search':payload={'object':'list','data':[card,variant] if 'oracleid:' in q.get('q',[''])[0] else [card],'has_more':False,'total_cards':2 if 'oracleid:' in q.get('q',[''])[0] else 1}
     elif u.path=='/cards/collection':payload={'data':[card,variant],'not_found':[]}
     else:payload=variant if variant['id'] in u.path else card
@@ -36,7 +37,7 @@ async def main():
    return ctx,page
   for slug,card in zip(slugs,cards):
    for width in [320,390,1280]:
-    ctx,page=await context(card,width);await page.goto(args.base_url+'/card/'+slug+'/');await page.wait_for_selector('.detail-grid');await page.wait_for_function("document.querySelector('#printings-status')?.textContent.includes('matching records')")
+    ctx,page=await context(card,width);await page.goto(args.base_url+'/card/'+slug+'/');await page.wait_for_selector('#card-details .ms-compact-card');await page.locator('#ms-print-body tr[data-record-id]').first.wait_for()
     prefix=f'{slug} {width}'
     check(prefix+' H1 visible',await page.locator('h1').is_visible())
     check(prefix+' concise answer early',await page.locator('.hero-copy strong').first.evaluate('e=>e.getBoundingClientRect().top<innerHeight && e.getBoundingClientRect().bottom>0'))
@@ -48,19 +49,19 @@ async def main():
     selected_id=await page.locator('#card-details [data-compare-id]').get_attribute('data-compare-id');await page.locator('#card-details [data-compare-id]').click();await page.locator(f'#ms-print-body [data-compare-id]:not([data-compare-id="{selected_id}"])').first.click()
     check(prefix+' two exact selections',await page.locator('.cmp-grid article').count()==2)
     check(prefix+' single start event',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'guide_compare_start',properties:{guide:location.pathname.split('/')[2],selection_count:1}}])"))
-    await page.locator('.cmp-current details summary').click();await page.locator('.cmp-name').fill('Private comparison name');await page.get_by_role('button',name='Save in this browser',exact=True).click()
+    await page.get_by_text('Save and export',exact=True).click();await page.locator('.cmp-name').fill('Private comparison name');await page.get_by_role('button',name='Save in this browser',exact=True).click()
     check(prefix+' save event bounded',await page.evaluate("JSON.stringify(__events.at(-1))===JSON.stringify({event:'comparison_save',properties:{selection_count:2,storage:'browser'}})"))
     await page.locator('[data-cmp="share"]').click()
     check(prefix+' manual share event bounded',await page.evaluate("JSON.stringify(__events.at(-1))===JSON.stringify({event:'comparison_share',properties:{selection_count:2,method:'manual'}})"))
-    await ctx.route('**/phase5-missing.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/phase5-missing.jpg'");await page.locator('.guide-image-error').wait_for(state='visible')
-    check(prefix+' image fallback retains source identity',await page.locator('.guide-image-error').is_visible() and bool(await page.locator('[data-guide-reference-label]').inner_text()))
+    await ctx.route('**/phase5-missing.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/phase5-missing.jpg'");await page.locator('.guide-static-art .guide-image-error').wait_for(state='visible')
+    check(prefix+' image fallback retains source identity',await page.locator('.guide-static-art .guide-image-error').is_visible() and bool(await page.locator('.guide-static-art figcaption').inner_text()))
     await page.screenshot(path=str(out/f'{slug}-{width}.png'),full_page=True)
     await ctx.close()
   # Successful shared search only; failed lookup is not a success.
-  ctx,page=await context(cards[1]);await page.goto(args.base_url+'/?q=Sol%20Ring');await page.wait_for_selector('.detail-grid');check('direct home lookup not an explicit search',await page.evaluate('__events.length===0'))
+  ctx,page=await context(cards[1]);await page.goto(args.base_url+'/?q=Sol%20Ring');await page.wait_for_selector('#card-details .ms-compact-card');check('direct home lookup not an explicit search',await page.evaluate('__events.length===0'))
   await page.locator('#search-input').fill('Sol Ring');await page.locator('#search-input').press('Enter');await page.wait_for_function("__events.some(e=>e.event==='search_success')")
-  check('explicit successful search bounded',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'search_success',properties:{surface:'home',exact_printing:false}}])"))
-  await page.locator('#search-input').fill('Missing');await page.locator('#search-input').press('Enter');await page.wait_for_function("document.querySelector('#card-details').textContent.includes('No card matched')")
+  check('explicit successful search bounded',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'search_success',properties:{surface:'home',exact_printing:false,search_type:'name',result_band:'one'}}])"))
+  await page.locator('#search-input').fill('Missing');await page.locator('#search-input').press('Enter');await page.get_by_text(re.compile(r"No (?:card|paper cards or printings) matched")).first.wait_for()
   check('failed lookup does not emit success',await page.evaluate('__events.length===1'));await ctx.close()
   # Native import acceptance/export hooks, previews and private contents excluded.
   ctx,page=await context(cards[1]);await page.goto(args.base_url+'/deck/');check('studio opens once with bounded direct source',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'deck_studio_open',properties:{source:'direct'}}])"));await page.evaluate('__events=[]');await page.locator('#deck-import').click();await page.locator('#portable-text').fill('1 Sol Ring');await page.locator('#portable-preview').click();await page.wait_for_function("!document.getElementById('portable-accept').disabled")
@@ -81,7 +82,7 @@ async def main():
   check('JSON restore emits one completion',await page.evaluate("__events.filter(e=>e.event==='deck_import_complete'&&e.properties.import_format==='json').length===1"))
   check('events exclude names identifiers and deck contents',await page.evaluate("!JSON.stringify(__events).match(/Sol Ring|private|11111111|oracle|http|quantity|name|price/i)"))
   check('merchant helper remains inactive',await page.evaluate("ManaScoutAnalytics.trackMerchantExit({merchant:'not_approved',guide:'sol-ring',finish:'foil'})===false && !__events.some(e=>e.event==='merchant_exit')"));await ctx.close()
-  ctx,page=await context(cards[1],320,restricted=True);await page.goto(args.base_url+'/card/sol-ring/');await page.wait_for_selector('.detail-grid');await page.locator('#card-details [data-compare-id]').click();await page.locator('.cmp-current details summary').click();await page.get_by_role('button',name='Save in this browser',exact=True).click();check('restricted save emits memory status without breaking selection',await page.evaluate("__events.at(-1).properties.storage==='memory'") and await page.locator('.cmp-grid article').count()==1);await ctx.close()
+  ctx,page=await context(cards[1],320,restricted=True);await page.goto(args.base_url+'/card/sol-ring/');await page.wait_for_selector('#card-details .ms-compact-card');await page.locator('#card-details [data-compare-id]').click();await page.get_by_text('Save and export',exact=True).click();await page.get_by_role('button',name='Save in this browser',exact=True).click();check('restricted save emits memory status without breaking selection',await page.evaluate("__events.at(-1).properties.storage==='memory'") and await page.locator('.cmp-grid article').count()==1);await ctx.close()
   check('no uncaught JS errors',not errors)
   (out/'report.json').write_text(json.dumps({'passed':len(checks),'checks':checks,'errors':errors,'catalogue':'synthetic','images':'synthetic 1px load plus actual aborted image request','widths':[320,390,1280]},indent=2));print(json.dumps({'passed':len(checks),'errors':errors}),flush=True);await browser.close()
 asyncio.run(main())

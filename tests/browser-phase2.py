@@ -1,9 +1,9 @@
 """Native Phase 2 journeys; deterministic exact catalogue failures plus live guide coverage."""
-import argparse,json,asyncio
+import argparse,json,asyncio,base64
 from pathlib import Path
 from playwright.async_api import async_playwright
 async def main():
- p=argparse.ArgumentParser();p.add_argument('--output',default='/tmp/manascout-phase2');args=p.parse_args();out=Path(args.output);out.mkdir(parents=True,exist_ok=True);checks=[]
+ p=argparse.ArgumentParser();p.add_argument('--base-url',default='http://127.0.0.1:8765');p.add_argument('--output',default='/tmp/manascout-phase2');args=p.parse_args();out=Path(args.output);out.mkdir(parents=True,exist_ok=True);checks=[]
  def check(name,ok):
   assert ok,name
   checks.append(name)
@@ -19,7 +19,10 @@ async def main():
    await route.fulfill(json=payload)
   await ctx.route('https://api.scryfall.com/**',catalogue)
   await ctx.route('https://api.frankfurter.dev/**',lambda r:r.abort())
-  await page.goto('http://127.0.0.1:8765/?q=Sol%20Ring');await page.wait_for_selector('.detail-grid',timeout=60000);await page.wait_for_function("document.querySelector('#printings-status')?.textContent.includes('matching records')",timeout=60000)
+  png=base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jH9sAAAAASUVORK5CYII=')
+  await ctx.route('https://cards.scryfall.io/**',lambda r:r.fulfill(body=png,content_type='image/png'))
+  await page.goto(args.base_url+'/?q=Sol%20Ring');await page.wait_for_selector('#card-details .ms-compact-card',timeout=60000);await page.locator('#ms-print-body tr[data-record-id]').first.wait_for()
+  await page.locator('[data-ms-selected-finish]').select_option('foil')
   await page.locator('#card-details [data-compare-id]').click();check('homepage first selection reveals comparison',await page.locator('.cmp-grid article').count()==1)
   await page.locator('#ms-print-body [data-compare-id]').nth(1).click();check('catalogue second selection',await page.locator('.cmp-grid article').count()==2)
   await page.locator('#card-details [data-compare-id]').click();check('duplicate rejected retaining selections','already selected' in await page.locator('.cmp-status').inner_text())
@@ -29,7 +32,7 @@ async def main():
   await page.set_viewport_size({'width':320,'height':900});check('four cards no mobile overflow',await page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'));await page.screenshot(path=str(out/'four-comparison-320.png'),full_page=True)
   await page.locator('[data-remove]').last.click();await page.locator('[data-remove]').last.click()
   await page.evaluate("localStorage.setItem('manascout.deckstudio.v1.phase2-sentinel','deck data unchanged')")
-  await page.locator('.cmp-current details summary').click();await page.locator('.cmp-name').fill('Native comparison');await page.get_by_role('button',name='Save in this browser',exact=True).click()
+  await page.get_by_text('Save and export',exact=True).click();await page.locator('.cmp-name').fill('Native comparison');await page.get_by_role('button',name='Save in this browser',exact=True).click()
   await page.locator('.cmp-library summary').click();check('named comparison saved',await page.locator('[data-open]').count()==1)
   async with page.expect_download() as dl:await page.get_by_role('button',name='Export JSON',exact=True).click()
   path=await (await dl.value).path();raw=Path(path).read_text();data=json.loads(raw);check('JSON exact identities/finishes',len(data['items'])==2 and all(x['id'] and x['finish'] for x in data['items']))
@@ -47,14 +50,19 @@ async def main():
    await page.set_viewport_size({'width':width,'height':900});check(f'no page overflow at {width}',await page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'));await page.screenshot(path=str(out/f'comparison-{width}.png'),full_page=True)
   check('reduced motion static comparison',await page.locator('.cmp-grid img').first.evaluate("e=>getComputedStyle(e).animationName==='none'"))
   # Exact API failure on reopen retains selected IDs. No named fallback permitted.
-  await ctx.route('https://api.scryfall.com/cards/*',lambda r:r.abort());await page.locator('[data-open]').click();await page.wait_for_function("document.querySelector('.cmp-status').textContent.startsWith('Comparison opened')",timeout=60000)
+  await ctx.route('https://api.scryfall.com/cards/*',lambda r:r.abort());await page.reload();await page.locator('.cmp-library summary').click();await page.locator('[data-open]').click();await page.wait_for_function("document.querySelector('.cmp-status').textContent.startsWith('Comparison opened')",timeout=60000)
+  await page.locator('.cmp-technical summary').first.click()
   check('API failure cached exact records preserved',await page.locator('.cmp-grid article').count()==2 and 'No substitute selected' in await page.locator('.cmp-grid').inner_text())
-  await page.locator('.cmp-grid img').first.evaluate("e=>e.dispatchEvent(new Event('error'))");check('image failure retains textual identity',await page.locator('.cmp-image-fallback').first.is_visible() and 'Catalogue UUID' in await page.locator('.cmp-grid').inner_text())
+  face=page.locator('.cmp-grid .ms-physical-face').first
+  await ctx.route('**/phase2-image-missing.jpg',lambda r:r.abort())
+  await face.locator('img').evaluate("e=>e.src='/phase2-image-missing.jpg'")
+  await face.locator('img').evaluate('image=>image.decode().catch(()=>{})')
+  check('image failure retains textual identity',await face.locator('img').get_attribute('alt') is not None and not await face.get_attribute('data-art-ready') and 'Catalogue UUID' in await page.locator('.cmp-grid').inner_text())
   await ctx.unroute('https://api.scryfall.com/cards/*')
-  await page.goto('http://127.0.0.1:8765/card/sol-ring/');await page.wait_for_selector('.detail-grid',timeout=60000);await page.locator('#card-details [data-compare-id]').click();check('permanent guide comparison',await page.locator('.cmp-grid article').count()==1)
+  await page.goto(args.base_url+'/card/sol-ring/');await page.wait_for_selector('#card-details .ms-compact-card',timeout=60000);await page.locator('#card-details [data-compare-id]').click();check('permanent guide comparison',await page.locator('.cmp-grid article').count()==1)
   check('existing deck handoff',await page.locator('#card-details a[href^="/deck/"]').count()>0)
   # Restricted storage is isolated; current comparison remains usable.
-  restricted=await browser.new_context(ignore_https_errors=True);await restricted.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('restricted')}})");await restricted.route('https://api.scryfall.com/**',catalogue);await restricted.route('https://api.frankfurter.dev/**',lambda r:r.abort());p2=await restricted.new_page();await p2.goto('http://127.0.0.1:8765/card/sol-ring/');await p2.wait_for_selector('.detail-grid',timeout=60000);await p2.locator('#card-details [data-compare-id]').click();check('restricted storage in-memory operation',await p2.locator('.cmp-grid article').count()==1)
+  restricted=await browser.new_context(ignore_https_errors=True);await restricted.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new Error('restricted')}})");await restricted.route('https://api.scryfall.com/**',catalogue);await restricted.route('https://api.frankfurter.dev/**',lambda r:r.abort());p2=await restricted.new_page();await p2.goto(args.base_url+'/card/sol-ring/');await p2.wait_for_selector('#card-details .ms-compact-card',timeout=60000);await p2.locator('#card-details [data-compare-id]').click();check('restricted storage in-memory operation',await p2.locator('.cmp-grid article').count()==1)
   check('deck namespace untouched',await page.evaluate("localStorage.getItem('manascout.deckstudio.v1.phase2-sentinel')==='deck data unchanged'"))
   check('no uncaught page errors',not errors)
   (out/'report.json').write_text(json.dumps({'passed':len(checks),'checks':checks,'errors':errors},indent=2));print(json.dumps({'passed':len(checks),'errors':errors}),flush=True);await browser.close()

@@ -14,10 +14,11 @@ from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = runpy.run_path(str(ROOT / "tests/browser-phase10.py"))
-WIDTHS = (320, 390, 768, 1024, 1280, 1366, 1440, 1920)
+WIDTHS = (320, 360, 390, 430, 768, 1024, 1280, 1366, 1440, 1920)
 SEASONAL = (("home", "/"), ("archive", "/card/"), ("sol-ring", "/card/sol-ring/"),
             ("gifts-given", "/card/gifts-given/"), ("black-lotus", "/card/black-lotus/"))
-OTHER = (("deck", "/deck/"), ("original", "/original-mtg-printings/"))
+WINTER_ONLY = (("deck", "/deck/"), ("original", "/original-mtg-printings/"), ("lab", "/foil-lab/"))
+OTHER = (("about", "/about/"), ("privacy", "/privacy/"), ("support", "/support/"))
 NOVEMBER = "2026-11-30T22:00:00+00:00"
 DECEMBER = "2026-12-15T12:00:00+00:00"
 JANUARY = "2027-01-01T00:00:00+00:00"
@@ -51,7 +52,7 @@ GUARD = """() => {
 
 
 def viewport(width):
-    height = {320: 760, 390: 844, 768: 1024, 1024: 768, 1280: 800,
+    height = {320: 760, 360: 800, 390: 844, 430: 900, 844: 390, 768: 1024, 1024: 768, 1280: 800,
               1366: 768, 1440: 900, 1920: 1080}[width]
     return {"width": width, "height": height}
 
@@ -91,20 +92,25 @@ def bounds(page, active):
     if active:
         page.wait_for_function(f"""() => {{
             const g = ({GUARD})();
-            return g.lanes.every(lane => lane.top >= lane.header - 1 &&
-                (lane.edge === 'left' ? lane.right + 3 <= g.interior[0] : lane.left >= g.interior[1] + 3));
+            return g.lanes.every(lane => {{
+                const gutter = lane.edge === 'left' ? g.interior[0] : innerWidth - g.interior[1];
+                return lane.top >= lane.header - 1 && (innerWidth <= 620 || lane.width <= Math.max(28, gutter - 3));
+            }});
         }}""")
     geometry = page.evaluate(GUARD)
     assert not geometry["overflow"] and geometry["layers"] == 4, geometry
     assert geometry["aria"] == "true" and geometry["pointer"] == "none", geometry
     assert int(geometry["z"]) < int(geometry["mainZ"]) < int(geometry["headerZ"]), geometry
     if active:
+        assert len(geometry["lanes"]) == 2, geometry
         for g in geometry["lanes"]:
             assert g["top"] >= g["header"] - 1 and g["interactive"] == "none", g
-            if g["edge"] == "left":
-                assert g["right"] + 3 <= geometry["interior"][0], (g, geometry)
+            if page.viewport_size["width"] <= 620:
+                assert 32 <= g["width"] <= 56, g
             else:
-                assert g["left"] >= geometry["interior"][1] + 3, (g, geometry)
+                width = page.viewport_size["width"]
+                gutter = geometry["interior"][0] if g["edge"] == "left" else width - geometry["interior"][1]
+                assert g["width"] <= max(28, gutter - 3), (g, geometry)
     return geometry
 
 
@@ -150,7 +156,7 @@ def frames(browser, args, width):
                     spot = page.get_by_role("region", name="Three cards from Happy Holidays")
                     if active:
                         expect(spot).to_be_visible()
-                        assert spot.get_by_role("link").count() == 3
+                        expect(spot.locator(".winter-spotlight-list a")).to_have_count(3)
                     else:
                         expect(spot).not_to_be_visible()
                 snap = image(page, args.screenshots / f"{name}-{width}-{tag}.png")
@@ -185,8 +191,70 @@ def frames(browser, args, width):
             PRODUCT["no_overflow"](page, width)
             settle(page)
             image(page, args.screenshots / f"{name}-{width}-december.png")
+        for name, path in WINTER_ONLY:
+            page.clock.set_fixed_time(datetime.fromisoformat(DECEMBER))
+            page.goto(args.base_url + path)
+            expect(page.locator(MIST)).to_have_attribute("data-winter", "")
+            expect(page.locator(LANE)).to_have_count(2)
+            assert page.locator(MIST).evaluate("""layer => {
+                const content = document.querySelector('body > main, body > .ds-app');
+                return Number(getComputedStyle(layer).zIndex) < Number(getComputedStyle(content).zIndex)
+                    && getComputedStyle(layer).pointerEvents === 'none';
+            }""")
+            PRODUCT["no_overflow"](page, width)
+            page.clock.set_fixed_time(datetime.fromisoformat(JANUARY))
+            page.reload()
+            expect(page.locator(MIST)).to_have_count(0)
         assert not off and not errors, (width, off, errors)
     print(f"PASS {width}px full-viewport routes, visible silver paint, unclipped foreground and January restoration", flush=True)
+
+
+def mobile_paint(browser, args):
+    for width in (320, 360, 390, 430, 844):
+        with browser.new_context(viewport=viewport(width), is_mobile=True, has_touch=True) as ctx:
+            PRODUCT["install"](ctx, args.artwork)
+            page = ctx.new_page()
+            page.clock.set_fixed_time(datetime.fromisoformat(DECEMBER))
+            page.goto(args.base_url + "/card/")
+            settle(page)
+            lanes = page.locator(LANE)
+            expect(lanes).to_have_count(2)
+            # Paint subtraction separates small snow highlights from the mist and the archive content.
+            # Pause in place for each screenshot pair, then let the living page advance.
+            regions = [(0, 105, 24, viewport(width)["height"] - 15),
+                       (width - 24, 105, width, viewport(width)["height"] - 15)]
+            counts, stills = [], []
+            layer = page.locator(MIST)
+            for index in range(2):
+                layer.evaluate("e => e.setAttribute('data-paused','')")
+                before = image(page, args.screenshots / f"mobile-snow-{width}-{index}.png")
+                lanes.evaluate_all("nodes => nodes.forEach(e => e.style.visibility = 'hidden')")
+                quiet = image(page)
+                paint = largest(before, quiet)
+                counts.append(sum(len(painted_clusters(paint, side)) for side in regions))
+                stills.append((paint, quiet))
+                lanes.evaluate_all("nodes => nodes.forEach(e => e.style.visibility = '')")
+                layer.evaluate("e => e.removeAttribute('data-paused')")
+                if index == 0:
+                    page.wait_for_timeout(1200)
+            assert min(counts) > 0, (width, counts)
+            assert any(largest(*[shot[1] for shot in stills]).crop(box).getextrema()[1] > 3 for box in regions)
+            assert any(ImageChops.difference(*[shot[0] for shot in stills]).crop(box).getbbox() for box in regions)
+            rails = [(0, 110, 5, viewport(width)["height"] - 40),
+                     (width - 5, 110, width, viewport(width)["height"] - 40)]
+            assert all(stills[0][1].crop(rail).convert("L").getextrema()[1] < 110 for rail in rails)
+            page.evaluate("""() => {
+                Object.defineProperty(document, 'hidden', {value:true,configurable:true});
+                document.dispatchEvent(new Event('visibilitychange'));
+            }""")
+            assert layer.evaluate("e => e.getAnimations({subtree:true}).every(a => a.playState === 'paused')")
+            page.evaluate("""() => {
+                delete document.hidden;
+                document.dispatchEvent(new Event('visibilitychange'));
+            }""")
+            expect(layer).not_to_have_attribute("data-paused", "")
+            PRODUCT["no_overflow"](page, width)
+            print(f"PASS {width}px separate painted mist and moving snow, {counts} clusters, hidden-tab pause", flush=True)
 
 
 def motion(browser, args):
@@ -357,6 +425,7 @@ def main():
             for width in args.width or WIDTHS:
                 frames(browser, args, width)
         if not args.width or args.behaviour_only:
+            mobile_paint(browser, args)
             motion(browser, args)
             consent(browser, args)
             lifecycle(browser, args)

@@ -50,8 +50,8 @@ test('production load failure retains the static printing through asynchronous A
  vm.runInContext(app.slice(app.indexOf('  async function loadCard('),app.indexOf('  /* ========================================\n     AUTOCOMPLETE')),c);await c.loadCard('Synthetic');assert.equal(details.querySelector('[data-guide-static]'),original);assert.match(details.querySelector('[data-static-status]').textContent,/could not be reached/);
 });
 test('successful production card rendering replaces the static reference instead of creating a duplicate preview',()=>{
- const {c,details}=fallbackContext();Object.assign(c,{currentCard:null,currentPick:false,updateGuideReference:()=>{},LANGS:{},previewImage:()=>'<img src="https://cards.scryfall.io/accepted.jpg" alt="Accepted card">',esc:s=>String(s||''),stat:()=>'',guideLink:()=>'',deckLink:()=>'',retailerActions:()=>'',catalogueEvidence:()=>'',finishText:()=> 'Nonfoil',treatmentText:()=>'',legalFormats:()=> 'Commander',oracleHtml:()=>'',finishSelector:()=>'',activatePreview:()=>{},pretty:s=>s});
- vm.runInContext(app.slice(app.indexOf('  const labTreatment ='),app.indexOf('  function previewImage(')),c);
+ const {c,details}=fallbackContext();Object.assign(c,{currentCard:null,currentPick:false,selectedFinish:c=>c.finishes[0],updateGuideReference:()=>{},LANGS:{},previewImage:()=>'<img src="https://cards.scryfall.io/accepted.jpg" alt="Accepted card">',esc:s=>String(s||''),stat:()=>'',guideLink:()=>'',deckLink:()=>'',retailerActions:()=>'',catalogueEvidence:()=>'',finishText:()=> 'Nonfoil',treatmentText:()=>'',legalFormats:()=> 'Commander',oracleHtml:()=>'',finishSelector:()=>'',activatePreview:()=>{},pretty:s=>s});
+ vm.runInContext(app.slice(app.indexOf('  function finishLabLink('),app.indexOf('  function previewImage(')),c);
  const code=app.slice(app.indexOf('  function renderCard('),app.indexOf('  /* ========================================\n     PRICES'));
  // Keep the actual renderer boundary; pricing helpers have their own suite.
  const end=code.indexOf('\n  async function ');vm.runInContext(end>0?code.slice(0,end):code,c);
