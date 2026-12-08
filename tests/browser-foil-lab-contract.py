@@ -304,6 +304,19 @@ def lifecycle(browser, base, art, frames):
 
 
 def outages(browser, base, art, frames):
+    with browser.new_context(viewport={'width': 1366, 'height': 768}, reduced_motion='reduce') as ctx:
+        install(ctx, base, art)
+        page = ctx.new_page()
+        controller = '**/assets/js/foil-lab.js?*'
+        page.route(controller, lambda route: route.abort())
+        page.goto(base + ROUTE)
+        expect(page.locator('#foil-quick-controls')).to_be_hidden()
+        placeholder = page.locator('#foil-specimens').bounding_box()['y']
+        page.unroute(controller)
+        page.reload()
+        selection(page, 'surge')
+        assert abs(page.locator('#foil-specimens').bounding_box()['y'] - placeholder) <= 1
+        print('PASS the cold toolbar reserves its footprint while the controller loads', flush=True)
     with browser.new_context(java_script_enabled=False, viewport={'width': 390, 'height': 844}) as ctx:
         install(ctx, base, art)
         page = ctx.new_page()
@@ -312,6 +325,7 @@ def outages(browser, base, art, frames):
         expect(page.locator('.foil-treatment')).to_have_count(18)
         expect(page.locator('.foil-specimen [data-field="inspect"]')).to_have_count(2)
         expect(page.locator('#foil-controls')).to_be_hidden()
+        expect(page.locator('#foil-quick-controls')).to_be_hidden()
         expect(page.locator('#confetti details p').first).to_be_hidden()
         page.locator('#confetti summary').press('Enter')
         expect(page.locator('#confetti details p').first).to_be_visible()

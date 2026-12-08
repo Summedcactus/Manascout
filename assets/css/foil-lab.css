@@ -23,6 +23,7 @@
 .foil-exhibition { border: 1px solid #563f40; border-radius: 19px; overflow: clip; background: #121216; }
 .foil-exhibition-top { display: flex; align-items: baseline; justify-content: space-between; gap: 9px 22px; padding: 12px clamp(12px, 2vw, 26px); border-bottom: 1px solid var(--lab-line); }
 .foil-quick-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 16px; padding: 12px clamp(12px, 2vw, 26px); background: var(--lab-panel); border-bottom: 1px solid var(--lab-line); }
+.foil-quick-controls[data-pending] { visibility: hidden; }
 .foil-selector { min-width: 0; flex: 1 1 250px; max-width: 430px; }
 .foil-quick-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 #foil-simulation { font-size: .84rem; color: var(--lab-muted); max-width: 58ch; }

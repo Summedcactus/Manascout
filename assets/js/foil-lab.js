@@ -426,7 +426,7 @@
   root.addEventListener('popstate', restore);
   restore();
   if (selected) {
-    $('quick-controls').hidden = false;
+    $('quick-controls').removeAttribute('data-pending');
     $('controls').hidden = false;
     $('control-jump').hidden = false;
     $('light-scrub').hidden = false;
