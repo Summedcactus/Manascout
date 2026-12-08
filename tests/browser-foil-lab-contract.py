@@ -138,11 +138,15 @@ def comparisons(browser, base, art, frames):
         page.get_by_role('button', name='Reset lighting').click()
         assert poses(page)[0] == poses(page)[1]
         before = poses(page)[0]
+        readout = page.locator('#foil-view-x-value')
+        width = readout.bounding_box()['width']
         slider = page.get_by_role('slider', name='Viewing angle, horizontal')
         slider.focus()
         slider.press('End')
         angle = poses(page)
         assert angle[0] == angle[1] and angle[0][1] != before[1]
+        expect(readout).to_have_text('100')
+        assert readout.bounding_box()['width'] == width
         page.get_by_text('Fine adjustments', exact=True).click()
         page.get_by_role('slider', name='Vertical card tilt').press('Home')
         page.get_by_role('slider', name='Move the light horizontally').press('End')

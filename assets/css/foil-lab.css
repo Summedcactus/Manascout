@@ -58,7 +58,14 @@
 .foil-fine-controls { margin-top: 11px; border-top: 1px solid var(--lab-line); }
 .foil-fine-controls > summary { padding-block: 10px; }
 .foil-range { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 8px; font-size: .8rem; color: #dbcfc9; }
-.foil-range > span { color: var(--lab-gold); font-variant-numeric: tabular-nums; }
+.foil-range > span {
+  inline-size: 4ch;
+  block-size: 1.55em;
+  contain: layout size;
+  text-align: end;
+  color: var(--lab-gold);
+  font-variant-numeric: tabular-nums;
+}
 .foil-range input { grid-column: 1 / -1; width: 100%; accent-color: #dfb88a; margin: 0; min-height: 30px; }
 .foil-control-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 13px; }
 .ms-foil-lab button:not(.cky-banner-element) { font-weight: 630; color: #fbede2; min-height: 42px; border: 1px solid #68545c; border-radius: 8px; background: #252026; padding: 5px 9px; cursor: pointer; line-height: 1.2; font-size: .82rem; }
