@@ -1,7 +1,7 @@
 """Native priority cohort and bounded event hooks. Synthetic catalogue/images, no provider.
 Run a local server on 8765; opt into environment-specific Chromium flags explicitly.
 """
-import argparse,asyncio,base64,json,re,subprocess
+import argparse,asyncio,base64,json,subprocess
 from pathlib import Path
 from urllib.parse import urlsplit,parse_qs
 from playwright.async_api import async_playwright
@@ -24,7 +24,7 @@ async def main():
    async def catalogue(route):
     u=urlsplit(route.request.url);q=parse_qs(u.query)
     if 'missing' in u.query.lower():await route.fulfill(status=404,json={'object':'error'});return
-    if u.path=='/sets':payload={'data':[]}
+    if u.path=='/sets':payload={'data':[{'code':'tst','name':'Synthetic Test Set'}]}
     elif u.path=='/cards/autocomplete':payload={'data':[card['name']]}
     elif u.path=='/cards/search':payload={'object':'list','data':[card,variant] if 'oracleid:' in q.get('q',[''])[0] else [card],'has_more':False,'total_cards':2 if 'oracleid:' in q.get('q',[''])[0] else 1}
     elif u.path=='/cards/collection':payload={'data':[card,variant],'not_found':[]}
@@ -61,7 +61,7 @@ async def main():
   ctx,page=await context(cards[1]);await page.goto(args.base_url+'/?q=Sol%20Ring');await page.wait_for_selector('#card-details .ms-compact-card');check('direct home lookup not an explicit search',await page.evaluate('__events.length===0'))
   await page.locator('#search-input').fill('Sol Ring');await page.locator('#search-input').press('Enter');await page.wait_for_function("__events.some(e=>e.event==='search_success')")
   check('explicit successful search bounded',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'search_success',properties:{surface:'home',exact_printing:false,search_type:'name',result_band:'one'}}])"))
-  await page.locator('#search-input').fill('Missing');await page.locator('#search-input').press('Enter');await page.get_by_text(re.compile(r"No (?:card|paper cards or printings) matched")).first.wait_for()
+  await page.locator('#search-input').fill('Missing');await page.locator('#search-input').press('Enter');await page.locator("#ms-search-status").get_by_text("No paper cards or printings matched", exact=False).wait_for()
   check('failed lookup does not emit success',await page.evaluate('__events.length===1'));await ctx.close()
   # Native import acceptance/export hooks, previews and private contents excluded.
   ctx,page=await context(cards[1]);await page.goto(args.base_url+'/deck/');check('studio opens once with bounded direct source',await page.evaluate("JSON.stringify(__events)===JSON.stringify([{event:'deck_studio_open',properties:{source:'direct'}}])"));await page.evaluate('__events=[]');await page.locator('#deck-import').click();await page.locator('#portable-text').fill('1 Sol Ring');await page.locator('#portable-preview').click();await page.wait_for_function("!document.getElementById('portable-accept').disabled")
