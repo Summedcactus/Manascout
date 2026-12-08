@@ -24,15 +24,16 @@
     commanderparty: "Commander Party", bundle: "Bundle promo", poster: "Poster",
     sourcematerial: "Source Material", boxtopper: "Box topper"
   });
-  const special = ["surgefoil", "galaxyfoil", "halofoil", "confettifoil", "textured", "rainbowfoil", "stepandcompleat", "gleaminggold"];
   const aliases = Object.freeze({ texturedfoil: "textured", rainbow: "rainbowfoil", etchedfoil: "etched" });
-  // Material profiles v1. Finish values and legacy surface keys remain stable.
+  // Material profiles v1. Supported physical finishes remain stable.
   const materialVersion = 1;
   const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
     neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
     raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil" });
-  const illustrated = new Set(["foil", "etched", ...special, "fracturefoil", "facetfoil", "doublerainbow", "cosmicfoil"]);
+  const illustrated = new Set(["foil", "etched", "surgefoil", "galaxyfoil", "halofoil", "confettifoil",
+    "textured", "stepandcompleat", "gleaminggold", "fracturefoil", "facetfoil", "doublerainbow", "cosmicfoil", "manafoil"]);
   const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil", "doublerainbow"]);
+  const schematic = new Set(["manafoil", "stepandcompleat"]);
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
   const available = card => card?.availableFinishes || (Array.isArray(card?.finishes) ? card.finishes : []);
@@ -55,14 +56,23 @@
       ...tokens(card).filter(token => !Object.hasOwn(finishNames, token) && !lookup(aliases, token)).map(treatmentLabel)
     ].filter(Boolean))];
   }
-  function surface(card, finish) {
-    // Explicit selection and the record must agree, even on saved or imported previews.
-    if (!available(card).includes(finish)) return "unavailable";
-    const key = lookup(aliases, finish) || finish;
-    if (key === "gleaminggold" && !tokens(card).includes(key)) return "unavailable";
-    if (key !== "foil") return lookup(finishNames, key) ? key : "unavailable";
-    const verified = [...new Set(tokens(card).map(token => lookup(aliases, token) || token).filter(token => special.includes(token) || token === "etched" && !available(card).includes("etched")))];
-    return verified.length === 1 ? verified[0] : "foil";
+  // Compatibility accessor for callers that only need the painted profile.
+  const surface = (card, finish) => material(card, finish).profile;
+
+  // BEGIN GENERATED LAB NAVIGATION
+  const labDefault = "surge";
+  const labTreatments = {"nonfoil":["nonfoil","nonfoil"],"foil":["traditional","nonfoil"],"etched":["etched","etched"],"surgefoil":["surge","surge"],"galaxyfoil":["galaxy","galaxy"],"halofoil":["halo","halo-confetti"],"confettifoil":["confetti","confetti"],"textured":["textured","textured-raised"],"stepandcompleat":["step","step"],"gleaminggold":["gold","gold"],"fracturefoil":["fracture","fracture"],"facetfoil":["facet","facet"],"manafoil":["mana","mana"],"raisedfoil":["raised","textured-raised"],"cosmicfoil":["cosmic","cosmic"],"doublerainbow":["double-rainbow","double-rainbow"],"neonink":["neon","neon"],"rainbowfoil":["rainbow",null]};
+  // END GENERATED LAB NAVIGATION
+  const labPath = (id, fallback = labDefault) =>
+    "/foil-lab/" + (id === fallback ? "" : "?" + new URLSearchParams({ preset: id }));
+  function labDestination(selected) {
+    const treatment = lookup(labTreatments, selected.token || selected.profile);
+    if (!treatment) return null;
+    const [anchor, preset] = treatment;
+    return { comparison: !!preset, href: preset ? labPath(preset) : "/foil-lab/#" + anchor };
+  }
+  function labPresetForAnchor(hash) {
+    return Object.values(labTreatments).find(([id]) => hash === "#" + id)?.[1] || null;
   }
 
   function material(card, finish) {
@@ -84,15 +94,16 @@
     const label = lookup(materialNames, token) || "Foil · Specialist treatment";
     const evidence = documentedPatterns.has(token) ? "publisher" : lookup(materialNames, token) ? "catalogue" : "insufficient";
     return illustrated.has(token)
-      ? choose(label, token, evidence, "illustrative", token)
+      ? choose(label, token, evidence, "illustrative", token, schematic.has(token) ? "Schematic motifs. Exact placement is unverified." : "")
       : choose(label, "unavailable", evidence, "unavailable", token, "Specialist preview unavailable for this printing.");
   }
 
   // A caller may supply reviewed material coverage. No physical coverage mask is approved in v1.
   function borderMask(card, finish, mask) {
     const language = String(card.lang || card.language || "").toLowerCase();
+    const review = material(card, finish);
     if (mask?.version !== materialVersion || mask.kind !== "border" || !card.id || mask.printingId !== card.id ||
-        mask.finish !== finish || !language || mask.language !== language || material(card, finish).optics !== "illustrative" ||
+        mask.finish !== finish || !language || mask.language !== language || review.optics !== "illustrative" || schematic.has(review.profile) ||
         !Array.isArray(mask.inset) || mask.inset.length !== 4 ||
         !mask.inset.every(value => Number.isFinite(value) && value >= 1 && value <= 35)) return "";
     return mask.inset.map(value => `${value}%`).join(" ");
@@ -100,8 +111,7 @@
 
   function finishLabel(finish, card) {
     const key = lookup(aliases, finish) || finish;
-    return card && available(card).includes(finish) && ["nonfoil", "foil", "etched"].includes(finish)
-      ? material(card, finish).label : lookup(materialNames, key) || "Finish not supplied";
+    return card ? material(card, finish).label : lookup(materialNames, key) || "Finish not supplied";
   }
   const finishList = card => available(card).map(finish => finishLabel(finish, card)).join(" · ") || "Finishes not supplied";
 
@@ -294,21 +304,21 @@
   }
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
-    surface, materialVersion, material, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
+    surface, materialVersion, material, labPath, labDestination, labPresetForAnchor, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
     referencePrice, priceSnapshot, prices, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 
-  if (document.body.matches(".ms-home, .printing-guide, .ms-card-archive")) {
+  if (document.body.matches(".ms-home, .printing-guide, .ms-card-archive, .ms-foil-lab, .deck-studio, .first-printings")) {
+    const standardMist = document.body.matches(".ms-home, .printing-guide, .ms-card-archive");
     const atmosphere = document.createElement("div");
     atmosphere.className = "ms-edge-atmosphere";
     atmosphere.setAttribute("aria-hidden", "true");
     for (let index = 0; index < 4; index++) atmosphere.append(document.createElement("span"));
-    document.body.prepend(atmosphere);
 
     const winterSpotlight = document.querySelector("[data-winter-spotlight]");
-    const content = document.querySelector("body > main");
-    const header = document.querySelector("body > .site-header");
+    const content = document.querySelector("body > main, .ds-workspace");
+    const header = document.querySelector(".site-header, .ds-header");
     const snow = ["left", "right"].map(side => {
       const lane = document.createElement("div");
       lane.className = "ms-winter-snow";
@@ -323,8 +333,7 @@
       const bounds = content.getBoundingClientRect();
       const gutters = [bounds.left, atmosphere.clientWidth - bounds.right];
       snow.forEach((lane, index) => {
-        const width = Math.max(0, Math.floor(gutters[index] - 4));
-        lane.hidden = width < 10;
+        const width = Math.max(28, Math.floor(gutters[index] - 4));
         lane.style.setProperty("--snow-width", `${width}px`);
       });
       const top = Math.ceil(header?.getBoundingClientRect().height || 0);
@@ -335,7 +344,12 @@
       if (winterTimer !== undefined) root.clearTimeout(winterTimer);
       const now = Date.now();
       const active = winterActive(now);
+      const show = standardMist || active;
+      document.body.classList.toggle("ms-has-atmosphere", show);
+      if (show && !atmosphere.isConnected) document.body.prepend(atmosphere);
+      if (!show) atmosphere.remove();
       atmosphere.toggleAttribute("data-winter", active);
+      atmosphere.toggleAttribute("data-paused", document.hidden);
       if (winterSpotlight) winterSpotlight.hidden = !active;
       if (active && content) {
         if (!snow[0].isConnected) {
@@ -348,7 +362,7 @@
           root.addEventListener("resize", fitSnow);
         }
         fitSnow();
-      } else if (snow[0].isConnected) {
+      } else if (snow[0].parentNode) {
         observer?.disconnect();
         root.removeEventListener("resize", fitSnow);
         snow.forEach(lane => lane.remove());

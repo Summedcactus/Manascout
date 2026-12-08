@@ -126,16 +126,16 @@
       "name": "Step-and-Compleat Foil",
       "example": "norn-step-phyrexian",
       "status": "animated",
-      "description": "Wizards documents a laminate that highlights the Phyrexian symbol. The current model shows a soft sweep; the symbol layout is still unrendered.",
+      "description": "Wizards documents a laminate highlighting the Phyrexian symbol. The moving light reveals stationary schematic motifs on this model.",
       "inspect": "Check the language and paper record. This Elesh Norn example is in Phyrexian. The real symbol placement, orientation and scale need exact reference footage.",
       "aliases": [
         "step and compleat",
         "step and complete",
         "phyrexian foil"
       ],
-      "summary": "The finish has a symbol laminate. The preview shows a light sweep.",
+      "summary": "Repeated ring-and-stroke motifs catch the light in a schematic laminate.",
       "preferredComparison": "step",
-      "limitation": "Symbol pattern omitted"
+      "limitation": "Schematic placement"
     },
     {
       "id": "gold",
@@ -179,14 +179,15 @@
       "id": "mana",
       "name": "Mana Foil",
       "example": "abyssal-mana",
-      "status": "plain",
-      "description": "Foundations documents an overlay of the five mana symbols on these foil cards. Exact placement on Abyssal Harvester FDN #381 remains unverified.",
-      "inspect": "Check the English collector record and look for symbols under raking light. This is a plain preview. A border-only mask would suggest coverage the reference does not establish.",
+      "status": "animated",
+      "description": "Foundations documents an overlay with the five mana symbols. The preview uses original geometric markers for the five types, with illustrative placement.",
+      "inspect": "Check the English FDN #381 record, then look for the printed symbols under raking light. The model does not establish which parts of the real card carry the overlay.",
       "aliases": [
         "mana symbols"
       ],
-      "summary": "Wizards documents a five-symbol overlay. This printing has a plain preview.",
-      "preferredComparison": "mana"
+      "summary": "Five fixed schematic mana motifs appear as reflected light moves.",
+      "preferredComparison": "mana",
+      "limitation": "Schematic placement"
     },
     {
       "id": "raised",
@@ -199,7 +200,8 @@
         "raised"
       ],
       "summary": "Wizards identifies a raised treatment. This printing has a plain preview.",
-      "preferredComparison": "textured-raised"
+      "preferredComparison": "textured-raised",
+      "limitation": "Plain preview · relief area unverified"
     },
     {
       "id": "cosmic",
@@ -236,7 +238,8 @@
         "neon ink"
       ],
       "summary": "Look for the printed neon colour. This printing has a plain preview.",
-      "preferredComparison": "neon"
+      "preferredComparison": "neon",
+      "limitation": "Plain preview · ink reflection unverified"
     },
     {
       "id": "rainbow",
@@ -250,7 +253,8 @@
         "rainbow sheen"
       ],
       "summary": "An independently verified example for this name is still unavailable.",
-      "preferredComparison": null
+      "preferredComparison": null,
+      "token": "rainbowfoil"
     }
   ],
   "presets": [
@@ -362,7 +366,7 @@
         "norn-step-phyrexian"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork, frames and languages. The Phyrexian symbol pattern is documented, with exact optics unresolved."
+      "note": "Different cards, frames and languages. The laminate pattern is shown with schematic placement."
     },
     {
       "id": "mana",
@@ -372,7 +376,7 @@
         "abyssal-mana"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork and frames. Mana Foil uses a plain preview while the exact coverage is unverified."
+      "note": "Different artwork and frames. The five motif types are documented. Their preview positions are schematic."
     },
     {
       "id": "cosmic",

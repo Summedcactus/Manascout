@@ -2,6 +2,7 @@
 import argparse
 from pathlib import Path
 import re
+import runpy
 from urllib.parse import parse_qs, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
@@ -102,6 +103,9 @@ def responsive(browser, base, art, frames):
             page.get_by_text('Fine adjustments', exact=True).click()
             page.evaluate('scrollTo({top:0,behavior:"instant"})')
             if width < 500:
+                selector = page.get_by_role('combobox', name='Comparison').bounding_box()
+                cards = page.locator('#foil-specimens').bounding_box()
+                assert selector['y'] + selector['height'] < min(height, cards['y']), (selector, cards)
                 boxes = page.locator(HOST).evaluate_all('els => els.map(e => [e.offsetWidth, e.getBoundingClientRect().top])')
                 assert abs(boxes[0][0] - boxes[1][0]) < 2 and abs(boxes[0][1] - boxes[1][1]) < 3, boxes
                 expect(page.get_by_role('link', name='Lighting controls')).to_be_visible()
@@ -134,11 +138,15 @@ def comparisons(browser, base, art, frames):
         page.get_by_role('button', name='Reset lighting').click()
         assert poses(page)[0] == poses(page)[1]
         before = poses(page)[0]
+        readout = page.locator('#foil-view-x-value')
+        width = readout.bounding_box()['width']
         slider = page.get_by_role('slider', name='Viewing angle, horizontal')
         slider.focus()
         slider.press('End')
         angle = poses(page)
         assert angle[0] == angle[1] and angle[0][1] != before[1]
+        expect(readout).to_have_text('100')
+        assert readout.bounding_box()['width'] == width
         page.get_by_text('Fine adjustments', exact=True).click()
         page.get_by_role('slider', name='Vertical card tilt').press('Home')
         page.get_by_role('slider', name='Move the light horizontally').press('End')
@@ -202,9 +210,12 @@ def comparisons(browser, base, art, frames):
         assert samples[0]['illustration'] == samples[1]['illustration']
         assert poses(page)[0] == poses(page)[1]
         details = page.locator('#confetti details')
+        positions = lambda: page.locator('.foil-treatment').evaluate_all('cards => cards.map(card => card.getBoundingClientRect().x)')
+        before_expand = positions()
         expect(details).not_to_have_attribute('open', '')
         details.locator('summary').press('Enter')
         expect(details).to_have_attribute('open', '')
+        assert positions() == before_expand
         expect(details.get_by_role('link', name='Catalogue record')).to_be_visible()
         details.locator('summary').press('Space')
         expect(details).not_to_have_attribute('open', '')
@@ -277,9 +288,35 @@ def lifecycle(browser, base, art, frames):
         page.wait_for_function('start => scrollY > start + 15', arg=scroll)
         screenshot(page, frames, 'landscape-touch')
         print('PASS landscape touch comparison allows a native vertical swipe', flush=True)
+        page.locator('#foil-specimens').evaluate('e => e.scrollIntoView({block:"center", behavior:"instant"})')
+        bounds = page.locator('#foil-specimens').bounding_box()
+        x, y = round(bounds['x'] + bounds['width'] / 2), 195
+        def two_points(gap):
+            return [{'x': x - gap, 'y': y, 'id': 0}, {'x': x + gap, 'y': y, 'id': 1}]
+        cdp.send('Input.dispatchTouchEvent', {'type': 'touchStart', 'touchPoints': two_points(30)})
+        for gap in (45, 60, 85, 104, 137):
+            cdp.send('Input.dispatchTouchEvent', {'type': 'touchMove', 'touchPoints': two_points(gap)})
+            page.wait_for_timeout(45)
+        cdp.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []})
+        page.wait_for_function('visualViewport.scale > 1.1')
+        screenshot(page, frames, 'landscape-pinch')
+        print('PASS landscape Chromium touch gesture zooms the page', flush=True)
 
 
 def outages(browser, base, art, frames):
+    with browser.new_context(viewport={'width': 1366, 'height': 768}, reduced_motion='reduce') as ctx:
+        install(ctx, base, art)
+        page = ctx.new_page()
+        controller = '**/assets/js/foil-lab.js?*'
+        page.route(controller, lambda route: route.abort())
+        page.goto(base + ROUTE)
+        expect(page.locator('#foil-quick-controls')).to_be_hidden()
+        placeholder = page.locator('#foil-specimens').bounding_box()['y']
+        page.unroute(controller)
+        page.reload()
+        selection(page, 'surge')
+        assert abs(page.locator('#foil-specimens').bounding_box()['y'] - placeholder) <= 1
+        print('PASS the cold toolbar reserves its footprint while the controller loads', flush=True)
     with browser.new_context(java_script_enabled=False, viewport={'width': 390, 'height': 844}) as ctx:
         install(ctx, base, art)
         page = ctx.new_page()
@@ -288,6 +325,7 @@ def outages(browser, base, art, frames):
         expect(page.locator('.foil-treatment')).to_have_count(18)
         expect(page.locator('.foil-specimen [data-field="inspect"]')).to_have_count(2)
         expect(page.locator('#foil-controls')).to_be_hidden()
+        expect(page.locator('#foil-quick-controls')).to_be_hidden()
         expect(page.locator('#confetti details p').first).to_be_hidden()
         page.locator('#confetti summary').press('Enter')
         expect(page.locator('#confetti details p').first).to_be_visible()
@@ -309,8 +347,84 @@ def outages(browser, base, art, frames):
         page.goto(base + ROUTE + '?preset=galaxy')
         selection(page, 'surge')
         expect(page.locator('#foil-status')).to_contain_text('unavailable')
+        assert page.url == base + ROUTE
         assert not any('api.scryfall.com' in uri for uri in traffic)
     print('PASS static education, blocked catalogue, recoverable artwork and rejected incompatible snapshot', flush=True)
+
+
+def controls_and_links(browser, base, art):
+    with browser.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True) as ctx:
+        install(ctx, base, art)
+        ctx.add_init_script('delete window.IntersectionObserver')
+        page = ctx.new_page()
+        page.goto(base + ROUTE + '#confetti')
+        selection(page, 'confetti')
+        expect(page.locator('meta[name="robots"]')).to_have_attribute('content', 'noindex,follow')
+        assert page.url.endswith('?preset=confetti#confetti')
+        page.locator('#foil-specimens').evaluate('e => e.scrollIntoView({behavior: "instant", block: "center"})')
+        expect(page.locator('#foil-gallery')).to_have_attribute('data-auto-playing', '')
+        page.wait_for_function("Number(document.querySelector('#foil-quick-light').value) !== 0")
+        sample = """() => {
+            const axis = name => Number(document.querySelector('#foil-'+name).value)/100;
+            const expected = ManaScoutPrinting.lightResponse([axis('view-x'), axis('view-y')], [axis('light-x'), axis('light-y')]);
+            const actual = [...document.querySelectorAll('#foil-specimens .ms-physical')].map(host =>
+                ['--px','--py'].map(key => parseFloat(host.style.getPropertyValue(key))));
+            return actual.every(([x,y]) => Math.abs(expected.x-x) < .01 && Math.abs(expected.y-y) < .01)
+              && axis('quick-light') === axis('light-x');
+        }"""
+        assert page.evaluate(sample)
+        page.evaluate("document.querySelector('#foil-play').click()")
+        freeze = poses(page)
+        page.wait_for_timeout(150)
+        assert poses(page) == freeze and page.evaluate(sample)
+        page.evaluate("document.querySelector('#foil-play').click()")
+        page.wait_for_function("document.querySelector('#foil-gallery').hasAttribute('data-auto-playing')")
+        assert page.evaluate(sample)
+        page.evaluate('scrollTo({top:document.body.scrollHeight,behavior:"instant"})')
+        expect(page.locator('#foil-gallery')).not_to_have_attribute('data-auto-playing', '')
+        page.locator('.foil-treatment-index summary').click()
+        page.get_by_role('navigation', name='Foil treatment sections').get_by_role('link', name='Galaxy Foil').click()
+        expect(page.locator('#foil-preset')).to_have_value('confetti')
+        assert page.url.endswith('?preset=confetti#galaxy')
+        page.reload()
+        expect(page.locator('#foil-preset')).to_have_value('confetti')
+        print('PASS mobile controls track actual paint, hold on pause and resume with bounded no-observer visibility', flush=True)
+
+    product = runpy.run_path(str(Path(__file__).with_name('browser-phase10.py')))
+    with browser.new_context(viewport={'width': 1024, 'height': 768}) as ctx:
+        install(ctx, base, art)
+        page = ctx.new_page()
+        page.goto(base + ROUTE)
+        cases = page.evaluate("""() => {
+            const data = JSON.parse(document.querySelector('#foil-lab-data').textContent);
+            const choices = [...document.querySelectorAll('.foil-treatment [data-preset]')];
+            return choices.map(button => {
+              const parent = button.closest('article');
+              const preset = data.presets.find(entry => entry.id === button.dataset.preset);
+              return [parent.id, preset.id, preset.examples.map(key => data.examples[key])
+                .find(sample => sample.label === parent.querySelector('h3').textContent)];
+            });
+        }""")
+        cards = []
+        for _, _, sample in cases:
+            cards.append({**sample['card'], 'games': ['paper'], 'oracle_id': sample['oracle'],
+                          'released_at': sample['date'], 'type_line': 'Artifact',
+                          'object': 'card', 'image_uris': {'normal': sample['scan']}})
+        product['install'](ctx, art, cards)
+        for treatment, preset, sample in cases:
+            page.goto(base + ROUTE + '#' + treatment)
+            expect(page.locator('#foil-preset')).to_have_value(preset)
+            if sample['finish'] == 'nonfoil':
+                continue
+            for path in {sample['url'], product['exact_url'](sample['card'], sample['finish'])}:
+                page.goto(base + path)
+                selected = page.locator('#card-details .ms-finish-lab-link')
+                expected = ROUTE if preset == 'surge' else ROUTE + '?preset=' + preset
+                expect(selected).to_have_attribute('href', expected)
+            if treatment in ('confetti', 'cosmic'):
+                selected.click()
+                selection(page, preset)
+        print('PASS every legacy treatment anchor and all foil handoffs from exact Search and existing guides', flush=True)
 
 
 def main():
@@ -330,6 +444,7 @@ def main():
         if not args.presets_only:
             lifecycle(browser, args.base_url, args.artwork, args.frames)
             outages(browser, args.base_url, args.artwork, args.frames)
+            controls_and_links(browser, args.base_url, args.artwork)
         browser.close()
 
 

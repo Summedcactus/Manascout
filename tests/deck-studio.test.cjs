@@ -103,7 +103,7 @@ test('timeout aborts the request and offers a user-triggered retry', async () =>
 function rendererContext(card, pathname) {
   const source = fs.readFileSync(path.join(root, 'assets/js/app.js'), 'utf8');
   const deckLink = source.slice(source.indexOf('  function deckLink('), source.indexOf('  function retailerActions('));
-  const lab = source.slice(source.indexOf('  const labTreatment ='), source.indexOf('  function previewImage('));
+  const lab = source.slice(source.indexOf('  function finishLabLink('), source.indexOf('  function previewImage('));
   const render = source.slice(source.indexOf('  function renderCard('), source.indexOf('  /* ========================================\n     CURRENCY AND PRICE DATA'));
   const blank = () => '';
   const information = { innerHTML: "" };

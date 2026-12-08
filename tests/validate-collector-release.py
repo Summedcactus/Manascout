@@ -1,5 +1,6 @@
 """Permanent collector navigation and release-fingerprint contracts."""
 from pathlib import Path
+import json
 import re
 import runpy
 from tempfile import TemporaryDirectory
@@ -42,12 +43,14 @@ class ReleaseContract(unittest.TestCase):
                 RELEASE["inventory"](stage)
 
     def test_every_contextual_treatment_link_resolves_to_a_static_section(self):
-        app = (ROOT / "assets/js/app.js").read_text()
-        mapping = app.split("const labTreatment = Object.freeze({", 1)[1].split("});", 1)[0]
-        targets = re.findall(r': "([a-z-]+)"', mapping)
+        source = (ROOT / "assets/js/printing-presentation.js").read_text()
+        mapping = json.loads(re.search(r"const labTreatments = (\{[^\n]+\});", source)[1])
+        lab = json.loads((ROOT / "data/foil-lab.json").read_text())
         html = (ROOT / "foil-lab/index.html").read_bytes()
-        self.assertGreater(len(targets), 12)
-        self.assertTrue(set(targets) <= RELEASE["Document"](html).ids)
+        self.assertEqual(dict(mapping.values()), {item["id"]: item["preferredComparison"] for item in lab["treatments"]})
+        self.assertTrue(set(dict(mapping.values())) <= RELEASE["Document"](html).ids)
+        self.assertTrue(all(preset is None or preset in {p["id"] for p in lab["presets"]} for _, preset in mapping.values()))
+
 
 
 if __name__ == "__main__":

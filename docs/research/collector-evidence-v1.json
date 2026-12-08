@@ -867,7 +867,7 @@
           "usage": "Reference only. A scan documents image and layout, not moving reflections."
         }
       ],
-      "notes": "Phyrexian-language fixture for language and the treatment distinction."
+      "notes": "The documented repeated symbol laminate has a schematic ring-and-stroke preview. Orientation and scale on ONE #418 remain unverified."
     },
     {
       "key": "ulamog-double-rainbow",
@@ -916,7 +916,7 @@
       "finish": "foil",
       "catalogueTreatment": "doublerainbow",
       "label": "Double Rainbow Foil",
-      "currentSurface": "foil",
+      "currentSurface": "doublerainbow",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1001,7 +1001,7 @@
       "finish": "foil",
       "catalogueTreatment": "neonink",
       "label": "Neon Ink Foil",
-      "currentSurface": "foil",
+      "currentSurface": "unavailable",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1239,7 +1239,7 @@
       "finish": "foil",
       "catalogueTreatment": "fracturefoil",
       "label": "Fracture Foil",
-      "currentSurface": "foil",
+      "currentSurface": "fracturefoil",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1389,7 +1389,7 @@
       "finish": "foil",
       "catalogueTreatment": "manafoil",
       "label": "Mana Foil",
-      "currentSurface": "foil",
+      "currentSurface": "manafoil",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1417,7 +1417,7 @@
           "usage": "Reference only. A scan documents image and layout, not moving reflections."
         }
       ],
-      "notes": "Growth 4.2 corrected the claimed border-only coverage after checking the publisher source. Use footage of this exact printing before establishing a mask."
+      "notes": "Five distinct motifs are illustrated schematically. Exact FDN #381 coverage and placement remain unverified."
     },
     {
       "key": "ral-raised",
@@ -1465,7 +1465,7 @@
       "finish": "foil",
       "catalogueTreatment": "raisedfoil",
       "label": "Raised Foil",
-      "currentSurface": "foil",
+      "currentSurface": "unavailable",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1542,7 +1542,7 @@
       "finish": "foil",
       "catalogueTreatment": "cosmicfoil",
       "label": "Cosmic Foil",
-      "currentSurface": "foil",
+      "currentSurface": "cosmicfoil",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1693,7 +1693,7 @@
       "finish": "foil",
       "catalogueTreatment": "facetfoil",
       "label": "Facet Foil",
-      "currentSurface": "foil",
+      "currentSurface": "facetfoil",
       "opticalReference": "unverified",
       "claims": [
         {

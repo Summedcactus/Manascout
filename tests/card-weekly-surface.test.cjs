@@ -6,7 +6,7 @@ const cards = require('./fixtures/phase10-printings.json');
 
 const specialFinishes = {
   surgefoil: 'Surge Foil', galaxyfoil: 'Galaxy Foil', halofoil: 'Halo Foil',
-  confettifoil: 'Confetti Foil', textured: 'Textured Foil', rainbowfoil: 'Rainbow Foil',
+  confettifoil: 'Confetti Foil', textured: 'Textured Foil', manafoil: 'Mana Foil',
   stepandcompleat: 'Step-and-Compleat Foil', gleaminggold: 'Gleaming Gold Foil'
 };
 const css = fs.readFileSync('assets/css/printing-presentation.css', 'utf8');
@@ -25,7 +25,10 @@ test('etching, classic foil, unavailable finishes and conflicting metadata remai
   assert.equal(printing.surface(cards[6], 'etched'), 'etched');
   assert.equal(printing.surface(cards[6], 'foil'), 'unavailable');
   assert.equal(printing.surface(cards[4], 'foil'), 'foil');
-  assert.equal(printing.surface({ finishes: ['foil'], promo_types: ['surgefoil', 'galaxyfoil'] }, 'foil'), 'foil');
+  assert.equal(printing.surface({ finishes: ['foil'], promo_types: ['surgefoil', 'galaxyfoil'] }, 'foil'), 'unavailable');
+  const rainbow = { finishes: ['foil'], promo_types: ['rainbowfoil'] };
+  assert.equal(printing.surface(rainbow, 'foil'), 'unavailable');
+  assert.equal(printing.finishLabel('foil', rainbow), 'Rainbow Foil');
   assert.equal(printing.language('JA'), 'Japanese');
   assert.equal(printing.language('en'), 'English');
   assert.equal(printing.printing(cards[6]), 'Secret Lair Drop · SLD #1117');

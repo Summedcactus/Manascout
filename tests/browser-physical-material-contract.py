@@ -16,7 +16,7 @@ PROFILES = {
     'sol-surge': 'surgefoil', 'unfinity-galaxy': 'galaxyfoil', 'atraxa-halo': 'halofoil',
     'rhystic-confetti': 'confettifoil', 'liliana-textured': 'textured',
     'norn-step-phyrexian': 'stepandcompleat', 'smaug-gleaming': 'gleaminggold',
-    'enduring-fracture': 'fracturefoil', 'abyssal-mana': 'unavailable', 'facet-colossus': 'facetfoil',
+    'enduring-fracture': 'fracturefoil', 'abyssal-mana': 'manafoil', 'facet-colossus': 'facetfoil',
     'ulamog-double-rainbow': 'doublerainbow', 'mana-crypt-neon': 'unavailable',
     'ral-raised': 'unavailable', 'soul-stone-cosmic': 'cosmicfoil', 'spider-week-nine': 'foil',
 }
@@ -148,7 +148,8 @@ def optical_controls(page, frames, width):
         ('rhystic-regular', 'sol-surge'), ('rhystic-regular', 'unfinity-galaxy'),
         ('rhystic-regular', 'lotus-etched'), ('rhystic-regular', 'ulamog-double-rainbow'),
         ('rhystic-confetti', 'unfinity-galaxy'), ('atraxa-halo', 'rhystic-confetti'),
-        ('enduring-fracture', 'facet-colossus'),
+        ('enduring-fracture', 'facet-colossus'), ('rhystic-regular', 'smaug-gleaming'),
+        ('rhystic-regular', 'norn-step-phyrexian'), ('rhystic-regular', 'abyssal-mana'),
     ]
     flat = page.add_style_tag(content='.ms-physical-shell, .ms-physical-drift { transform: none !important; }')
     for left, right in pairs:

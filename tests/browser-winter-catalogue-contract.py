@@ -71,12 +71,14 @@ def versioned_pages(browser, base, baseline, artwork, screenshots, width):
                         secondary: secondLayer?.content, fog: getComputedStyle(el.firstElementChild).backgroundImage};
             }""")
             if label == "december":
-                assert paint["layers"] == (2 if width <= 620 else 5), paint
-                assert (paint["secondary"] == "none") == (width <= 620), paint
+                assert paint["layers"] == 5 and paint["secondary"] != "none", paint
                 assert paint["snow"] == paint["container"] == "none", paint
                 assert paint["animation"] == "none", paint
-                assert paint["left"] <= paint["backgroundLimit"], paint
-                assert "229, 237, 249" in paint["fog"], paint
+                if width <= 620:
+                    assert paint["left"] > paint["backgroundLimit"] and 32 <= paint["left"] <= 56, paint
+                    assert "96, 124, 159" in paint["fog"], paint
+                else:
+                    assert paint["left"] <= max(28, paint["backgroundLimit"]) and "229, 237, 249" in paint["fog"], paint
                 page.evaluate("""() => {
                     const consent = document.createElement('div');
                     consent.className = 'cky-consent-container';
@@ -129,10 +131,19 @@ def active_session(browser, base, artwork, screenshots):
         expect(new_page.locator(MIST)).to_have_attribute("data-winter", "")
         new_page.clock.fast_forward(5000)
         assert new_page.locator(MIST).get_attribute("data-winter") is None
-        for route in ("/deck/", "/privacy/", "/terms/", "/contact/"):
+        # Playwright's clock is shared by the context, including the original tab.
+        page.clock.set_fixed_time(clock("2026-12-15T09:00:00+00:00"))
+        for route in ("/deck/", "/foil-lab/", "/original-mtg-printings/"):
+            page.goto(base + route)
+            expect(page.locator(MIST)).to_have_attribute("data-winter", "")
+            page.clock.set_fixed_time(clock("2027-01-01T00:00:00+00:00"))
+            page.evaluate("window.dispatchEvent(new PageTransitionEvent('pageshow', {persisted:true}))")
+            expect(page.locator(MIST)).to_have_count(0)
+            page.clock.set_fixed_time(clock("2026-12-15T09:00:00+00:00"))
+        for route in ("/privacy/", "/terms/", "/contact/"):
             page.goto(base + route)
             expect(page.locator(MIST)).to_have_count(0)
-        print("PASS homepage snow moves; live tab expires on schedule; utility pages and Deck Studio have no snow")
+        print("PASS homepage snow moves; live tab expires on schedule; winter enabled on collector routes and absent on utility pages")
 
 
 def exact_printings(browser, base, artwork, screenshots):
