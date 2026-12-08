@@ -10,6 +10,7 @@ from urllib.parse import urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / 'foil-lab/index.html'
+PRESENTATION = ROOT / 'assets/js/printing-presentation.js'
 FINISHES = {'nonfoil': 'Nonfoil', 'foil': 'Foil', 'etched': 'Etched'}
 LANGUAGES = {'en': 'English', 'ph': 'Phyrexian'}
 STATUS = {'control': 'Nonfoil control', 'animated': 'Illustrative simulation',
@@ -62,9 +63,10 @@ def validated_catalogue():
                 'lang': paper['language'], 'artist': paper['illustration']['artist'], 'finishes': paper['finishes'],
                 'promo_types': paper['promo']['types'] or [], 'frame_effects': paper['frame']['effects'] or []}
         publisher = next((claim['sourceUrl'] for claim in item['claims'] if claim['quality'] == 'publisher'), None)
+        token = item['catalogueTreatment'] if finish == 'foil' else None
         entries[key] = {'card': card, 'oracle': paper['oracleId'], 'frame': paper['frame'],
                         'illustration': paper['illustration']['id'], 'scan': scan, 'date': paper['releaseDate'],
-                        'finish': finish, 'finishName': FINISHES[finish], 'label': label, 'profile': profile,
+                        'finish': finish, 'finishName': FINISHES[finish], 'label': label, 'profile': profile, 'token': token or finish,
                         'language': LANGUAGES[paper['language']], 'status': STATUS[status],
                         'evidence': 'Publisher documentation and catalogue identity' if publisher else 'Catalogue identity',
                         'url': link_to(card, finish, guides), 'catalogue': paper['catalogueSource'], 'publisher': publisher}
@@ -194,16 +196,37 @@ def render(html):
     return html
 
 
+def lab_navigation(source):
+    content, entries = validated_catalogue()
+    routes = {}
+    for item in content['treatments']:
+        example = item.get('comparisonExample', item['example'])
+        token = entries[example]['token'] if example else item['token']
+        assert re.fullmatch(r'[a-z0-9-]+', token) and token not in routes
+        routes[token] = [item['id'], item['preferredComparison']]
+    pattern = re.compile(r'(  // BEGIN GENERATED LAB NAVIGATION\n).*?(  // END GENERATED LAB NAVIGATION)', re.S)
+    block = f'  const labDefault = {json.dumps(content["default"])};\n'
+    block += f'  const labTreatments = {json.dumps(routes, separators=(",", ":"))};\n'
+    result, count = pattern.subn(lambda match: match[1] + block + match[2], source)
+    assert count == 1
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     old = PAGE.read_text()
     new = render(old)
-    if args.check and new != old:
+    presentation = PRESENTATION.read_text()
+    navigation = lab_navigation(presentation)
+    if args.check and (new != old or navigation != presentation):
         parser.exit(1, 'Foil Laboratory content or asset hashes need synchronisation.\n')
-    if not args.check and new != old:
-        PAGE.write_text(new)
+    if not args.check:
+        if navigation != presentation:
+            PRESENTATION.write_text(navigation)
+        if new != old:
+            PAGE.write_text(new)
     print('Foil Laboratory matches the reviewed catalogue.' if args.check else 'Foil Laboratory content synchronised.')
 
 

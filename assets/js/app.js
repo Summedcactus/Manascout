@@ -379,19 +379,12 @@
     return `<div class="detail"><strong><label for="ms-selected-finish">Selected finish</label></strong><select id="ms-selected-finish" data-ms-selected-finish="${esc(card.id)}">${available.map(finish => `<option value="${esc(finish)}"${finish === selectedFinish(card) ? " selected" : ""}>${esc(finishLabel(finish, card))}</option>`).join("")}</select></div>`;
   }
 
-  const labTreatment = Object.freeze({
-    foil: "traditional", etched: "etched", surgefoil: "surge", galaxyfoil: "galaxy", halofoil: "halo",
-    confettifoil: "confetti", textured: "textured", stepandcompleat: "step",
-    gleaminggold: "gold", fracturefoil: "fracture", facetfoil: "facet", manafoil: "mana",
-    raisedfoil: "raised", cosmicfoil: "cosmic", doublerainbow: "double-rainbow", neonink: "neon", rainbowfoil: "rainbow"
-  });
   function finishLabLink(card) {
     const finish = selectedFinish(card);
-    if (!guideName || finish === "nonfoil") return "";
+    if (finish === "nonfoil") return "";
     const material = presentation.material(card, finish);
-    const key = material.token || material.profile;
-    const anchor = Object.hasOwn(labTreatment, key) ? labTreatment[key] : "";
-    return anchor ? `<a class="ms-finish-lab-link" href="/foil-lab/#${anchor}">Explore ${esc(material.label)} in the Foil Lab</a>` : "";
+    const destination = presentation.labDestination(material);
+    return destination ? `<a class="ms-finish-lab-link" href="${esc(destination.href)}">${destination.comparison ? "Compare" : "Learn about"} ${esc(material.label)} in the Foil Lab</a>` : "";
   }
 
   function previewImage(card, small = false, finish = selectedFinish(card)) {

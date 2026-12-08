@@ -973,7 +973,7 @@
         (Array.isArray(card[field]) && profile[field].every(value => card[field].includes(value)))) &&
       (!profile.finishCount || card.finishes.length === profile.finishCount) &&
       !profile.excludedPromos?.some(value => card.promo_types?.includes(value)) &&
-      (!profile.foilSurface || presentation.surface(card, "foil") === profile.foilSurface);
+      (!profile.foilSurface || presentation.material(card, "foil").profile === profile.foilSurface);
   }
 
   async function loadWeekly() {

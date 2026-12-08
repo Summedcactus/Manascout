@@ -22,6 +22,9 @@
 .foil-jump { flex: none; color: var(--lab-gold); font-size: .9rem; padding-block: 10px; text-underline-offset: 4px; }
 .foil-exhibition { border: 1px solid #563f40; border-radius: 19px; overflow: clip; background: #121216; }
 .foil-exhibition-top { display: flex; align-items: baseline; justify-content: space-between; gap: 9px 22px; padding: 12px clamp(12px, 2vw, 26px); border-bottom: 1px solid var(--lab-line); }
+.foil-quick-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 16px; padding: 12px clamp(12px, 2vw, 26px); background: var(--lab-panel); border-bottom: 1px solid var(--lab-line); }
+.foil-selector { min-width: 0; flex: 1 1 250px; max-width: 430px; }
+.foil-quick-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 #foil-simulation { font-size: .84rem; color: var(--lab-muted); max-width: 58ch; }
 .foil-comparison-row { display: grid; grid-template-columns: minmax(0, 1fr) clamp(251px, 27%, 302px); }
 .foil-gallery { min-width: 0; background: radial-gradient(ellipse at 50% 42%, #3a2b30 0, #242126 46%, #151519 83%); }
@@ -48,14 +51,14 @@
 .foil-specimen-evidence summary { cursor: pointer; padding-block: 8px; }
 .foil-specimen-evidence a { display: inline-block; padding: 4px 8px 4px 0; text-underline-offset: 3px; }
 .foil-controls { min-width: 0; align-self: stretch; border-left: 1px solid var(--lab-line); padding: 16px clamp(12px, 1.8vw, 23px); background: #17171c; scroll-margin-top: 80px; }
-.foil-controls > label, .foil-directory-filter label { display: block; color: #faeee2; font-weight: 650; font-size: .88rem; }
-.foil-controls select, .foil-controls input:not([type="range"]), .foil-directory-filter input { border: 1px solid #62545a; border-radius: 8px; background: #101014; color: #f8eee7; min-height: 43px; padding-inline: 8px; width: 100%; margin-top: 4px; }
-.foil-controls select { text-overflow: ellipsis; }
+.foil-selector label, .foil-controls > label, .foil-directory-filter label { display: block; color: #faeee2; font-weight: 650; font-size: .88rem; }
+.foil-selector select, .foil-controls input:not([type="range"]), .foil-directory-filter input { border: 1px solid #62545a; border-radius: 8px; background: #101014; color: #f8eee7; min-height: 44px; padding-inline: 8px; width: 100%; margin-top: 4px; }
+.foil-selector select { text-overflow: ellipsis; font: inherit; }
 .foil-primary-inputs { display: grid; gap: 5px; margin-top: 12px; }
 .foil-fine-controls { margin-top: 11px; border-top: 1px solid var(--lab-line); }
 .foil-fine-controls > summary { padding-block: 10px; }
 .foil-range { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 8px; font-size: .8rem; color: #dbcfc9; }
-.foil-range output { color: var(--lab-gold); font-variant-numeric: tabular-nums; }
+.foil-range > span { color: var(--lab-gold); font-variant-numeric: tabular-nums; }
 .foil-range input { grid-column: 1 / -1; width: 100%; accent-color: #dfb88a; margin: 0; min-height: 30px; }
 .foil-control-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-top: 13px; }
 .ms-foil-lab button:not(.cky-banner-element) { font-weight: 630; color: #fbede2; min-height: 42px; border: 1px solid #68545c; border-radius: 8px; background: #252026; padding: 5px 9px; cursor: pointer; line-height: 1.2; font-size: .82rem; }
@@ -81,7 +84,7 @@
 .foil-treatment-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; align-items: start; }
 .foil-treatment { min-width: 0; background: #18161b; border: 1px solid #453944; border-radius: 10px; padding: clamp(12px, 1.6vw, 17px); }
 .foil-treatment:target { outline: 2px solid var(--lab-focus); }
-.foil-treatment:has(details[open]) { grid-column: 1 / -1; border-color: #8c6976; }
+.foil-treatment:has(details[open]) { border-color: #8c6976; }
 .foil-treatment h3 { color: #f5eadf; font-size: clamp(.99rem, 1.8vw, 1.15rem); line-height: 1.26; overflow-wrap: anywhere; }
 .foil-treatment p { color: #dcd0d0; font-size: .87rem; line-height: 1.48; }
 .foil-treatment .foil-treatment-summary { margin-top: 6px; }
@@ -117,12 +120,13 @@
   .foil-controls > :is(label, select, p, details, .foil-control-actions, .foil-primary-inputs) { grid-column: 1 / -1; }
   .foil-primary-inputs { grid-template-columns: 1fr 1fr; column-gap: 12px; }
   .foil-treatment-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .foil-control-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 580px) {
   .foil-hero { display: block; }
   .foil-jump { padding: 4px 0 0; display: inline-block; }
   .foil-exhibition-top { display: block; padding-block: 11px; }
+  .foil-quick-controls { gap: 8px; padding-block: 8px; }
+  .foil-selector { flex-basis: 143px; }
   #foil-simulation { margin-top: 5px; }
   .foil-gallery-mode { padding-top: 8px; align-items: center; }
   #foil-card-size { display: block; max-width: 91px; }

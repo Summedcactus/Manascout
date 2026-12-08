@@ -2,7 +2,8 @@
 ((root) => {
   'use strict';
 
-  const route = '/foil-lab/';
+  const renderer = typeof module === 'object' && module.exports
+    ? require('./printing-presentation.js') : root.ManaScoutPrinting;
   const canonicalOrigin = 'https://manascout.co.uk';
   const uuidPattern = /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/;
   const tickMs = 1000 / 30;
@@ -18,9 +19,7 @@
       ? { id, invalid: false } : { id: fallback, invalid: true };
   }
 
-  function sharePath(id, fallback) {
-    return route + (id === fallback ? '' : '?' + new URLSearchParams({ preset: id }));
-  }
+  const sharePath = (id, fallback) => renderer.labPath(id, fallback);
 
   function motionPose(ms) {
     const angle = ms / 14000 * Math.PI * 2;
@@ -32,7 +31,8 @@
     if (!uuidPattern.test(example?.card?.id || '') || !renderer.available(example.card).includes(example.finish)) return false;
     const material = renderer.material(example.card, example.finish);
     if (material.profile !== example.profile || material.label !== example.label) return false;
-    if (!renderer.imageUrl(example.scan)) return false;
+    const scan = renderer.imageUrl(example.scan);
+    if (!scan || !new URL(scan).pathname.endsWith(`/${example.card.id}.jpg`)) return false;
     if (typeof example.url !== 'string' || !/^\/(?:card\/[a-z0-9-]+\/)?\?/.test(example.url)) return false;
     const target = new URL(example.url, canonicalOrigin);
     const query = target.searchParams;
@@ -58,7 +58,6 @@
     return;
   }
 
-  const renderer = root.ManaScoutPrinting;
   if (!renderer?.setLighting) return;
   const get = id => document.getElementById(id);
   const $ = suffix => get('foil-' + suffix);
@@ -72,6 +71,7 @@
   const blueprint = specimens.firstElementChild.cloneNode(true);
   blueprint.querySelector('[data-field="art"]').replaceChildren();
   const controls = inputs.map($);
+  const values = controls.map(input => get(`${input.id}-value`));
   const quickLight = $('quick-light');
   let selected = null;
   let hosts = [];
@@ -83,25 +83,30 @@
   let rendered = null;
   let frame = 0;
   let pose = empty();
+  let resumeFrom = pose;
+  let resumeAt = 0;
 
   function draw(running) {
     for (const host of hosts) renderer.setLighting(host, { ...pose, paused: !running });
   }
 
   function motionButton() {
-    $('play').disabled = reduced.matches;
-    $('play').textContent = playing ? 'Pause motion' : 'Resume motion';
+    const button = $('play');
+    button.disabled = reduced.matches;
+    button.textContent = playing ? 'Pause' : 'Resume';
+    button.setAttribute('aria-label', playing ? 'Pause motion' : 'Resume motion');
     $('motion-note').textContent = reduced.matches ? 'Reduced motion is on. The sliders remain available.' :
       playing ? 'The light sweeps across both cards. Adjust a slider to hold the comparison still.' : '';
   }
 
   function syncInputValues() {
-    const values = [...pose.view, ...pose.light];
+    const axes = [...pose.view, ...pose.light];
     controls.forEach((input, index) => {
-      input.value = Math.round(values[index] * 100);
-      get(`${input.id}-value`).value = input.value;
+      const display = String(Math.round(axes[index] * 100));
+      if (input.value !== display) input.value = display;
+      if (values[index].textContent !== display) values[index].textContent = display;
     });
-    quickLight.value = controls[2].value;
+    if (quickLight.value !== controls[2].value) quickLight.value = controls[2].value;
   }
 
   function canAnimate() {
@@ -118,7 +123,12 @@
     previous = now;
     if (rendered === null || now - rendered >= tickMs - 1) {
       rendered = now;
-      pose = motionPose(playTime);
+      const target = motionPose(playTime);
+      const progress = Math.min(1, (playTime - resumeAt) / 650);
+      const ease = progress * progress * (3 - 2 * progress);
+      const blend = (from, to) => to.map((value, i) => Math.round((from[i] + (value - from[i]) * ease) * 100) / 100);
+      pose = { view: blend(resumeFrom.view, target.view), light: blend(resumeFrom.light, target.light) };
+      syncInputValues();
       draw(true);
     }
     frame = root.requestAnimationFrame(animate);
@@ -252,11 +262,20 @@
 
   function restore() {
     const state = readPreset(location.search, presets, data.default);
-    if (!switchTo(state.id) && state.id !== data.default) {
+    const legacy = !location.search && !history.state?.foilDirectory && renderer.labPresetForAnchor(location.hash);
+    const requested = legacy || state.id;
+    if (!switchTo(requested) && requested !== data.default) {
       switchTo(data.default);
+      if (selected === data.default) {
+        history.replaceState(null, '', sharePath(selected, data.default));
+        stampRobots();
+      }
       status.textContent = 'The exact shared comparison is unavailable. Showing the default when available.';
     } else if (state.invalid) {
       status.textContent = 'This comparison link is unsupported. The default comparison is shown.';
+    } else if (legacy && legacy !== data.default) {
+      history.replaceState(null, '', sharePath(legacy, data.default) + location.hash);
+      stampRobots();
     }
   }
 
@@ -276,14 +295,18 @@
   quickLight.addEventListener('input', () => adjust(controls[2], quickLight.value));
   $('play').addEventListener('click', () => {
     playing = !playing;
-    if (!playing) syncInputValues();
+    if (playing) {
+      resumeFrom = pose;
+      resumeAt = playTime;
+    } else syncInputValues();
     motionButton();
     syncMotion();
   });
   $('reset').addEventListener('click', () => {
     playing = false;
     playTime = 0;
-    pose = empty();
+    resumeFrom = pose = empty();
+    resumeAt = 0;
     syncInputValues();
     motionButton();
     syncMotion();
@@ -292,7 +315,8 @@
   $('default').addEventListener('click', () => {
     playing = !reduced.matches;
     playTime = 0;
-    pose = empty();
+    resumeFrom = pose = empty();
+    resumeAt = 0;
     syncInputValues();
     motionButton();
     switchTo(data.default, true);
@@ -340,17 +364,40 @@
     });
   });
   document.querySelector('.foil-treatment-jumps').addEventListener('click', event => {
-    if (!event.target.closest('a') || !$('filter').value) return;
-    $('filter').value = '';
-    $('filter').dispatchEvent(new Event('input'));
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    const treatment = get(link.hash.slice(1));
+    if (!treatment) return;
+    event.preventDefault();
+    if ($('filter').value) {
+      $('filter').value = '';
+      $('filter').dispatchEvent(new Event('input'));
+    }
+    if (location.hash !== link.hash) history.pushState({ foilDirectory: true }, '', location.pathname + location.search + link.hash);
+    treatment.querySelector('summary').focus({ preventScroll: true });
+    treatment.scrollIntoView({ block: 'start' });
   });
 
   const outside = typeof IntersectionObserver === 'function' ? new IntersectionObserver(([entry]) => {
     showing = entry.isIntersecting;
     syncMotion();
   }, { threshold: .08 }) : null;
+  let visibilityFrame = 0;
+  function scheduleVisibility() {
+    if (outside || visibilityFrame || leaving || document.hidden) return;
+    visibilityFrame = root.requestAnimationFrame(() => {
+      visibilityFrame = 0;
+      const bounds = specimens.getBoundingClientRect();
+      showing = bounds.bottom > 0 && bounds.top < root.innerHeight;
+      syncMotion();
+    });
+  }
   if (outside) outside.observe(specimens);
-  // Older browsers without visibility observation still support both manual cards.
+  else {
+    root.addEventListener('scroll', scheduleVisibility, { passive: true });
+    root.addEventListener('resize', scheduleVisibility);
+    scheduleVisibility();
+  }
   function preferenceChanged() {
     playing = false;
     syncInputValues();
@@ -359,20 +406,27 @@
   }
   if (reduced.addEventListener) reduced.addEventListener('change', preferenceChanged);
   else reduced.addListener(preferenceChanged);
-  document.addEventListener('visibilitychange', syncMotion);
+  document.addEventListener('visibilitychange', () => {
+    scheduleVisibility();
+    syncMotion();
+  });
   root.addEventListener('pagehide', () => {
     leaving = true;
     outside?.disconnect();
+    if (visibilityFrame) root.cancelAnimationFrame(visibilityFrame);
+    visibilityFrame = 0;
     syncMotion();
   });
   root.addEventListener('pageshow', () => {
     leaving = false;
     outside?.observe(specimens);
+    scheduleVisibility();
     syncMotion();
   });
   root.addEventListener('popstate', restore);
   restore();
   if (selected) {
+    $('quick-controls').hidden = false;
     $('controls').hidden = false;
     $('control-jump').hidden = false;
     $('light-scrub').hidden = false;
