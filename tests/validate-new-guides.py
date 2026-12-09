@@ -8,6 +8,7 @@ import json
 import re
 import subprocess
 import sys
+from fragment_targets import has_fragment
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT = ['card/captain-jean-luc-picard/index.html', 'card/mr-spock-science-officer/index.html'] + [
@@ -82,7 +83,7 @@ def validate(relative):
                 dest /= 'index.html'
             assert dest.exists(), (relative, value)
             if dest == file and u.fragment:
-                assert u.fragment in page.ids, (relative, value)
+                assert has_fragment(u.fragment, page.tags), (relative, value)
     for attrs, code in re.findall(r'<script\b([^>]*)>(.*?)</script>', text, re.S):
         if 'application/ld+json' in attrs:
             assert json.loads(code)['@context'] == 'https://schema.org'

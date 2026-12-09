@@ -247,7 +247,7 @@ def audit(browser, width, base, artwork, screenshots):
         no_overflow(page, width)
         page.goto(base + "/card/sol-ring/")
         expect(page.get_by_role("heading", name="First Printing", exact=True)).to_be_visible()
-        expect(page.locator(".guide-collector-module")).to_contain_text("Mark Tedin")
+        expect(page.locator('[data-intent-module="first-printing"]')).to_contain_text("Mark Tedin")
         expect(page.locator(".guide-static-art .ms-physical")).to_have_attribute("data-surface", "nonfoil")
         if width == 390:
             screenshot(page.locator(".guide-overview"), screenshots, "sol-ring-390.png")

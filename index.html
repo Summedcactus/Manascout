@@ -69,7 +69,7 @@
 
   <meta
     name="twitter:card"
-    content="summary"
+    content="summary_large_image"
   >
 
   <meta
@@ -83,7 +83,7 @@
   >
 
   <link rel="stylesheet" href="/assets/css/style.css?v=6c774d448d262f92">
-  <link rel="stylesheet" href="/assets/css/home.css?v=4417abdae627ed94">
+  <link rel="stylesheet" href="/assets/css/home.css?v=1e5c6991f1e09795">
 
   <!-- Structured data -->
   <script type="application/ld+json">
@@ -157,6 +157,13 @@
 
 
   <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=67027434d352d0b2">
+
+  <meta property="og:image" content="https://manascout.co.uk/assets/img/manascout-share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ManaScout – MTG printing and foil comparisons">
+  <meta name="twitter:image" content="https://manascout.co.uk/assets/img/manascout-share.png">
+  <meta name="twitter:image:alt" content="ManaScout – MTG printing and foil comparisons">
 </head>
 
 <body class="ms-home">
@@ -204,10 +211,9 @@
       </h1>
 
       <p class="hero-copy">
-        Discover Magic: The Gathering cards and compare
-        their printings, artwork, collector numbers,
-        foil treatments and available prices.
-        Find the exact version that belongs in your collection.
+        Search by Magic card name to compare editions, artwork, finishes and
+        reference prices. To identify your own copy, match the set and collector
+        number first, then check the art and finish.
       </p>
 
       <!-- Keep these IDs for app.js -->
@@ -267,6 +273,8 @@
           </div>
         </a>
       </aside>
+      <p class="home-start-links"><a href="/card/">Browse the collector guides</a> ·
+        <a href="/original-mtg-printings/">Identify an original printing</a></p>
 
       <!-- Popular searches -->
 
@@ -325,6 +333,7 @@
       id="card-details-section"
       class="results"
       aria-live="polite"
+      hidden
     >
 
       <div
@@ -341,6 +350,7 @@
     <section
       class="printings-section"
       aria-labelledby="printings-heading"
+      hidden
     >
 
       <div class="section-heading">
@@ -665,7 +675,7 @@
               <div class="weekly-card-float">
                 <div class="weekly-card-shell ms-physical-shell" id="weekly-card-shell">
                   <div class="weekly-card-face ms-physical-face">
-                    <div class="weekly-card-placeholder" id="card-week-placeholder"><small>SMAUG THE MAGNIFICENT · HOB #249<br>Artwork unavailable. The exact printing link is below.</small></div>
+                    <div class="weekly-card-placeholder" id="card-week-placeholder"><small>SMAUG THE MAGNIFICENT · HOB #249</small><small id="card-week-art-status" role="status"></small></div>
                     <img id="card-week-image" class="weekly-card-image" src="https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205" alt="Smaug the Magnificent, The Hobbit HOB #249, Gleaming Gold Foil illustrated by Ted Nasmith" loading="lazy" decoding="async" width="488" height="680">
                     <div class="ms-physical-reflection" aria-hidden="true"></div>
                     <div class="ms-physical-edge" aria-hidden="true"></div>
@@ -1124,8 +1134,8 @@
   <script src="/assets/js/search-intent.js?v=phase9"></script>
   <script src="/assets/js/scryfall-client.js?v=stability2"></script>
   <script src="/assets/js/url-state.js?v=stability2&amp;inspection=bcece51df117be4b&amp;quality=34b6b08a2fcbadef"></script>
-  <script src="/assets/js/app.js?v=4293db204b7f2749"></script>
-  <script src="/assets/js/scoutboard.js?v=28131a09ec3ceae3"></script>
+  <script src="/assets/js/app.js?v=1fb2a56b25cbcdc7"></script>
+  <script src="/assets/js/scoutboard.js?v=6587b0d4051cdf3f"></script>
 
 </body>
 

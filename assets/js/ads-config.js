@@ -2,6 +2,6 @@
 window.ManaScoutAdsConfig = Object.freeze({
   enabled: false,
   provider: "infolinks",
-  approvalStatus: "pending",
+  approvalStatus: "declined",
   infolinks: Object.freeze({ pid: 3450074, wsid: 0 })
 });

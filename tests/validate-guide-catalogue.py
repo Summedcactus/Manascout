@@ -8,6 +8,7 @@ import json
 import re
 import unittest
 import xml.etree.ElementTree as ET
+from fragment_targets import has_fragment
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://manascout.co.uk'
@@ -180,7 +181,7 @@ def audit():
                 assert target.exists(), (relative, 'Broken local link', value)
                 if parsed.fragment:
                     dest = page if target.resolve() == file.resolve() else Page(target.read_text())
-                    assert unquote(parsed.fragment) in dest.ids, (relative, 'Missing fragment', value)
+                    assert has_fragment(parsed.fragment, dest.tags), (relative, 'Missing fragment', value)
         nodes = json_nodes(text)
         types = [n.get('@type') for n in nodes]
         reasons = []

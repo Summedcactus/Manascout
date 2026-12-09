@@ -142,7 +142,7 @@ Phase 1 implementation is committed on DEVELOPMENT; publication remains manual. 
 - [x] T13 Add explicitly supported text/CSV deck import and export alongside existing JSON recovery. Preview matches; preserve set/number/finish where supplied; flag ambiguity. Never silently substitute an edition or overwrite an existing deck.
 - [x] T14 Provide useful sharing of selected printings/comparisons. Decide separately whether public deck storage is justified; do not imply browser-local decks are already publicly shareable.
 - [x] T15 Growth Prompt 2 adds the Support page and owner’s public Ko-fi link. ManaScout remains free. Ko-fi handles any payment externally.
-- [ ] T16 CookieYes and the updated Privacy Policy are ready to go live with Growth Prompt 2. Infolinks is consent-gated and serving remains disabled pending approval. AdSense is not serving. See [monetisation setup](monetisation-setup.md).
+- [ ] T16 CookieYes and the updated Privacy Policy are ready to go live with Growth Prompt 2. Infolinks declined the application and serving remains disabled. Its adapter remains consent-gated. AdSense is not serving. See [monetisation setup](monetisation-setup.md).
 - [ ] T17 Prepare a truthful sponsor offering with actual audience metrics when available, a single labelled placement and written boundaries on editorial independence. Do not contact prospects without authorization.
 - [ ] T18 Record approved partner terms and verify actual tracking before reporting retailer income. Preserve the owner's vendor preferences.
 

@@ -1,0 +1,3604 @@
+{
+  "property": "https://manascout.co.uk/",
+  "source": "Google Search Console Search Analytics through Windsor, finalized rows",
+  "retrieved": "2026-12-09",
+  "latest_finalized_date": "2026-12-07",
+  "page_and_query_window": [
+    "2026-11-28",
+    "2026-12-07"
+  ],
+  "previous_window": [
+    "2026-11-19",
+    "2026-11-27"
+  ],
+  "historical_owner_baseline": {
+    "date_range": [
+      "2026-11-10",
+      "2026-12-06"
+    ],
+    "web": {
+      "impressions": 6374,
+      "clicks": 59,
+      "reported_position": 9.08
+    },
+    "image": {
+      "impressions": 239,
+      "clicks": 0,
+      "reported_position": 44.21
+    },
+    "named_queries": {
+      "count": 373,
+      "impressions": 1101,
+      "clicks": 2
+    },
+    "weeks": [
+      {
+        "from": "2026-11-16",
+        "to": "2026-11-22",
+        "web": [
+          1185,
+          11,
+          9.26
+        ],
+        "us_web": [
+          487,
+          6,
+          6.71
+        ]
+      },
+      {
+        "from": "2026-11-23",
+        "to": "2026-11-29",
+        "web": [
+          2019,
+          21,
+          9.13
+        ],
+        "us_web": [
+          777,
+          5,
+          6.99
+        ]
+      },
+      {
+        "from": "2026-11-30",
+        "to": "2026-12-06",
+        "web": [
+          2585,
+          18,
+          8.7
+        ],
+        "us_web": [
+          986,
+          4,
+          5.79
+        ]
+      }
+    ],
+    "dimensions_order": [
+      "impressions",
+      "clicks",
+      "position"
+    ]
+  },
+  "daily": [
+    {
+      "date": "2026-11-28",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 21.6
+    },
+    {
+      "date": "2026-11-28",
+      "search_type": "web",
+      "clicks": 4,
+      "impressions": 376,
+      "position": 10.5186
+    },
+    {
+      "date": "2026-11-29",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 39.1
+    },
+    {
+      "date": "2026-11-29",
+      "search_type": "web",
+      "clicks": 3,
+      "impressions": 349,
+      "position": 10.0659
+    },
+    {
+      "date": "2026-11-30",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 55.6667
+    },
+    {
+      "date": "2026-11-30",
+      "search_type": "web",
+      "clicks": 2,
+      "impressions": 360,
+      "position": 7.9444
+    },
+    {
+      "date": "2026-12-01",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 47.7143
+    },
+    {
+      "date": "2026-12-01",
+      "search_type": "web",
+      "clicks": 1,
+      "impressions": 313,
+      "position": 9.3099
+    },
+    {
+      "date": "2026-12-02",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 41.75
+    },
+    {
+      "date": "2026-12-02",
+      "search_type": "web",
+      "clicks": 2,
+      "impressions": 410,
+      "position": 9.4634
+    },
+    {
+      "date": "2026-12-03",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 28.3333
+    },
+    {
+      "date": "2026-12-03",
+      "search_type": "web",
+      "clicks": 2,
+      "impressions": 357,
+      "position": 7.6106
+    },
+    {
+      "date": "2026-12-04",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 28.75
+    },
+    {
+      "date": "2026-12-04",
+      "search_type": "web",
+      "clicks": 3,
+      "impressions": 384,
+      "position": 8.0547
+    },
+    {
+      "date": "2026-12-05",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 24
+    },
+    {
+      "date": "2026-12-05",
+      "search_type": "web",
+      "clicks": 6,
+      "impressions": 387,
+      "position": 9.1421
+    },
+    {
+      "date": "2026-12-06",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 17
+    },
+    {
+      "date": "2026-12-06",
+      "search_type": "web",
+      "clicks": 2,
+      "impressions": 374,
+      "position": 9.3155
+    },
+    {
+      "date": "2026-12-07",
+      "search_type": "image",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 54.3333
+    },
+    {
+      "date": "2026-12-07",
+      "search_type": "web",
+      "clicks": 2,
+      "impressions": 362,
+      "position": 9.9558
+    }
+  ],
+  "previous_web_daily": [
+    {
+      "date": "2026-11-19",
+      "clicks": 1,
+      "impressions": 157,
+      "position": 8.4586
+    },
+    {
+      "date": "2026-11-20",
+      "clicks": 2,
+      "impressions": 167,
+      "position": 9.9042
+    },
+    {
+      "date": "2026-11-21",
+      "clicks": 1,
+      "impressions": 190,
+      "position": 7.9632
+    },
+    {
+      "date": "2026-11-22",
+      "clicks": 3,
+      "impressions": 215,
+      "position": 9.0744
+    },
+    {
+      "date": "2026-11-23",
+      "clicks": 7,
+      "impressions": 242,
+      "position": 8.2934
+    },
+    {
+      "date": "2026-11-24",
+      "clicks": 2,
+      "impressions": 253,
+      "position": 8.9249
+    },
+    {
+      "date": "2026-11-25",
+      "clicks": 2,
+      "impressions": 241,
+      "position": 7.2365
+    },
+    {
+      "date": "2026-11-26",
+      "clicks": 1,
+      "impressions": 291,
+      "position": 8.8282
+    },
+    {
+      "date": "2026-11-27",
+      "clicks": 2,
+      "impressions": 267,
+      "position": 8.9176
+    }
+  ],
+  "previous_web_pages": [
+    {
+      "page": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "clicks": 2,
+      "impressions": 25,
+      "position": 9.92
+    },
+    {
+      "page": "https://manascout.co.uk/card/fierce-guardianship/",
+      "clicks": 2,
+      "impressions": 10,
+      "position": 3.8
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "clicks": 2,
+      "impressions": 48,
+      "position": 10.8125
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "clicks": 2,
+      "impressions": 99,
+      "position": 5.7273
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "clicks": 2,
+      "impressions": 355,
+      "position": 8.1352
+    },
+    {
+      "page": "https://manascout.co.uk/",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 15.3846
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "clicks": 1,
+      "impressions": 71,
+      "position": 5.8451
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "clicks": 1,
+      "impressions": 19,
+      "position": 7.0526
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 5.7222
+    },
+    {
+      "page": "https://manascout.co.uk/card/cavern-of-souls/",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "clicks": 1,
+      "impressions": 40,
+      "position": 6.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/lightning-greaves/",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 7.625
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "clicks": 1,
+      "impressions": 56,
+      "position": 8.6429
+    },
+    {
+      "page": "https://manascout.co.uk/card/skullclamp/",
+      "clicks": 1,
+      "impressions": 30,
+      "position": 8.2667
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "clicks": 1,
+      "impressions": 149,
+      "position": 9.1141
+    },
+    {
+      "page": "https://manascout.co.uk/card/vampiric-tutor/",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 17.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 27.6875
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/birds-of-paradise/",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 6.6522
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 176,
+      "position": 14.0511
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 12.3902
+    },
+    {
+      "page": "https://manascout.co.uk/card/chrome-mox/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/command-tower/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 1.1667
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 9.08
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 6.1951
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 0,
+      "impressions": 93,
+      "position": 5.8817
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-consultation/",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 13.4615
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 6.8065
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 4.3636
+    },
+    {
+      "page": "https://manascout.co.uk/card/doubling-season/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 6.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/enlightened-tutor/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 5.1
+    },
+    {
+      "page": "https://manascout.co.uk/card/esper-sentinel/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 6.4444
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/gaeas-cradle/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/grim-monolith/",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 7.1333
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 14.9231
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 6.2381
+    },
+    {
+      "page": "https://manascout.co.uk/card/lightning-bolt/",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 7.1538
+    },
+    {
+      "page": "https://manascout.co.uk/card/living-death/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 7.5556
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 9.1944
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "clicks": 0,
+      "impressions": 45,
+      "position": 6.5556
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-drain/",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 8.1765
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "clicks": 0,
+      "impressions": 19,
+      "position": 6.2632
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 7.16
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 10.8889
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystic-sanctuary/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 5.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystical-tutor/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 6.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/necropotence/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 3.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/orcish-bowmasters/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 7.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 6.875
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 7.6522
+    },
+    {
+      "page": "https://manascout.co.uk/card/smothering-tithe/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 6.7273
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 0,
+      "impressions": 130,
+      "position": 6.7615
+    },
+    {
+      "page": "https://manascout.co.uk/card/swan-song/",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 6.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 5.2174
+    },
+    {
+      "page": "https://manascout.co.uk/card/teferis-protection/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-great-henge/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-theorist-jace-beleren/",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 12.7692
+    },
+    {
+      "page": "https://manascout.co.uk/card/thoughtseize/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 3.7273
+    },
+    {
+      "page": "https://manascout.co.uk/card/urzas-saga/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 7.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/worldly-tutor/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 44.4167
+    },
+    {
+      "page": "https://manascout.co.uk/deck/?card=Dark+Ritual&printing=7cc0cfe1-7f13-4b1b-9a37-33ef457d3c62&finish=foil&guide=%2Fcard%2Fdark-ritual%2F",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    }
+  ],
+  "pages": [
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "clicks": 4,
+      "impressions": 98,
+      "position": 8.1939
+    },
+    {
+      "page": "https://manascout.co.uk/",
+      "clicks": 3,
+      "impressions": 26,
+      "position": 20.1154
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 3,
+      "impressions": 260,
+      "position": 6.45
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 2,
+      "impressions": 324,
+      "position": 4.8519
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "clicks": 1,
+      "impressions": 64,
+      "position": 28.3125
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "clicks": 1,
+      "impressions": 38,
+      "position": 12.9737
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "clicks": 1,
+      "impressions": 91,
+      "position": 6.6923
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "clicks": 1,
+      "impressions": 29,
+      "position": 15.4828
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "clicks": 1,
+      "impressions": 61,
+      "position": 10.6721
+    },
+    {
+      "page": "https://manascout.co.uk/card/enlightened-tutor/",
+      "clicks": 1,
+      "impressions": 15,
+      "position": 12.9333
+    },
+    {
+      "page": "https://manascout.co.uk/card/fierce-guardianship/",
+      "clicks": 1,
+      "impressions": 19,
+      "position": 6.5789
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "clicks": 1,
+      "impressions": 102,
+      "position": 6.8824
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "clicks": 1,
+      "impressions": 37,
+      "position": 10.7838
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "clicks": 1,
+      "impressions": 75,
+      "position": 8.7867
+    },
+    {
+      "page": "https://manascout.co.uk/card/reanimate/",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 6.8571
+    },
+    {
+      "page": "https://manascout.co.uk/card/skullclamp/",
+      "clicks": 1,
+      "impressions": 37,
+      "position": 5.6216
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "clicks": 1,
+      "impressions": 471,
+      "position": 8.5478
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "clicks": 1,
+      "impressions": 30,
+      "position": 23.9333
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "clicks": 1,
+      "impressions": 75,
+      "position": 11.0267
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 14.15
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "clicks": 0,
+      "impressions": 101,
+      "position": 6.0891
+    },
+    {
+      "page": "https://manascout.co.uk/card/birds-of-paradise/",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 6.2069
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 275,
+      "position": 11.8364
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 11.1034
+    },
+    {
+      "page": "https://manascout.co.uk/card/cavern-of-souls/",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 5.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/chrome-mox/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/command-tower/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 4.0909
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 8.3235
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-consultation/",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 7.0625
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "clicks": 0,
+      "impressions": 44,
+      "position": 10.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 8.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/doubling-season/",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 5.35
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "clicks": 0,
+      "impressions": 74,
+      "position": 10.7838
+    },
+    {
+      "page": "https://manascout.co.uk/card/esper-sentinel/",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 8.8333
+    },
+    {
+      "page": "https://manascout.co.uk/card/gaeas-cradle/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 4.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/grim-monolith/",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 13.8065
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 10.4783
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "clicks": 0,
+      "impressions": 69,
+      "position": 7.1739
+    },
+    {
+      "page": "https://manascout.co.uk/card/lightning-bolt/",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 9.8529
+    },
+    {
+      "page": "https://manascout.co.uk/card/lightning-greaves/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/living-death/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 17.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-drain/",
+      "clicks": 0,
+      "impressions": 38,
+      "position": 9.2632
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 10.0857
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "clicks": 0,
+      "impressions": 61,
+      "position": 11.5082
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "clicks": 0,
+      "impressions": 62,
+      "position": 8.3226
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 8.7778
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystic-remora/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystic-sanctuary/",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 20.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystical-tutor/",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 5.1622
+    },
+    {
+      "page": "https://manascout.co.uk/card/necropotence/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 3.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/orcish-bowmasters/",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 9.8889
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "clicks": 0,
+      "impressions": 140,
+      "position": 5.1
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 8.1429
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 7.3871
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "clicks": 0,
+      "impressions": 235,
+      "position": 9.6596
+    },
+    {
+      "page": "https://manascout.co.uk/card/smothering-tithe/",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 7.8
+    },
+    {
+      "page": "https://manascout.co.uk/card/swan-song/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 9.1667
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "clicks": 0,
+      "impressions": 47,
+      "position": 9.4255
+    },
+    {
+      "page": "https://manascout.co.uk/card/teferis-protection/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-great-henge/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-theorist-jace-beleren/",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 12.65
+    },
+    {
+      "page": "https://manascout.co.uk/card/thoughtseize/",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 6.5294
+    },
+    {
+      "page": "https://manascout.co.uk/card/traveling-chocobo/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/urzas-saga/",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 14
+    },
+    {
+      "page": "https://manascout.co.uk/card/vampiric-tutor/",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 5.2273
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 17.9048
+    }
+  ],
+  "devices": [
+    {
+      "device": "MOBILE",
+      "clicks": 17,
+      "impressions": 2374,
+      "position": 9.8606
+    },
+    {
+      "device": "DESKTOP",
+      "clicks": 10,
+      "impressions": 1279,
+      "position": 7.8358
+    },
+    {
+      "device": "TABLET",
+      "clicks": 0,
+      "impressions": 19,
+      "position": 6.6842
+    }
+  ],
+  "countries": [
+    {
+      "country": "United Kingdom",
+      "clicks": 5,
+      "impressions": 570,
+      "position": 12.3193
+    },
+    {
+      "country": "United States",
+      "clicks": 5,
+      "impressions": 1381,
+      "position": 6.1021
+    },
+    {
+      "country": "Poland",
+      "clicks": 3,
+      "impressions": 26,
+      "position": 5.8462
+    },
+    {
+      "country": "Brazil",
+      "clicks": 2,
+      "impressions": 124,
+      "position": 18.5
+    },
+    {
+      "country": "Germany",
+      "clicks": 2,
+      "impressions": 87,
+      "position": 6.5862
+    },
+    {
+      "country": "Canada",
+      "clicks": 1,
+      "impressions": 184,
+      "position": 5.8804
+    },
+    {
+      "country": "China",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 7
+    },
+    {
+      "country": "Indonesia",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 6.4118
+    },
+    {
+      "country": "Ireland",
+      "clicks": 1,
+      "impressions": 22,
+      "position": 10.2273
+    },
+    {
+      "country": "Italy",
+      "clicks": 1,
+      "impressions": 104,
+      "position": 6.8558
+    },
+    {
+      "country": "Netherlands",
+      "clicks": 1,
+      "impressions": 65,
+      "position": 5.7231
+    },
+    {
+      "country": "Philippines",
+      "clicks": 1,
+      "impressions": 63,
+      "position": 8.3333
+    },
+    {
+      "country": "Qatar",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 14.6667
+    },
+    {
+      "country": "Singapore",
+      "clicks": 1,
+      "impressions": 41,
+      "position": 6.0976
+    },
+    {
+      "country": "Ukraine",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 13.3333
+    },
+    {
+      "country": "United Arab Emirates",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 24.1667
+    },
+    {
+      "country": "Argentina",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 22.931
+    },
+    {
+      "country": "Australia",
+      "clicks": 0,
+      "impressions": 100,
+      "position": 6.64
+    },
+    {
+      "country": "Austria",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 5.875
+    },
+    {
+      "country": "Azerbaijan",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 31.6667
+    },
+    {
+      "country": "Burundi",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "country": "Belgium",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 6.4815
+    },
+    {
+      "country": "Benin",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 39
+    },
+    {
+      "country": "Bangladesh",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 26.8
+    },
+    {
+      "country": "Bulgaria",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.5
+    },
+    {
+      "country": "Bahrain",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 18
+    },
+    {
+      "country": "Belarus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 33
+    },
+    {
+      "country": "Bolivia",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 4.3333
+    },
+    {
+      "country": "Botswana",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 17
+    },
+    {
+      "country": "Switzerland",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 6.0556
+    },
+    {
+      "country": "Chile",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 12.1429
+    },
+    {
+      "country": "DR Congo",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.75
+    },
+    {
+      "country": "Congo Republic",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 32
+    },
+    {
+      "country": "Colombia",
+      "clicks": 0,
+      "impressions": 13,
+      "position": 25.8462
+    },
+    {
+      "country": "Costa Rica",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 6.5
+    },
+    {
+      "country": "Cyprus",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.3333
+    },
+    {
+      "country": "Czech Republic",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 5.5714
+    },
+    {
+      "country": "Denmark",
+      "clicks": 0,
+      "impressions": 46,
+      "position": 6.1522
+    },
+    {
+      "country": "Dominican Republic",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 6
+    },
+    {
+      "country": "Algeria",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 30.6667
+    },
+    {
+      "country": "Ecuador",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 10
+    },
+    {
+      "country": "Egypt",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 28.5
+    },
+    {
+      "country": "Spain",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 7.6667
+    },
+    {
+      "country": "Estonia",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "country": "Ethiopia",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 17.5
+    },
+    {
+      "country": "Finland",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 6.8
+    },
+    {
+      "country": "France",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 10.7931
+    },
+    {
+      "country": "Guernsey",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "country": "Gibraltar",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "country": "Gambia",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "country": "Greece",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 7.3333
+    },
+    {
+      "country": "Guam",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6
+    },
+    {
+      "country": "Hong Kong",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 5.5882
+    },
+    {
+      "country": "Croatia",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8.6667
+    },
+    {
+      "country": "Hungary",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8.3333
+    },
+    {
+      "country": "Isle of Man",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "country": "India",
+      "clicks": 0,
+      "impressions": 28,
+      "position": 22.8571
+    },
+    {
+      "country": "Iran",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "country": "Iceland",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 7.5
+    },
+    {
+      "country": "Israel",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 16.25
+    },
+    {
+      "country": "Jordan",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 7.1
+    },
+    {
+      "country": "Japan",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 5.75
+    },
+    {
+      "country": "Kazakhstan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "country": "Kenya",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 35.4
+    },
+    {
+      "country": "Cambodia",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 30
+    },
+    {
+      "country": "South Korea",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 5
+    },
+    {
+      "country": "Kuwait",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 27.75
+    },
+    {
+      "country": "St. Lucia",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "country": "Lithuania",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5.6667
+    },
+    {
+      "country": "Luxembourg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9.5
+    },
+    {
+      "country": "Latvia",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 5
+    },
+    {
+      "country": "Morocco",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 31
+    },
+    {
+      "country": "Mexico",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 21.2609
+    },
+    {
+      "country": "Malta",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "country": "Myanmar",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "country": "Malaysia",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 10.2667
+    },
+    {
+      "country": "Namibia",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 14
+    },
+    {
+      "country": "Nigeria",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "country": "Norway",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 5.3333
+    },
+    {
+      "country": "Nepal",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 15.6667
+    },
+    {
+      "country": "New Zealand",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 5.2963
+    },
+    {
+      "country": "Oman",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 32.5
+    },
+    {
+      "country": "Pakistan",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 25.7692
+    },
+    {
+      "country": "Panama",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 46
+    },
+    {
+      "country": "Peru",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 19.6
+    },
+    {
+      "country": "Puerto Rico",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 5.3333
+    },
+    {
+      "country": "Portugal",
+      "clicks": 0,
+      "impressions": 32,
+      "position": 5.75
+    },
+    {
+      "country": "Paraguay",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 43.2
+    },
+    {
+      "country": "Romania",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 5.5714
+    },
+    {
+      "country": "Russia",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 12.4167
+    },
+    {
+      "country": "Saudi Arabia",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 21.5556
+    },
+    {
+      "country": "Sierra Leone",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 51
+    },
+    {
+      "country": "Serbia",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10
+    },
+    {
+      "country": "Slovakia",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "country": "Slovenia",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 4.4
+    },
+    {
+      "country": "Sweden",
+      "clicks": 0,
+      "impressions": 42,
+      "position": 5.5952
+    },
+    {
+      "country": "Togo",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "country": "Thailand",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 5.5455
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "country": "Tunisia",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 27.3333
+    },
+    {
+      "country": "Türkiye",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 6.3333
+    },
+    {
+      "country": "Taiwan",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 7.8571
+    },
+    {
+      "country": "Tanzania",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 24
+    },
+    {
+      "country": "Uganda",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 34
+    },
+    {
+      "country": "Uruguay",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "country": "Uzbekistan",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "country": "Venezuela",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 24.625
+    },
+    {
+      "country": "Vietnam",
+      "clicks": 0,
+      "impressions": 18,
+      "position": 18.6111
+    },
+    {
+      "country": "South Africa",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 19.9333
+    },
+    {
+      "country": "Zimbabwe",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 94
+    }
+  ],
+  "queries": [
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "etched foil lotus petal",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 10.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring first print",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 4.4545
+    },
+    {
+      "page": "https://manascout.co.uk/",
+      "query": "buy mana",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 73.25
+    },
+    {
+      "page": "https://manascout.co.uk/",
+      "query": "scryfall alternative uk",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 4.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "alhammarret's archive",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 67
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "imprint mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "imprint spell mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 59
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "magic the gathering prints",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 46
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "mana crypt original printing",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 34.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "mtg imprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 55
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "mtg imprint cards",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 55
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "mtg prints",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 38
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "query": "mtgprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 43.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb mtg",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 55.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "query": "ancient tomb scryfall",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "query": "arcane signet first printing",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 4.8333
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "query": "arcane signet printings",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "query": "arcane signet prints",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "query": "when was arcane signet first printed",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 3.2857
+    },
+    {
+      "page": "https://manascout.co.uk/card/birds-of-paradise/",
+      "query": "why is birds of paradise so expensive mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus",
+      "clicks": 0,
+      "impressions": 51,
+      "position": 20.8627
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus cards",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 19
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus documents",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus first edition",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus illustrator",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 19.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic card",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 11.1429
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 17.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering card",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus max numbers",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 15.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg alpha",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 39
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg original",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus original",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 14
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus release date",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus reprint",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus trading card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus white border",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black.lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "first edition black lotus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering black lotus",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 26.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering cards black lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "mtg black lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "mtg black lotus beta",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when did black lotus come out",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when was black lotus printed",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector mtg serialized",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector mtg serialized price",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector serialized",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 12.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "bloodline recollector serialized price",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "query": "mtg card uuid",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "query": "brainstorm japanese art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 26
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "query": "brainstorm magic card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 41
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "query": "brainstorm mtg art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "query": "captain james t kirk mtg signed",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "capt jean luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 46
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "captain jean luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 47
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "jean luc picard",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 32.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "query": "jean-luc picard",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 18
+    },
+    {
+      "page": "https://manascout.co.uk/card/command-tower/",
+      "query": "command tower",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "query": "cyclonic rift",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 33
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "query": "dark ritual printings",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 11.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "query": "original dark ritual mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can deflecting swat counter a board wipe",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 3.6364
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can you deflecting swat teferi's protection",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat counterspell",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat rulings",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "does deflecting swat work on board wipes",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "mtg deflecting swat",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 17
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-consultation/",
+      "query": "demonic consultation",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-consultation/",
+      "query": "demonic consultation mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "query": "demonic tutor",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 34
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "query": "demonic tutor art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "query": "demonic tutor arts",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 27
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "query": "what about reprints",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "query": "dockside extortionist",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 9.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "query": "dockside extortionist mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "query": "dockside mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 45
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov movie poster",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 9.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "edgar markov release date",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "extension",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "mtg markov",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "query": "when did edgar markov come out",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/enlightened-tutor/",
+      "query": "enlightened tutor",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/esper-sentinel/",
+      "query": "esper sentinel printings",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/esper-sentinel/",
+      "query": "esper sentinel reprint",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 9.4
+    },
+    {
+      "page": "https://manascout.co.uk/card/fierce-guardianship/",
+      "query": "ina wong mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "force of will art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "query": "which release",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/grim-monolith/",
+      "query": "grim monolith",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 53
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "query": "jace the mind sculptor",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 23.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "query": "jace the mind sculptor art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "query": "jace the mind sculptor foil",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "query": "jayce mind sculptor",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "jeweled lotus",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "jewelled lotus",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "query": "mtg jeweled lotus",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "lotus petal",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 35
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "lotus petal etched foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "query": "lotus petal foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "query": "mana crypt",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "query": "mana crypt book promo",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "query": "mana crypt original printing",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "query": "neon mana crypt",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-drain/",
+      "query": "mana drain",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 10.8
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-drain/",
+      "query": "mana drain mtg",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "query": "mana vault",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "query": "mana vault mtg fallout",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "query": "mtg mana vault",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 58
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "query": "mox diamond foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "query": "mox diamond price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 13
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "query": "mox diamond reprint",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 7.8571
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "query": "mox opal mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 45
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "query": "mr spock science officer mtg foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "query": "mr spock science officer mtg signed",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 8.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "query": "mtg spock signed card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "query": "spock signed mtg card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/necropotence/",
+      "query": "necropotence art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "query": "magic the gathering path to exile",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 32
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "query": "path of exile mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 40
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "query": "path to exile full art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "query": "path to exile magic",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "query": "path to exile mtg full art",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "cuál es la más reciente",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "final fantasy reprint mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "rhystic study art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "rhystic study mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "rhystic study reprint",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "terese nielsen",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "when did rhystic study come out",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "which art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "query": "will rhystic study be banned in commander",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "query": "mtg sensei's divining top",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "query": "sensei divining top",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "query": "sensei divining top mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "query": "sensei's divining top",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "query": "sensei's divining top mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "query": "sheoldred reprint",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 14.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "query": "sheoldred the apocalypse reprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "query": "what packs is it in",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "gleaming gold smaug the magnificent",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "gleaming gold smaug the magnificent price",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 8.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "gold smaug card mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "gold smaug mtg",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 23.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "golden smaug card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "golden smaug mtg card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "golden smaug mtg price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "golden smaug the magnificent",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many gleaming gold smaug cards are there",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many gold smaug cards have been found",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many golden smaug cards are there",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 9.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many smaug the magnificent are there",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many smaug the magnificent cards are there",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 10.1667
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many smaug the magnificent cards have been found",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "how many smaug the magnificent were made",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "mtg gleaming gold smaug",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "mtg gold smaug",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 16
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "mtg smaug the magnificent gold",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug gold",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug gold card",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug gold mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug serialized mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent (gleaming gold)",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent full art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent gleaming gold",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent gold card",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent headliner price",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 16.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent mtg gold",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent mtg gold foil",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 9.8333
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent mtg gold foil how many",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent mtg serialized",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "smaug the magnificent serialized",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "query": "yes",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/smothering-tithe/",
+      "query": "smothering tithe",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 19
+    },
+    {
+      "page": "https://manascout.co.uk/card/smothering-tithe/",
+      "query": "smothering tithe mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 7.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "all sol ring arts",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "all sol ring printings",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "first sol ring",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 11.3
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "first sol ring print",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "original sol ring",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring original",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring printings",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring prints",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "when did sol ring come out",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "when was sol ring first printed",
+      "clicks": 0,
+      "impressions": 15,
+      "position": 4.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "which printing is this",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "query": "swords of plowshares",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 43
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "query": "swords to plowshares original art",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "2023 mtg lord of the rings the one ring",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "can you show them to me",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how are they different",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how do you get it",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many of the one ring cards were printed",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many one ring cards are there",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 9.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many the one ring cards are there",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 6.4
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "is there only one",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "lord of the rings the one ring mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic card the one ring",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "mtg the one ring",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 22
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring card",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 15.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring magic card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 24
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring magic the gathering",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 38
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring mtg card",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring poster mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "serialized?",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 23
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring (v.5)",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring alternate art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring card",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring collector's edition",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring extended art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring foil mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring full art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring id",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 8.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring magic card",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 18
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring magic the gathering card",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring markings",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 41.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg foil",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg full art",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring price",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 52
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring price mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring reprint",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring silver foil",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "what set is the one ring in mtg",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "what’s it look like",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "when was is produced",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-theorist-jace-beleren/",
+      "query": "jace beleren",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/thoughtseize/",
+      "query": "mtg best black cards",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/urzas-saga/",
+      "query": "urza's saga textless",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/vampiric-tutor/",
+      "query": "la version la plus recente",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "query": "build a magic deck",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 65
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "query": "constructed deck",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 46
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "query": "deckstudio",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/",
+      "query": "foil types",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 39
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/",
+      "query": "mtg foils",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 48
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "first edition magic cards",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "first edition magic the gathering",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "first printing scryfall",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "magic: the gathering original cards",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 27
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "mtg first edition",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "original magic the gathering",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "query": "scryfall original printing",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8.5
+    }
+  ],
+  "images": [
+    {
+      "page": "https://manascout.co.uk/card/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 40
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 136
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 66.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 13
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 34
+    },
+    {
+      "page": "https://manascout.co.uk/card/doubling-season/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 45
+    },
+    {
+      "page": "https://manascout.co.uk/card/hit-it/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 18
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 94
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 46
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 45
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 30.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/urzas-saga/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/vampiric-tutor/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 36
+    }
+  ],
+  "notes": [
+    "Row absence is unreported, including potentially anonymised queries.",
+    "Average position is not an individual placement. Do not sum across separately scoped datasets.",
+    "Only Web and Image have been included. URL Inspection and observed Google snippets are outside this export."
+  ]
+}

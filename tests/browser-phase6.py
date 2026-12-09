@@ -46,7 +46,7 @@ async def main():
     await page.goto(args.base_url+'/card/'+slug+'/?printing='+target['id']+'&finish='+target['finishes'][0]);await page.wait_for_selector('.detail-grid',state='attached')
     check(slug+' persistent source follows exact record',await page.locator('.guide-reference-source').get_attribute('href')==target['source'])
     check(slug+' selected artwork points to the exact internal UUID and finish', await page.locator('[data-guide-reference-link]').evaluate('link => {const u=new URL(link.href);return [u.origin===location.origin,u.searchParams.get("printing"),u.searchParams.get("finish")]}') == [True,target['id'],target['finishes'][0]])
-    await ctx.route('**/missing-source.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/missing-source.jpg'");await page.locator('.guide-image-error').wait_for(state='visible')
+    await ctx.route('**/missing-source.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/missing-source.jpg'");await page.locator('.guide-static-art .guide-image-error').wait_for(state='visible')
     check(slug+' selected source survives image error',await page.locator('.guide-reference-source').is_visible() and await page.locator('.guide-reference-source').get_attribute('href')==target['source']);await ctx.close()
    check('no uncaught source-check errors',not errors)
    (out/'report.json').write_text(json.dumps({'passed':len(checks),'checks':checks,'errors':errors},indent=2));print(json.dumps({'passed':len(checks),'errors':errors}),flush=True);await browser.close();return
@@ -65,7 +65,7 @@ async def main():
     await page.locator('.guide-primary-cta').focus();await page.keyboard.press('Enter');check(prefix+' keyboard explorer focus',await page.evaluate("document.activeElement.id.endsWith('-printings-heading')"))
     selected=await page.locator('#card-details [data-compare-id]').get_attribute('data-compare-id');await page.locator('#card-details [data-compare-id]').click();await page.locator(f'#ms-print-body [data-compare-id]:not([data-compare-id="{selected}"])').first.click();check(prefix+' two same-identity exact comparisons',await page.locator('.cmp-grid article').count()==2)
     target=cards[-1];await page.goto(args.base_url+'/card/'+slug+'/?printing='+target['id']+'&finish='+target['finishes'][0]);await page.wait_for_selector('.detail-grid',state='attached');check(prefix+' exact URL selection retained',await page.locator('#card-details [data-compare-id]').get_attribute('data-compare-id')==target['id'])
-    await ctx.route('**/missing-phase6.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/missing-phase6.jpg'");await page.locator('.guide-image-error').wait_for(state='visible');check(prefix+' image fallback keeps source',await page.locator('[data-guide-reference-label]').is_visible() and bool(await page.locator('[data-guide-reference-link]').get_attribute('href')))
+    await ctx.route('**/missing-phase6.jpg',lambda r:r.abort());await page.locator('.guide-static-art img').evaluate("e=>e.src='/missing-phase6.jpg'");await page.locator('.guide-static-art .guide-image-error').wait_for(state='visible');check(prefix+' image fallback keeps source',await page.locator('[data-guide-reference-label]').is_visible() and bool(await page.locator('[data-guide-reference-link]').get_attribute('href')))
     await ctx.close()
   # Current cosmic foil presentation and native mouse/touch.
   for width in [320,390,1280]:

@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
 import re
+from fragment_targets import has_fragment
 ROOT=Path(__file__).resolve().parents[1]
 class Page(HTMLParser):
     void=set('area base br col embed hr img input link meta param source track wbr'.split())
@@ -28,7 +29,7 @@ for path,page in pages.items():
             target=(ROOT/unquote(u.path.lstrip('/')) if u.path.startswith('/') else path.parent/unquote(u.path)) if u.path else path
             if target.is_dir():target/='index.html'
             target=target.resolve();assert target.is_file(),(path,value)
-            if u.fragment and target in pages:assert unquote(u.fragment) in [a.get('id') for _,a in pages[target].tags],(path,value,'fragment')
+            if u.fragment and target in pages:assert has_fragment(u.fragment, pages[target].tags),(path,value,'fragment')
     source=path.read_text()
     assert len(re.findall(r'<title\b',source,re.I))==1,path
     if path.name != '404.html':assert len([a for t,a in page.tags if t=='link' and a.get('rel')=='canonical'])==1,path

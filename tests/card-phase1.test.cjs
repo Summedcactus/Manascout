@@ -12,7 +12,8 @@ test('every original permanent guide exposes one compact navigation, static refe
   assert.equal((s.match(/data-guide-static/g)||[]).length,1,g.name);
   const additionalFigures = Object.keys(verifiedComparisons[g.name]?.figures || {}).length;
   const priorFigures = g.name === "mr-spock-science-officer" ? 5 : 1;
-  assert.equal((s.match(/<img\b/g) || []).length, priorFigures + additionalFigures, g.name);
+  const historic = s.replace(/<section\b[^>]*data-guide-still[^>]*>[\s\S]*?<\/section>/g, "");
+  assert.equal((historic.match(/<img\b/g) || []).length, priorFigures + additionalFigures, g.name);
   assert.match(s,/class="printing-guide"/);assert.match(s,/guide-editorial.css/);
   const nav=s.match(/<nav class="guide-jump-links"[^]*?<\/nav>/)[0];
   assert.match(nav,/Sources/);assert.match(nav,/Printing shortlist/);if([...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).upgrades),...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).new_guides),'mr-spock-science-officer','sol-ring','arcane-signet','rhystic-study','deflecting-swat'].includes(g.name)) assert.match(nav,/<a class="guide-primary-cta" href="#[^"]+-printings-heading">Compare printings<\/a>/);else assert.match(nav,/Live explorer/);

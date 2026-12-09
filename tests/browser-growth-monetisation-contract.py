@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+import re
 import runpy
 from urllib.parse import parse_qs, urlsplit
 
@@ -64,7 +65,9 @@ def configure(context, artwork, approved=False, initial=None):
 
     def approved_config(route):
         config = route.fetch().text()
-        config = config.replace("enabled: false", "enabled: true").replace('"pending"', '"approved"')
+        config, enabled = re.subn(r'\benabled:\s*false\b', 'enabled: true', config)
+        config, status = re.subn(r'\bapprovalStatus:\s*"[^"\n]+"', 'approvalStatus: "approved"', config)
+        assert enabled == status == 1
         route.fulfill(content_type="application/javascript", body=config)
 
     context.route(CMP, cookieyes)
@@ -177,7 +180,7 @@ def inspect_weekly(browser, base, artwork, screenshots):
 
 def inspect_gates(browser, base, artwork):
     cases = (
-        ("pending + Advertisement", False, "/card/", True, True, True, 0),
+        ("production approval status + Advertisement", False, "/card/", True, True, True, 0),
         ("approved + Necessary", True, "/card/sol-ring/", False, False, False, 0),
         ("approved + Analytics only", True, "/card/sol-ring/", False, True, True, 0),
         ("approved + Advertisement rejected", True, GUIDE, False, False, True, 0),

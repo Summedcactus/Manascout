@@ -79,9 +79,13 @@
 
 .scoutboard[hidden],
 .home-editorial[hidden],
+.ms-home #card-details-section[hidden],
 .printings-section[hidden] {
   display: none !important;
 }
+
+.home-start-links { margin: .55rem 0 1rem; }
+.home-start-links a { color: var(--home-text); text-underline-offset: .2em; }
 
 
 /* ========================================
@@ -775,6 +779,9 @@
   color: rgba(116,221,143,.7);
   text-align: center;
 }
+
+.weekly-card-placeholder[hidden],
+#card-week-art-status:empty { display: none; }
 
 .weekly-card-placeholder span {
   font-size: 2.2rem;
@@ -2061,7 +2068,8 @@
 }
 .weekly-physical .ms-physical-face > img { border-radius: inherit; }
 /* The shared face determines reflection readiness, including static and cached artwork. */
-.weekly-physical[data-weekly-art-ready="false"]:has(#card-week-art-retry:not([hidden])) .weekly-card-image { visibility: hidden; }
+.weekly-physical[data-weekly-art-state="failed"] .weekly-card-image,
+.weekly-physical[data-weekly-art-state="retrying"] .weekly-card-image { visibility: hidden; }
 #card-week-art-retry { min-height: 44px; margin-top: 8px; padding: 5px 12px; border: 1px solid currentColor; border-radius: 7px; background: #231912; color: #ffe1af; }
 #card-week-art-retry:focus-visible { outline: 2px solid #f4c58e; outline-offset: 3px; }
 .scoutboard-feature-art > .ms-physical { width: min(100%, 180px); margin-inline: auto; }

@@ -10,12 +10,12 @@ const catalogue = require("../assets/js/guide-catalogue.js");
 const read = path => readFileSync(path, "utf8");
 const configWindow = {};
 vm.runInNewContext(read("assets/js/ads-config.js"), { window: configWindow });
-const pending = configWindow.ManaScoutAdsConfig;
-const approved = { ...pending, enabled: true, approvalStatus: "approved" };
+const production = configWindow.ManaScoutAdsConfig;
+const approved = { ...production, enabled: true, approvalStatus: "approved" };
 const cmp = "https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js";
 const infolinks = "https://resources.infolinks.com/js/infolinks_main.js";
 
-function browser({ pathname = "/card/sol-ring/", config = pending, state } = {}) {
+function browser({ pathname = "/card/sol-ring/", config = production, state } = {}) {
   const document = new EventTarget();
   const attributes = new Set();
   const requests = [];
@@ -62,12 +62,12 @@ test("each public page has exactly one approved CMP tag first and one native set
   execFileSync("python", ["scripts/sync-consent.py", "--check"]);
 });
 
-test("production PID and WSID are centrally configured and pending never serves", () => {
-  assert.equal(pending.provider, "infolinks");
-  assert.equal(pending.enabled, false);
-  assert.equal(pending.approvalStatus, "pending");
-  assert.deepEqual({ ...pending.infolinks }, { pid: 3450074, wsid: 0 });
-  for (const config of [pending, { ...pending, enabled: true }, { ...approved, enabled: false },
+test("production PID and WSID are centrally configured and declined or pending never serves", () => {
+  assert.equal(production.provider, "infolinks");
+  assert.equal(production.enabled, false);
+  assert.equal(production.approvalStatus, "declined");
+  assert.deepEqual({ ...production.infolinks }, { pid: 3450074, wsid: 0 });
+  for (const config of [production, { ...production, enabled: true }, { ...production, enabled: true, approvalStatus: "pending" }, { ...approved, enabled: false },
     { ...approved, provider: "other" }, { ...approved, infolinks: { pid: "3450074", wsid: 0 } }, null]) {
     const page = browser({ config, state: consent(true) });
     start(page.environment);

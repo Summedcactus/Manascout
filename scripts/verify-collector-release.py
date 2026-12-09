@@ -24,7 +24,11 @@ PAGES = {
         "/assets/js/printing-presentation.js", "/assets/js/foil-lab.js",
     }),
 }
-IMAGES = ("/assets/img/foil-lab-light.svg", "/assets/img/foil-lab-share.png")
+IMAGES = {
+    "/assets/img/foil-lab-light.svg": "image/svg+xml",
+    "/assets/img/foil-lab-share.png": "image/png",
+    "/assets/img/manascout-share.png": "image/png",
+}
 
 
 class Document(HTMLParser):
@@ -89,7 +93,7 @@ def inventory(source):
     urls = {node.text for node in ElementTree.fromstring(sitemap).findall(".//{*}loc")}
     expect(CANONICAL + LAB in urls, "Sitemap lacks the canonical Foil Lab URL")
     entries["/sitemap.xml"] = (digest(sitemap), {"text/xml", "application/xml"})
-    for path, mime in zip(IMAGES, ("image/svg+xml", "image/png")):
+    for path, mime in IMAGES.items():
         entries[path] = (digest((source / path.lstrip("/")).read_bytes()), {mime})
     return entries
 

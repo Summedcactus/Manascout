@@ -276,12 +276,15 @@
 
   function installGuideImages() {
     for (const img of document.querySelectorAll(".guide-static-art img, .guide-variant-grid img")) {
-      const { printingId, verifiedFinish, verifiedTreatments } = img.closest("figure").dataset;
-      presentation.enhance(img, {
-        id: printingId,
-        finishes: verifiedFinish ? [verifiedFinish] : [],
-        promo_types: verifiedTreatments?.split(" ") || []
-      }, verifiedFinish);
+      const figure = img.closest("figure");
+      if (!figure.closest("[data-guide-still]")) {
+        const { printingId, verifiedFinish, verifiedTreatments } = figure.dataset;
+        presentation.enhance(img, {
+          id: printingId,
+          finishes: verifiedFinish ? [verifiedFinish] : [],
+          promo_types: verifiedTreatments?.split(" ") || []
+        }, verifiedFinish);
+      }
       const failed = () => {
         img.hidden = true;
         const notice = img.closest("figure")?.querySelector(".guide-image-error");
