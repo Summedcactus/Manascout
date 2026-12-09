@@ -47,7 +47,7 @@ for (const [slug, guide] of Object.entries(evidence)) {
   });
 }
 
-test("the CTR experiment preserves the full approved content outside the generated primary menu", () => {
+test("the CTR experiment verifies archived baselines and the narrowly reviewed Growth 4.4 candidate", () => {
   for (const slug of Object.keys(cohort)) {
     const page = read(slug === "home" ? "index.html" : `card/${slug}/index.html`)
       .replace('<script id="cookieyes" type="text/javascript" async ', '<script id="cookieyes" type="text/javascript" ')
@@ -57,8 +57,15 @@ test("the CTR experiment preserves the full approved content outside the generat
     const reviewed = navigation[slug];
     // Primary links are generated and checked independently by validate-collector-release.py.
     const outsidePrimary = content.replace(/(<nav\b[^>]*aria-label="Primary navigation"[^>]*>)[\s\S]*?<\/nav>/, "$1</nav>");
-    assert.equal(hash(page.match(/<head>[\s\S]*?<\/head>/)[0]), reviewed.head, slug);
-    assert.equal(hash(outsidePrimary), reviewed.approvedOutsidePrimaryNavigation, slug);
+    const head = hash(page.match(/<head>[\s\S]*?<\/head>/)[0]);
+    assert.equal(head, reviewed.growth44Candidate?.head || reviewed.head, slug);
+    assert.equal(hash(outsidePrimary),
+      reviewed.growth44Candidate?.outsidePrimaryNavigation || reviewed.approvedOutsidePrimaryNavigation, slug);
+    if (reviewed.growth44Candidate && slug !== "home") {
+      assert.equal(head, reviewed.head, slug);
+      const baseline = outsidePrimary.replace(/\n    <section class="guide-collector-module" id="g44-[^"]+"[\s\S]*?<\/section>/, "");
+      assert.equal(hash(baseline), reviewed.approvedOutsidePrimaryNavigation, slug);
+    }
   }
 });
 

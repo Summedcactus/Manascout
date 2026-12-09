@@ -1,0 +1,1842 @@
+{
+  "reviewed": "2026-12-09",
+  "coverage": "Chosen exact paper references for Growth 4.4. No historical price is treated as live.",
+  "records": {
+    "2ed/233": {
+      "id": "4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "name": "Black Lotus",
+      "set": "2ed",
+      "set_name": "Unlimited Edition",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "1993-12-01",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539",
+        "normal": "https://cards.scryfall.io/normal/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539",
+        "large": "https://cards.scryfall.io/large/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539",
+        "png": "https://cards.scryfall.io/png/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.png?1783948539",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.webp?1783948539",
+        "grid": "https://cards.scryfall.io/grid/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.webp?1783948539",
+        "display": "https://cards.scryfall.io/display/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.webp?1783948539",
+        "art": "https://cards.scryfall.io/art/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.webp?1783948539",
+        "crop": "https://cards.scryfall.io/crop/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.webp?1783948539",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539"
+      },
+      "scryfall_uri": "https://scryfall.com/card/2ed/233/black-lotus?utm_source=api",
+      "source": "https://api.scryfall.com/cards/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "avr/106": {
+      "id": "b51666ae-2aef-4cb1-9cd4-44aec81530f8",
+      "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+      "illustration_id": "a2c096a2-1971-44ca-b89d-f2f1fa3f595f",
+      "name": "Griselbrand",
+      "set": "avr",
+      "set_name": "Avacyn Restored",
+      "collector_number": "106",
+      "lang": "en",
+      "artist": "Igor Kieryluk",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2003",
+      "released_at": "2012-05-04",
+      "rarity": "mythic",
+      "type_line": "Legendary Creature — Demon",
+      "oracle_text": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+      "mana_cost": "{4}{B}{B}{B}{B}",
+      "cmc": 8.0,
+      "power": "7",
+      "toughness": "7",
+      "color_identity": [
+        "B"
+      ],
+      "colors": [
+        "B"
+      ],
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "legal",
+        "timeless": "legal",
+        "gladiator": "legal",
+        "pioneer": "not_legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "pauper": "not_legal",
+        "vintage": "legal",
+        "penny": "not_legal",
+        "commander": "banned",
+        "oathbreaker": "banned",
+        "standardbrawl": "not_legal",
+        "brawl": "legal",
+        "competitivebrawl": "legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699",
+        "normal": "https://cards.scryfall.io/normal/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699",
+        "large": "https://cards.scryfall.io/large/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699",
+        "png": "https://cards.scryfall.io/png/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.png?1783940699",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699",
+        "thumb": "https://cards.scryfall.io/thumb/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.webp?1783940699",
+        "grid": "https://cards.scryfall.io/grid/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.webp?1783940699",
+        "display": "https://cards.scryfall.io/display/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.webp?1783940699",
+        "art": "https://cards.scryfall.io/art/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.webp?1783940699",
+        "crop": "https://cards.scryfall.io/crop/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.webp?1783940699",
+        "jpeg": "https://cards.scryfall.io/normal/front/b/5/b51666ae-2aef-4cb1-9cd4-44aec81530f8.jpg?1783940699"
+      },
+      "scryfall_uri": "https://scryfall.com/card/avr/106/griselbrand?utm_source=api",
+      "source": "https://api.scryfall.com/cards/b51666ae-2aef-4cb1-9cd4-44aec81530f8",
+      "evidence": "Catalogue records retrieved 9 December 2026"
+    },
+    "ced/233": {
+      "id": "0948e6dc-8af7-45d3-91de-a2aebee83e82",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "name": "Black Lotus",
+      "set": "ced",
+      "set_name": "Collectors' Edition",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "1993-12-10",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473",
+        "normal": "https://cards.scryfall.io/normal/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473",
+        "large": "https://cards.scryfall.io/large/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473",
+        "png": "https://cards.scryfall.io/png/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.png?1783948473",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473",
+        "thumb": "https://cards.scryfall.io/thumb/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.webp?1783948473",
+        "grid": "https://cards.scryfall.io/grid/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.webp?1783948473",
+        "display": "https://cards.scryfall.io/display/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.webp?1783948473",
+        "art": "https://cards.scryfall.io/art/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.webp?1783948473",
+        "crop": "https://cards.scryfall.io/crop/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.webp?1783948473",
+        "jpeg": "https://cards.scryfall.io/normal/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ced/233/black-lotus?utm_source=api",
+      "source": "https://api.scryfall.com/cards/0948e6dc-8af7-45d3-91de-a2aebee83e82",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "cmd/261": {
+      "id": "71357a3d-9a9f-4ec6-8e01-1966b220206c",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "illustration_id": "146aaae4-93f4-409a-be32-010e86d137da",
+      "name": "Sol Ring",
+      "set": "cmd",
+      "set_name": "Commander 2011",
+      "collector_number": "261",
+      "lang": "en",
+      "artist": "Mike Bierek",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "2011-06-17",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155",
+        "normal": "https://cards.scryfall.io/normal/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155",
+        "large": "https://cards.scryfall.io/large/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155",
+        "png": "https://cards.scryfall.io/png/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.png?1783941155",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155",
+        "thumb": "https://cards.scryfall.io/thumb/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.webp?1783941155",
+        "grid": "https://cards.scryfall.io/grid/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.webp?1783941155",
+        "display": "https://cards.scryfall.io/display/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.webp?1783941155",
+        "art": "https://cards.scryfall.io/art/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.webp?1783941155",
+        "crop": "https://cards.scryfall.io/crop/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.webp?1783941155",
+        "jpeg": "https://cards.scryfall.io/normal/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155"
+      },
+      "scryfall_uri": "https://scryfall.com/card/cmd/261/sol-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/71357a3d-9a9f-4ec6-8e01-1966b220206c",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "cmr/689": {
+      "id": "40924da3-c974-4b37-ad35-e7d8e4cd3d4a",
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "illustration_id": "06d7b990-021a-4b1f-9333-4fc82adf0ea4",
+      "name": "Arcane Signet",
+      "set": "cmr",
+      "set_name": "Commander Legends",
+      "collector_number": "689",
+      "lang": "en",
+      "artist": "Dan Murayama Scott",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "extendedart"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2020-11-20",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602",
+        "normal": "https://cards.scryfall.io/normal/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602",
+        "large": "https://cards.scryfall.io/large/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602",
+        "png": "https://cards.scryfall.io/png/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.png?1783928602",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.webp?1783928602",
+        "grid": "https://cards.scryfall.io/grid/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.webp?1783928602",
+        "display": "https://cards.scryfall.io/display/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.webp?1783928602",
+        "art": "https://cards.scryfall.io/art/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.webp?1783928602",
+        "crop": "https://cards.scryfall.io/crop/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.webp?1783928602",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/0/40924da3-c974-4b37-ad35-e7d8e4cd3d4a.jpg?1783928602"
+      },
+      "scryfall_uri": "https://scryfall.com/card/cmr/689/arcane-signet?utm_source=api",
+      "source": "https://api.scryfall.com/cards/40924da3-c974-4b37-ad35-e7d8e4cd3d4a",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "dmu/290": {
+      "id": "fc5be7df-16e0-494c-b960-19fd64d57b35",
+      "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+      "illustration_id": "0b48255f-ac6a-41e5-8e7d-e5cbbaf380eb",
+      "name": "Sheoldred, the Apocalypse",
+      "set": "dmu",
+      "set_name": "Dominaria United",
+      "collector_number": "290",
+      "lang": "en",
+      "artist": "Joe Esposito",
+      "games": [
+        "paper",
+        "arena",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2022-09-09",
+      "type_line": "Legendary Creature — Phyrexian Praetor",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+        "normal": "https://cards.scryfall.io/normal/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+        "large": "https://cards.scryfall.io/large/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+        "png": "https://cards.scryfall.io/png/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.png?1783921241",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+        "thumb": "https://cards.scryfall.io/thumb/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.webp?1783921241",
+        "grid": "https://cards.scryfall.io/grid/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.webp?1783921241",
+        "display": "https://cards.scryfall.io/display/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.webp?1783921241",
+        "art": "https://cards.scryfall.io/art/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.webp?1783921241",
+        "crop": "https://cards.scryfall.io/crop/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.webp?1783921241",
+        "jpeg": "https://cards.scryfall.io/normal/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241"
+      },
+      "scryfall_uri": "https://scryfall.com/card/dmu/290/sheoldred-the-apocalypse?utm_source=api",
+      "source": "https://api.scryfall.com/cards/fc5be7df-16e0-494c-b960-19fd64d57b35",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "dmu/331": {
+      "id": "a9494e5f-bfd2-45b0-b324-fd1407d9b644",
+      "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+      "illustration_id": "0b48255f-ac6a-41e5-8e7d-e5cbbaf380eb",
+      "name": "Sheoldred, the Apocalypse",
+      "set": "dmu",
+      "set_name": "Dominaria United",
+      "collector_number": "331",
+      "lang": "en",
+      "artist": "Joe Esposito",
+      "games": [
+        "paper",
+        "arena",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "textured",
+        "boosterfun"
+      ],
+      "released_at": "2022-09-09",
+      "type_line": "Legendary Creature — Phyrexian Praetor",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+        "normal": "https://cards.scryfall.io/normal/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+        "large": "https://cards.scryfall.io/large/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+        "png": "https://cards.scryfall.io/png/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.png?1783921221",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+        "thumb": "https://cards.scryfall.io/thumb/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.webp?1783921221",
+        "grid": "https://cards.scryfall.io/grid/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.webp?1783921221",
+        "display": "https://cards.scryfall.io/display/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.webp?1783921221",
+        "art": "https://cards.scryfall.io/art/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.webp?1783921221",
+        "crop": "https://cards.scryfall.io/crop/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.webp?1783921221",
+        "jpeg": "https://cards.scryfall.io/normal/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221"
+      },
+      "scryfall_uri": "https://scryfall.com/card/dmu/331/sheoldred-the-apocalypse?utm_source=api",
+      "source": "https://api.scryfall.com/cards/a9494e5f-bfd2-45b0-b324-fd1407d9b644",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "dmu/436": {
+      "id": "5ee7c1b3-36c3-4f81-a45d-f34331db5b18",
+      "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+      "illustration_id": "b47b4a29-d674-4644-9a57-ff418b0659d6",
+      "name": "Sheoldred, the Apocalypse",
+      "set": "dmu",
+      "set_name": "Dominaria United",
+      "collector_number": "436",
+      "lang": "en",
+      "artist": "Richard Whitters",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "setextension",
+        "stepandcompleat",
+        "concept"
+      ],
+      "released_at": "2023-02-03",
+      "type_line": "Legendary Creature — Phyrexian Praetor",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186",
+        "normal": "https://cards.scryfall.io/normal/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186",
+        "large": "https://cards.scryfall.io/large/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186",
+        "png": "https://cards.scryfall.io/png/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.png?1783918186",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186",
+        "thumb": "https://cards.scryfall.io/thumb/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.webp?1783918186",
+        "grid": "https://cards.scryfall.io/grid/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.webp?1783918186",
+        "display": "https://cards.scryfall.io/display/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.webp?1783918186",
+        "art": "https://cards.scryfall.io/art/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.webp?1783918186",
+        "crop": "https://cards.scryfall.io/crop/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.webp?1783918186",
+        "jpeg": "https://cards.scryfall.io/normal/front/5/e/5ee7c1b3-36c3-4f81-a45d-f34331db5b18.jpg?1783918186"
+      },
+      "scryfall_uri": "https://scryfall.com/card/dmu/436/sheoldred-the-apocalypse?utm_source=api",
+      "source": "https://api.scryfall.com/cards/5ee7c1b3-36c3-4f81-a45d-f34331db5b18",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "eld/331": {
+      "id": "84128e98-87d6-4c2f-909b-9435a7833e63",
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "illustration_id": "06d7b990-021a-4b1f-9333-4fc82adf0ea4",
+      "name": "Arcane Signet",
+      "set": "eld",
+      "set_name": "Throne of Eldraine",
+      "collector_number": "331",
+      "lang": "en",
+      "artist": "Dan Murayama Scott",
+      "games": [
+        "arena",
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "promo_types": [
+        "brawldeck"
+      ],
+      "released_at": "2019-10-04",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+        "normal": "https://cards.scryfall.io/normal/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+        "large": "https://cards.scryfall.io/large/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+        "png": "https://cards.scryfall.io/png/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.png?1783932545",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+        "thumb": "https://cards.scryfall.io/thumb/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.webp?1783932545",
+        "grid": "https://cards.scryfall.io/grid/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.webp?1783932545",
+        "display": "https://cards.scryfall.io/display/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.webp?1783932545",
+        "art": "https://cards.scryfall.io/art/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.webp?1783932545",
+        "crop": "https://cards.scryfall.io/crop/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.webp?1783932545",
+        "jpeg": "https://cards.scryfall.io/normal/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545"
+      },
+      "scryfall_uri": "https://scryfall.com/card/eld/331/arcane-signet?utm_source=api",
+      "source": "https://api.scryfall.com/cards/84128e98-87d6-4c2f-909b-9435a7833e63",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "fra/402": {
+      "id": "9a5db4d2-035f-4f48-8752-75487267c222",
+      "oracle_id": "c8e9a7e1-28ae-40e3-8715-1bb0aa2057c7",
+      "illustration_id": "86b5db97-fa3a-4be8-82ad-cca45a52e9cc",
+      "name": "Bloodline Recollector // Ancestral Craving",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "collector_number": "402",
+      "lang": "en",
+      "artist": "Mark Poole",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "serialized",
+        "headliner",
+        "doublerainbow",
+        "boosterfun"
+      ],
+      "released_at": "2026-10-02",
+      "type_line": "Creature — Vampire Warlock // Instant",
+      "layout": "prepare",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205",
+        "normal": "https://cards.scryfall.io/normal/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205",
+        "large": "https://cards.scryfall.io/large/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205",
+        "png": "https://cards.scryfall.io/png/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.png?1790747205",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205",
+        "thumb": "https://cards.scryfall.io/thumb/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.webp?1790747205",
+        "grid": "https://cards.scryfall.io/grid/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.webp?1790747205",
+        "display": "https://cards.scryfall.io/display/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.webp?1790747205",
+        "art": "https://cards.scryfall.io/art/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.webp?1790747205",
+        "crop": "https://cards.scryfall.io/crop/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.webp?1790747205",
+        "jpeg": "https://cards.scryfall.io/normal/front/9/a/9a5db4d2-035f-4f48-8752-75487267c222.jpg?1790747205"
+      },
+      "scryfall_uri": "https://scryfall.com/card/fra/402/bloodline-recollector-ancestral-craving?utm_source=api",
+      "source": "https://api.scryfall.com/cards/9a5db4d2-035f-4f48-8752-75487267c222",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "fra/49": {
+      "id": "4fcc913e-f736-460a-b24b-022fa2e861b9",
+      "oracle_id": "c8e9a7e1-28ae-40e3-8715-1bb0aa2057c7",
+      "illustration_id": "8588ee7b-b874-485e-af97-3a1b4229b2c1",
+      "name": "Bloodline Recollector // Ancestral Craving",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "collector_number": "49",
+      "lang": "en",
+      "artist": "Cynthia Sheppard",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "released_at": "2026-10-02",
+      "type_line": "Creature — Vampire Warlock // Instant",
+      "layout": "prepare",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264",
+        "normal": "https://cards.scryfall.io/normal/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264",
+        "large": "https://cards.scryfall.io/large/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264",
+        "png": "https://cards.scryfall.io/png/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.png?1788329264",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.webp?1788329264",
+        "grid": "https://cards.scryfall.io/grid/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.webp?1788329264",
+        "display": "https://cards.scryfall.io/display/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.webp?1788329264",
+        "art": "https://cards.scryfall.io/art/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.webp?1788329264",
+        "crop": "https://cards.scryfall.io/crop/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.webp?1788329264",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/f/4fcc913e-f736-460a-b24b-022fa2e861b9.jpg?1788329264"
+      },
+      "scryfall_uri": "https://scryfall.com/card/fra/49/bloodline-recollector-ancestral-craving?utm_source=api",
+      "source": "https://api.scryfall.com/cards/4fcc913e-f736-460a-b24b-022fa2e861b9",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "h2r/2": {
+      "id": "8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032",
+      "oracle_id": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+      "illustration_id": "8d3ca6cd-98d6-4b2c-88ff-f8532548de32",
+      "name": "Esper Sentinel",
+      "set": "h2r",
+      "set_name": "Modern Horizons 2 Timeshifts",
+      "collector_number": "2",
+      "lang": "en",
+      "artist": "Eric Deschamps",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2024-06-14",
+      "type_line": "Artifact Creature — Human Soldier",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473",
+        "normal": "https://cards.scryfall.io/normal/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473",
+        "large": "https://cards.scryfall.io/large/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473",
+        "png": "https://cards.scryfall.io/png/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.png?1783911473",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473",
+        "thumb": "https://cards.scryfall.io/thumb/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.webp?1783911473",
+        "grid": "https://cards.scryfall.io/grid/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.webp?1783911473",
+        "display": "https://cards.scryfall.io/display/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.webp?1783911473",
+        "art": "https://cards.scryfall.io/art/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.webp?1783911473",
+        "crop": "https://cards.scryfall.io/crop/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.webp?1783911473",
+        "jpeg": "https://cards.scryfall.io/normal/front/8/b/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032.jpg?1783911473"
+      },
+      "scryfall_uri": "https://scryfall.com/card/h2r/2/esper-sentinel?utm_source=api",
+      "source": "https://api.scryfall.com/cards/8b5a916f-a6f2-4e89-b38f-7e5bc0c2e032",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "hob/110": {
+      "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "1b1e2fcb-3ae2-4f4c-af08-dced4e4ff6a2",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "110",
+      "lang": "en",
+      "artist": "Francisco Miyara",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "released_at": "2026-08-14",
+      "type_line": "Legendary Creature — Dragon",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+        "normal": "https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+        "large": "https://cards.scryfall.io/large/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+        "png": "https://cards.scryfall.io/png/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.png?1783902784",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+        "thumb": "https://cards.scryfall.io/thumb/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.webp?1783902784",
+        "grid": "https://cards.scryfall.io/grid/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.webp?1783902784",
+        "display": "https://cards.scryfall.io/display/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.webp?1783902784",
+        "art": "https://cards.scryfall.io/art/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.webp?1783902784",
+        "crop": "https://cards.scryfall.io/crop/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.webp?1783902784",
+        "jpeg": "https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784"
+      },
+      "scryfall_uri": "https://scryfall.com/card/hob/110/smaug-the-magnificent?utm_source=api",
+      "source": "https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "hob/229": {
+      "id": "4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "31a47ee0-4e27-41f5-8f25-3391eb05d8a8",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "229",
+      "lang": "en",
+      "artist": "John Tedrick",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "released_at": "2026-08-14",
+      "type_line": "Legendary Creature — Dragon",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+        "normal": "https://cards.scryfall.io/normal/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+        "large": "https://cards.scryfall.io/large/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+        "png": "https://cards.scryfall.io/png/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.png?1783902781",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.webp?1783902781",
+        "grid": "https://cards.scryfall.io/grid/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.webp?1783902781",
+        "display": "https://cards.scryfall.io/display/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.webp?1783902781",
+        "art": "https://cards.scryfall.io/art/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.webp?1783902781",
+        "crop": "https://cards.scryfall.io/crop/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.webp?1783902781",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781"
+      },
+      "scryfall_uri": "https://scryfall.com/card/hob/229/smaug-the-magnificent?utm_source=api",
+      "source": "https://api.scryfall.com/cards/4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "hob/249": {
+      "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "bafb9359-8180-4ba3-89be-087059b6b6bb",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "249",
+      "lang": "en",
+      "artist": "Ted Nasmith",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "poster",
+        "headliner",
+        "gleaminggold",
+        "universesbeyond"
+      ],
+      "released_at": "2026-08-14",
+      "type_line": "Legendary Creature — Dragon",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+        "normal": "https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+        "large": "https://cards.scryfall.io/large/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+        "png": "https://cards.scryfall.io/png/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.png?1789800205",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.webp?1789800205",
+        "grid": "https://cards.scryfall.io/grid/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.webp?1789800205",
+        "display": "https://cards.scryfall.io/display/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.webp?1789800205",
+        "art": "https://cards.scryfall.io/art/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.webp?1789800205",
+        "crop": "https://cards.scryfall.io/crop/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.webp?1789800205",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205"
+      },
+      "scryfall_uri": "https://scryfall.com/card/hob/249/smaug-the-magnificent?utm_source=api",
+      "source": "https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "hob/265": {
+      "id": "b6529666-0ec8-45a8-8740-3bffc19d2265",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "31a47ee0-4e27-41f5-8f25-3391eb05d8a8",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "265",
+      "lang": "en",
+      "artist": "John Tedrick",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "released_at": "2026-08-14",
+      "type_line": "Legendary Creature — Dragon",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+        "normal": "https://cards.scryfall.io/normal/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+        "large": "https://cards.scryfall.io/large/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+        "png": "https://cards.scryfall.io/png/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.png?1783902779",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+        "thumb": "https://cards.scryfall.io/thumb/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.webp?1783902779",
+        "grid": "https://cards.scryfall.io/grid/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.webp?1783902779",
+        "display": "https://cards.scryfall.io/display/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.webp?1783902779",
+        "art": "https://cards.scryfall.io/art/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.webp?1783902779",
+        "crop": "https://cards.scryfall.io/crop/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.webp?1783902779",
+        "jpeg": "https://cards.scryfall.io/normal/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779"
+      },
+      "scryfall_uri": "https://scryfall.com/card/hob/265/smaug-the-magnificent?utm_source=api",
+      "source": "https://api.scryfall.com/cards/b6529666-0ec8-45a8-8740-3bffc19d2265",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "hoc/44": {
+      "id": "bdd2c783-1483-490a-ae93-c4664a0a9564",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "d21724aa-e91a-41cd-9f7d-291db0d16fca",
+      "name": "The One Ring",
+      "set": "hoc",
+      "set_name": "The Hobbit Eternal",
+      "collector_number": "44",
+      "lang": "en",
+      "artist": "Dan Frazier & Marta Nael",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "released_at": "2026-08-14",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973",
+        "normal": "https://cards.scryfall.io/normal/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973",
+        "large": "https://cards.scryfall.io/large/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973",
+        "png": "https://cards.scryfall.io/png/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.png?1794595973",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973",
+        "thumb": "https://cards.scryfall.io/thumb/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.webp?1794595973",
+        "grid": "https://cards.scryfall.io/grid/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.webp?1794595973",
+        "display": "https://cards.scryfall.io/display/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.webp?1794595973",
+        "art": "https://cards.scryfall.io/art/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.webp?1794595973",
+        "crop": "https://cards.scryfall.io/crop/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.webp?1794595973",
+        "jpeg": "https://cards.scryfall.io/normal/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973"
+      },
+      "scryfall_uri": "https://scryfall.com/card/hoc/44/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/bdd2c783-1483-490a-ae93-c4664a0a9564",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "inr/328": {
+      "id": "089b6e6f-c178-4612-866f-da9cbc01b442",
+      "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+      "illustration_id": "b6b0ce98-7832-4643-8e3e-87f1d6f4e3c8",
+      "name": "Edgar Markov",
+      "set": "inr",
+      "set_name": "Innistrad Remastered",
+      "collector_number": "328",
+      "lang": "en",
+      "artist": "Betty Jiang",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2025-01-24",
+      "type_line": "Legendary Creature — Vampire Knight",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040",
+        "normal": "https://cards.scryfall.io/normal/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040",
+        "large": "https://cards.scryfall.io/large/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040",
+        "png": "https://cards.scryfall.io/png/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.png?1783908040",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040",
+        "thumb": "https://cards.scryfall.io/thumb/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.webp?1783908040",
+        "grid": "https://cards.scryfall.io/grid/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.webp?1783908040",
+        "display": "https://cards.scryfall.io/display/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.webp?1783908040",
+        "art": "https://cards.scryfall.io/art/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.webp?1783908040",
+        "crop": "https://cards.scryfall.io/crop/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.webp?1783908040",
+        "jpeg": "https://cards.scryfall.io/normal/front/0/8/089b6e6f-c178-4612-866f-da9cbc01b442.jpg?1783908040"
+      },
+      "scryfall_uri": "https://scryfall.com/card/inr/328/edgar-markov?utm_source=api",
+      "source": "https://api.scryfall.com/cards/089b6e6f-c178-4612-866f-da9cbc01b442",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "inr/491": {
+      "id": "e70bfc25-3c0c-4574-b504-1d1f73e9e790",
+      "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+      "illustration_id": "808e924e-4675-4299-a410-a71dd999040e",
+      "name": "Edgar Markov",
+      "set": "inr",
+      "set_name": "Innistrad Remastered",
+      "collector_number": "491",
+      "lang": "en",
+      "artist": "Jack Hughes",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "serialized",
+        "poster",
+        "headliner",
+        "doublerainbow"
+      ],
+      "released_at": "2025-01-24",
+      "type_line": "Legendary Creature — Vampire Knight",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972",
+        "normal": "https://cards.scryfall.io/normal/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972",
+        "large": "https://cards.scryfall.io/large/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972",
+        "png": "https://cards.scryfall.io/png/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.png?1783907972",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972",
+        "thumb": "https://cards.scryfall.io/thumb/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.webp?1783907972",
+        "grid": "https://cards.scryfall.io/grid/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.webp?1783907972",
+        "display": "https://cards.scryfall.io/display/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.webp?1783907972",
+        "art": "https://cards.scryfall.io/art/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.webp?1783907972",
+        "crop": "https://cards.scryfall.io/crop/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.webp?1783907972",
+        "jpeg": "https://cards.scryfall.io/normal/front/e/7/e70bfc25-3c0c-4574-b504-1d1f73e9e790.jpg?1783907972"
+      },
+      "scryfall_uri": "https://scryfall.com/card/inr/491/edgar-markov?utm_source=api",
+      "source": "https://api.scryfall.com/cards/e70bfc25-3c0c-4574-b504-1d1f73e9e790",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "lea/232": {
+      "id": "b0faa7f2-b547-42c4-a810-839da50dadfe",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "name": "Black Lotus",
+      "set": "lea",
+      "set_name": "Limited Edition Alpha",
+      "collector_number": "232",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "1993-08-05",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+        "normal": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+        "large": "https://cards.scryfall.io/large/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+        "png": "https://cards.scryfall.io/png/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.png?1783948669",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669",
+        "thumb": "https://cards.scryfall.io/thumb/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.webp?1783948669",
+        "grid": "https://cards.scryfall.io/grid/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.webp?1783948669",
+        "display": "https://cards.scryfall.io/display/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.webp?1783948669",
+        "art": "https://cards.scryfall.io/art/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.webp?1783948669",
+        "crop": "https://cards.scryfall.io/crop/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.webp?1783948669",
+        "jpeg": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+      },
+      "scryfall_uri": "https://scryfall.com/card/lea/232/black-lotus?utm_source=api",
+      "source": "https://api.scryfall.com/cards/b0faa7f2-b547-42c4-a810-839da50dadfe",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "leb/233": {
+      "id": "b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "name": "Black Lotus",
+      "set": "leb",
+      "set_name": "Limited Edition Beta",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "1993-10-04",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607",
+        "normal": "https://cards.scryfall.io/normal/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607",
+        "large": "https://cards.scryfall.io/large/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607",
+        "png": "https://cards.scryfall.io/png/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.png?1783948607",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607",
+        "thumb": "https://cards.scryfall.io/thumb/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.webp?1783948607",
+        "grid": "https://cards.scryfall.io/grid/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.webp?1783948607",
+        "display": "https://cards.scryfall.io/display/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.webp?1783948607",
+        "art": "https://cards.scryfall.io/art/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.webp?1783948607",
+        "crop": "https://cards.scryfall.io/crop/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.webp?1783948607",
+        "jpeg": "https://cards.scryfall.io/normal/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607"
+      },
+      "scryfall_uri": "https://scryfall.com/card/leb/233/black-lotus?utm_source=api",
+      "source": "https://api.scryfall.com/cards/b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/0": {
+      "id": "93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "a6795e84-6dd5-4795-a481-bc26b0b13ca4",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "0",
+      "lang": "qya",
+      "artist": "Veli Nyström",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "serialized",
+        "universesbeyond"
+      ],
+      "released_at": "2023-06-23",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+        "normal": "https://cards.scryfall.io/normal/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+        "large": "https://cards.scryfall.io/large/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+        "png": "https://cards.scryfall.io/png/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.png?1786082021",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021",
+        "thumb": "https://cards.scryfall.io/thumb/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.webp?1786082021",
+        "grid": "https://cards.scryfall.io/grid/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.webp?1786082021",
+        "display": "https://cards.scryfall.io/display/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.webp?1786082021",
+        "art": "https://cards.scryfall.io/art/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.webp?1786082021",
+        "crop": "https://cards.scryfall.io/crop/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.webp?1786082021",
+        "jpeg": "https://cards.scryfall.io/normal/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/0/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/246": {
+      "id": "d5806e68-1054-458e-866d-1f2470f682b2",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "246",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "released_at": "2023-06-23",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+        "normal": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+        "large": "https://cards.scryfall.io/large/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+        "png": "https://cards.scryfall.io/png/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.png?1790212038",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
+        "thumb": "https://cards.scryfall.io/thumb/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.webp?1790212038",
+        "grid": "https://cards.scryfall.io/grid/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.webp?1790212038",
+        "display": "https://cards.scryfall.io/display/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.webp?1790212038",
+        "art": "https://cards.scryfall.io/art/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.webp?1790212038",
+        "crop": "https://cards.scryfall.io/crop/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.webp?1790212038",
+        "jpeg": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/d5806e68-1054-458e-866d-1f2470f682b2",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/451": {
+      "id": "126ea71a-9a64-4d1e-a8ca-1efce3b8346f",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "678f6570-35c8-4436-9de3-06f379473b02",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "451",
+      "lang": "en",
+      "artist": "Marta Nael",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "universesbeyond",
+        "boosterfun",
+        "bundle"
+      ],
+      "released_at": "2023-06-23",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146",
+        "normal": "https://cards.scryfall.io/normal/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146",
+        "large": "https://cards.scryfall.io/large/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146",
+        "png": "https://cards.scryfall.io/png/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.png?1783916146",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146",
+        "thumb": "https://cards.scryfall.io/thumb/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.webp?1783916146",
+        "grid": "https://cards.scryfall.io/grid/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.webp?1783916146",
+        "display": "https://cards.scryfall.io/display/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.webp?1783916146",
+        "art": "https://cards.scryfall.io/art/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.webp?1783916146",
+        "crop": "https://cards.scryfall.io/crop/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.webp?1783916146",
+        "jpeg": "https://cards.scryfall.io/normal/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/451/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/126ea71a-9a64-4d1e-a8ca-1efce3b8346f",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/697": {
+      "id": "3b3f2e18-0cc3-42bf-af33-60b95c5e2e40",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "697",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "silverfoil",
+        "scroll",
+        "universesbeyond"
+      ],
+      "released_at": "2023-11-03",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028",
+        "normal": "https://cards.scryfall.io/normal/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028",
+        "large": "https://cards.scryfall.io/large/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028",
+        "png": "https://cards.scryfall.io/png/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.png?1783914028",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028",
+        "thumb": "https://cards.scryfall.io/thumb/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.webp?1783914028",
+        "grid": "https://cards.scryfall.io/grid/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.webp?1783914028",
+        "display": "https://cards.scryfall.io/display/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.webp?1783914028",
+        "art": "https://cards.scryfall.io/art/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.webp?1783914028",
+        "crop": "https://cards.scryfall.io/crop/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.webp?1783914028",
+        "jpeg": "https://cards.scryfall.io/normal/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/697/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/748": {
+      "id": "10a4e202-b564-4ac8-8bdf-a2a563662563",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "b9b0203c-8780-42b8-9e49-8d342a46dd42",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "748",
+      "lang": "en",
+      "artist": "Justine Jones",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "poster",
+        "universesbeyond"
+      ],
+      "released_at": "2023-11-03",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993",
+        "normal": "https://cards.scryfall.io/normal/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993",
+        "large": "https://cards.scryfall.io/large/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993",
+        "png": "https://cards.scryfall.io/png/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.png?1783913993",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993",
+        "thumb": "https://cards.scryfall.io/thumb/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.webp?1783913993",
+        "grid": "https://cards.scryfall.io/grid/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.webp?1783913993",
+        "display": "https://cards.scryfall.io/display/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.webp?1783913993",
+        "art": "https://cards.scryfall.io/art/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.webp?1783913993",
+        "crop": "https://cards.scryfall.io/crop/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.webp?1783913993",
+        "jpeg": "https://cards.scryfall.io/normal/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/748/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/10a4e202-b564-4ac8-8bdf-a2a563662563",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "ltr/748z": {
+      "id": "4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "illustration_id": "b9b0203c-8780-42b8-9e49-8d342a46dd42",
+      "name": "The One Ring",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "748z",
+      "lang": "en",
+      "artist": "Justine Jones",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "serialized",
+        "poster",
+        "doublerainbow",
+        "universesbeyond"
+      ],
+      "released_at": "2023-11-03",
+      "type_line": "Legendary Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992",
+        "normal": "https://cards.scryfall.io/normal/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992",
+        "large": "https://cards.scryfall.io/large/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992",
+        "png": "https://cards.scryfall.io/png/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.png?1783913992",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.webp?1783913992",
+        "grid": "https://cards.scryfall.io/grid/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.webp?1783913992",
+        "display": "https://cards.scryfall.io/display/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.webp?1783913992",
+        "art": "https://cards.scryfall.io/art/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.webp?1783913992",
+        "crop": "https://cards.scryfall.io/crop/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.webp?1783913992",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992"
+      },
+      "scryfall_uri": "https://scryfall.com/card/ltr/748z/the-one-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "mh2/328": {
+      "id": "676758ee-dac8-4c97-8a62-fff25bcbb6df",
+      "oracle_id": "5def9f38-0a0b-4e8d-9f9d-29dcb46520b4",
+      "illustration_id": "d6b5d820-ef5d-492d-a888-b13328b71c07",
+      "name": "Esper Sentinel",
+      "set": "mh2",
+      "set_name": "Modern Horizons 2",
+      "collector_number": "328",
+      "lang": "en",
+      "artist": "Eric Deschamps",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "showcase"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2021-06-18",
+      "type_line": "Artifact Creature — Human Soldier",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764",
+        "normal": "https://cards.scryfall.io/normal/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764",
+        "large": "https://cards.scryfall.io/large/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764",
+        "png": "https://cards.scryfall.io/png/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.png?1783926764",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764",
+        "thumb": "https://cards.scryfall.io/thumb/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.webp?1783926764",
+        "grid": "https://cards.scryfall.io/grid/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.webp?1783926764",
+        "display": "https://cards.scryfall.io/display/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.webp?1783926764",
+        "art": "https://cards.scryfall.io/art/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.webp?1783926764",
+        "crop": "https://cards.scryfall.io/crop/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.webp?1783926764",
+        "jpeg": "https://cards.scryfall.io/normal/front/6/7/676758ee-dac8-4c97-8a62-fff25bcbb6df.jpg?1783926764"
+      },
+      "scryfall_uri": "https://scryfall.com/card/mh2/328/esper-sentinel?utm_source=api",
+      "source": "https://api.scryfall.com/cards/676758ee-dac8-4c97-8a62-fff25bcbb6df",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "mh3/383": {
+      "id": "339f83ca-4f46-4246-be23-5ca4add31d81",
+      "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+      "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+      "name": "Ulamog, the Defiler",
+      "set": "mh3",
+      "set_name": "Modern Horizons 3",
+      "collector_number": "383",
+      "lang": "en",
+      "artist": "Vincent Proce",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "concept"
+      ],
+      "released_at": "2024-06-14",
+      "rarity": "mythic",
+      "type_line": "Legendary Creature — Eldrazi",
+      "oracle_text": "When you cast this spell, target opponent exiles the top half of their library, rounded up.\nWard—Sacrifice two permanents.\nUlamog enters with a number of +1/+1 counters on it equal to the greatest mana value among cards in exile.\nUlamog has annihilator X, where X is the number of +1/+1 counters on it.",
+      "mana_cost": "{10}",
+      "cmc": 10.0,
+      "power": "7",
+      "toughness": "7",
+      "color_identity": [],
+      "colors": [],
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "legal",
+        "timeless": "legal",
+        "gladiator": "legal",
+        "pioneer": "not_legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "pauper": "not_legal",
+        "vintage": "legal",
+        "penny": "legal",
+        "commander": "legal",
+        "oathbreaker": "legal",
+        "standardbrawl": "not_legal",
+        "brawl": "legal",
+        "competitivebrawl": "legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+        "normal": "https://cards.scryfall.io/normal/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+        "large": "https://cards.scryfall.io/large/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+        "png": "https://cards.scryfall.io/png/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.png?1783911180",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+        "thumb": "https://cards.scryfall.io/thumb/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.webp?1783911180",
+        "grid": "https://cards.scryfall.io/grid/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.webp?1783911180",
+        "display": "https://cards.scryfall.io/display/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.webp?1783911180",
+        "art": "https://cards.scryfall.io/art/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.webp?1783911180",
+        "crop": "https://cards.scryfall.io/crop/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.webp?1783911180",
+        "jpeg": "https://cards.scryfall.io/normal/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180"
+      },
+      "scryfall_uri": "https://scryfall.com/card/mh3/383/ulamog-the-defiler?utm_source=api",
+      "source": "https://api.scryfall.com/cards/339f83ca-4f46-4246-be23-5ca4add31d81",
+      "evidence": "Catalogue records retrieved 9 December 2026",
+      "oversized": false,
+      "border_color": "borderless",
+      "security_stamp": "oval"
+    },
+    "mh3/383z": {
+      "id": "ab8edf1e-1892-49d4-8612-0208b41bc97e",
+      "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+      "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+      "name": "Ulamog, the Defiler",
+      "set": "mh3",
+      "set_name": "Modern Horizons 3",
+      "collector_number": "383z",
+      "lang": "en",
+      "artist": "Vincent Proce",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "promo_types": [
+        "serialized",
+        "concept",
+        "doublerainbow"
+      ],
+      "released_at": "2024-06-14",
+      "rarity": "mythic",
+      "type_line": "Legendary Creature — Eldrazi",
+      "oracle_text": "When you cast this spell, target opponent exiles the top half of their library, rounded up.\nWard—Sacrifice two permanents.\nUlamog enters with a number of +1/+1 counters on it equal to the greatest mana value among cards in exile.\nUlamog has annihilator X, where X is the number of +1/+1 counters on it.",
+      "mana_cost": "{10}",
+      "cmc": 10.0,
+      "power": "7",
+      "toughness": "7",
+      "color_identity": [],
+      "colors": [],
+      "legalities": {
+        "standard": "not_legal",
+        "future": "not_legal",
+        "historic": "legal",
+        "timeless": "legal",
+        "gladiator": "legal",
+        "pioneer": "not_legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "pauper": "not_legal",
+        "vintage": "legal",
+        "penny": "legal",
+        "commander": "legal",
+        "oathbreaker": "legal",
+        "standardbrawl": "not_legal",
+        "brawl": "legal",
+        "competitivebrawl": "legal",
+        "alchemy": "not_legal",
+        "paupercommander": "not_legal",
+        "duel": "legal",
+        "oldschool": "not_legal",
+        "premodern": "not_legal",
+        "predh": "not_legal",
+        "tlr": "not_legal"
+      },
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+        "normal": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+        "large": "https://cards.scryfall.io/large/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+        "png": "https://cards.scryfall.io/png/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.png?1783911183",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+        "thumb": "https://cards.scryfall.io/thumb/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.webp?1783911183",
+        "grid": "https://cards.scryfall.io/grid/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.webp?1783911183",
+        "display": "https://cards.scryfall.io/display/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.webp?1783911183",
+        "art": "https://cards.scryfall.io/art/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.webp?1783911183",
+        "crop": "https://cards.scryfall.io/crop/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.webp?1783911183",
+        "jpeg": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183"
+      },
+      "scryfall_uri": "https://scryfall.com/card/mh3/383z/ulamog-the-defiler?utm_source=api",
+      "source": "https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e",
+      "evidence": "Catalogue records retrieved 9 December 2026",
+      "oversized": false,
+      "border_color": "borderless",
+      "security_stamp": "oval"
+    },
+    "mps/24": {
+      "id": "880711b0-da06-4c4f-aa4e-1be58fc0bc67",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "illustration_id": "272adbe6-5e91-4220-8505-962a5dd9370e",
+      "name": "Sol Ring",
+      "set": "mps",
+      "set_name": "Kaladesh Inventions",
+      "collector_number": "24",
+      "lang": "en",
+      "artist": "Volkan Baǵa",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "released_at": "2016-09-30",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248",
+        "normal": "https://cards.scryfall.io/normal/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248",
+        "large": "https://cards.scryfall.io/large/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248",
+        "png": "https://cards.scryfall.io/png/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.png?1783937248",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248",
+        "thumb": "https://cards.scryfall.io/thumb/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.webp?1783937248",
+        "grid": "https://cards.scryfall.io/grid/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.webp?1783937248",
+        "display": "https://cards.scryfall.io/display/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.webp?1783937248",
+        "art": "https://cards.scryfall.io/art/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.webp?1783937248",
+        "crop": "https://cards.scryfall.io/crop/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.webp?1783937248",
+        "jpeg": "https://cards.scryfall.io/normal/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248"
+      },
+      "scryfall_uri": "https://scryfall.com/card/mps/24/sol-ring?utm_source=api",
+      "source": "https://api.scryfall.com/cards/880711b0-da06-4c4f-aa4e-1be58fc0bc67",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "p30m/2": {
+      "id": "2a7a63b4-2946-4a25-acd4-742fec197ec0",
+      "oracle_id": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+      "illustration_id": "38487fd0-7791-4926-9b77-4d0d7675832c",
+      "name": "Lotus Petal",
+      "set": "p30m",
+      "set_name": "30th Anniversary Misc Promos",
+      "collector_number": "2",
+      "lang": "en",
+      "artist": "April Lee",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "etched"
+      ],
+      "frame_effects": [
+        "inverted",
+        "etched"
+      ],
+      "released_at": "2023-08-03",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+        "normal": "https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+        "large": "https://cards.scryfall.io/large/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+        "png": "https://cards.scryfall.io/png/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.png?1783915732",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+        "thumb": "https://cards.scryfall.io/thumb/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.webp?1783915732",
+        "grid": "https://cards.scryfall.io/grid/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.webp?1783915732",
+        "display": "https://cards.scryfall.io/display/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.webp?1783915732",
+        "art": "https://cards.scryfall.io/art/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.webp?1783915732",
+        "crop": "https://cards.scryfall.io/crop/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.webp?1783915732",
+        "jpeg": "https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732"
+      },
+      "scryfall_uri": "https://scryfall.com/card/p30m/2/lotus-petal?utm_source=api",
+      "source": "https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "pip/752": {
+      "id": "49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6",
+      "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+      "illustration_id": "4f4b9ece-395e-46ca-938d-bd01fe830099",
+      "name": "Arcane Signet",
+      "set": "pip",
+      "set_name": "Fallout",
+      "collector_number": "752",
+      "lang": "en",
+      "artist": "Eddie Mendoza",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "released_at": "2024-03-08",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151",
+        "normal": "https://cards.scryfall.io/normal/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151",
+        "large": "https://cards.scryfall.io/large/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151",
+        "png": "https://cards.scryfall.io/png/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.png?1783912151",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151",
+        "thumb": "https://cards.scryfall.io/thumb/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.webp?1783912151",
+        "grid": "https://cards.scryfall.io/grid/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.webp?1783912151",
+        "display": "https://cards.scryfall.io/display/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.webp?1783912151",
+        "art": "https://cards.scryfall.io/art/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.webp?1783912151",
+        "crop": "https://cards.scryfall.io/crop/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.webp?1783912151",
+        "jpeg": "https://cards.scryfall.io/normal/front/4/9/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6.jpg?1783912151"
+      },
+      "scryfall_uri": "https://scryfall.com/card/pip/752/arcane-signet?utm_source=api",
+      "source": "https://api.scryfall.com/cards/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "spg/17e": {
+      "id": "83457482-c031-4927-b7a3-6fd8bd5aeeee",
+      "oracle_id": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+      "illustration_id": "141f4d3e-8e5c-4e04-82f4-472cc1766fa0",
+      "name": "Mana Crypt",
+      "set": "spg",
+      "set_name": "Special Guests",
+      "collector_number": "17e",
+      "lang": "en",
+      "artist": "Dominik Mayer",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "promo_types": [
+        "neonink",
+        "boosterfun"
+      ],
+      "released_at": "2023-11-17",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617",
+        "normal": "https://cards.scryfall.io/normal/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617",
+        "large": "https://cards.scryfall.io/large/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617",
+        "png": "https://cards.scryfall.io/png/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.png?1783913617",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617",
+        "thumb": "https://cards.scryfall.io/thumb/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.webp?1783913617",
+        "grid": "https://cards.scryfall.io/grid/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.webp?1783913617",
+        "display": "https://cards.scryfall.io/display/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.webp?1783913617",
+        "art": "https://cards.scryfall.io/art/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.webp?1783913617",
+        "crop": "https://cards.scryfall.io/crop/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.webp?1783913617",
+        "jpeg": "https://cards.scryfall.io/normal/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617"
+      },
+      "scryfall_uri": "https://scryfall.com/card/spg/17e/mana-crypt?utm_source=api",
+      "source": "https://api.scryfall.com/cards/83457482-c031-4927-b7a3-6fd8bd5aeeee",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "sth/138": {
+      "id": "28028830-83ed-45e2-b495-3b9ad9d3e988",
+      "oracle_id": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+      "illustration_id": "dab17c89-7efb-48b9-b7e3-dc57f2e65622",
+      "name": "Mox Diamond",
+      "set": "sth",
+      "set_name": "Stronghold",
+      "collector_number": "138",
+      "lang": "en",
+      "artist": "Dan Frazier",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "released_at": "1998-03-02",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+        "normal": "https://cards.scryfall.io/normal/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+        "large": "https://cards.scryfall.io/large/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+        "png": "https://cards.scryfall.io/png/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.png?1783946538",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+        "thumb": "https://cards.scryfall.io/thumb/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.webp?1783946538",
+        "grid": "https://cards.scryfall.io/grid/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.webp?1783946538",
+        "display": "https://cards.scryfall.io/display/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.webp?1783946538",
+        "art": "https://cards.scryfall.io/art/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.webp?1783946538",
+        "crop": "https://cards.scryfall.io/crop/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.webp?1783946538",
+        "jpeg": "https://cards.scryfall.io/normal/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538"
+      },
+      "scryfall_uri": "https://scryfall.com/card/sth/138/mox-diamond?utm_source=api",
+      "source": "https://api.scryfall.com/cards/28028830-83ed-45e2-b495-3b9ad9d3e988",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "v09/7": {
+      "id": "9814d8e8-c462-41ca-9909-1c659f488543",
+      "oracle_id": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+      "illustration_id": "38487fd0-7791-4926-9b77-4d0d7675832c",
+      "name": "Lotus Petal",
+      "set": "v09",
+      "set_name": "From the Vault: Exiled",
+      "collector_number": "7",
+      "lang": "en",
+      "artist": "April Lee",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "released_at": "2009-08-28",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+        "normal": "https://cards.scryfall.io/normal/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+        "large": "https://cards.scryfall.io/large/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+        "png": "https://cards.scryfall.io/png/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.png?1783942342",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+        "thumb": "https://cards.scryfall.io/thumb/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.webp?1783942342",
+        "grid": "https://cards.scryfall.io/grid/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.webp?1783942342",
+        "display": "https://cards.scryfall.io/display/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.webp?1783942342",
+        "art": "https://cards.scryfall.io/art/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.webp?1783942342",
+        "crop": "https://cards.scryfall.io/crop/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.webp?1783942342",
+        "jpeg": "https://cards.scryfall.io/normal/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342"
+      },
+      "scryfall_uri": "https://scryfall.com/card/v09/7/lotus-petal?utm_source=api",
+      "source": "https://api.scryfall.com/cards/9814d8e8-c462-41ca-9909-1c659f488543",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "v10/10": {
+      "id": "fadb218d-29e2-42d1-a7a1-1066741d63ad",
+      "oracle_id": "f3c5978a-70fa-431f-933b-b954bd0db0ea",
+      "illustration_id": "eefbb064-70d8-40fc-b2c5-aecaf2b9510e",
+      "name": "Mox Diamond",
+      "set": "v10",
+      "set_name": "From the Vault: Relics",
+      "collector_number": "10",
+      "lang": "en",
+      "artist": "Volkan Baǵa",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "released_at": "2010-08-27",
+      "type_line": "Artifact",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773",
+        "normal": "https://cards.scryfall.io/normal/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773",
+        "large": "https://cards.scryfall.io/large/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773",
+        "png": "https://cards.scryfall.io/png/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.png?1783941773",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773",
+        "thumb": "https://cards.scryfall.io/thumb/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.webp?1783941773",
+        "grid": "https://cards.scryfall.io/grid/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.webp?1783941773",
+        "display": "https://cards.scryfall.io/display/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.webp?1783941773",
+        "art": "https://cards.scryfall.io/art/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.webp?1783941773",
+        "crop": "https://cards.scryfall.io/crop/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.webp?1783941773",
+        "jpeg": "https://cards.scryfall.io/normal/front/f/a/fadb218d-29e2-42d1-a7a1-1066741d63ad.jpg?1783941773"
+      },
+      "scryfall_uri": "https://scryfall.com/card/v10/10/mox-diamond?utm_source=api",
+      "source": "https://api.scryfall.com/cards/fadb218d-29e2-42d1-a7a1-1066741d63ad",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "who/836": {
+      "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "illustration_id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+      "name": "Sol Ring",
+      "set": "who",
+      "collector_number": "836",
+      "lang": "en",
+      "artist": "Kekai Kotaki",
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond",
+        "boosterfun"
+      ],
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359"
+      },
+      "games": [
+        "paper"
+      ],
+      "source": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed",
+      "evidence": "Growth 4.1 collector evidence, rechecked against Scryfall on 9 December 2026"
+    },
+    "wot/71": {
+      "id": "e6a06aad-6073-465b-89d0-8c4ae4307aff",
+      "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+      "illustration_id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+      "name": "Rhystic Study",
+      "set": "wot",
+      "set_name": "Wilds of Eldraine: Enchanting Tales",
+      "collector_number": "71",
+      "lang": "en",
+      "artist": "Fuzichoco",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "released_at": "2023-09-08",
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+        "normal": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+        "large": "https://cards.scryfall.io/large/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+        "png": "https://cards.scryfall.io/png/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.png?1783914913",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+        "thumb": "https://cards.scryfall.io/thumb/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.webp?1783914913",
+        "grid": "https://cards.scryfall.io/grid/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.webp?1783914913",
+        "display": "https://cards.scryfall.io/display/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.webp?1783914913",
+        "art": "https://cards.scryfall.io/art/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.webp?1783914913",
+        "crop": "https://cards.scryfall.io/crop/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.webp?1783914913",
+        "jpeg": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913"
+      },
+      "scryfall_uri": "https://scryfall.com/card/wot/71/rhystic-study?utm_source=api",
+      "source": "https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    },
+    "wot/91": {
+      "id": "8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+      "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+      "illustration_id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+      "name": "Rhystic Study",
+      "set": "wot",
+      "set_name": "Wilds of Eldraine: Enchanting Tales",
+      "collector_number": "91",
+      "lang": "en",
+      "artist": "Fuzichoco",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "promo_types": [
+        "confettifoil",
+        "boosterfun"
+      ],
+      "released_at": "2023-09-08",
+      "type_line": "Enchantment",
+      "layout": "normal",
+      "image_uris": {
+        "small": "https://cards.scryfall.io/small/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+        "normal": "https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+        "large": "https://cards.scryfall.io/large/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+        "png": "https://cards.scryfall.io/png/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.png?1783914908",
+        "art_crop": "https://cards.scryfall.io/art_crop/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+        "border_crop": "https://cards.scryfall.io/border_crop/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+        "thumb": "https://cards.scryfall.io/thumb/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.webp?1783914908",
+        "grid": "https://cards.scryfall.io/grid/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.webp?1783914908",
+        "display": "https://cards.scryfall.io/display/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.webp?1783914908",
+        "art": "https://cards.scryfall.io/art/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.webp?1783914908",
+        "crop": "https://cards.scryfall.io/crop/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.webp?1783914908",
+        "jpeg": "https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908"
+      },
+      "scryfall_uri": "https://scryfall.com/card/wot/91/rhystic-study?utm_source=api",
+      "source": "https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+      "evidence": "Growth 3.4 exact printing research, rechecked against Scryfall on 9 December 2026"
+    }
+  }
+}

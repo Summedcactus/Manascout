@@ -166,13 +166,10 @@
   }
 
 
-  const initialQuery =
-    new URLSearchParams(
-      window.location.search
-    ).get("q");
+  const { query: initialQuery, printingId: initialPrinting } = urlState.parse(window.location.search);
 
   showState(
-    initialQuery?.trim()
+    initialQuery?.trim() || initialPrinting
       ? "loading"
       : "home"
   );
@@ -1450,7 +1447,7 @@
       } catch (_) { cancelHandoff(); presentationPose = null; }
     };
     let visible = false;
-    let homeVisible = !initialQuery?.trim();
+    let homeVisible = !initialQuery?.trim() && !initialPrinting;
     const syncEffects = () => {
       weekly.dataset.weeklyEffectsPaused = String(!visible || !homeVisible || document.hidden ||
         reducedMotion.matches || weekly.dataset.weeklyArtReady === "false");
@@ -1485,31 +1482,52 @@
       presentationPose = null;
       weekly.dataset.weeklyPresentation = "idle";
     };
+    const retryArtwork = document.getElementById("card-week-art-retry");
+    const artPlaceholder = document.getElementById("card-week-placeholder");
+    const artStatus = document.getElementById("card-week-art-status");
     const checkVisibility = () => {
       const rect = stage.getBoundingClientRect();
       const viewportHeight = window.innerHeight || document.documentElement?.clientHeight || 0;
       const viewportWidth = window.innerWidth || document.documentElement?.clientWidth || 0;
       const rendered = !stage.getClientRects || stage.getClientRects().length > 0;
       visible = !!(rendered && rect.width && rect.height && rect.top < viewportHeight && rect.top + rect.height > 0 && rect.left < viewportWidth && rect.left + rect.width > 0);
+      if (visible && weekly.dataset.weeklyArtState === "pending") {
+        weekly.dataset.weeklyArtState = "loading";
+        if (artStatus) artStatus.textContent = "Loading artwork…";
+      }
       if (!visible) reset(true);
       syncEffects();
     };
-    const retryArtwork = document.getElementById("card-week-art-retry");
+    let retryingArtwork = false;
+    let restoreArtworkFocus = false;
     const artReady = () => {
       const ready = presentation.artworkReady(weeklyImage);
+      const failed = !ready && weeklyImage.complete && !weeklyImage.naturalWidth;
+      const loading = weekly.dataset.weeklyArtState === "loading";
+      if (ready || failed) retryingArtwork = false;
       weekly.dataset.weeklyArtReady = String(ready);
+      const state = ready ? "ready" : failed ? "failed" : retryingArtwork ? "retrying" : loading ? "loading" : "pending";
+      weekly.dataset.weeklyArtState = state;
+      if (artPlaceholder) artPlaceholder.hidden = ready;
+      if (artStatus) artStatus.textContent = failed ? "Artwork is unavailable. You can still open the exact printing below."
+        : retryingArtwork ? "Retrying artwork…" : state === "loading" ? "Loading artwork…" : "";
       if (retryArtwork) {
-        const focused = document.activeElement === retryArtwork;
-        retryArtwork.disabled = !weeklyImage.complete;
-        retryArtwork.hidden = ready || !weeklyImage.complete && retryArtwork.hidden;
-        if (ready && focused) weeklyLink?.focus({ preventScroll: true });
+        retryArtwork.disabled = retryingArtwork;
+        retryArtwork.hidden = !failed && !retryingArtwork;
+        if (ready || failed) {
+          if (restoreArtworkFocus && [retryArtwork, document.body].includes(document.activeElement)) {
+            (ready ? weeklyLink : retryArtwork)?.focus({ preventScroll: true });
+          }
+          restoreArtworkFocus = false;
+        }
       }
       checkVisibility();
     };
     weeklyImage?.addEventListener("load", artReady);
     weeklyImage?.addEventListener("error", artReady);
     retryArtwork?.addEventListener("click", () => {
-      retryArtwork.disabled = true;
+      restoreArtworkFocus = document.activeElement === retryArtwork;
+      retryingArtwork = true;
       const src = new URL(weeklyImage.src);
       src.searchParams.set("retry", Date.now());
       weeklyImage.src = src.href;

@@ -111,7 +111,7 @@ Growth Prompt 1 was released 27 November 2026. Its eight experimental titles and
 
 - Week 10 features Ted Nasmith’s Gleaming Gold Foil Smaug the Magnificent, HOB #249, and links to the exact foil selection in its guide. Cosmic Spider-Man remains Week 9 in the archive. Approximately 500 applies only to the HOB #249 headliner.
 - The archive links five collector questions to existing guide sections. Guide publication and modification dates are preserved, and Support adds the one new canonical sitemap URL.
-- Support and the CookieYes banner are ready for the manual release. Infolinks serving is disabled pending application approval, and Plausible and GA4 remain disabled. The consent and advertisement browser checks use intercepted provider responses. The owner still has to verify CookieYes on the production domain after publishing. See [monetisation setup](monetisation-setup.md).
+- Support and the CookieYes banner are ready for the manual release. Infolinks serving was disabled pending a decision at this historical checkpoint. The application has since been declined. Plausible and GA4 remain disabled. The consent and advertisement browser checks use intercepted provider responses. The owner still has to verify CookieYes on the production domain after publishing. See [monetisation setup](monetisation-setup.md).
 
 ## Growth Prompt 3
 

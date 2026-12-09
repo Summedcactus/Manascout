@@ -1,0 +1,42 @@
+{
+  "smaug-the-magnificent": {
+    "before": {
+      "title": "Smaug the Magnificent MTG — Gleaming Gold & Printings | ManaScout",
+      "description": "Compare Smaug the Magnificent HOB #110, Dragon hoard art and gleaming gold #249. Identify the approximately 500-copy headliner separately from ordinary foils."
+    },
+    "after": {
+      "title": "Smaug the Magnificent MTG – Gleaming Gold #249",
+      "description": "Identify the Gleaming Gold #249 headliner and compare the original, Dragon hoard and Surge Foil art. See what Wizards’ estimate of about 500 covers."
+    }
+  },
+  "edgar-markov": {
+    "before": {
+      "title": "Edgar Markov Printings, First Edition & Foil Guide | ManaScout",
+      "description": "Compare Edgar Markov’s foil-only Commander 2017 debut, Judge art, Innistrad Remastered fang and retro frames, and serialized movie-poster edition."
+    },
+    "after": {
+      "title": "Edgar Markov Printings – First Release & Movie Poster | ManaScout",
+      "description": "Find Edgar Markov’s Commander 2017 debut. Compare the Innistrad Remastered fang frame #328 and the serialised movie poster #491 by artwork and foil."
+    }
+  },
+  "esper-sentinel": {
+    "before": {
+      "title": "Esper Sentinel MTG — Sketch, Retro & Foil Printings | ManaScout",
+      "description": "Identify Esper Sentinel MH2 #12, compare sketch #328 with retro and Secret Lair art, and choose an exact edition by collector number and finish."
+    },
+    "after": {
+      "title": "Esper Sentinel Reprints – Sketch vs Retro Frame | ManaScout",
+      "description": "Compare Esper Sentinel MH2 #328 sketch art and H2R #2 retro reprint side by side. Identify the original MH2 #12 and inspect an exact finish."
+    }
+  },
+  "ulamog-the-defiler": {
+    "before": {
+      "title": "Ulamog, the Defiler MTG — Concept Art, Retro & Etched",
+      "description": "Identify Ulamog, the Defiler’s MH3 concept art, serialized double rainbow foil, retro frame and etched foil, including the exact archived Week 007 card."
+    },
+    "after": {
+      "title": "Ulamog, the Defiler – Which Printing Should You Choose?",
+      "description": "Compare borderless MH3 #383 with serialised #383z, see why the ordinary art is my favourite, and learn how annihilator and Commander legality work."
+    }
+  }
+}

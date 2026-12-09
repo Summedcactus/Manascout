@@ -101,8 +101,9 @@ test('the two experiments give a card-specific answer within the first screen', 
 test('the guide sharing images are unique per metadata field and match exact featured artwork', () => {
   for (const entry of fs.readdirSync('card', {withFileTypes:true}).filter(item => item.isDirectory())) {
     const html = read(`card/${entry.name}/index.html`);
-    const src = html.match(/<img[^>]+src="([^"]+)"/)[1];
-    const alt = html.match(/<img[^>]+alt="([^"]+)"/)[1];
+    const representative = html.replace(/<section\b[^>]*id="g44-[^"]+"[^>]*>[\s\S]*?<\/section>/g, "");
+    const src = representative.match(/<img[^>]+src="([^"]+)"/)[1];
+    const alt = representative.match(/<img[^>]+alt="([^"]+)"/)[1];
     for (const [tag, value] of [['og:image', src], ['twitter:image', src], ['og:image:alt', alt], ['twitter:image:alt', alt], ['twitter:card', 'summary_large_image']]) {
       const fields = [...html.matchAll(new RegExp(`<meta (?:property|name)="${tag}" content="([^"]+)"`, 'g'))];
       assert.equal(fields.length, 1, entry.name + ' ' + tag);
