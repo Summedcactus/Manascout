@@ -18,6 +18,12 @@ LAB_RECORDS = {
                  "finishes": card["finishes"], "games": ["paper"]}
     for entry in LAB_EVIDENCE for card in [entry["printing"]]
 }
+EDITORIAL = json.loads((ROOT / "data/foil-editorial.json").read_text())["articles"]
+EDITORIAL_PAGES = {f"/foil-lab/{article['slug']}/" for article in EDITORIAL.values()}
+LAB_RECORDS.update({
+    card["id"]: card for card in json.loads(
+        (ROOT / "docs/research/foil-editorial/exact-printings.json").read_text())["records"].values()
+})
 EVIDENCE = json.loads((ROOT / "docs/research/growth-35-marketplace-evidence.json").read_text())
 MARKETPLACE_EVIDENCE = {
     (f"/card/{slug}/", record["section"], record["href"]): record["purpose"]
@@ -114,7 +120,7 @@ for file in sorted(ROOT.rglob("*.html")):
                                  purpose=MARKETPLACE_EVIDENCE.get(evidence_key, "")))
         if dest.hostname != "manascout.co.uk" or "printing" not in parse_qs(dest.query):
             continue
-        is_lab = path == "/foil-lab/"
+        is_lab = path == "/foil-lab/" or path in EDITORIAL_PAGES
         record = verify_printing(dest, LAB_RECORDS if is_lab else RECORDS)
         stats["exact_links"] += 1
         if is_lab:
@@ -129,13 +135,17 @@ for file in sorted(ROOT.rglob("*.html")):
                     internal_art.append(link)
         elif dest.path == "/":
             assert parse_qs(dest.query).get("q") == [record["name"]], (file, href)
+        elif path in EDITORIAL_PAGES and dest.path == "/deck/":
+            query = parse_qs(dest.query)
+            assert query.get("card") == [record["name"]] and query.get("source") == ["guide"], (file, href)
+            assert guide_names.get(query["guide"][0]) == record["name"], (file, href)
         elif is_lab:
             raise AssertionError((file, href, "Foil Laboratory must lead to an exact guide or Search route"))
     if path in guide_names:
         assert names and internal_art, (path, "missing accessible exact artwork route")
         stats["guides"] += 1
 
-assert stats["pages"] == 86 and stats["guides"] == len(GUIDES) == 75, stats
+assert stats["pages"] == 86 + len(EDITORIAL_PAGES) and stats["guides"] == len(GUIDES) == 75, stats
 assert stats["exact_links"] - stats["lab_exact_links"] >= 783 and len(RECORDS) >= 536, stats
 assert stats["lab_exact_links"] > 0, stats
 assert seen_evidence == Counter(MARKETPLACE_EVIDENCE.keys()), seen_evidence

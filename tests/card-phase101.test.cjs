@@ -1,3 +1,4 @@
+const foilEditorial = require("./helpers/foil-editorial-sitemap.cjs");
 const guideCount = require("../data/guides.json").length;
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
@@ -34,7 +35,7 @@ test("the five researched additions and the previous guide routes remain registe
   const registry = require("../assets/js/guide-catalogue.js").slugs;
   assert.deepEqual(registry, actual);
   assert.equal(list.numberOfItems, guideCount);
-  assert.equal(new Set(sitemap.map(([, url]) => url)).size, guideCount + 7);
+  assert.equal(new Set(sitemap.map(([, url]) => url)).size, guideCount + 7 + foilEditorial.paths.length);
   for (const slug of names) {
     const url = `${origin}/card/${slug}/`;
     assert.equal(list.itemListElement.filter(item => item.url === url).length, 1);

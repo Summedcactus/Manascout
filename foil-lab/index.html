@@ -31,7 +31,7 @@
   <meta name="twitter:image:alt" content="Two schematic cards illustrating a broad traditional foil sweep and directional Surge bands.">
   <link rel="stylesheet" href="/assets/css/style.css?v=6c774d448d262f92">
   <link rel="stylesheet" href="/assets/css/printing-presentation.css?v=67027434d352d0b2">
-  <link rel="stylesheet" href="/assets/css/foil-lab.css?v=81000938b66fe3b8">
+  <link rel="stylesheet" href="/assets/css/foil-lab.css?v=fc22cef67118e5a2">
   <script type="application/ld+json">
     {
       "@context":"https://schema.org", "@type":"WebPage", "@id":"https://manascout.co.uk/foil-lab/#webpage",
@@ -63,10 +63,17 @@
     <div class="foil-hero">
       <div>
         <h1 id="foil-heading" tabindex="-1">MTG Foil Laboratory</h1>
-        <p>Compare Magic foil treatments under the same light, learn what to look for on your card and inspect the exact printings.</p>
+        <p>Two Magic cards can look much the same in a listing and still have different foil finishes. Start with the two Doctor Who Sol Rings. They use the same illustration, so you can concentrate on the foil.</p>
+        <details class="foil-intro-details">
+          <summary>Using the light and angle controls</summary>
+          <p>Choose a comparison and move the light slider across both cards. The viewing-angle controls tilt them together. Open Fine adjustments if you want to adjust the other light axis or tilt in a different direction. Pause holds the current pose, and Reset brings the light and viewing angles back to the centre.</p>
+          <p>Both cards use the same simulated lighting. It's easier to follow where a highlight moves when the conditions stay the same for each card. Real foils can look different from one release to the next, and the angle of a lamp makes a difference too.</p>
+          <p>For an expensive copy, I'd ask for a short video of the actual card being tilted under one light. Use the comparison to decide what to look for, then check the collector number and finish on the copy you're considering.</p>
+        </details>
       </div>
       <div class="foil-hero-links">
         <a class="foil-jump" id="foil-control-jump" href="#foil-controls" hidden>Lighting controls ↓</a>
+        <a class="foil-jump foil-intro-jump" href="#foil-comparison-heading">Jump to comparison</a>
         <a class="foil-jump" href="#treatment-directory">Browse foil types ↓</a>
       </div>
     </div>
@@ -183,6 +190,25 @@
       <noscript><p class="foil-noscript">The Sol Ring pair remains available as a still comparison. Enable JavaScript to change the lighting or choose a different preset.</p></noscript>
     </section>
 
+    <section class="foil-collector-guides" aria-labelledby="foil-collector-guide-heading">
+      <h2 id="foil-collector-guide-heading">Foil collector guides</h2>
+      <ul>
+        <!-- BEGIN FOIL EDITORIAL GUIDE LINKS -->
+        <li><a href="/foil-lab/traditional-foil/">Traditional Foil</a></li>
+        <li><a href="/foil-lab/etched-foil/">Etched Foil</a></li>
+        <li><a href="/foil-lab/surge-foil/">Surge Foil</a></li>
+        <li><a href="/foil-lab/galaxy-foil/">Galaxy Foil</a></li>
+        <li><a href="/foil-lab/confetti-foil/">Confetti Foil</a></li>
+        <li><a href="/foil-lab/textured-foil/">Textured Foil</a></li>
+        <li><a href="/foil-lab/step-and-compleat-foil/">Step-and-Compleat Foil</a></li>
+        <li><a href="/foil-lab/gleaming-gold-foil/">Gleaming Gold Foil</a></li>
+        <li><a href="/foil-lab/fracture-foil/">Fracture Foil</a></li>
+        <li><a href="/foil-lab/cosmic-foil/">Cosmic Foil</a></li>
+        <li><a href="/foil-lab/double-rainbow-foil/">Double Rainbow Foil</a></li>
+        <li><a href="/foil-lab/neon-ink-foil/">Neon Ink Foil</a></li>
+        <!-- END FOIL EDITORIAL GUIDE LINKS -->
+      </ul>
+    </section>
     <section class="foil-directory" aria-labelledby="treatment-directory">
       <div class="foil-directory-top">
         <div>
@@ -231,6 +257,7 @@
           <summary>Identification details</summary>
           <p>Plain stock is the comparison control. Under a tilted light the card can still catch an ordinary reflection, while the foil layer stays absent.</p>
           <p><strong>What to inspect</strong> Use a known nonfoil copy of the same release when possible. Wildfire USG #228 is a separate historical example. Ordinary gloss alone does not identify a foil.</p>
+          <p>Use the same WOT #71 card in both finishes to test whether a reflected lamp is coming from the sleeve, surface gloss or foil. Take the card out of its sleeve only with the owner’s permission.</p>
           <div class="foil-treatment-links"><a href="/?q=Wildfire&amp;printing=72d50972-4549-40cd-9c33-4b341333803f&amp;finish=nonfoil#card-details" title="Inspect this exact printing">Wildfire · USG #228</a><a href="https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f">Catalogue record</a></div>
         </details>
       </article>
@@ -238,11 +265,12 @@
         <h3>Traditional Foil</h3>
         <p class="foil-treatment-summary">A smooth spectral highlight sweeps across the face as the light moves.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="nonfoil" class="foil-directory-compare" aria-label="Compare Traditional Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="nonfoil" class="foil-directory-compare" aria-label="Compare Traditional Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/traditional-foil/">Read the Traditional Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Traditional foil is the ordinary foil finish within a release. In the model a broad highlight travels across the face as the light direction changes.</p>
           <p><strong>What to inspect</strong> Check the set and number first. Rhystic Study WOT #71 supports both traditional foil and nonfoil, so the catalogue number alone cannot distinguish those two copies.</p>
+
           <div class="foil-treatment-links"><a href="/card/rhystic-study/?printing=e6a06aad-6073-465b-89d0-8c4ae4307aff&amp;finish=foil#card-details" title="Inspect this exact printing">Rhystic Study · WOT #71</a><a href="https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine">Publisher documentation</a></div>
         </details>
       </article>
@@ -250,11 +278,12 @@
         <h3>Etched Foil</h3>
         <p class="foil-treatment-summary">Fine metallic grain catches a smaller, more restrained highlight under angled light.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="etched" class="foil-directory-compare" aria-label="Compare Etched Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="etched" class="foil-directory-compare" aria-label="Compare Etched Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/etched-foil/">Read the Etched Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Etched is an explicitly separate physical finish. The model uses a fine metallic grain and a compact highlight, distinct from the broader traditional sweep.</p>
           <p><strong>What to inspect</strong> Tilt under directional light and compare how the frame and text area respond. Coverage varies by release. Match the exact etched listing before judging the grain.</p>
+
           <div class="foil-treatment-links"><a href="/card/lotus-petal/?printing=2a7a63b4-2946-4a25-acd4-742fec197ec0&amp;finish=etched#card-details" title="Inspect this exact printing">Lotus Petal · P30M #2</a><a href="https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0">Catalogue record</a></div>
         </details>
       </article>
@@ -262,11 +291,12 @@
         <h3>Surge Foil</h3>
         <p class="foil-treatment-summary">Directional bands brighten in place as the reflected light moves.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="surge" class="foil-directory-compare" aria-label="Compare Surge Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="surge" class="foil-directory-compare" aria-label="Compare Surge Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/surge-foil/">Read the Surge Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>The Doctor Who release identifies Surge as a separate variant. The model uses fixed directional bands revealed by a moving highlight.</p>
           <p><strong>What to inspect</strong> Use WHO #245 and #836 to compare the same illustration. Watch which direction the bright bands travel and confirm the collector number. The exact band geometry is uncalibrated.</p>
+
           <div class="foil-treatment-links"><a href="/card/sol-ring/?printing=06be8262-4636-4a2c-a0c8-de741cf45aed&amp;finish=foil#card-details" title="Inspect this exact printing">Sol Ring · WHO #836</a><a href="https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-magic-the-gathering-doctor-who">Publisher documentation</a></div>
         </details>
       </article>
@@ -274,11 +304,12 @@
         <h3>Galaxy Foil</h3>
         <p class="foil-treatment-summary">Small, fixed reflective points brighten as the light moves across the face.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="galaxy" class="foil-directory-compare" aria-label="Compare Galaxy Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="galaxy" class="foil-directory-compare" aria-label="Compare Galaxy Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/galaxy-foil/">Read the Galaxy Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Unfinity’s Galaxy listings distinguish their foil treatment from ordinary foil. The point-like shimmer can be compared against the same Island illustration in the Lab.</p>
           <p><strong>What to inspect</strong> Look for small highlights that brighten in place as you turn the card. The test Island changes from borderless to black border across the pair, so compare the artwork region separately.</p>
+
           <div class="foil-treatment-links"><a href="/?q=Island&amp;printing=38e083ce-0f15-4ff0-8af1-747565f2d0d8&amp;finish=foil#card-details" title="Inspect this exact printing">Island · UNF #487</a><a href="https://api.scryfall.com/cards/38e083ce-0f15-4ff0-8af1-747565f2d0d8">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/almost-everything-know-about-unfinity-boosters-2022-09-20">Publisher documentation</a></div>
         </details>
       </article>
@@ -291,6 +322,7 @@
           <summary>Identification details</summary>
           <p>Wizards lists Halo Foil on the planar frames of Multiverse Legends. The arc in this digital model is illustrative.</p>
           <p><strong>What to inspect</strong> Match the set, collector number and frame variant before using reflected light. Use the Halo and Confetti comparison to see the two model responses under equal inputs. The cards have different art.</p>
+          <p>Start with MUL #163 Atraxa. The planar frame is visible in a still image. Confirm the exact Halo finish separately. The arcs in the Lab show a model, and the Rhystic Study comparison changes artwork and frame.</p>
           <div class="foil-treatment-links"><a href="/?q=Atraxa%2C+Praetors%27+Voice&amp;printing=20e44330-f880-455e-852c-16d0a985cdf0&amp;finish=foil#card-details" title="Inspect this exact printing">Atraxa, Praetors&#x27; Voice · MUL #163</a><a href="https://api.scryfall.com/cards/20e44330-f880-455e-852c-16d0a985cdf0">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-march-of-the-machine">Publisher documentation</a></div>
         </details>
       </article>
@@ -298,11 +330,12 @@
         <h3>Confetti Foil</h3>
         <p class="foil-treatment-summary">Distinct angular fragments light up in place under a moving highlight.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="confetti" class="foil-directory-compare" aria-label="Compare Confetti Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="confetti" class="foil-directory-compare" aria-label="Compare Confetti Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/confetti-foil/">Read the Confetti Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Wizards documents Confetti Foil on anime borderless Enchanting Tales cards. This model uses fixed angular fragments that brighten under changing light.</p>
           <p><strong>What to inspect</strong> Compare Rhystic Study WOT #91 and WOT #71 under the same light. These records share Fuzichoco’s illustration, language and catalogue frame. Exact fragment spacing and coverage remain uncalibrated.</p>
+
           <div class="foil-treatment-links"><a href="/card/rhystic-study/?printing=8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7&amp;finish=foil#card-details" title="Inspect this exact printing">Rhystic Study · WOT #91</a><a href="https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-wilds-of-eldraine">Publisher documentation</a></div>
         </details>
       </article>
@@ -310,11 +343,12 @@
         <h3>Textured Foil</h3>
         <p class="foil-treatment-summary">A directional grain gives the model a restrained, textured highlight.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="textured-raised" class="foil-directory-compare" aria-label="Compare Textured Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="textured-raised" class="foil-directory-compare" aria-label="Compare Textured Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/textured-foil/">Read the Textured Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Double Masters 2022 lists Textured Foil separately. The model shows a directional surface response and cannot reproduce texture to the touch.</p>
           <p><strong>What to inspect</strong> Look at the artwork and border separately under low side light. Compare the exact Double Masters 2022 printing with the Raised example. The cards differ in artwork, frame and treatment.</p>
+
           <div class="foil-treatment-links"><a href="/?q=Liliana%2C+the+Last+Hope&amp;printing=d5e2a410-fca6-4d3d-9b6b-519a968e5e86&amp;finish=foil#card-details" title="Inspect this exact printing">Liliana, the Last Hope · 2X2 #573</a><a href="https://api.scryfall.com/cards/d5e2a410-fca6-4d3d-9b6b-519a968e5e86">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-double-masters-2022-and-product-overview">Publisher documentation</a></div>
         </details>
       </article>
@@ -322,11 +356,12 @@
         <h3>Step-and-Compleat Foil</h3>
         <p class="foil-treatment-summary">Repeated ring-and-stroke motifs catch the light in a schematic laminate.</p>
         <p class="foil-treatment-status">Schematic placement</p>
-        <div class="foil-treatment-actions"><button type="button" data-preset="step" class="foil-directory-compare" aria-label="Compare Step-and-Compleat Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="step" class="foil-directory-compare" aria-label="Compare Step-and-Compleat Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/step-and-compleat-foil/">Read the Step-and-Compleat Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Wizards documents a laminate highlighting the Phyrexian symbol. The moving light reveals stationary schematic motifs on this model.</p>
           <p><strong>What to inspect</strong> Check the language and paper record. This Elesh Norn example is in Phyrexian. The real symbol placement, orientation and scale need exact reference footage.</p>
+
           <div class="foil-treatment-links"><a href="/?q=Elesh+Norn%2C+Mother+of+Machines&amp;printing=f813e5db-dad1-4544-a9c5-8a4a29327265&amp;finish=foil#card-details" title="Inspect this exact printing">Elesh Norn, Mother of Machines · ONE #418</a><a href="https://api.scryfall.com/cards/f813e5db-dad1-4544-a9c5-8a4a29327265">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-phyrexia-all-will-be-one">Publisher documentation</a></div>
         </details>
       </article>
@@ -334,11 +369,12 @@
         <h3>Gleaming Gold Foil</h3>
         <p class="foil-treatment-summary">A bright metallic highlight moves across a warmer reflective field.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="gold" class="foil-directory-compare" aria-label="Compare Gleaming Gold Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="gold" class="foil-directory-compare" aria-label="Compare Gleaming Gold Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/gleaming-gold-foil/">Read the Gleaming Gold Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Gleaming Gold identifies the HOB #249 Smaug printing. The model reveals a narrow warm highlight beside a broader metallic field.</p>
           <p><strong>What to inspect</strong> Compare the text and picture as well as the gold field. HOB #110 uses different art. Gold colour, Headliner status and the physical finish tell you different things.</p>
+
           <div class="foil-treatment-links"><a href="/card/smaug-the-magnificent/?printing=43c56e15-ba46-4a27-b9b0-55cde9f8c933&amp;finish=foil#card-details" title="Inspect this exact printing">Smaug the Magnificent · HOB #249</a><a href="https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-the-hobbit">Publisher documentation</a></div>
         </details>
       </article>
@@ -346,11 +382,12 @@
         <h3>Fracture Foil</h3>
         <p class="foil-treatment-summary">Irregular seams catch light in segments as the card turns.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="fracture" class="foil-directory-compare" aria-label="Compare Fracture Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="fracture" class="foil-directory-compare" aria-label="Compare Fracture Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/fracture-foil/">Read the Fracture Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Duskmourn documents Fracture as a separate Japan Showcase finish. The model uses fixed irregular seams under moving illumination.</p>
           <p><strong>What to inspect</strong> Find DSK #396 and check its language. The English comparison with DSK #386 uses the same illustration and different border colours. Seam geometry and real light response remain unmeasured.</p>
+
           <div class="foil-treatment-links"><a href="/?q=Enduring+Innocence&amp;printing=dc36adbc-544c-46a1-9e99-92cc7b2b2af1&amp;finish=foil#card-details" title="Inspect this exact printing">Enduring Innocence · DSK #396</a><a href="https://api.scryfall.com/cards/dc36adbc-544c-46a1-9e99-92cc7b2b2af1">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-duskmourn">Publisher documentation</a></div>
         </details>
       </article>
@@ -363,6 +400,7 @@
           <summary>Identification details</summary>
           <p>Wizards describes Facet Foil on Reality Fracture’s shattered-mirror treatment. The model brings irregular, fixed areas into the light at different positions.</p>
           <p><strong>What to inspect</strong> Match the exact collector number before judging the shards. The comparison card has different artwork. Shard placement and reflectivity still need physical footage.</p>
+          <p>Craterclaw Colossus FRA #455 is the exact Facet record. The Lab’s separate planes illustrate a shattered-mirror idea. The Duskmourn Fracture example belongs to another set and uses a different illustration.</p>
           <div class="foil-treatment-links"><a href="/?q=Craterclaw+Colossus&amp;printing=3b67dc41-1157-47eb-b126-0149b477d551&amp;finish=foil#card-details" title="Inspect this exact printing">Craterclaw Colossus · FRA #455</a><a href="https://api.scryfall.com/cards/3b67dc41-1157-47eb-b126-0149b477d551">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-reality-fracture">Publisher documentation</a></div>
         </details>
       </article>
@@ -375,6 +413,7 @@
           <summary>Identification details</summary>
           <p>Foundations documents an overlay with the five mana symbols. The preview uses original geometric markers for the five types, with illustrative placement.</p>
           <p><strong>What to inspect</strong> Check the English FDN #381 record, then look for the printed symbols under raking light. The model does not establish which parts of the real card carry the overlay.</p>
+          <p>FDN #381 Abyssal Harvester is the Mana Foil reference. The five mana-themed motifs drawn by the Lab are schematic. A mana symbol printed in the casting cost is a separate feature.</p>
           <div class="foil-treatment-links"><a href="/?q=Abyssal+Harvester&amp;printing=a8aeaa6f-984a-4e8d-a934-547c95f0b482&amp;finish=foil#card-details" title="Inspect this exact printing">Abyssal Harvester · FDN #381</a><a href="https://api.scryfall.com/cards/a8aeaa6f-984a-4e8d-a934-547c95f0b482">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-foundations">Publisher documentation</a></div>
         </details>
       </article>
@@ -387,6 +426,7 @@
           <summary>Identification details</summary>
           <p>Wizards documents a raised treatment for the listed Bloomburrow variants. Ral BLB #353 is the representative physical printing.</p>
           <p><strong>What to inspect</strong> Use low side light to locate raised areas on the real card. The plain preview gives the artwork and identity while exact relief and coverage remain under study.</p>
+          <p>BLB #353 Ral is the Raised reference. The Lab displays a plain scan. Confirm the collector number and ask for side lighting on the seller’s copy if the relief is what you care about.</p>
           <div class="foil-treatment-links"><a href="/?q=Ral%2C+Crackling+Wit&amp;printing=af6c496c-c70e-46f0-b161-661620767de5&amp;finish=foil#card-details" title="Inspect this exact printing">Ral, Crackling Wit · BLB #353</a><a href="https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-bloomburrow">Publisher documentation</a></div>
         </details>
       </article>
@@ -394,11 +434,12 @@
         <h3>Cosmic Foil</h3>
         <p class="foil-treatment-summary">An illustrative band of iridescent light reveals a fine, fixed shimmer.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="cosmic" class="foil-directory-compare" aria-label="Compare Cosmic Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="cosmic" class="foil-directory-compare" aria-label="Compare Cosmic Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/cosmic-foil/">Read the Cosmic Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Wizards identifies the textless Soul Stone SPM #242 as Cosmic Foil. The preview illustrates an angled iridescent band over fixed fine texture. Its structure and coverage are uncalibrated.</p>
           <p><strong>What to inspect</strong> Confirm SPM #242 and the textless illustration before comparing. Cosmic Spider-Man SPM #271 is a separate Traditional Foil printing.</p>
+
           <div class="foil-treatment-links"><a href="/?q=The+Soul+Stone&amp;printing=2c3df372-09d5-42fb-9357-3f97745e07c4&amp;finish=foil#card-details" title="Inspect this exact printing">The Soul Stone · SPM #242</a><a href="https://api.scryfall.com/cards/2c3df372-09d5-42fb-9357-3f97745e07c4">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-marvels-spider-man">Publisher documentation</a></div>
         </details>
       </article>
@@ -406,11 +447,12 @@
         <h3>Double Rainbow Foil</h3>
         <p class="foil-treatment-summary">Two offset spectra illustrate the treatment documented for serialized concept Eldrazi.</p>
 
-        <div class="foil-treatment-actions"><button type="button" data-preset="double-rainbow" class="foil-directory-compare" aria-label="Compare Double Rainbow Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="double-rainbow" class="foil-directory-compare" aria-label="Compare Double Rainbow Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/double-rainbow-foil/">Read the Double Rainbow Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Wizards describes the treatment on the serialized Modern Horizons 3 concept Eldrazi as a Double Rainbow version of traditional foil. The serial marking and the foil treatment are separate attributes.</p>
           <p><strong>What to inspect</strong> Confirm MH3 #383z and the product release when identifying Ulamog. The two bands illustrate the published distinction. Their shape, spacing and physical coverage are uncalibrated.</p>
+
           <div class="foil-treatment-links"><a href="/card/ulamog-the-defiler/?printing=ab8edf1e-1892-49d4-8612-0208b41bc97e&amp;finish=foil#card-details" title="Inspect this exact printing">Ulamog, the Defiler · MH3 #383z</a><a href="https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-modern-horizons-3">Publisher documentation</a></div>
         </details>
       </article>
@@ -418,11 +460,12 @@
         <h3>Neon Ink Foil</h3>
         <p class="foil-treatment-summary">Look for the printed neon colour. This printing has a plain preview.</p>
         <p class="foil-treatment-status">Plain preview · ink reflection unverified</p>
-        <div class="foil-treatment-actions"><button type="button" data-preset="neon" class="foil-directory-compare" aria-label="Compare Neon Ink Foil" hidden>Compare <span aria-hidden="true">↑</span></button></div>
+        <div class="foil-treatment-actions"><button type="button" data-preset="neon" class="foil-directory-compare" aria-label="Compare Neon Ink Foil" hidden>Compare <span aria-hidden="true">↑</span></button><a class="foil-guide-link" href="/foil-lab/neon-ink-foil/">Read the Neon Ink Foil guide</a></div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>Neon ink distinguishes variants such as Mana Crypt SPG #17a. The visible ink colour and the reflected finish are separate observations.</p>
           <p><strong>What to inspect</strong> Match the printed colour and exact collector number. The plain preview avoids inventing an ink-region reflection map.</p>
+
           <div class="foil-treatment-links"><a href="/card/mana-crypt/?printing=b3ce1be9-8ee7-4956-a895-ca22759ccf65&amp;finish=foil#card-details" title="Inspect this exact printing">Mana Crypt · SPG #17a</a><a href="https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65">Catalogue record</a><a href="https://magic.wizards.com/en/news/feature/collecting-the-lost-caverns-of-ixalan">Publisher documentation</a></div>
         </details>
       </article>
@@ -435,6 +478,7 @@
           <summary>Identification details</summary>
           <p>Rainbow is also used informally to describe a spectral sheen. Double Rainbow is a documented treatment name for specific releases.</p>
           <p><strong>What to inspect</strong> An independent verified exact printing is needed before this Lab enables a Rainbow example. Check the publisher terminology and the collector listing before relying on the name.</p>
+          <p>An ordinary foil can reflect several colours. Read the documented treatment for the set and collector number. The Lab has a separate Double Rainbow example and has not verified a standalone Rainbow comparison.</p>
 
         </details>
       </article>

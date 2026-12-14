@@ -74,13 +74,23 @@ def expect(condition, message):
 def inventory(source):
     """Use the reviewed checkout/artifact as the release fingerprint."""
     entries = {}
-    for route, (markers, assets) in PAGES.items():
+    sitemap = (source / "sitemap.xml").read_bytes()
+    urls = {node.text for node in ElementTree.fromstring(sitemap).findall(".//{*}loc")}
+    articles = {url.removeprefix(CANONICAL) for url in urls if url.startswith(CANONICAL + LAB) and url != CANONICAL + LAB}
+    on_disk = {f"{LAB}{page.parent.name}/" for page in (source / "foil-lab").glob("*/index.html")}
+    expect(articles == on_disk, "Foil Lab article pages and sitemap membership differ")
+    article_assets = {"/assets/css/style.css", "/assets/css/printing-presentation.css", "/assets/css/foil-lab.css",
+                      "/assets/js/printing-presentation.js", "/assets/js/foil-editorial.js"}
+    pages = {**PAGES, **{route: ({"foil-article-title", "foil-editorial-examples", "foil-article-sources"}, article_assets)
+                        for route in sorted(articles)}}
+    for route, (markers, assets) in pages.items():
         body = (source / route.lstrip("/") / "index.html").read_bytes()
         doc = Document(body)
         expect(markers <= doc.ids, f"{route}: missing markers {markers - doc.ids}")
         expect(doc.canonical == CANONICAL + route, f"{route}: incorrect canonical")
         expect({"/", "/card/", LAB, "/deck/"} <= doc.primary.keys(), f"{route}: incomplete primary navigation")
-        expect(doc.primary[route] == "page", f"{route}: incorrect current navigation state")
+        current = doc.primary[LAB] == "location" if route in articles else doc.primary[route] == "page"
+        expect(current, f"{route}: incorrect current navigation state")
         expect(assets <= doc.assets.keys(), f"{route}: missing assets {assets - doc.assets.keys()}")
         entries[route] = (digest(body), {"text/html"})
         for asset in sorted(assets):
@@ -89,8 +99,6 @@ def inventory(source):
             url = doc.assets[asset]
             expect(parse_qs(urlsplit(url).query) == {"v": [checksum[:16]]}, f"{route}: stale {url}")
             entries[url] = (checksum, {"text/css"} if asset.endswith(".css") else {"text/javascript", "application/javascript"})
-    sitemap = (source / "sitemap.xml").read_bytes()
-    urls = {node.text for node in ElementTree.fromstring(sitemap).findall(".//{*}loc")}
     expect(CANONICAL + LAB in urls, "Sitemap lacks the canonical Foil Lab URL")
     entries["/sitemap.xml"] = (digest(sitemap), {"text/xml", "application/xml"})
     for path, mime in IMAGES.items():
