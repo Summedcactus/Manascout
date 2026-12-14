@@ -1,0 +1,1059 @@
+{
+  "verifiedOn": "2026-12-14",
+  "source": "Scryfall HTTPS API. Prices intentionally excluded. Exact identity and specialist catalogue flags are separate from physical optics.",
+  "records": {
+    "abyssal-mana": {
+      "id": "a8aeaa6f-984a-4e8d-a934-547c95f0b482",
+      "name": "Abyssal Harvester",
+      "set": "fdn",
+      "set_name": "Foundations",
+      "collector_number": "381",
+      "artist": "Aaron J. Riley",
+      "lang": "en",
+      "oracle_id": "68cc5065-0514-4adf-885f-da554e1db00a",
+      "illustration_id": "f13f17e1-da28-491a-a3ff-46d50fe1cfd0",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "manafoil",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/a/8/a8aeaa6f-984a-4e8d-a934-547c95f0b482.jpg?1783909006",
+      "small": "https://cards.scryfall.io/small/front/a/8/a8aeaa6f-984a-4e8d-a934-547c95f0b482.jpg?1783909006",
+      "catalogue": "https://api.scryfall.com/cards/a8aeaa6f-984a-4e8d-a934-547c95f0b482"
+    },
+    "atraxa-halo": {
+      "id": "20e44330-f880-455e-852c-16d0a985cdf0",
+      "name": "Atraxa, Praetors' Voice",
+      "set": "mul",
+      "set_name": "Multiverse Legends",
+      "collector_number": "163",
+      "artist": "Justin Hernandez & Alexis Hernandez",
+      "lang": "en",
+      "oracle_id": "7e6b9b59-cd68-4e3c-827b-38833c92d6eb",
+      "illustration_id": "f846ba4b-38b3-4150-a9de-6e37faf5140e",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "halofoil"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/2/0/20e44330-f880-455e-852c-16d0a985cdf0.jpg?1783916802",
+      "small": "https://cards.scryfall.io/small/front/2/0/20e44330-f880-455e-852c-16d0a985cdf0.jpg?1783916802",
+      "catalogue": "https://api.scryfall.com/cards/20e44330-f880-455e-852c-16d0a985cdf0"
+    },
+    "cosmic-spider-man": {
+      "id": "61b28030-6d05-429e-a4eb-fceead3f7b18",
+      "name": "Cosmic Spider-Man",
+      "set": "spm",
+      "set_name": "Marvel's Spider-Man",
+      "collector_number": "271",
+      "artist": "Zoltan Boros",
+      "lang": "en",
+      "oracle_id": "0334a2f8-a74a-44c9-ba64-d9b7fabe160c",
+      "illustration_id": "06d2c5b8-be97-4d33-abcb-9b3cd0289791",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "extendedart",
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/6/1/61b28030-6d05-429e-a4eb-fceead3f7b18.jpg?1783905267",
+      "small": "https://cards.scryfall.io/small/front/6/1/61b28030-6d05-429e-a4eb-fceead3f7b18.jpg?1783905267",
+      "catalogue": "https://api.scryfall.com/cards/61b28030-6d05-429e-a4eb-fceead3f7b18"
+    },
+    "enduring-fracture": {
+      "id": "dc36adbc-544c-46a1-9e99-92cc7b2b2af1",
+      "name": "Enduring Innocence",
+      "set": "dsk",
+      "set_name": "Duskmourn: House of Horror",
+      "collector_number": "396",
+      "artist": "Kawasumi",
+      "lang": "en",
+      "oracle_id": "98a389f4-2905-47f3-b60e-3d4afb3e5cb0",
+      "illustration_id": "fa5030a2-bf44-4388-962a-8e4cc576b71a",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "fracturefoil",
+        "japanshowcase",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase"
+      ],
+      "frame": "2015",
+      "border_color": "white",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/d/c/dc36adbc-544c-46a1-9e99-92cc7b2b2af1.jpg?1783909387",
+      "small": "https://cards.scryfall.io/small/front/d/c/dc36adbc-544c-46a1-9e99-92cc7b2b2af1.jpg?1783909387",
+      "catalogue": "https://api.scryfall.com/cards/dc36adbc-544c-46a1-9e99-92cc7b2b2af1"
+    },
+    "enduring-traditional": {
+      "id": "7aca1ee8-c1ae-4052-b9d0-1a2903f61c88",
+      "name": "Enduring Innocence",
+      "set": "dsk",
+      "set_name": "Duskmourn: House of Horror",
+      "collector_number": "386",
+      "artist": "Kawasumi",
+      "lang": "en",
+      "oracle_id": "98a389f4-2905-47f3-b60e-3d4afb3e5cb0",
+      "illustration_id": "fa5030a2-bf44-4388-962a-8e4cc576b71a",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "japanshowcase",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/7/a/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88.jpg?1783909389",
+      "small": "https://cards.scryfall.io/small/front/7/a/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88.jpg?1783909389",
+      "catalogue": "https://api.scryfall.com/cards/7aca1ee8-c1ae-4052-b9d0-1a2903f61c88"
+    },
+    "facet-colossus": {
+      "id": "3b67dc41-1157-47eb-b126-0149b477d551",
+      "name": "Craterclaw Colossus",
+      "set": "fra",
+      "set_name": "Reality Fracture",
+      "collector_number": "455",
+      "artist": "Raluca Marinescu",
+      "lang": "en",
+      "oracle_id": "71355b51-e70e-47b0-8460-933af3567141",
+      "illustration_id": "bc1c4062-3aa8-4330-89a0-641b9913d9b5",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "facetfoil"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/3/b/3b67dc41-1157-47eb-b126-0149b477d551.jpg?1790137592",
+      "small": "https://cards.scryfall.io/small/front/3/b/3b67dc41-1157-47eb-b126-0149b477d551.jpg?1790137592",
+      "catalogue": "https://api.scryfall.com/cards/3b67dc41-1157-47eb-b126-0149b477d551"
+    },
+    "hob-surge": {
+      "id": "b6529666-0ec8-45a8-8740-3bffc19d2265",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "265",
+      "artist": "John Tedrick",
+      "lang": "en",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "31a47ee0-4e27-41f5-8f25-3391eb05d8a8",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+      "small": "https://cards.scryfall.io/small/front/b/6/b6529666-0ec8-45a8-8740-3bffc19d2265.jpg?1783902779",
+      "catalogue": "https://api.scryfall.com/cards/b6529666-0ec8-45a8-8740-3bffc19d2265"
+    },
+    "imotekh-surge": {
+      "id": "286ff901-1faf-4a02-a37a-fa165989112f",
+      "name": "Imotekh the Stormlord",
+      "set": "40k",
+      "set_name": "Warhammer 40,000 Commander",
+      "collector_number": "5",
+      "artist": "JB Casacop",
+      "lang": "en",
+      "oracle_id": "425fea06-76ec-4cd9-bd3b-750504fd7fd2",
+      "illustration_id": "41e7bd1b-6aa8-4faf-bcf0-1eb53661233f",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/2/8/286ff901-1faf-4a02-a37a-fa165989112f.jpg?1783920952",
+      "small": "https://cards.scryfall.io/small/front/2/8/286ff901-1faf-4a02-a37a-fa165989112f.jpg?1783920952",
+      "catalogue": "https://api.scryfall.com/cards/286ff901-1faf-4a02-a37a-fa165989112f"
+    },
+    "imotekh-traditional": {
+      "id": "1287e69f-5e92-48f4-80de-d43cb5be21ce",
+      "name": "Imotekh the Stormlord",
+      "set": "40k",
+      "set_name": "Warhammer 40,000 Commander",
+      "collector_number": "169",
+      "artist": "JB Casacop",
+      "lang": "en",
+      "oracle_id": "425fea06-76ec-4cd9-bd3b-750504fd7fd2",
+      "illustration_id": "41e7bd1b-6aa8-4faf-bcf0-1eb53661233f",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/1/2/1287e69f-5e92-48f4-80de-d43cb5be21ce.jpg?1783920808",
+      "small": "https://cards.scryfall.io/small/front/1/2/1287e69f-5e92-48f4-80de-d43cb5be21ce.jpg?1783920808",
+      "catalogue": "https://api.scryfall.com/cards/1287e69f-5e92-48f4-80de-d43cb5be21ce"
+    },
+    "liliana-textured": {
+      "id": "d5e2a410-fca6-4d3d-9b6b-519a968e5e86",
+      "name": "Liliana, the Last Hope",
+      "set": "2x2",
+      "set_name": "Double Masters 2022",
+      "collector_number": "573",
+      "artist": "Scott M. Fischer",
+      "lang": "en",
+      "oracle_id": "64a9a6b4-26b5-4d23-be86-85c54e9c4727",
+      "illustration_id": "200cf618-f0c7-43f2-a054-ff29588ef50d",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "textured",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/d/5/d5e2a410-fca6-4d3d-9b6b-519a968e5e86.jpg?1783921685",
+      "small": "https://cards.scryfall.io/small/front/d/5/d5e2a410-fca6-4d3d-9b6b-519a968e5e86.jpg?1783921685",
+      "catalogue": "https://api.scryfall.com/cards/d5e2a410-fca6-4d3d-9b6b-519a968e5e86"
+    },
+    "lotus-etched": {
+      "id": "2a7a63b4-2946-4a25-acd4-742fec197ec0",
+      "name": "Lotus Petal",
+      "set": "p30m",
+      "set_name": "30th Anniversary Misc Promos",
+      "collector_number": "2",
+      "artist": "April Lee",
+      "lang": "en",
+      "oracle_id": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+      "illustration_id": "38487fd0-7791-4926-9b77-4d0d7675832c",
+      "finishes": [
+        "etched"
+      ],
+      "frame_effects": [
+        "inverted",
+        "etched"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "etched",
+      "scan": "https://cards.scryfall.io/normal/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+      "small": "https://cards.scryfall.io/small/front/2/a/2a7a63b4-2946-4a25-acd4-742fec197ec0.jpg?1783915732",
+      "catalogue": "https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0"
+    },
+    "lotus-traditional": {
+      "id": "9814d8e8-c462-41ca-9909-1c659f488543",
+      "name": "Lotus Petal",
+      "set": "v09",
+      "set_name": "From the Vault: Exiled",
+      "collector_number": "7",
+      "artist": "April Lee",
+      "lang": "en",
+      "oracle_id": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+      "illustration_id": "38487fd0-7791-4926-9b77-4d0d7675832c",
+      "finishes": [
+        "foil"
+      ],
+      "frame": "2003",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+      "small": "https://cards.scryfall.io/small/front/9/8/9814d8e8-c462-41ca-9909-1c659f488543.jpg?1783942342",
+      "catalogue": "https://api.scryfall.com/cards/9814d8e8-c462-41ca-9909-1c659f488543"
+    },
+    "mana-crypt-neon": {
+      "id": "b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+      "name": "Mana Crypt",
+      "set": "spg",
+      "set_name": "Special Guests",
+      "collector_number": "17a",
+      "artist": "Dominik Mayer",
+      "lang": "en",
+      "oracle_id": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+      "illustration_id": "27b71ab5-c377-496a-ae45-d7b68fb128e0",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "neonink",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617",
+      "small": "https://cards.scryfall.io/small/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617",
+      "catalogue": "https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65"
+    },
+    "mana-crypt-traditional": {
+      "id": "ecb293d5-b13b-400f-ac7b-162a1e127ec7",
+      "name": "Mana Crypt",
+      "set": "spg",
+      "set_name": "Special Guests",
+      "collector_number": "17",
+      "artist": "Dominik Mayer",
+      "lang": "en",
+      "oracle_id": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+      "illustration_id": "e4f0f882-6bef-421c-a3ad-dd3c4f9320e2",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/e/c/ecb293d5-b13b-400f-ac7b-162a1e127ec7.jpg?1783913618",
+      "small": "https://cards.scryfall.io/small/front/e/c/ecb293d5-b13b-400f-ac7b-162a1e127ec7.jpg?1783913618",
+      "catalogue": "https://api.scryfall.com/cards/ecb293d5-b13b-400f-ac7b-162a1e127ec7"
+    },
+    "norn-step-phyrexian": {
+      "id": "f813e5db-dad1-4544-a9c5-8a4a29327265",
+      "name": "Elesh Norn, Mother of Machines",
+      "set": "one",
+      "set_name": "Phyrexia: All Will Be One",
+      "collector_number": "418",
+      "artist": "Martina Fačková",
+      "lang": "ph",
+      "oracle_id": "5ade11c0-41dd-4b6a-9f5b-c5903a3a0d7f",
+      "illustration_id": "3307a662-2303-4846-9e2f-21fdfb46c805",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "stepandcompleat",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/f/8/f813e5db-dad1-4544-a9c5-8a4a29327265.jpg?1783917915",
+      "small": "https://cards.scryfall.io/small/front/f/8/f813e5db-dad1-4544-a9c5-8a4a29327265.jpg?1783917915",
+      "catalogue": "https://api.scryfall.com/cards/f813e5db-dad1-4544-a9c5-8a4a29327265"
+    },
+    "possible-rainbow": {
+      "id": "e2294ef4-3b8e-44be-991a-c68287b1cd14",
+      "name": "Deflecting Swat",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "1552",
+      "artist": "Jesper Ejsing",
+      "lang": "en",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "illustration_id": "a1289e2e-4d0b-46ac-a56c-a1c182f70c67",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/e/2/e2294ef4-3b8e-44be-991a-c68287b1cd14.jpg?1783907934",
+      "small": "https://cards.scryfall.io/small/front/e/2/e2294ef4-3b8e-44be-991a-c68287b1cd14.jpg?1783907934",
+      "catalogue": "https://api.scryfall.com/cards/e2294ef4-3b8e-44be-991a-c68287b1cd14"
+    },
+    "ral-raised": {
+      "id": "af6c496c-c70e-46f0-b161-661620767de5",
+      "name": "Ral, Crackling Wit",
+      "set": "blb",
+      "set_name": "Bloomburrow",
+      "collector_number": "353",
+      "artist": "Atsushi Furusawa",
+      "lang": "en",
+      "oracle_id": "3c970f43-17da-4187-a084-efd53b579067",
+      "illustration_id": "63424892-2cf6-432c-99b7-b51b8070daec",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "raisedfoil",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753",
+      "small": "https://cards.scryfall.io/small/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753",
+      "catalogue": "https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5"
+    },
+    "rhystic-confetti": {
+      "id": "8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+      "name": "Rhystic Study",
+      "set": "wot",
+      "set_name": "Wilds of Eldraine: Enchanting Tales",
+      "collector_number": "91",
+      "artist": "Fuzichoco",
+      "lang": "en",
+      "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+      "illustration_id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "confettifoil",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+      "small": "https://cards.scryfall.io/small/front/8/f/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7.jpg?1783914908",
+      "catalogue": "https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7"
+    },
+    "rhystic-regular": {
+      "id": "e6a06aad-6073-465b-89d0-8c4ae4307aff",
+      "name": "Rhystic Study",
+      "set": "wot",
+      "set_name": "Wilds of Eldraine: Enchanting Tales",
+      "collector_number": "71",
+      "artist": "Fuzichoco",
+      "lang": "en",
+      "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+      "illustration_id": "450c8b78-49b4-4b80-b9b7-c5d390b4eeb3",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+      "small": "https://cards.scryfall.io/small/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+      "catalogue": "https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff"
+    },
+    "scarabs-nonfoil": {
+      "id": "3ce2021c-1422-4901-a554-2d4fab72c8e4",
+      "name": "Canoptek Scarab Swarm",
+      "set": "40k",
+      "set_name": "Warhammer 40,000 Commander",
+      "collector_number": "150",
+      "artist": "Alexey Kruglov",
+      "lang": "en",
+      "oracle_id": "5b7f6cc3-8d4e-42e5-a908-7ebe3bccaf1e",
+      "illustration_id": "27fdbf79-6378-4c46-b830-8bae673f9561",
+      "finishes": [
+        "nonfoil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "nonfoil",
+      "scan": "https://cards.scryfall.io/normal/front/3/c/3ce2021c-1422-4901-a554-2d4fab72c8e4.jpg?1783920826",
+      "small": "https://cards.scryfall.io/small/front/3/c/3ce2021c-1422-4901-a554-2d4fab72c8e4.jpg?1783920826",
+      "catalogue": "https://api.scryfall.com/cards/3ce2021c-1422-4901-a554-2d4fab72c8e4"
+    },
+    "scarabs-surge": {
+      "id": "b5025282-7bce-41fc-9af9-5f1e6704d69d",
+      "name": "Canoptek Scarab Swarm",
+      "set": "40k",
+      "set_name": "Warhammer 40,000 Commander",
+      "collector_number": "150★",
+      "artist": "Alexey Kruglov",
+      "lang": "en",
+      "oracle_id": "5b7f6cc3-8d4e-42e5-a908-7ebe3bccaf1e",
+      "illustration_id": "27fdbf79-6378-4c46-b830-8bae673f9561",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/b/5/b5025282-7bce-41fc-9af9-5f1e6704d69d.jpg?1783920825",
+      "small": "https://cards.scryfall.io/small/front/b/5/b5025282-7bce-41fc-9af9-5f1e6704d69d.jpg?1783920825",
+      "catalogue": "https://api.scryfall.com/cards/b5025282-7bce-41fc-9af9-5f1e6704d69d"
+    },
+    "sheoldred-textured": {
+      "id": "a9494e5f-bfd2-45b0-b324-fd1407d9b644",
+      "name": "Sheoldred, the Apocalypse",
+      "set": "dmu",
+      "set_name": "Dominaria United",
+      "collector_number": "331",
+      "artist": "Joe Esposito",
+      "lang": "en",
+      "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+      "illustration_id": "0b48255f-ac6a-41e5-8e7d-e5cbbaf380eb",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "textured",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "arena",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+      "small": "https://cards.scryfall.io/small/front/a/9/a9494e5f-bfd2-45b0-b324-fd1407d9b644.jpg?1783921221",
+      "catalogue": "https://api.scryfall.com/cards/a9494e5f-bfd2-45b0-b324-fd1407d9b644"
+    },
+    "sheoldred-traditional": {
+      "id": "fc5be7df-16e0-494c-b960-19fd64d57b35",
+      "name": "Sheoldred, the Apocalypse",
+      "set": "dmu",
+      "set_name": "Dominaria United",
+      "collector_number": "290",
+      "artist": "Joe Esposito",
+      "lang": "en",
+      "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+      "illustration_id": "0b48255f-ac6a-41e5-8e7d-e5cbbaf380eb",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "showcase",
+        "legendary",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "arena",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+      "small": "https://cards.scryfall.io/small/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+      "catalogue": "https://api.scryfall.com/cards/fc5be7df-16e0-494c-b960-19fd64d57b35"
+    },
+    "smaug-gleaming": {
+      "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "249",
+      "artist": "Ted Nasmith",
+      "lang": "en",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "bafb9359-8180-4ba3-89be-087059b6b6bb",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "poster",
+        "headliner",
+        "gleaminggold",
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+      "small": "https://cards.scryfall.io/small/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205",
+      "catalogue": "https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933"
+    },
+    "smaug-hoard": {
+      "id": "4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "229",
+      "artist": "John Tedrick",
+      "lang": "en",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "31a47ee0-4e27-41f5-8f25-3391eb05d8a8",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary",
+        "showcase"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+      "small": "https://cards.scryfall.io/small/front/4/e/4edcf8eb-d0b0-4aec-bec0-64c56982cdce.jpg?1783902781",
+      "catalogue": "https://api.scryfall.com/cards/4edcf8eb-d0b0-4aec-bec0-64c56982cdce"
+    },
+    "smaug-regular": {
+      "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+      "name": "Smaug the Magnificent",
+      "set": "hob",
+      "set_name": "The Hobbit",
+      "collector_number": "110",
+      "artist": "Francisco Miyara",
+      "lang": "en",
+      "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+      "illustration_id": "1b1e2fcb-3ae2-4f4c-af08-dced4e4ff6a2",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+      "small": "https://cards.scryfall.io/small/front/6/a/6a5d8fad-2ffd-4645-8c49-907999b6cecf.jpg?1783902784",
+      "catalogue": "https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf"
+    },
+    "sol-surge": {
+      "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+      "name": "Sol Ring",
+      "set": "who",
+      "set_name": "Doctor Who",
+      "collector_number": "836",
+      "artist": "Kekai Kotaki",
+      "lang": "en",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "illustration_id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond",
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359",
+      "small": "https://cards.scryfall.io/small/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359",
+      "catalogue": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed"
+    },
+    "sol-traditional": {
+      "id": "0f44a54b-512e-45ef-80ee-7982d2eaf762",
+      "name": "Sol Ring",
+      "set": "who",
+      "set_name": "Doctor Who",
+      "collector_number": "245",
+      "artist": "Kekai Kotaki",
+      "lang": "en",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "illustration_id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593",
+      "small": "https://cards.scryfall.io/small/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593",
+      "catalogue": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762"
+    },
+    "soul-stone-cosmic": {
+      "id": "2c3df372-09d5-42fb-9357-3f97745e07c4",
+      "name": "The Soul Stone",
+      "set": "spm",
+      "set_name": "Marvel's Spider-Man",
+      "collector_number": "242",
+      "artist": "Madeline Boni",
+      "lang": "en",
+      "oracle_id": "92cfba68-12f6-4f97-9187-0f6a39656a0f",
+      "illustration_id": "82c60cf3-b29f-47aa-a7c9-f92c64800c6f",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "headliner",
+        "universesbeyond",
+        "cosmicfoil",
+        "boosterfun"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/2/c/2c3df372-09d5-42fb-9357-3f97745e07c4.jpg?1783905279",
+      "small": "https://cards.scryfall.io/small/front/2/c/2c3df372-09d5-42fb-9357-3f97745e07c4.jpg?1783905279",
+      "catalogue": "https://api.scryfall.com/cards/2c3df372-09d5-42fb-9357-3f97745e07c4"
+    },
+    "soul-stone-ordinary": {
+      "id": "1982f910-a9bd-4e94-a187-84381b22aacc",
+      "name": "The Soul Stone",
+      "set": "spm",
+      "set_name": "Marvel's Spider-Man",
+      "collector_number": "66",
+      "artist": "Volkan Baǵa",
+      "lang": "en",
+      "oracle_id": "92cfba68-12f6-4f97-9187-0f6a39656a0f",
+      "illustration_id": "6da07661-ffd6-43c5-a6ba-e29271065b21",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame_effects": [
+        "legendary"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/1/9/1982f910-a9bd-4e94-a187-84381b22aacc.jpg?1783905342",
+      "small": "https://cards.scryfall.io/small/front/1/9/1982f910-a9bd-4e94-a187-84381b22aacc.jpg?1783905342",
+      "catalogue": "https://api.scryfall.com/cards/1982f910-a9bd-4e94-a187-84381b22aacc"
+    },
+    "ulamog-double-rainbow": {
+      "id": "ab8edf1e-1892-49d4-8612-0208b41bc97e",
+      "name": "Ulamog, the Defiler",
+      "set": "mh3",
+      "set_name": "Modern Horizons 3",
+      "collector_number": "383z",
+      "artist": "Vincent Proce",
+      "lang": "en",
+      "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+      "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "serialized",
+        "concept",
+        "doublerainbow"
+      ],
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+      "small": "https://cards.scryfall.io/small/front/a/b/ab8edf1e-1892-49d4-8612-0208b41bc97e.jpg?1783911183",
+      "catalogue": "https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e"
+    },
+    "ulamog-ordinary": {
+      "id": "339f83ca-4f46-4246-be23-5ca4add31d81",
+      "name": "Ulamog, the Defiler",
+      "set": "mh3",
+      "set_name": "Modern Horizons 3",
+      "collector_number": "383",
+      "artist": "Vincent Proce",
+      "lang": "en",
+      "oracle_id": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+      "illustration_id": "89ba78d0-120b-47ab-b0cc-30891593b217",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "concept"
+      ],
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+      "small": "https://cards.scryfall.io/small/front/3/3/339f83ca-4f46-4246-be23-5ca4add31d81.jpg?1783911180",
+      "catalogue": "https://api.scryfall.com/cards/339f83ca-4f46-4246-be23-5ca4add31d81"
+    },
+    "unfinity-galaxy": {
+      "id": "38e083ce-0f15-4ff0-8af1-747565f2d0d8",
+      "name": "Island",
+      "set": "unf",
+      "set_name": "Unfinity",
+      "collector_number": "487",
+      "artist": "Adam Paquette",
+      "lang": "en",
+      "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "illustration_id": "9b5f3940-aa23-453b-a181-b598a7e12da1",
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "galaxyfoil",
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "border_color": "black",
+      "games": [
+        "paper"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/3/8/38e083ce-0f15-4ff0-8af1-747565f2d0d8.jpg?1783920358",
+      "small": "https://cards.scryfall.io/small/front/3/8/38e083ce-0f15-4ff0-8af1-747565f2d0d8.jpg?1783920358",
+      "catalogue": "https://api.scryfall.com/cards/38e083ce-0f15-4ff0-8af1-747565f2d0d8"
+    },
+    "unfinity-traditional": {
+      "id": "1d018af9-dd14-46fa-8fd5-226defc9698f",
+      "name": "Island",
+      "set": "unf",
+      "set_name": "Unfinity",
+      "collector_number": "236",
+      "artist": "Adam Paquette",
+      "lang": "en",
+      "oracle_id": "b2c6aa39-2d2a-459c-a555-fb48ba993373",
+      "illustration_id": "9b5f3940-aa23-453b-a181-b598a7e12da1",
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame_effects": [
+        "inverted"
+      ],
+      "frame": "2015",
+      "border_color": "borderless",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "foil",
+      "scan": "https://cards.scryfall.io/normal/front/1/d/1d018af9-dd14-46fa-8fd5-226defc9698f.jpg?1783920467",
+      "small": "https://cards.scryfall.io/small/front/1/d/1d018af9-dd14-46fa-8fd5-226defc9698f.jpg?1783920467",
+      "catalogue": "https://api.scryfall.com/cards/1d018af9-dd14-46fa-8fd5-226defc9698f"
+    },
+    "wildfire": {
+      "id": "72d50972-4549-40cd-9c33-4b341333803f",
+      "name": "Wildfire",
+      "set": "usg",
+      "set_name": "Urza's Saga",
+      "collector_number": "228",
+      "artist": "Carl Critchlow",
+      "lang": "en",
+      "oracle_id": "0da68ca2-07fd-4359-95a9-fb2f815e6ed0",
+      "illustration_id": "d1f393c2-d208-48bc-a795-3582efc23905",
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1997",
+      "border_color": "black",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finish": "nonfoil",
+      "scan": "https://cards.scryfall.io/normal/front/7/2/72d50972-4549-40cd-9c33-4b341333803f.jpg?1783946323",
+      "small": "https://cards.scryfall.io/small/front/7/2/72d50972-4549-40cd-9c33-4b341333803f.jpg?1783946323",
+      "catalogue": "https://api.scryfall.com/cards/72d50972-4549-40cd-9c33-4b341333803f"
+    }
+  }
+}
