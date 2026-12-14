@@ -56,7 +56,11 @@ test("the CTR experiment verifies archived baselines and the narrowly reviewed G
     const content = page.slice(page.indexOf("<head>"), page.lastIndexOf(slug === "home" ? "</head>" : "</main>"));
     const reviewed = navigation[slug];
     // Primary links are generated and checked independently by validate-collector-release.py.
-    const outsidePrimary = content.replace(/(<nav\b[^>]*aria-label="Primary navigation"[^>]*>)[\s\S]*?<\/nav>/, "$1</nav>");
+    const additions = content.match(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/g) || [];
+    assert.deepEqual(additions.map(hash), reviewed.foilEditorialLink ? [reviewed.foilEditorialLink] : [], slug);
+    const outsidePrimary = content
+      .replace(/(<nav\b[^>]*aria-label="Primary navigation"[^>]*>)[\s\S]*?<\/nav>/, "$1</nav>")
+      .replace(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/, "");
     const head = hash(page.match(/<head>[\s\S]*?<\/head>/)[0]);
     assert.equal(head, reviewed.growth44Candidate?.head || reviewed.head, slug);
     assert.equal(hash(outsidePrimary),

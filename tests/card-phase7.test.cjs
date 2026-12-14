@@ -1,3 +1,4 @@
+const foilEditorial = require("./helpers/foil-editorial-sitemap.cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -69,7 +70,7 @@ test("homepage explorer comes before editorial material and rules are appended a
   assert.match(app, /explorer\.after\(information\);[^]*?<summary>Rules &amp; legality<\/summary>[^]*?oracleHtml\(card\)[^]*?<summary>Collector information/);
   assert.match(app, /selection\.after\(explorer\)/);
   assert.match(html, /rel="canonical"\s+href="https:\/\/manascout\.co\.uk\/"/);
-  assert.equal((fs.readFileSync("sitemap.xml", "utf8").match(/<loc>/g) || []).length, require("../data/guides.json").length + 7);
+  assert.equal((fs.readFileSync("sitemap.xml", "utf8").match(/<loc>/g) || []).length, require("../data/guides.json").length + 7 + foilEditorial.paths.length);
 });
 
 test("grouping preserves UUID and finish, and stays conservative when art or edition evidence differs", () => {

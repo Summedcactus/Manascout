@@ -121,6 +121,9 @@ def audit():
     assert re.search(fr'id="hub-status"[^>]*>\s*{count} guides', directory)
     assert f'All <span id="hub-total">{count}</span> Guides' in directory
     expected = set(urls + [ORIGIN + '/', ORIGIN + '/about/', ORIGIN + '/card/', ORIGIN + '/deck/', ORIGIN + '/support/', ORIGIN + '/original-mtg-printings/', ORIGIN + '/foil-lab/'])
+    foil = json.loads((ROOT / 'data/foil-editorial.json').read_text())
+    foil_articles = {f"{ORIGIN}/foil-lab/{article['slug']}/" for article in foil['articles'].values()}
+    expected.update(foil_articles)
     dates = check_sitemap((ROOT / 'sitemap.xml').read_text(), expected, datetime.now(timezone.utc).date())
     evidence = json.loads((ROOT / 'docs/card-guide-research-3b.json').read_text())['sitemap_lastmod']['entries']
     # Preserve historical evidence; overlay only the five documented Phase 5 editorial changes.
@@ -131,7 +134,9 @@ def audit():
     evidence.pop(ORIGIN + '/contact/')
     evidence[ORIGIN + '/deck/'] = {'lastmod': '2026-11-22', 'basis': 'Deck Studio gained visible landing content.'}
     evidence[ORIGIN + '/original-mtg-printings/'] = {'lastmod': '2026-11-30', 'basis': 'Original printings reference added.'}
-    evidence[ORIGIN + '/foil-lab/'] = {'lastmod': '2026-12-03', 'basis': 'Foil Laboratory added.'}
+    evidence[ORIGIN + '/foil-lab/'] = {'lastmod': foil['reviewed'], 'basis': 'Foil Laboratory introduction and editorial discovery added.'}
+    evidence.update({url: {'lastmod': foil['reviewed'], 'basis': 'Reviewed foil identification guide added.'}
+                     for url in foil_articles})
     evidence[ORIGIN + '/support/'] = {'lastmod': '2026-11-30', 'basis': 'Voluntary support page added.'}
     evidence[ORIGIN + '/about/'] = {'lastmod': '2026-11-27', 'basis': 'Publisher methodology and corrections page added.'}
     for slug in phase101['guides']:

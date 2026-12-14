@@ -18,11 +18,10 @@ LINKS = (("/", "Search"), ("/card/", "Card Guides"), ("/foil-lab/", "Foil Lab"),
 
 
 def navigation(page, content):
-    guide = page.startswith("/card/") and page != "/card/"
     items = (*LINKS, *AUXILIARY.get(page, ()))
     links = []
     for href, title in items:
-        current = "page" if page == href else "location" if guide and href == "/card/" else ""
+        current = "page" if page == href else "location" if href in ("/card/", "/foil-lab/") and page.startswith(href) else ""
         link = href + "?source=nav" if href == "/deck/" and 'href="/deck/?source=nav"' in content else href
         state = f' aria-current="{current}"' if current else ""
         links.append(f'<a href="{link}"{state}>{title}</a>')
@@ -36,7 +35,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    pages = [ROOT / "index.html", *ROOT.glob("*/index.html"), *ROOT.glob("card/*/index.html")]
+    pages = [ROOT / "index.html", *ROOT.glob("*/index.html"), *ROOT.glob("card/*/index.html"),
+             *ROOT.glob("foil-lab/*/index.html")]
     changed = []
     count = 0
     for path in sorted(pages):

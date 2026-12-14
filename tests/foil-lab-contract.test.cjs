@@ -15,7 +15,7 @@ const origin = 'https://manascout.co.uk';
 const presets = new Map(payload.presets.map(preset => [preset.id, preset]));
 const guideRegistry = new Map(guides.map(guide => [guide.name, guide.slug]));
 
-test('the Lab is a single canonical route with copy, exact links and all treatment anchors in source', () => {
+test('the comparison hub keeps one canonical route with copy, exact links and all treatment anchors in source', () => {
   assert.match(html, /<title>MTG Foil Types and Comparisons \| ManaScout Foil Lab<\/title>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/manascout\.co\.uk\/foil-lab\/">/);
   assert.match(html, /<h1 id="foil-heading"[^>]*>MTG Foil Laboratory<\/h1>/);
@@ -25,7 +25,7 @@ test('the Lab is a single canonical route with copy, exact links and all treatme
     assert.ok(html.includes(`id="${treatment.id}"`), treatment.id);
     assert.ok(html.includes(`href="#${treatment.id}"`), treatment.id);
   }
-  assert.equal((readFileSync('sitemap.xml', 'utf8').match(/<loc>https:\/\/manascout\.co\.uk\/foil-lab\//g) || []).length, 1);
+  assert.equal((readFileSync('sitemap.xml', 'utf8').match(/<loc>https:\/\/manascout\.co\.uk\/foil-lab\/<\/loc>/g) || []).length, 1);
 });
 
 test('published Lab content and versioned assets are reproducible from reviewed input', () => {

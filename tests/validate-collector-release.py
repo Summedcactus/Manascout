@@ -22,7 +22,10 @@ class ReleaseContract(unittest.TestCase):
                 self.assertTrue(all((ROOT / path.lstrip("/") / "index.html").is_file() for path in nav))
                 if public_path.startswith("card/") and public_path != "card/index.html":
                     self.assertEqual(nav["/card/"], "location")
-                self.assertEqual(nav["/foil-lab/"], "page" if public_path.startswith("foil-lab/") else None)
+                foil_current = None
+                if public_path.startswith("foil-lab/"):
+                    foil_current = "page" if public_path == "foil-lab/index.html" else "location"
+                self.assertEqual(nav["/foil-lab/"], foil_current)
 
     def test_release_artifact_inventory_detects_stale_bytes_not_just_file_names(self):
         expected = RELEASE["inventory"](ROOT)

@@ -134,7 +134,7 @@ def specimen(entry, slot):
         </article>'''
 
 
-def directory(content, entries):
+def directory(content, entries, editorial):
     e = escape
     pieces = []
     for item in content['treatments']:
@@ -153,15 +153,20 @@ def directory(content, entries):
         links = f'<div class="foil-treatment-links">{sample}</div>' if sample else ''
         note = item.get('limitation') or ('Plain preview' if item['status'] == 'plain' else '')
         note_text = f'<p class="foil-treatment-status">{e(note)}</p>' if note else ''
+        article = editorial['articles'].get(item['id'])
+        guide = f'<a class="foil-guide-link" href="/foil-lab/{e(article["slug"])}/">Read the {e(item["name"])} guide</a>' if article else ''
+        extra = editorial['hubNotes'].get(item['id'])
+        extra_text = f'<p>{e(extra)}</p>' if extra else ''
         pieces.append(f'''      <article class="foil-treatment" id="{item['id']}">
         <h3>{e(item['name'])}</h3>
         <p class="foil-treatment-summary">{e(item['summary'])}</p>
         {note_text}
-        <div class="foil-treatment-actions">{compare}</div>
+        <div class="foil-treatment-actions">{compare}{guide}</div>
         <details name="foil-treatment-details">
           <summary>Identification details</summary>
           <p>{e(item['description'])}</p>
           <p><strong>What to inspect</strong> {e(item['inspect'])}</p>
+          {extra_text}
           {links}
         </details>
       </article>''')
@@ -177,13 +182,17 @@ def replace(html, section, body):
 
 def render(html):
     content, entries = validated_catalogue()
+    editorial = read('data/foil-editorial.json')
     e = escape
     preset = next(item for item in content['presets'] if item['id'] == content['default'])
     html = replace(html, 'TREATMENT JUMPS', '\n'.join(f'        <a href="#{item["id"]}">{e(item["name"])}</a>' for item in content['treatments']))
     html = replace(html, 'PRESET OPTIONS', '\n'.join(f'            <option value="{item["id"]}">{e(item["name"])}</option>' for item in content['presets']))
     html = replace(html, 'COMPARISON NOTE', f'        <span id="foil-pair-kind">Same illustration</span> <span id="foil-pair-note">{e(preset["note"])}</span>')
     html = replace(html, 'DEFAULT SPECIMENS', '\n'.join(specimen(entries[key], index) for index, key in enumerate(preset['examples'])))
-    html = replace(html, 'TREATMENT DIRECTORY', directory(content, entries))
+    links = [f'        <li><a href="/foil-lab/{e(article["slug"])}/">{e(item["name"])}</a></li>'
+             for item in content['treatments'] if (article := editorial['articles'].get(item['id']))]
+    html = replace(html, 'FOIL EDITORIAL GUIDE LINKS', '\n'.join(links))
+    html = replace(html, 'TREATMENT DIRECTORY', directory(content, entries, editorial))
     data = {'default': content['default'], 'presets': content['presets'], 'examples': entries,
             'search': {item['id']: item['aliases'] for item in content['treatments']}}
     html = replace(html, 'LAB DATA', '  <script type="application/json" id="foil-lab-data">\n    ' +
