@@ -145,7 +145,7 @@ for file in sorted(ROOT.rglob("*.html")):
         assert names and internal_art, (path, "missing accessible exact artwork route")
         stats["guides"] += 1
 
-assert stats["pages"] == 86 + len(EDITORIAL_PAGES) and stats["guides"] == len(GUIDES) == 75, stats
+assert stats["pages"] == 87 + len(EDITORIAL_PAGES) and stats["guides"] == len(GUIDES) == 75, stats
 assert stats["exact_links"] - stats["lab_exact_links"] >= 783 and len(RECORDS) >= 536, stats
 assert stats["lab_exact_links"] > 0, stats
 assert seen_evidence == Counter(MARKETPLACE_EVIDENCE.keys()), seen_evidence

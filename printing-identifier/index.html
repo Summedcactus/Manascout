@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript" async src="https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js"></script>
+  <script defer src="/assets/js/cookie-settings.js"></script>
+  <!-- End cookieyes banner -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MTG Printing Identifier – Find Your Card Edition | ManaScout</title>
+  <meta name="description" content="Find which Magic card printing you have. Start with a card name or collector number, then compare actual artwork, frames and finishes one clue at a time.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="theme-color" content="#101114">
+  <link rel="canonical" href="https://manascout.co.uk/printing-identifier/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ManaScout">
+  <meta property="og:title" content="MTG Printing Identifier – Find Your Card Edition">
+  <meta property="og:description" content="Compare actual Magic card artwork, frames and finishes one clue at a time.">
+  <meta property="og:url" content="https://manascout.co.uk/printing-identifier/">
+  <meta property="og:image" content="https://manascout.co.uk/assets/img/manascout-share.png">
+  <meta property="og:image:alt" content="ManaScout illustration of two framed cards for printing comparison">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MTG Printing Identifier – Find Your Card Edition">
+  <meta name="twitter:description" content="Compare actual Magic card artwork, frames and finishes one clue at a time.">
+  <meta name="twitter:image" content="https://manascout.co.uk/assets/img/manascout-share.png">
+  <meta name="twitter:image:alt" content="ManaScout illustration of two framed cards for printing comparison">
+  <link rel="stylesheet" href="/assets/css/style.css?v=6c774d448d262f92">
+  <link rel="stylesheet" href="/assets/css/printing-identifier.css?v=5bea913e92bc30ee">
+  <script defer src="/assets/js/guide-catalogue.js?v=e5d8f3e37b386ed7"></script>
+  <script defer src="/assets/js/url-state.js?v=34b6b08a2fcbadef"></script>
+  <script defer src="/assets/js/collector-evidence.js?v=27571a858fcb891b"></script>
+  <script defer src="/assets/js/printing-presentation.js?v=220019a20426ff27"></script>
+  <script defer src="/assets/js/scryfall-client.js?v=0036b47a97ed37a6"></script>
+  <script defer src="/assets/js/comparisons.js?v=362ff007cf58533c"></script>
+  <script defer src="/assets/js/printing-identifier-model.js?v=f770d63ae6d0e2bd"></script>
+  <script defer src="/assets/js/printing-identifier-catalogue.js?v=29b512d6683d2bda"></script>
+  <script defer src="/assets/js/printing-identifier.js?v=54313b4ab2175489"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"MTG Printing Identifier","description":"Manual identification of Magic card printings using observed physical clues and catalogue records.","url":"https://manascout.co.uk/printing-identifier/","inLanguage":"en-GB","isPartOf":{"@type":"WebSite","name":"ManaScout","url":"https://manascout.co.uk/"}}</script>
+</head>
+<body class="ms-printing-identifier">
+  <a class="identifier-skip" href="#identifier-main">Skip to Printing Identifier</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="ManaScout home">Mana<span>Scout</span></a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="/">Search</a>
+        <a href="/card/">Card Guides</a>
+        <a href="/foil-lab/">Foil Lab</a>
+        <a href="/deck/?source=nav">Deck Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main class="identifier-main" id="identifier-main" tabindex="-1">
+    <section class="identifier-entry" aria-labelledby="identifier-title">
+      <div class="identifier-intro">
+        <h1 id="identifier-title">Printing Identifier</h1>
+        <p>Find which version of your Magic card you have. Start with its name, then use whatever you can see on the card.</p>
+        <p class="identifier-secondary">A few clues can narrow it down. Leave a detail open whenever you’re unsure.</p>
+      </div>
+      <div class="identifier-panel identifier-lookup">
+        <form id="identifier-name-form" action="/" method="get" role="search">
+          <label for="identifier-name">Card name</label>
+          <div class="identifier-input-row">
+            <input id="identifier-name" name="q" type="search" maxlength="120" list="identifier-names" placeholder="e.g. Sol Ring" required>
+            <datalist id="identifier-names"></datalist>
+            <button class="identifier-primary" type="submit">Find this card</button>
+          </div>
+        </form>
+        <details id="identifier-by-number">
+          <summary>Start with set code and collector number</summary>
+          <form id="identifier-set-form">
+            <div class="identifier-exact-inputs">
+              <label>Set code <input id="identifier-set" maxlength="7" placeholder="WHO" required></label>
+              <label>Collector number <input id="identifier-number" maxlength="32" placeholder="836" required></label>
+              <button class="identifier-primary" type="submit">Find this printing</button>
+            </div>
+            <p id="identifier-set-note" role="status">Include a letter or star if it’s part of the catalogue number.</p>
+          </form>
+        </details>
+        <p class="identifier-examples">Try <a href="#q=Nazg%C3%BBl">Nazgûl artwork</a>, <a href="#q=Black+Lotus">early Black Lotus editions</a> or <a href="#q=Ulamog%2C+the+Defiler">numbered Ulamog</a>.</p>
+        <noscript><p>The guided questions need JavaScript. The card-name field above also works with ManaScout Search. Use the reference notes below to get started.</p></noscript>
+      </div>
+    </section>
+
+    <p id="identifier-state-notice" class="identifier-alert" role="status" hidden>This identification link couldn’t be read. Start with the card’s name or its set and number.</p>
+    <p id="identifier-pending" class="identifier-alert" role="status" hidden>Looking up paper printings…</p>
+    <section id="identifier-error" class="identifier-panel" aria-label="Catalogue error" hidden>
+      <p id="identifier-error-text" role="alert" tabindex="-1"></p>
+      <button type="button" data-action="retry">Retry catalogue lookup</button>
+    </section>
+    <section id="identifier-work" class="identifier-work" aria-label="Identification in progress" hidden>
+      <header class="identifier-work-head">
+        <p id="identifier-progress" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="identifier-actions">
+          <button id="identifier-answer-back" type="button" data-action="back">Back one answer</button>
+          <button type="button" data-action="clear">Reset answers</button>
+          <button type="button" data-action="start">Start another card</button>
+        </div>
+        <p id="identifier-coverage"></p>
+        <button id="identifier-more-pages" type="button" data-action="more-pages" hidden>Load more catalogue printings</button>
+      </header>
+      <details id="identifier-answers" class="identifier-panel">
+        <summary>Review or change your answers</summary>
+        <ul id="identifier-answer-items" class="identifier-answer-list"></ul>
+      </details>
+      <section id="identifier-question" class="identifier-panel" aria-labelledby="identifier-question-title">
+        <h2 id="identifier-question-title" tabindex="-1"></h2>
+        <p id="identifier-question-copy"></p>
+        <div id="identifier-options" class="identifier-options"></div>
+        <button id="identifier-options-more" type="button" data-action="options-more">Show more choices</button>
+        <form id="identifier-number-answer" hidden>
+          <label>Enter the number you see
+            <input id="identifier-observed-number" type="text" maxlength="32" required>
+          </label>
+          <button type="submit">Use this number</button>
+        </form>
+        <div id="identifier-skip" class="identifier-actions"></div>
+        <div id="identifier-question-help"></div>
+        <label id="identifier-clue-row">Choose a different clue <select id="identifier-clue"></select></label>
+      </section>
+      <section class="identifier-panel identifier-result-panel" aria-labelledby="identifier-result-title">
+        <h2 id="identifier-result-title" tabindex="-1"></h2>
+        <p id="identifier-result-copy"></p>
+        <div class="identifier-actions">
+          <button id="identifier-recovery" type="button" data-action="back" hidden>Change the last answer</button>
+          <button type="button" data-action="copy">Copy identification link</button>
+          <button id="identifier-clear-comparison" type="button" data-action="clear-comparison" hidden>Clear comparison picks</button>
+          <a id="identifier-compare-link" target="_blank" rel="noopener noreferrer" hidden>Compare the two selected versions (new tab)</a>
+        </div>
+        <p id="identifier-feedback" role="status" aria-live="polite"></p>
+        <input id="identifier-share-url" type="url" aria-label="Identification link to copy" readonly hidden>
+        <div id="identifier-results"></div>
+        <button id="identifier-results-more" type="button" data-action="results-more">Show more possible printings</button>
+        <details id="identifier-excluded">
+          <summary>Why some printings were ruled out</summary>
+          <ul id="identifier-excluded-list"></ul>
+          <p id="identifier-excluded-more"></p>
+        </details>
+      </section>
+    </section>
+
+    <section class="identifier-method" aria-labelledby="identifier-method-heading">
+      <div>
+        <h2 id="identifier-method-heading">What to check on the card</h2>
+        <p>On a modern card, read the <strong>collector number</strong> and short <strong>set code</strong> along the lower edge. Keep letters and stars. A serial panel such as 042/250 identifies a copy in a run and sits separately.</p>
+        <p><strong>Artwork and frame.</strong> Match the picture first, then look for a change in border, nameplate or frame. The same artist can paint more than one picture, and the same picture can appear in different editions.</p>
+        <p><strong>Finish.</strong> One number can cover a nonfoil and a foil. Tilt the card under one lamp, keeping sleeve glare in mind. The Foil Lab illustrates how finishes differ. Confirm the finish on the physical copy.</p>
+        <p><strong>Older cards.</strong> Early editions can lack a printed number or set mark. Look at the border, all four corners and the back. A matching scan can help identify an edition. Authenticity needs a physical examination.</p>
+        <div class="identifier-actions">
+          <a href="/original-mtg-printings/">Explore original printings</a>
+          <a href="/foil-lab/">Compare foil finishes</a>
+          <a href="/card/black-lotus/#black-lotus-identity-heading">See the early Black Lotus guide</a>
+        </div>
+      </div>
+      <figure class="identifier-schematic">
+        <div class="identifier-card-diagram" aria-hidden="true">
+          <span>Card name</span><span>Illustration</span><span>Card text</span><span>331 · ELD · EN</span>
+        </div>
+        <figcaption>Example collector line. Read the number, set and language on your copy.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <dialog id="identifier-zoom" aria-labelledby="identifier-zoom-title">
+    <div class="identifier-dialog-head"><h2 id="identifier-zoom-title"></h2><button id="identifier-zoom-close" type="button" autofocus>Close artwork</button></div>
+    <div id="identifier-zoom-art"></div>
+  </dialog>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Independent Magic: The Gathering research. Catalogue data and credited illustrations via <a href="https://scryfall.com/">Scryfall</a>. Magic: The Gathering is a trademark of Wizards of the Coast LLC.</p>
+      <nav aria-label="Footer navigation"><a href="/about/">About ManaScout</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a>
+      <button type="button" class="cky-banner-element">Cookie settings</button></nav>
+    </div>
+  </footer>
+  <script type="application/json" id="identifier-foil-guides">{"foil":"/foil-lab/traditional-foil/","etched":"/foil-lab/etched-foil/","surgefoil":"/foil-lab/surge-foil/","galaxyfoil":"/foil-lab/galaxy-foil/","confettifoil":"/foil-lab/confetti-foil/","textured":"/foil-lab/textured-foil/","stepandcompleat":"/foil-lab/step-and-compleat-foil/","gleaminggold":"/foil-lab/gleaming-gold-foil/","fracturefoil":"/foil-lab/fracture-foil/","cosmicfoil":"/foil-lab/cosmic-foil/","doublerainbow":"/foil-lab/double-rainbow-foil/","neonink":"/foil-lab/neon-ink-foil/"}</script>
+  <script type="application/json" id="identifier-printing-notes">{"339f83ca-4f46-4246-be23-5ca4add31d81":{"note":"ManaScout’s pick is the ordinary borderless Ulamog. It keeps the Vincent Proce illustration without the serial panel.","source":"/card/ulamog-the-defiler/#ulamog-choice-heading"},"ab8edf1e-1892-49d4-8612-0208b41bc97e":{"note":"The z belongs to the catalogue number. The numbered panel is a separate marking on this Double Rainbow Foil edition.","source":"/card/ulamog-the-defiler/#ulamog-choice-heading"},"43c56e15-ba46-4a27-b9b0-55cde9f8c933":{"note":"The Gleaming Gold Headliner uses Ted Nasmith’s art. Wizards estimated about 500 English copies produced. The number opened remains unknown.","source":"/card/smaug-the-magnificent/#g44-smaug-the-magnificent"},"93de9042-cc62-4ade-8d8d-68fdbc84bfae":{"note":"The unique 001/001 catalogue record has Quenya text. Verify an offered copy independently of the image.","source":"/card/the-one-ring/#g44-the-one-ring"},"4e6fee52-33a8-4085-b632-bf95dfd2b16d":{"note":"This numbered English poster belongs to a separate serialised edition. Read the individual serial panel and collector number separately.","source":"/card/the-one-ring/#g44-the-one-ring"},"b3ce1be9-8ee7-4956-a895-ca22759ccf65":{"note":"Three-colour Cosmium Neon Ink. Read the suffix alongside the printed colours.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"8ae08978-3281-4ed3-8bca-2d3f091834ad":{"note":"Yellow Cosmium Neon Ink. Read the suffix alongside the printed colour.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"36f0f28e-1185-4a4d-ada1-c3742ff93c24":{"note":"Blue Cosmium Neon Ink. Read the suffix alongside the printed colour.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"126f2ea6-56a4-44d1-a9ac-e700392622f9":{"note":"Purple Cosmium Neon Ink. Read the suffix alongside the printed colour.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"83457482-c031-4927-b7a3-6fd8bd5aeeee":{"note":"Red Cosmium Neon Ink. Read the suffix alongside the printed colour.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"babd0a51-97f5-43d6-98db-e668ece3f16c":{"note":"Green Cosmium Neon Ink. Read the suffix alongside the printed colour.","source":"/card/mana-crypt/#mana-crypt-foil-heading"},"3b3f2e18-0cc3-42bf-af33-60b95c5e2e40":{"note":"The Scrolls of Middle-earth printing has its own artwork and a Silver Foil option. Check #697 before using the finish label.","source":"/card/the-one-ring/#the-one-ring-decision-heading"}}</script>
+</body>
+</html>
