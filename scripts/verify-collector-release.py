@@ -11,6 +11,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = "https://manascout.co.uk"
 LAB = "/foil-lab/"
+IDENTIFIER = "/printing-identifier/"
 PAGES = {
     "/": ({"home-foil-lab", "card-week-image"}, {
         "/assets/css/style.css", "/assets/css/home.css", "/assets/css/printing-presentation.css",
@@ -22,6 +23,12 @@ PAGES = {
     LAB: ({"foil-specimens", "foil-controls", "treatment-directory"}, {
         "/assets/css/style.css", "/assets/css/printing-presentation.css", "/assets/css/foil-lab.css",
         "/assets/js/printing-presentation.js", "/assets/js/foil-lab.js",
+    }),
+    IDENTIFIER: ({"identifier-name-form", "identifier-question", "identifier-results"}, {
+        "/assets/css/printing-identifier.css", "/assets/js/printing-identifier.js",
+        "/assets/js/printing-identifier-model.js", "/assets/js/printing-identifier-catalogue.js",
+        "/assets/js/guide-catalogue.js", "/assets/js/url-state.js", "/assets/js/collector-evidence.js",
+        "/assets/js/scryfall-client.js", "/assets/js/printing-presentation.js", "/assets/js/comparisons.js",
     }),
 }
 IMAGES = {
@@ -89,7 +96,9 @@ def inventory(source):
         expect(markers <= doc.ids, f"{route}: missing markers {markers - doc.ids}")
         expect(doc.canonical == CANONICAL + route, f"{route}: incorrect canonical")
         expect({"/", "/card/", LAB, "/deck/"} <= doc.primary.keys(), f"{route}: incomplete primary navigation")
-        current = doc.primary[LAB] == "location" if route in articles else doc.primary[route] == "page"
+        current = doc.primary[LAB] == "location" if route in articles else doc.primary.get(route) == "page"
+        if route == IDENTIFIER:
+            current = all(state is None for state in doc.primary.values())
         expect(current, f"{route}: incorrect current navigation state")
         expect(assets <= doc.assets.keys(), f"{route}: missing assets {assets - doc.assets.keys()}")
         entries[route] = (digest(body), {"text/html"})
@@ -100,6 +109,7 @@ def inventory(source):
             expect(parse_qs(urlsplit(url).query) == {"v": [checksum[:16]]}, f"{route}: stale {url}")
             entries[url] = (checksum, {"text/css"} if asset.endswith(".css") else {"text/javascript", "application/javascript"})
     expect(CANONICAL + LAB in urls, "Sitemap lacks the canonical Foil Lab URL")
+    expect(CANONICAL + IDENTIFIER in urls, "Sitemap lacks the clean Printing Identifier URL")
     entries["/sitemap.xml"] = (digest(sitemap), {"text/xml", "application/xml"})
     for path, mime in IMAGES.items():
         entries[path] = (digest((source / path.lstrip("/")).read_bytes()), {mime})

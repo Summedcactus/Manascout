@@ -58,9 +58,12 @@ test("the CTR experiment verifies archived baselines and the narrowly reviewed G
     // Primary links are generated and checked independently by validate-collector-release.py.
     const additions = content.match(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/g) || [];
     assert.deepEqual(additions.map(hash), reviewed.foilEditorialLink ? [reviewed.foilEditorialLink] : [], slug);
+    const identifierLinks = content.match(/\n +<p data-identifier-link>[^\n]+<\/p>/g) || [];
+    assert.deepEqual(identifierLinks.map(hash), reviewed.identifierLink ? [reviewed.identifierLink] : [], slug);
     const outsidePrimary = content
       .replace(/(<nav\b[^>]*aria-label="Primary navigation"[^>]*>)[\s\S]*?<\/nav>/, "$1</nav>")
-      .replace(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/, "");
+      .replace(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/, "")
+      .replace(/\n +<p data-identifier-link>[^\n]+<\/p>/, "");
     const head = hash(page.match(/<head>[\s\S]*?<\/head>/)[0]);
     assert.equal(head, reviewed.growth44Candidate?.head || reviewed.head, slug);
     assert.equal(hash(outsidePrimary),

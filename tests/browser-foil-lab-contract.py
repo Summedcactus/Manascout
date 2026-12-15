@@ -114,7 +114,8 @@ def responsive(browser, base, art, frames):
             if width == 390:
                 page.get_by_role('slider', name='Move the light', exact=True).press('End')
                 expect(page.get_by_role('slider', name='Move the light horizontally')).to_have_value('100')
-                assert poses(page)[0] == poses(page)[1]
+                pose = poses(page)
+                assert pose[0] == pose[1]
                 page.get_by_role('button', name='Larger cards').click()
                 expect(page.get_by_role('button', name='Larger cards')).to_have_attribute('aria-pressed', 'true')
                 assert page.locator(HOST).first.evaluate('e => e.offsetWidth') > 250
@@ -136,7 +137,8 @@ def comparisons(browser, base, art, frames):
         page.wait_for_timeout(215)
         assert position == poses(page)
         page.get_by_role('button', name='Reset lighting').click()
-        assert poses(page)[0] == poses(page)[1]
+        pose = poses(page)
+        assert pose[0] == pose[1]
         before = poses(page)[0]
         readout = page.locator('#foil-view-x-value')
         width = readout.bounding_box()['width']
@@ -208,7 +210,8 @@ def comparisons(browser, base, art, frames):
         samples = selection(page, 'confetti')
         assert [s['card']['collector_number'] for s in samples] == ['71', '91']
         assert samples[0]['illustration'] == samples[1]['illustration']
-        assert poses(page)[0] == poses(page)[1]
+        pose = poses(page)
+        assert pose[0] == pose[1]
         details = page.locator('#confetti details')
         positions = lambda: page.locator('.foil-treatment').evaluate_all('cards => cards.map(card => card.getBoundingClientRect().x)')
         before_expand = positions()

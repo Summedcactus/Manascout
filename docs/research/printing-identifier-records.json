@@ -1,0 +1,567 @@
+{
+  "mh3/383": {
+    "url": "https://api.scryfall.com/cards/339f83ca-4f46-4246-be23-5ca4add31d81",
+    "id": "339f83ca-4f46-4246-be23-5ca4add31d81",
+    "oracle": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+    "name": "Ulamog, the Defiler",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "mh3/383z": {
+    "url": "https://api.scryfall.com/cards/ab8edf1e-1892-49d4-8612-0208b41bc97e",
+    "id": "ab8edf1e-1892-49d4-8612-0208b41bc97e",
+    "oracle": "97836c48-8777-4b4e-98fb-e99204f38bdd",
+    "name": "Ulamog, the Defiler",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "lea/269": {
+    "url": "https://api.scryfall.com/cards/lea/269",
+    "id": "c4300d24-1cae-4dd5-be7e-38cc677cf5bd",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "leb/270": {
+    "url": "https://api.scryfall.com/cards/leb/270",
+    "id": "c0fb91ec-20a8-4c13-9469-18885b1ecca3",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "2ed/270": {
+    "url": "https://api.scryfall.com/cards/2ed/270",
+    "id": "e07f656c-97b5-4147-821a-edbb49f34e19",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "cmd/261": {
+    "url": "https://api.scryfall.com/cards/71357a3d-9a9f-4ec6-8e01-1966b220206c",
+    "id": "71357a3d-9a9f-4ec6-8e01-1966b220206c",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "who/245": {
+    "url": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762",
+    "id": "0f44a54b-512e-45ef-80ee-7982d2eaf762",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "who/836": {
+    "url": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed",
+    "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+    "oracle": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "pcy/45": {
+    "url": "https://api.scryfall.com/cards/pcy/45",
+    "id": "3394cefd-a3c6-4917-8f46-234e441ecfb6",
+    "oracle": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "name": "Rhystic Study",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "wot/71": {
+    "url": "https://api.scryfall.com/cards/e6a06aad-6073-465b-89d0-8c4ae4307aff",
+    "id": "e6a06aad-6073-465b-89d0-8c4ae4307aff",
+    "oracle": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "name": "Rhystic Study",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "wot/91": {
+    "url": "https://api.scryfall.com/cards/8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+    "id": "8f7f8d7a-e5ad-4c03-8ab3-e9af9c2927b7",
+    "oracle": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "name": "Rhystic Study",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "hob/110": {
+    "url": "https://api.scryfall.com/cards/6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+    "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+    "oracle": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "hob/229": {
+    "url": "https://api.scryfall.com/cards/4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+    "id": "4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+    "oracle": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "hob/249": {
+    "url": "https://api.scryfall.com/cards/43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+    "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+    "oracle": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "hob/265": {
+    "url": "https://api.scryfall.com/cards/b6529666-0ec8-45a8-8740-3bffc19d2265",
+    "id": "b6529666-0ec8-45a8-8740-3bffc19d2265",
+    "oracle": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "ltr/246": {
+    "url": "https://api.scryfall.com/cards/d5806e68-1054-458e-866d-1f2470f682b2",
+    "id": "d5806e68-1054-458e-866d-1f2470f682b2",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/451": {
+    "url": "https://api.scryfall.com/cards/126ea71a-9a64-4d1e-a8ca-1efce3b8346f",
+    "id": "126ea71a-9a64-4d1e-a8ca-1efce3b8346f",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/748": {
+    "url": "https://api.scryfall.com/cards/10a4e202-b564-4ac8-8bdf-a2a563662563",
+    "id": "10a4e202-b564-4ac8-8bdf-a2a563662563",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/748z": {
+    "url": "https://api.scryfall.com/cards/4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+    "id": "4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "ltr/0": {
+    "url": "https://api.scryfall.com/cards/93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+    "id": "93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "qya",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "lea/232": {
+    "url": "https://api.scryfall.com/cards/b0faa7f2-b547-42c4-a810-839da50dadfe",
+    "id": "b0faa7f2-b547-42c4-a810-839da50dadfe",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "leb/233": {
+    "url": "https://api.scryfall.com/cards/b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+    "id": "b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "2ed/233": {
+    "url": "https://api.scryfall.com/cards/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+    "id": "4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "ced/233": {
+    "url": "https://api.scryfall.com/cards/0948e6dc-8af7-45d3-91de-a2aebee83e82",
+    "id": "0948e6dc-8af7-45d3-91de-a2aebee83e82",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "cei/233": {
+    "url": "https://api.scryfall.com/cards/cei/233",
+    "id": "bad6b494-d773-4f7d-ac39-85d82e1d3015",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "30a/228": {
+    "url": "https://api.scryfall.com/cards/30a/228",
+    "id": "3a10650e-58f7-4a99-a77d-3f42d61ecf93",
+    "oracle": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "eld/331": {
+    "url": "https://api.scryfall.com/cards/84128e98-87d6-4c2f-909b-9435a7833e63",
+    "id": "84128e98-87d6-4c2f-909b-9435a7833e63",
+    "oracle": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "cmr/689": {
+    "url": "https://api.scryfall.com/cards/40924da3-c974-4b37-ad35-e7d8e4cd3d4a",
+    "id": "40924da3-c974-4b37-ad35-e7d8e4cd3d4a",
+    "oracle": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "pip/752": {
+    "url": "https://api.scryfall.com/cards/49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6",
+    "id": "49f6e91b-5ea2-4e0e-8dcf-1f99ecaa7bc6",
+    "oracle": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "tmp/294": {
+    "url": "https://api.scryfall.com/cards/tmp/294",
+    "id": "6c877da3-68fa-41d0-8a24-8c79fcd8ecc1",
+    "oracle": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+    "name": "Lotus Petal",
+    "language": "en",
+    "finishes": [
+      "nonfoil"
+    ]
+  },
+  "v09/7": {
+    "url": "https://api.scryfall.com/cards/9814d8e8-c462-41ca-9909-1c659f488543",
+    "id": "9814d8e8-c462-41ca-9909-1c659f488543",
+    "oracle": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+    "name": "Lotus Petal",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "p30m/2": {
+    "url": "https://api.scryfall.com/cards/2a7a63b4-2946-4a25-acd4-742fec197ec0",
+    "id": "2a7a63b4-2946-4a25-acd4-742fec197ec0",
+    "oracle": "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5",
+    "name": "Lotus Petal",
+    "language": "en",
+    "finishes": [
+      "etched"
+    ]
+  },
+  "spg/17": {
+    "url": "https://api.scryfall.com/cards/ecb293d5-b13b-400f-ac7b-162a1e127ec7",
+    "id": "ecb293d5-b13b-400f-ac7b-162a1e127ec7",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "spg/17a": {
+    "url": "https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+    "id": "b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "spg/17b": {
+    "url": "https://api.scryfall.com/cards/spg/17b",
+    "id": "8ae08978-3281-4ed3-8bca-2d3f091834ad",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "spg/17c": {
+    "url": "https://api.scryfall.com/cards/spg/17c",
+    "id": "36f0f28e-1185-4a4d-ada1-c3742ff93c24",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "spg/17d": {
+    "url": "https://api.scryfall.com/cards/spg/17d",
+    "id": "126f2ea6-56a4-44d1-a9ac-e700392622f9",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "spg/17e": {
+    "url": "https://api.scryfall.com/cards/83457482-c031-4927-b7a3-6fd8bd5aeeee",
+    "id": "83457482-c031-4927-b7a3-6fd8bd5aeeee",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "spg/17f": {
+    "url": "https://api.scryfall.com/cards/spg/17f",
+    "id": "babd0a51-97f5-43d6-98db-e668ece3f16c",
+    "oracle": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+    "name": "Mana Crypt",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "ltr/100": {
+    "url": "https://api.scryfall.com/cards/ltr/100",
+    "id": "833936c6-9381-4c0b-a81c-4a938be95040",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/332": {
+    "url": "https://api.scryfall.com/cards/ltr/332",
+    "id": "ce65226a-12cd-416a-bb60-12e9b35f609b",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/333": {
+    "url": "https://api.scryfall.com/cards/ltr/333",
+    "id": "69b32f90-b32f-41a6-af0c-1c967ec49b73",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/334": {
+    "url": "https://api.scryfall.com/cards/ltr/334",
+    "id": "5e9c9901-c329-4a68-96ab-f33d7c12aefe",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/335": {
+    "url": "https://api.scryfall.com/cards/ltr/335",
+    "id": "3f16e3fe-cc9f-414e-8643-3f66c0ab2536",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/336": {
+    "url": "https://api.scryfall.com/cards/ltr/336",
+    "id": "a92d5a03-a4c9-4432-b3bb-f5bb21f65db0",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/337": {
+    "url": "https://api.scryfall.com/cards/ltr/337",
+    "id": "e0a5630d-325f-4f7a-9885-b249c6480023",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/338": {
+    "url": "https://api.scryfall.com/cards/ltr/338",
+    "id": "bf96c268-c86b-4d5e-bf04-200c427e5fa5",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "ltr/339": {
+    "url": "https://api.scryfall.com/cards/ltr/339",
+    "id": "4023a6de-3ac7-488a-b1a9-b1e26681d9bc",
+    "oracle": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+    "name": "Nazgûl",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "isd/51": {
+    "url": "https://api.scryfall.com/cards/isd/51",
+    "id": "11bf83bb-c95b-4b4f-9a56-ce7a1816307a",
+    "oracle": "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+    "name": "Delver of Secrets // Insectile Aberration",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "mid/47": {
+    "url": "https://api.scryfall.com/cards/mid/47",
+    "id": "abff6c81-65a4-48fa-ba8f-580f87b0344a",
+    "oracle": "edd531b9-f615-4399-8c8c-1c5e18c4acbf",
+    "name": "Delver of Secrets // Insectile Aberration",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "iko/275": {
+    "url": "https://api.scryfall.com/cards/iko/275",
+    "id": "9a0639a0-c898-4a07-975c-a02bdd53175b",
+    "oracle": "2dba8d8d-891e-482e-8014-879f701d0619",
+    "name": "Zilortha, Strength Incarnate",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "hoc/44": {
+    "url": "https://api.scryfall.com/cards/hoc/44",
+    "id": "bdd2c783-1483-490a-ae93-c4664a0a9564",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  },
+  "hoc/84": {
+    "url": "https://api.scryfall.com/cards/hoc/84",
+    "id": "c2fed990-78fd-4688-8cac-9f57774297f6",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "foil"
+    ]
+  },
+  "ltr/697": {
+    "url": "https://api.scryfall.com/cards/ltr/697",
+    "id": "3b3f2e18-0cc3-42bf-af33-60b95c5e2e40",
+    "oracle": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "language": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ]
+  }
+}

@@ -124,6 +124,7 @@ def audit():
     foil = json.loads((ROOT / 'data/foil-editorial.json').read_text())
     foil_articles = {f"{ORIGIN}/foil-lab/{article['slug']}/" for article in foil['articles'].values()}
     expected.update(foil_articles)
+    expected.add(ORIGIN + '/printing-identifier/')
     dates = check_sitemap((ROOT / 'sitemap.xml').read_text(), expected, datetime.now(timezone.utc).date())
     evidence = json.loads((ROOT / 'docs/card-guide-research-3b.json').read_text())['sitemap_lastmod']['entries']
     # Preserve historical evidence; overlay only the five documented Phase 5 editorial changes.
@@ -137,6 +138,7 @@ def audit():
     evidence[ORIGIN + '/foil-lab/'] = {'lastmod': foil['reviewed'], 'basis': 'Foil Laboratory introduction and editorial discovery added.'}
     evidence.update({url: {'lastmod': foil['reviewed'], 'basis': 'Reviewed foil identification guide added.'}
                      for url in foil_articles})
+    evidence[ORIGIN + '/printing-identifier/'] = {'lastmod': '2026-12-14', 'basis': 'Guided printing identification added.'}
     evidence[ORIGIN + '/support/'] = {'lastmod': '2026-11-30', 'basis': 'Voluntary support page added.'}
     evidence[ORIGIN + '/about/'] = {'lastmod': '2026-11-27', 'basis': 'Publisher methodology and corrections page added.'}
     for slug in phase101['guides']:

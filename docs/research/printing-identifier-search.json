@@ -1,0 +1,65 @@
+{
+  "property": "https://manascout.co.uk/",
+  "retrieved": "2026-12-14",
+  "searchType": "web",
+  "dataState": "final",
+  "ownerBaseline": {
+    "from": "2026-12-01",
+    "to": "2026-12-06",
+    "impressions": 2225,
+    "clicks": 16
+  },
+  "daily": [
+    {
+      "date": "2026-12-07",
+      "impressions": 362,
+      "clicks": 2,
+      "ctr": 0.0055,
+      "position": 9.9558
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 342,
+      "clicks": 2,
+      "ctr": 0.0058,
+      "position": 8.576
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 390,
+      "clicks": 6,
+      "ctr": 0.0154,
+      "position": 8.6282
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 410,
+      "clicks": 1,
+      "ctr": 0.0024,
+      "position": 8.6024
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 434,
+      "clicks": 3,
+      "ctr": 0.0069,
+      "position": 7.682
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 420,
+      "clicks": 3,
+      "ctr": 0.0071,
+      "position": 7.2
+    }
+  ],
+  "identificationQueries": [
+    {
+      "query": "which printing is this",
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3
+    }
+  ]
+}

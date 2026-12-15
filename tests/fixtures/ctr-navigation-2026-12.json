@@ -7,7 +7,8 @@
     "growth44Candidate": {
       "head": "c84b341c17b5ed6c4c9fa4af2237229a5328a9fad45395444fc618f727e83e67",
       "outsidePrimaryNavigation": "fea23547f38b7cce527c990c561e522effed43d704c2e4d58bcc832c91d1ebdd"
-    }
+    },
+    "identifierLink": "f14f08bd9a3ece0af6b1877ec37715ef2adcdb50d76462d56fe1b50d7ae468d0"
   },
   "mr-spock-science-officer": {
     "approvedFull": "e3aaa8c9d120fd58e3067ffce40d3f3e191ccfe3fed00b18def34b5581725591",
@@ -24,7 +25,8 @@
       "head": "d504d3236ba053bf7e6f48c97af3d3f11c19ddda639fd61d8a8bc3a2a5bf42a3",
       "outsidePrimaryNavigation": "a458271cf04b86721476084c546e569755d53069226277f221d345ad96f2960e"
     },
-    "foilEditorialLink": "d88428d70e59fd96825b8a0f437923f97c770b024fa8ff873f182031e42199e6"
+    "foilEditorialLink": "d88428d70e59fd96825b8a0f437923f97c770b024fa8ff873f182031e42199e6",
+    "identifierLink": "9a93801f5433263a216dac5b50bafca562fd00f877a4f1e655fcd016ec7b852c"
   },
   "arcane-signet": {
     "approvedFull": "c5b30112fc929f8ad8dd8af457d1ceedc32cfcb3ee96142ec7efbd190a3545b6",
@@ -34,7 +36,8 @@
     "growth44Candidate": {
       "head": "378dfce843d0a4e308eb8590cee1e5400d0c7012c59614345e7cfe0589cb2f9f",
       "outsidePrimaryNavigation": "bb8c849ec865421fa8eb0af3d1ac30656a134d42d1c6944b286fd344c0e10666"
-    }
+    },
+    "identifierLink": "665977da97462fc931ea8d1b75b5336437c9095661b9f5707aa9712dc96d0444"
   },
   "deflecting-swat": {
     "approvedFull": "6df0da16ad5e1e230f9fe5edb3c2f5d5935ae83457e0e5668a4bda4d8538b246",
@@ -55,7 +58,8 @@
       "head": "dccab40e07c3d5fe802a13707c43c96e5574a79edf0fee36a4cfaf206348c925",
       "outsidePrimaryNavigation": "ee5061b4f153aae00d3f06e619a44ff672c2120f06e42342d570f850fb1b84db"
     },
-    "foilEditorialLink": "44d94c13e0a2e5eb72161e9f7cf0a44b92f8cb60f991582feaddbf03de97a410"
+    "foilEditorialLink": "44d94c13e0a2e5eb72161e9f7cf0a44b92f8cb60f991582feaddbf03de97a410",
+    "identifierLink": "6b80e161dbe7fb41d4caf9fcffe3d5c64a08879100d6e30eeb279d483bdc8a1b"
   },
   "demonic-tutor": {
     "approvedFull": "74a0dadff9b0b09bbf50e12dbf1857a1387571772d6ea8bc3c2afd1b07357d9a",
@@ -78,7 +82,8 @@
       "head": "a018df399d206ce347638f4196c57ac4bd90cd1f853368d8900c7c79ed4e4c0c",
       "outsidePrimaryNavigation": "a1976a0337ce08dcf30a4c2004e256a8724b76fafba42691cbb9e6dd29b14784"
     },
-    "foilEditorialLink": "4ef611cf0588c32ffef6e6113281c00fe0ea6eb0118b46ad57ef118b0b0932e9"
+    "foilEditorialLink": "4ef611cf0588c32ffef6e6113281c00fe0ea6eb0118b46ad57ef118b0b0932e9",
+    "identifierLink": "14c71b3d0ec141bc68f6f06f3257cba64f80c551fa1360887bbb7db20bffcccf"
   },
   "home": {
     "approvedFull": "aeba6eb22b5f5be92aff3c3b43b8ddcd0c3c4787a6a454da55c1382eec7e7cbf",

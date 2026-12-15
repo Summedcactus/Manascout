@@ -1,12 +1,18 @@
 """Verify a local anchor or an exact comparison URL handled by the target page."""
 import re
-from urllib.parse import unquote, urlsplit
+from urllib.parse import parse_qsl, unquote, urlsplit
 
 
 def has_fragment(fragment, tags):
     value = unquote(fragment)
     if any(attrs.get('id') == value for _, attrs in tags):
         return True
+    if value.startswith('q='):
+        values = parse_qsl(fragment, keep_blank_values=True)
+        return (len(values) == 1 and values[0][0] == 'q' and 0 < len(values[0][1].strip()) <= 120
+                and not re.search(r'[\x00-\x1f\x7f]', values[0][1])
+                and any(tag == 'script' and urlsplit(attrs.get('src', '')).path == '/assets/js/printing-identifier.js'
+                        for tag, attrs in tags))
     if not value.startswith('compare=v1:'):
         return False
     records = value.removeprefix('compare=v1:').split(',')
