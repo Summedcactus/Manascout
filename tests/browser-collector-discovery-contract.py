@@ -230,6 +230,8 @@ def responsive(browser, base, art, frames):
                 page.goto(base)
                 save(page, frames, f"home-{width}")
                 lab_nav(page).tap()
+                expect(page.locator("#foil-quick-controls")).not_to_have_attribute("data-pending", "")
+                expect(page.locator("#foil-specimens [data-surface=surgefoil]")).to_be_visible()
                 quick = page.get_by_role("slider", name="Move the light", exact=True)
                 if quick.is_visible():
                     quick.press("End")
