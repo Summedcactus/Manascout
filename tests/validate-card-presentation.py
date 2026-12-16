@@ -40,8 +40,7 @@ class ArtworkStructure(HTMLParser):
 
 
 structure = ArtworkStructure(html)
-records = json.loads((ROOT / 'docs/phase6-search-growth.json').read_text())['new_guides']['smaug-the-magnificent']['records']
-card = next(card for card in records if card['collector_number'] == '249')
+card = json.loads((ROOT / 'docs/research/growth-46-printings.json').read_text())['records']['msh/394']
 assert card['image_uris']['normal'] == structure.image_urls['card-week-image']
 assert 'ms-physical-edge' in structure.layers
 assert 'ms-physical-reflection' in structure.layers

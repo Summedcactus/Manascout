@@ -27,8 +27,18 @@ for(const [slug,first]of Object.entries(origins)){
 }
 for(const [slug,c]of Object.entries(ledger.upgrades)){
  const html=read(`card/${slug}/index.html`);
- test(`${c.name}: in-place upgrade preserves the original researched sections and edition table`,()=>{for(const label of ['QUICK ANSWER','HOW IT WORKS','FIRST PRINTING &amp; REPRINTS','PRINTING SHORTLIST','ART &amp; TREATMENTS','FOILS &amp; PREMIUM FINISHES','WHICH ONE?','SOURCES &amp; EDITORIAL REVIEW'])assert.ok(html.includes(label),label);assert.match(html,/SIDE-BY-SIDE COLLECTOR CHECK/);assert.match(html,/REVIEWED COLLECTOR NOTES/);assert.ok((html.match(/<tr>/g)||[]).length>=11);assert.equal((html.match(/id="printings-container"/g)||[]).length,1);assert.ok(plain(html).length>10000);});
- test(`${c.name}: representative image/social image and review metadata match exact edition`,()=>{const image=slug==="sol-ring"?require("./fixtures/phase10-printings.json")[5].image_uris.normal:c.image;assert.ok(html.includes(`src="${image}"`));assert.ok(html.includes(`property="og:image" content="${image}"`));const g=graph(html);assert.equal(g.find(n=>n['@type']==='Article').dateModified,currentGuideReview(slug, phase5[slug]?.reviewed||revisions[slug]?.reviewed||day));assert.equal(g.find(n=>n['@type']==='WebPage').primaryImageOfPage.url,image);assert.equal((html.match(/data-guide-static/g)||[]).length,1);assert.ok(html.includes('class="printing-guide"'));assert.match(html,/guide-jump-links/);});
+ const editorial = require("../docs/research/growth-46-editorial-ledger.json").pages[slug];
+ test(`${c.name}: in-place upgrade retains checked first-printing details, sources and the edition table`,()=>{
+  if (editorial) {
+    assert.ok(html.includes(editorial.after.openingHtml));
+    assert.match(html, /data-owner-editorial/);
+    assert.match(html, /PRINTING SHORTLIST/);
+    assert.match(html, /SOURCES (?:&amp;|&) EDITORIAL REVIEW/);
+    assert.ok((html.match(/<tr>/g) || []).length >= (slug === "deflecting-swat" ? 7 : 10));
+    assert.equal((html.match(/id="printings-container"/g) || []).length, 1);
+    return;
+  }for(const label of ['QUICK ANSWER','HOW IT WORKS','FIRST PRINTING &amp; REPRINTS','PRINTING SHORTLIST','ART &amp; TREATMENTS','FOILS &amp; PREMIUM FINISHES','WHICH ONE?','SOURCES &amp; EDITORIAL REVIEW'])assert.ok(html.includes(label),label);assert.match(html,/SIDE-BY-SIDE COLLECTOR CHECK/);assert.match(html,/REVIEWED COLLECTOR NOTES/);assert.ok((html.match(/<tr>/g)||[]).length>=11);assert.equal((html.match(/id="printings-container"/g)||[]).length,1);assert.ok(plain(html).length>10000);});
+ test(`${c.name}: representative image/social image and review metadata match exact edition`,()=>{const image=slug==="sol-ring"?require("./fixtures/phase10-printings.json")[5].image_uris.normal:editorial?.after.image || c.image;assert.ok(html.includes(`src="${image}"`));assert.ok(html.includes(`property="og:image" content="${image}"`));const g=graph(html);assert.equal(g.find(n=>n['@type']==='Article').dateModified,currentGuideReview(slug, phase5[slug]?.reviewed||revisions[slug]?.reviewed||day));assert.equal(g.find(n=>n['@type']==='WebPage').primaryImageOfPage.url,image);assert.equal((html.match(/data-guide-static/g)||[]).length,1);assert.ok(html.includes('class="printing-guide"'));assert.match(html,/guide-jump-links/);});
 }
 const phase101=require('../docs/phase10-1-guides.json');
 const addedUrls=Object.keys(phase101.guides).sort().map(slug=>'https://manascout.co.uk/card/'+slug+'/');

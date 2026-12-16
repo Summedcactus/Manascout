@@ -12,9 +12,10 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 CARDS = json.loads((ROOT / "tests/fixtures/phase10-printings.json").read_text())
-WEEKLY = json.loads((ROOT / "tests/fixtures/smaug-gleaming-gold.json").read_text())
-SMAUG_RECORDS = [WEEKLY, *(card for card in json.loads((ROOT / "docs/phase6-search-growth.json").read_text())[
-    "new_guides"]["smaug-the-magnificent"]["records"] if card["id"] != WEEKLY["id"])]
+WEEKLY = json.loads((ROOT / "docs/research/growth-46-printings.json").read_text())["records"]["msh/394"]
+SMAUG = json.loads((ROOT / "tests/fixtures/smaug-gleaming-gold.json").read_text())
+SMAUG_RECORDS = [SMAUG, *(card for card in json.loads((ROOT / "docs/phase6-search-growth.json").read_text())[
+    "new_guides"]["smaug-the-magnificent"]["records"] if card["id"] != SMAUG["id"])]
 SPOCK = CARDS[:5]
 WIDTHS = (320, 360, 390, 430, 768, 820, 1024, 1280, 1440, 1920)
 BASE_URL = "http://127.0.0.1:8765"
@@ -111,9 +112,9 @@ def audit(browser, width, base, artwork, screenshots):
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(base, wait_until="domcontentloaded")
     weekly = page.locator("#card-of-the-week")
-    expect(weekly.locator(".ms-physical")).to_have_attribute("data-surface", "gleaminggold")
+    expect(weekly.locator(".ms-physical")).to_have_attribute("data-surface", "foil")
     if width in (390, 1440):
-        physical(weekly.locator(".ms-physical"), "gleaminggold", artwork is not None)
+        physical(weekly.locator(".ms-physical"), "foil", artwork is not None)
         screenshot(weekly, screenshots, f"card-of-the-week-{width}.png")
         featured = page.locator('[data-feature-card="Sol Ring"] .ms-physical')
         expect(featured).to_have_attribute("data-surface", "nonfoil")

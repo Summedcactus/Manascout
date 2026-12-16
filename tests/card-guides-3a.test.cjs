@@ -47,7 +47,7 @@ for(const slug of slugs){
   for(const [i,r] of g.records.entries()){
    exactNavigation.linkedPrinting(rows[i], `/card/${slug}/`, r.code, r.number);assert.ok(plain(rows[i]).includes(r.artist));assert.ok(plain(rows[i]).includes(r.finish));assert.ok(plain(rows[i]).includes(r.art));assert.ok(graph(html).find(x=>x['@type']==='Article').citation.includes(r.source));
   }
-  for(const key of ['quick','rules','history','shortlist','art','foil','choice','pick','printings','related','sources'])assert.ok(html.includes(`id="${slug}-${key}-heading"`));
+  for(const key of slug === 'black-lotus' ? ['quick','identity','shortlist','choice','printings','related','sources'] : ['quick','rules','history','shortlist','art','foil','choice','pick','printings','related','sources'])assert.ok(html.includes(`id="${slug}-${key}-heading"`));
   assert.match(html,/<div class="table-wrap" role="region"[^>]+tabindex="0">/);assert.match(html,/<caption>/);assert.match(html,/<th scope="row">/);assert.ok(html.includes(guideStyle));assert.match(html,/class="guide-jump-links"/);assert.match(html,/class="guide-sources"/);
  });
  test(`${name}: shared explorer, precise name lookup and optional guide/deck links remain functional`,async()=>{

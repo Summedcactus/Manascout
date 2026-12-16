@@ -29,7 +29,7 @@
   const materialVersion = 1;
   const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
     neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
-    raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil" });
+    raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil", dazzlefoil: "Dazzle Foil" });
   const illustrated = new Set(["foil", "etched", "surgefoil", "galaxyfoil", "halofoil", "confettifoil",
     "textured", "stepandcompleat", "gleaminggold", "fracturefoil", "facetfoil", "doublerainbow", "cosmicfoil", "manafoil"]);
   const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil", "doublerainbow"]);

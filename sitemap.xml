@@ -4,12 +4,12 @@
 
   <url>
     <loc>https://manascout.co.uk/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
     <loc>https://manascout.co.uk/card/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
@@ -29,7 +29,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/black-lotus/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
@@ -44,7 +44,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/deflecting-swat/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
@@ -144,7 +144,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/sol-ring/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
@@ -159,7 +159,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/the-one-ring/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 
   <url>
@@ -418,5 +418,9 @@
   <url>
     <loc>https://manascout.co.uk/printing-identifier/</loc>
     <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://manascout.co.uk/card/doctor-doom/</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>

@@ -138,7 +138,7 @@ def weekly(browser, args):
         expect(page.locator("#card-week-placeholder")).to_be_hidden()
         expect(status).to_be_empty()
         expect(page.locator("#card-week-link")).to_be_focused()
-        screenshot(weekly, args.images / "smaug-weekly-390.png")
+        screenshot(weekly, args.images / "doom-weekly-390.png")
         context.unroute(re.compile(r"https://cards\.scryfall\.io/.+/" + WEEKLY_ID + r"\.jpg.*"), image_states)
         page.reload(wait_until="domcontentloaded")
         art.scroll_into_view_if_needed()

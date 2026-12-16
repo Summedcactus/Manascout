@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CANONICAL = "https://manascout.co.uk"
 LAB = "/foil-lab/"
 IDENTIFIER = "/printing-identifier/"
+DOOM = "/card/doctor-doom/"
 PAGES = {
     "/": ({"home-foil-lab", "card-week-image"}, {
         "/assets/css/style.css", "/assets/css/home.css", "/assets/css/printing-presentation.css",
@@ -29,6 +30,10 @@ PAGES = {
         "/assets/js/printing-identifier-model.js", "/assets/js/printing-identifier-catalogue.js",
         "/assets/js/guide-catalogue.js", "/assets/js/url-state.js", "/assets/js/collector-evidence.js",
         "/assets/js/scryfall-client.js", "/assets/js/printing-presentation.js", "/assets/js/comparisons.js",
+    }),
+    DOOM: ({"doom-art-heading", "doom-gameplay-heading", "doom-drop-heading", "doctor-doom-printings-heading"}, {
+        "/assets/css/guide-editorial.css", "/assets/js/guide-catalogue.js",
+        "/assets/js/printing-presentation.js",
     }),
 }
 IMAGES = {
@@ -99,6 +104,8 @@ def inventory(source):
         current = doc.primary[LAB] == "location" if route in articles else doc.primary.get(route) == "page"
         if route == IDENTIFIER:
             current = all(state is None for state in doc.primary.values())
+        elif route == DOOM:
+            current = doc.primary["/card/"] == "location"
         expect(current, f"{route}: incorrect current navigation state")
         expect(assets <= doc.assets.keys(), f"{route}: missing assets {assets - doc.assets.keys()}")
         entries[route] = (digest(body), {"text/html"})
@@ -110,6 +117,7 @@ def inventory(source):
             entries[url] = (checksum, {"text/css"} if asset.endswith(".css") else {"text/javascript", "application/javascript"})
     expect(CANONICAL + LAB in urls, "Sitemap lacks the canonical Foil Lab URL")
     expect(CANONICAL + IDENTIFIER in urls, "Sitemap lacks the clean Printing Identifier URL")
+    expect(CANONICAL + DOOM in urls, "Sitemap lacks the clean Doctor Doom guide URL")
     entries["/sitemap.xml"] = (digest(sitemap), {"text/xml", "application/xml"})
     for path, mime in IMAGES.items():
         entries[path] = (digest((source / path.lstrip("/")).read_bytes()), {mime})

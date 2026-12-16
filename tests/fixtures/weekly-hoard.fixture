@@ -1,0 +1,36 @@
+<article class="weekly-card-feature weekly-physical weekly-theme-hoard" id="card-of-the-week"
+          data-weekly-card="Smaug the Magnificent" data-weekly-week="10" data-weekly-id="43c56e15-ba46-4a27-b9b0-55cde9f8c933"
+          data-weekly-guide-available="true" data-weekly-set="hob" data-weekly-number="249"
+          data-weekly-artist="Ted Nasmith" data-weekly-finish="foil" data-weekly-theme="dragon-hoard" data-weekly-art-ready="false">
+          <div class="weekly-scene" aria-hidden="true"></div>
+          <div class="weekly-card-column">
+            <div class="weekly-card-stage ms-physical" data-ms-physical-scene data-ms-physical="43c56e15-ba46-4a27-b9b0-55cde9f8c933" data-surface="gleaminggold" data-optics="illustrative" title="Gleaming Gold Foil · Illustrative lighting">
+              <div class="weekly-card-halo" aria-hidden="true"></div>
+              <div class="weekly-card-rest-shadow" aria-hidden="true"></div>
+              <div class="weekly-card-float">
+                <div class="weekly-card-shell ms-physical-shell" id="weekly-card-shell">
+                  <div class="weekly-card-face ms-physical-face">
+                    <div class="weekly-card-placeholder" id="card-week-placeholder"><small>SMAUG THE MAGNIFICENT · HOB #249</small><small id="card-week-art-status" role="status"></small></div>
+                    <img id="card-week-image" class="weekly-card-image" src="https://cards.scryfall.io/normal/front/4/3/43c56e15-ba46-4a27-b9b0-55cde9f8c933.jpg?1789800205" alt="Smaug the Magnificent, The Hobbit HOB #249, Gleaming Gold Foil illustrated by Ted Nasmith" loading="lazy" decoding="async" width="488" height="680">
+                    <div class="ms-physical-reflection" aria-hidden="true"></div>
+                    <div class="ms-physical-edge" aria-hidden="true"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button type="button" id="card-week-art-retry" hidden>Retry artwork</button>
+            <p class="weekly-printing" id="card-week-printing">THE HOBBIT · HOB #249</p>
+            <p class="weekly-printing-detail">GLEAMING GOLD FOIL · MYTHIC RARE · TED NASMITH</p>
+          </div>
+          <div class="weekly-story">
+            <p class="weekly-kicker">THE DRAGON’S HOARD</p>
+            <h3>Smaug the Magnificent</h3>
+            <p class="weekly-intro">Wizards printed approximately 500 copies of the Gleaming Gold headliner, HOB #249, illustrated by Ted Nasmith. That figure applies to this printing alone. Other Smaug the Magnificent printings include the original HOB #110 and the Dragon hoard artwork.</p>
+            <div class="weekly-actions">
+              <a class="weekly-inspect" id="card-week-link" data-cotw-action="inspect" href="/card/smaug-the-magnificent/?printing=43c56e15-ba46-4a27-b9b0-55cde9f8c933&amp;finish=foil&amp;source=cotw#card-details">Read the Smaug printing guide</a>
+              <a class="weekly-build" data-cotw-action="deck" href="/deck/?card=Smaug%20the%20Magnificent&amp;printing=43c56e15-ba46-4a27-b9b0-55cde9f8c933&amp;finish=foil&amp;set=hob&amp;number=249&amp;source=cotw&amp;intent=commander">Build a deck with Smaug</a>
+            </div>
+            <p>The guide compares the artwork and collector numbers that distinguish the headliner from the other editions.</p>
+            <p class="weekly-source"><a href="https://scryfall.com/card/hob/249/smaug-the-magnificent">Scryfall record for HOB #249</a> · <a href="https://magic.wizards.com/en/news/feature/collecting-the-hobbit">Wizards’ collector guide</a></p>
+          </div>
+        </article>

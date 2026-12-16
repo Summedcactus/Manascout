@@ -1,0 +1,137 @@
+{
+  "reviewed": "2026-12-16",
+  "baseline": "42bb5f3ba336e9baf2d858b71e28345cf4cc3a02",
+  "publicReleaseDate": null,
+  "pages": {
+    "the-one-ring": {
+      "before": {
+        "title": "The One Ring MTG — Identify Printings & Foils",
+        "description": "Compare standard, scene and scroll artwork. Use set codes and collector numbers to distinguish surge foil and the serialized One Ring headliner.",
+        "h1": "The One Ring",
+        "openingHtml": "<strong>The One Ring debuted in The Lord of the Rings: Tales of Middle-earth, released on 23 June 2023.</strong> The original standard printing is LTR #246, a mythic rare illustrated by Veli Nystrom, available in nonfoil and traditional foil. Compare the original with scene, scroll and special-finish records below; the unique 001/001 headliner is not every foil One Ring.",
+        "image": "https://mtg.wtf/cards_hq/ltr/246.png"
+      },
+      "after": {
+        "title": "The One Ring MTG — Identify Printings & Foils",
+        "description": "See why Justine Jones’s serialised poster stands out. Compare exact One Ring printings, foils and the unique Black Speech 001/001 edition.",
+        "h1": "The One Ring",
+        "openingHtml": "<strong>The One Ring debuted in The Lord of the Rings: Tales of Middle-earth, released on 23 June 2023.</strong> The original standard printing is LTR #246, a mythic rare illustrated by Veli Nyström, available in nonfoil and traditional foil. Compare the original with scene, scroll and special-finish records below; the unique 001/001 headliner is not every foil One Ring.",
+        "image": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038"
+      },
+      "proposition": "Numbered Justine Jones poster compared with the ordinary same-art poster and unique Black Speech Ring.",
+      "queryIntents": [
+        "the one ring mtg",
+        "the one ring mtg serialized",
+        "the one ring mtg versions"
+      ]
+    },
+    "black-lotus": {
+      "before": {
+        "title": "Black Lotus MTG — Alpha, Beta & Unlimited Identification | ManaScout",
+        "description": "Identify Black Lotus by its border, corner shape and card back. Compare the three 1993 editions, exact catalogue numbers and what a scan can verify.",
+        "h1": "Black Lotus",
+        "openingHtml": "<strong>Black Lotus first appeared in Limited Edition Alpha (LEA), 5 August 1993.</strong> The original record is <strong>LEA #232</strong>, at <strong>rare</strong>, illustrated by <strong>Christopher Rush</strong>. Original finish availability: <strong>nonfoil only</strong>. Compare Alpha with later editions and non-tournament reproductions; this guide identifies printings, not authenticity or market value.",
+        "image": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+      },
+      "after": {
+        "title": "Black Lotus MTG — Alpha, Beta & Unlimited Identification | ManaScout",
+        "description": "Identify Black Lotus by its border, corner shape and card back. Compare the three 1993 editions, exact catalogue numbers and what a scan can verify.",
+        "h1": "Black Lotus",
+        "openingHtml": "<strong>Black Lotus first appeared in Limited Edition Alpha (LEA), 5 August 1993.</strong> The original record is <strong>LEA #232</strong>, at <strong>rare</strong>, illustrated by <strong>Christopher Rush</strong>. Original finish availability: <strong>nonfoil only</strong>. Compare Alpha with later editions and non-tournament reproductions; this guide identifies printings, not authenticity or market value.",
+        "image": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+      },
+      "proposition": "The card’s cultural importance and reputation, supported by concrete front, back and condition checks.",
+      "queryIntents": [
+        "black lotus",
+        "1993 limited edition alpha black lotus",
+        "beta black lotus"
+      ]
+    },
+    "deflecting-swat": {
+      "before": {
+        "title": "Deflecting Swat vs. Board Wipes — MTG Targeting Guide",
+        "description": "Check which targeted effects Deflecting Swat can redirect with board-wipe examples. Then distinguish the original printing from later artwork and finishes.",
+        "h1": "Deflecting Swat",
+        "openingHtml": "<strong>Deflecting Swat changes targets; it does not counter spells or abilities.</strong> It cannot redirect an untargeted board wipe. Its first printing is <strong>Commander 2020 (C20) #50</strong>, a nonfoil-only rare illustrated by <strong>Izzy</strong>, included in the Arcane Maelstrom deck associated with Kalamax, the Stormsire. The targeted-versus-untargeted distinction is explained below.",
+        "image": "https://mtg.wtf/cards_hq/c20/50.png"
+      },
+      "after": {
+        "title": "Deflecting Swat vs. Board Wipes — MTG Targeting Guide",
+        "description": "Check which targeted effects Deflecting Swat can redirect with board-wipe examples. Then distinguish the original printing from later artwork and finishes.",
+        "h1": "Deflecting Swat",
+        "openingHtml": "<strong>Deflecting Swat changes targets; it does not counter spells or abilities.</strong> It cannot redirect an untargeted board wipe. Its first printing is <strong>Commander 2020 (C20) #50</strong>, a nonfoil-only rare illustrated by <strong>Izzy</strong>, included in the Arcane Maelstrom deck associated with Kalamax, the Stormsire. The targeted-versus-untargeted distinction is explained below.",
+        "image": "https://cards.scryfall.io/normal/front/8/4/84f035e1-6c89-457b-b05f-85680a50ed91.jpg?1783931214"
+      },
+      "proposition": "Plain-language advice about when redirection helps, grounded in the owner’s Commander preference.",
+      "queryIntents": [
+        "can deflecting swat counter a counterspell",
+        "deflecting swat board wipe",
+        "can you deflecting swat teferi’s protection"
+      ]
+    },
+    "sol-ring": {
+      "before": {
+        "title": "Sol Ring First Printing Guide — Identify Your Edition",
+        "description": "Identify the original Alpha Sol Ring by artwork and catalogue record, then compare reprints and verify sets, collector numbers and foil treatments.",
+        "h1": "Sol Ring",
+        "openingHtml": "<strong>Sol Ring was first printed in Limited Edition Alpha in August 1993.</strong> The original uncommon features Mark Tedin's artwork and is catalogued as <a href=\"/card/sol-ring/?printing=c4300d24-1cae-4dd5-be7e-38cc677cf5bd&amp;finish=nonfoil#sol-printings-heading\">LEA #269</a>. It is nonfoil; that catalogue number is a database identifier, not a number printed on the Alpha card. Compare later artwork and foil versions in the explorer.",
+        "image": "https://cards.scryfall.io/normal/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.jpg?1783948661"
+      },
+      "after": {
+        "title": "Sol Ring First Printing Guide — Identify Your Edition",
+        "description": "Find the Alpha first printing, compare Deadpool and Dogmeat’s Secret Lair artwork, and tell Traditional Foil from Surge on the Doctor Who Sol Ring.",
+        "h1": "Sol Ring",
+        "openingHtml": "<strong>Sol Ring was first printed in Limited Edition Alpha in August 1993.</strong> The original uncommon features Mark Tedin's artwork and is catalogued as <a href=\"/card/sol-ring/?printing=c4300d24-1cae-4dd5-be7e-38cc677cf5bd&amp;finish=nonfoil#sol-printings-heading\">LEA #269</a>. It is nonfoil; that catalogue number is a database identifier, not a number printed on the Alpha card. Compare later artwork and foil versions in the explorer.",
+        "image": "https://cards.scryfall.io/normal/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.jpg?1783948661"
+      },
+      "proposition": "First edition plus owner’s preferred crossover art, exact Deadpool finishes and a same-art Doctor Who control.",
+      "queryIntents": [
+        "sol ring first print",
+        "sol ring first printing",
+        "sol ring printings"
+      ]
+    },
+    "doctor-doom": {
+      "before": null,
+      "after": {
+        "title": "Doctor Doom MTG Printings — Classic Comic #394 | ManaScout",
+        "description": "Identify Doctor Doom’s four English Marvel Super Heroes printings, including Classic Comic MSH #394 in Traditional Foil, and check his Commander rules.",
+        "h1": "Doctor Doom",
+        "openingHtml": "<strong>Doctor Doom first appeared in Marvel Super Heroes in June 2026.</strong> His standard debut is MSH #95. The green comic-cover printing is <a href=\"?printing=06255e9e-5395-41ed-ad89-1e7b2b5478d3&amp;finish=foil#card-details\">MSH #394</a>, a mythic rare credited to Larry Lieber &amp; Vince Colletta and available only in Traditional Foil.",
+        "image": "https://cards.scryfall.io/normal/front/0/6/06255e9e-5395-41ed-ad89-1e7b2b5478d3.jpg?1783902838"
+      },
+      "proposition": "Week 011 exact Classic Comic identity and four English printings of the Doombot commander.",
+      "queryIntents": []
+    }
+  },
+  "sitemap": {
+    "https://manascout.co.uk/card/the-one-ring/": {
+      "lastmod": "2026-12-16",
+      "basis": "Numbered Justine Jones poster compared with the ordinary same-art poster and unique Black Speech Ring."
+    },
+    "https://manascout.co.uk/card/black-lotus/": {
+      "lastmod": "2026-12-16",
+      "basis": "The card’s cultural importance and reputation, supported by concrete front, back and condition checks."
+    },
+    "https://manascout.co.uk/card/deflecting-swat/": {
+      "lastmod": "2026-12-16",
+      "basis": "Plain-language advice about when redirection helps, grounded in the owner’s Commander preference."
+    },
+    "https://manascout.co.uk/card/sol-ring/": {
+      "lastmod": "2026-12-16",
+      "basis": "First edition plus owner’s preferred crossover art, exact Deadpool finishes and a same-art Doctor Who control."
+    },
+    "https://manascout.co.uk/card/doctor-doom/": {
+      "lastmod": "2026-12-16",
+      "basis": "Week 011 exact Classic Comic identity and four English printings of the Doombot commander."
+    },
+    "https://manascout.co.uk/": {
+      "lastmod": "2026-12-16",
+      "basis": "Doctor Doom became Week 011 and Smaug entered the archive."
+    },
+    "https://manascout.co.uk/card/": {
+      "lastmod": "2026-12-16",
+      "basis": "Doctor Doom guide added to the directory."
+    }
+  }
+}

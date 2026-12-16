@@ -21,6 +21,7 @@
   "demonic-consultation",
   "demonic-tutor",
   "dockside-extortionist",
+  "doctor-doom",
   "doubling-season",
   "edgar-markov",
   "enlightened-tutor",

@@ -7,39 +7,56 @@ const archive = JSON.parse(source.match(/id="card-week-archive-data"[^>]*>([^]*?
 const feature = source.match(/<article[^>]+id="card-of-the-week"[^>]*>[^]*?<\/article>/)[0];
 const smaug = require("../docs/phase6-search-growth.json").new_guides["smaug-the-magnificent"].records
   .find(card => card.collector_number === "249");
+const doom = require("../docs/research/growth-46-printings.json").records["msh/394"];
+const historical = readFileSync("tests/fixtures/weekly-hoard.fixture", "utf8");
 const parseLink = (markup, identifier) => new URL(markup.match(new RegExp(`${identifier}[^>]*href="([^"]+)"`))[1]
   .replaceAll("&amp;", "&"), "https://manascout.co.uk");
 
-test("Week 10 features only the researched Gleaming Gold printing and keeps Cosmic Week 9", () => {
+test("the archive preserves the researched Week 10 Gleaming Gold printing and Cosmic Week 9", () => {
   const current = archive.entries.filter(entry => entry.status === "current");
-  assert.equal(archive.currentWeek, 10);
+  assert.equal(archive.currentWeek, 11);
   assert.equal(current.length, 1);
-  assert.deepEqual(current[0], {
+  assert.deepEqual(archive.entries.find(entry => entry.week === 10), {
     week: 10, card: smaug.name, set: smaug.set_name, setCode: "hob", collectorNumber: "249",
     printingId: "43c56e15-ba46-4a27-b9b0-55cde9f8c933", artist: "Ted Nasmith",
-    treatment: "Gleaming Gold Foil", finish: "foil", theme: "dragon-hoard", status: "current"
+    treatment: "Gleaming Gold Foil", finish: "foil", theme: "dragon-hoard", status: "archived", guide: true
   });
   const old = archive.entries.find(entry => entry.week === 9);
   assert.equal(old.card, "Cosmic Spider-Man");
   assert.equal(old.status, "archived");
-  assert.deepEqual(archive.entries.map(entry => entry.week), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
-  assert.match(feature, /data-weekly-guide-available="true"/);
-  assert.match(feature, /data-surface="gleaminggold"/);
-  assert.match(feature, /approximately 500 copies of the Gleaming Gold headliner, HOB #249/);
-  assert.match(feature, /That figure applies to this printing alone/);
-  assert.doesNotMatch(feature, /exactly 500|serialized|have been found/i);
-  assert.ok(feature.includes(smaug.image_uris.normal));
+  assert.deepEqual(archive.entries.map(entry => entry.week), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+  assert.match(historical, /data-weekly-guide-available="true"/);
+  assert.match(historical, /data-surface="gleaminggold"/);
+  assert.match(historical, /approximately 500 copies of the Gleaming Gold headliner, HOB #249/);
+  assert.match(historical, /That figure applies to this printing alone/);
+  assert.doesNotMatch(historical, /exactly 500|serialized|have been found/i);
+  assert.ok(historical.includes(smaug.image_uris.normal));
+});
+
+test("Week 11 uses the verified Doctor Doom artwork and shared Traditional Foil", () => {
+  const current = archive.entries.find(entry => entry.status === "current");
+  assert.equal(current.week, 11);
+  assert.equal(current.printingId, doom.id);
+  assert.equal(current.card, doom.name);
+  assert.equal(current.artist, doom.artist);
+  assert.equal(current.collectorNumber, doom.collector_number);
+  assert.equal(current.finish, "foil");
+  assert.match(feature, /data-weekly-set="msh" data-weekly-number="394"/);
+  assert.match(feature, /data-surface="foil" data-optics="illustrative"/);
+  assert.ok(feature.includes(doom.image_uris.normal));
+  assert.match(feature, /weekly-theme-doom/);
+  assert.doesNotMatch(feature, /Smaug|Gleaming Gold/);
 });
 
 test("the weekly primary action preserves the permanent guide, exact printing, foil, and section", () => {
   const link = parseLink(feature, 'id="card-week-link"');
-  assert.equal(link.pathname, "/card/smaug-the-magnificent/");
+  assert.equal(link.pathname, "/card/doctor-doom/");
   assert.equal(link.hash, "#card-details");
-  assert.deepEqual(Object.fromEntries(link.searchParams), { printing: smaug.id, finish: "foil", source: "cotw" });
+  assert.deepEqual(Object.fromEntries(link.searchParams), { printing: doom.id, finish: "foil", source: "cotw" });
   assert.ok(feature.indexOf('data-cotw-action="inspect"') < feature.indexOf('data-cotw-action="deck"'));
   const deck = parseLink(feature, 'data-cotw-action="deck"');
   assert.equal(deck.pathname, "/deck/");
-  assert.equal(deck.searchParams.get("printing"), smaug.id);
+  assert.equal(deck.searchParams.get("printing"), doom.id);
   assert.equal(deck.searchParams.get("finish"), "foil");
 });
 

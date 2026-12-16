@@ -7,15 +7,22 @@ const { parseShared } = require("../assets/js/comparisons.js");
 const presentation = require("../assets/js/printing-presentation.js");
 const guides = require("../data/guides.json");
 const { records } = require("../docs/research/growth-44-printings.json");
+const { records: latest } = require("../docs/research/growth-46-printings.json");
+const { pages: editorial } = require("../docs/research/growth-46-editorial-ledger.json");
+const { default: defaultLabPreset } = require("../data/foil-lab.json");
 const { guides: reviews } = require("../docs/research/growth-44-guide-ledger.json");
 const snippets = require("../docs/research/growth-44-snippets.json");
 const source = slug => readFileSync(`card/${slug}/index.html`, "utf8");
-const index = new Map(Object.values(records).map(record => [record.id, record]));
+const index = new Map([...Object.values(records), ...Object.values(latest)].map(record => [record.id, record]));
 const unescape = value => value.replaceAll("&amp;", "&").replaceAll("&#x27;", "'").replaceAll("&quot;", '"');
 const meta = (document, key) => [...document.matchAll(new RegExp(`<meta\\s+(?:name|property)="${key}"\\s+content="([^"]+)"`, "g"))].map(match => unescape(match[1]));
 
 test("all current guides have an individually evidenced acquisition outcome", () => {
-  assert.deepEqual(reviews.map(review => review.slug), guides.map(guide => guide.slug));
+  assert.deepEqual(reviews.map(review => review.slug), guides.filter(guide => editorial[guide.slug]?.before !== null).map(guide => guide.slug));
+  for (const [slug, review] of Object.entries(editorial)) {
+    assert.ok(review.proposition && review.after.openingHtml, slug);
+    assert.ok(guides.some(guide => guide.slug === slug), slug);
+  }
   for (const review of reviews) {
     assert.ok(review.primary_collector_question && review.original_contribution && review.action, review.slug);
     assert.equal(review.url, `https://manascout.co.uk/card/${review.slug}/`);
@@ -30,7 +37,7 @@ test("editorial images are lazy exact scans and duplicate artwork has an explici
   for (const guide of guides) {
     const page = source(guide.slug);
     for (const block of page.matchAll(/<section\b[^>]*data-guide-still[^>]*>([\s\S]*?)<\/section>/g)) {
-      if (!guide.slug.startsWith("ulamog") && !block[0].includes('id="g44-')) continue;
+      if (!guide.slug.startsWith("ulamog") && !block[0].includes('id="g44-') && !block[0].includes("data-owner-editorial") && !block[0].includes('id="doom-printing-art"')) continue;
       if (guide.slug.startsWith("ulamog") && !block[0].includes('id="ulamog-borderless-choice"')) continue;
       for (const figure of block[1].matchAll(/<figure data-printing-id="([^"]+)" data-verified-finish="([^"]+)"[^>]*>([\s\S]*?)<\/figure>/g)) {
         const [, id, finish, markup] = figure;
@@ -67,7 +74,9 @@ test("in-guide collector actions use the shared same-Oracle comparison and autho
       comparisons++;
     }
     for (const [, id, finish, href] of page.matchAll(/data-editorial-lab="([^~"]+)~([^"]+)" href="([^"]+)"/g)) {
-      assert.equal(presentation.labDestination(presentation.material(index.get(id), finish)).href, href, guide.slug);
+      const expected = presentation.labDestination(presentation.material(index.get(id), finish)).href;
+      const chosen = href === "/foil-lab/?preset=" + defaultLabPreset ? "/foil-lab/" : href;
+      assert.equal(expected, chosen, guide.slug);
       labActions++;
     }
   }

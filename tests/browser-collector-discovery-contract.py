@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlsplit
 from PIL import Image, ImageChops
 from playwright.sync_api import expect, sync_playwright
 
-WEEKLY = "43c56e15-ba46-4a27-b9b0-55cde9f8c933"
+WEEKLY = "06255e9e-5395-41ed-ad89-1e7b2b5478d3"
 WIDTHS = ((320, 760), (360, 800), (390, 844), (430, 900), (768, 1024), (844, 390),
           (1024, 768), (1280, 800), (1366, 768), (1440, 900), (1920, 1080))
 HOME = "#home-foil-lab"
@@ -51,7 +51,7 @@ def fixture(context, origin, directory, *, cached=False, outage=False, fail_art=
         elif url.hostname == "api.scryfall.com" and not outage:
             identity = url.path.rsplit("/", 1)[-1]
             records = state.get("records", {})
-            if identity in records or url.path == "/cards/hob/249" and WEEKLY in records:
+            if identity in records or url.path == "/cards/msh/394" and WEEKLY in records:
                 route.fulfill(json=records[identity if identity in records else WEEKLY])
             elif url.path == "/cards/search":
                 query = parse_qs(url.query).get("q", [""])[0].lower()
@@ -183,7 +183,7 @@ def weekly(browser, base, art, frames, *, cached=False, mobile=False):
         page.mouse.move(page.viewport_size["width"] - 15, 45)
         if cached:
             assert page.evaluate("window.__artReadyAtStartup"), "Fixture must deliver artwork before renderer startup"
-        expect(page.locator(WEEK + " [data-ms-physical-scene]")).to_have_attribute("data-surface", "gleaminggold")
+        expect(page.locator(WEEK + " [data-ms-physical-scene]")).to_have_attribute("data-surface", "foil")
         reflection = page.locator(FACE + " .ms-physical-reflection")
         expect(reflection).to_have_css("visibility", "visible")
         expect(reflection).to_have_css("animation-play-state", "running")

@@ -5,12 +5,12 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const { reviewed, guides } = require("../docs/research/growth-32-printings.json");
 const { cohort } = require("../docs/research/growth-32-snippets.json");
+const currentGuideReview = require("./helpers/current-guide-review.cjs");
 const { slugs } = require("../assets/js/guide-catalogue.js");
 
 const read = slug => fs.readFileSync(`card/${slug}/index.html`, "utf8");
 const decode = text => text.replaceAll("&amp;", "&").replaceAll("&#x27;", "'").replaceAll("&quot;", '"');
 const graph = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])["@graph"];
-const dateMatch = /<time datetime="2026-12-01">1 December 2026<\/time>/;
 const catalogue = new Map(require("../data/guides.json").map(guide => [guide.slug, guide]));
 
 for (const [slug, guide] of Object.entries(guides)) {
@@ -21,7 +21,7 @@ for (const [slug, guide] of Object.entries(guides)) {
     assert.ok(section);
     assert.ok(section.includes(`id="${guide.fragment}"`));
     assert.ok(html.includes(`href="#${guide.fragment}"`));
-    assert.match(html, dateMatch);
+    assert.ok(html.includes('<time datetime="' + currentGuideReview(slug, reviewed) + '">'));
     const entries = Object.entries(guide.figures);
     assert.equal((section.match(/<figure data-printing-id="/g) || []).length, entries.length);
     for (const [code, { label, preview_finish: finish }] of entries) {
@@ -50,9 +50,9 @@ for (const [slug, guide] of Object.entries(guides)) {
     assert.ok(html.includes(`rel="canonical" href="${url}"`));
     assert.doesNotMatch(html.match(/<meta name="robots"[^>]*>/)[0], /noindex/);
     const article = graph(html).find(node => node["@type"] === "Article");
-    assert.equal(article.dateModified, reviewed);
-    assert.equal(catalogue.get(slug).lastmod, reviewed);
-    assert.ok(fs.readFileSync("sitemap.xml", "utf8").includes(`<loc>${url}</loc>\n    <lastmod>${reviewed}</lastmod>`));
+    assert.equal(article.dateModified, currentGuideReview(slug, reviewed));
+    assert.equal(catalogue.get(slug).lastmod, currentGuideReview(slug, reviewed));
+    assert.ok(fs.readFileSync("sitemap.xml", "utf8").includes(`<loc>${url}</loc>\n    <lastmod>${currentGuideReview(slug, reviewed)}</lastmod>`));
   });
 }
 

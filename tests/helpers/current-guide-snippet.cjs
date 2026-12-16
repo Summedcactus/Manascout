@@ -5,7 +5,10 @@ const remediation = require("../../docs/research/growth-32-snippets.json").cohor
 
 const acquisition = require("../../docs/research/growth-44-snippets.json");
 
+const editorial = require("../../docs/research/growth-46-editorial-ledger.json").pages;
+
 module.exports = (slug, historical) => {
+  if (editorial[slug]) return { ...historical, ...editorial[slug].after };
   const current = { ...historical, ...cohort[slug]?.new };
   const updated = remediation[slug]?.after;
   if (acquisition[slug]) return { ...current, ...acquisition[slug].after };
