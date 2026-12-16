@@ -12,6 +12,7 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = runpy.run_path(str(ROOT / "tests/browser-phase10.py"))
 RECORDS = json.loads((ROOT / "docs/research/growth-31-printings.json").read_text())["guides"]
+GUIDES = json.loads((ROOT / "data/guides.json").read_text())
 WIDTHS = (320, 390, 768, 1024, 1440, 1920)
 MIST = ".ms-edge-atmosphere"
 PICKS = {
@@ -91,7 +92,7 @@ def versioned_pages(browser, base, baseline, artwork, screenshots, width):
                 button = page.get_by_role("button", name="Premium Treatments")
                 button.click()
                 expect(button).to_have_attribute("aria-pressed", "true")
-                page.get_by_role("button", name="All 75 Guides").click()
+                page.get_by_role("button", name=f"All {len(GUIDES)} Guides").click()
             elif label == "standard":
                 standard = paint["fog"]
                 assert paint["content"] is None, paint

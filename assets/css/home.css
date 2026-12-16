@@ -2061,6 +2061,65 @@
 .weekly-theme-hoard .weekly-actions a:hover { border-color: #f4d7a5; }
 .weekly-theme-hoard .weekly-actions a:focus-visible { outline: 2px solid #f4d7a5; outline-offset: 3px; }
 
+.weekly-theme-doom {
+  --weekly-idle-z: 36px;
+  --weekly-idle-lift: -11px;
+  background: radial-gradient(ellipse at 27% 52%, #183e30, #101e1b 54%, #090d10 88%);
+  border-color: #789f8d6b;
+}
+.weekly-theme-doom::before,
+.weekly-theme-doom::after { content: none; }
+.weekly-theme-doom :is(.weekly-card-column, .weekly-story) { background: transparent; }
+.weekly-theme-doom .weekly-scene::before {
+  content: "";
+  position: absolute;
+  inset: -7%;
+  background:
+    radial-gradient(ellipse at 28% 50%, #58dba565, transparent 40%),
+    radial-gradient(ellipse at 7% 76%, #429d8762, transparent 35%),
+    linear-gradient(141deg, transparent 23%, #8ba8a82e 40%, transparent 59%);
+  animation: msDoomAtmosphere 14s ease-in-out infinite alternate;
+}
+@keyframes msDoomAtmosphere {
+  from { opacity: .52; transform: translate(-2%, 2%); }
+  to { opacity: .92; transform: translate(2%, -2%); }
+}
+.weekly-theme-doom .weekly-card-halo {
+  background: radial-gradient(ellipse, #5db89448, #5a8e8130 48%, transparent 72%);
+  box-shadow: none;
+}
+.weekly-theme-doom .weekly-card-halo::after { content: none; }
+.weekly-theme-doom .weekly-story::before { background: linear-gradient(90deg, #b4d6ca9c, transparent); }
+.weekly-theme-doom .weekly-story h3 { color: #e7f5ed; }
+[data-weekly-panel-theme="doom"] .weekly-edition-badge,
+.weekly-theme-doom :is(.weekly-kicker, .weekly-printing, .weekly-printing-detail, .weekly-source a) { color: #bde6d1; }
+[data-weekly-panel-theme="doom"] .weekly-edition-badge { border-color: #83ae9c70; background: #172922; }
+.weekly-theme-doom .weekly-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 24px 18px; }
+.weekly-theme-doom .weekly-actions a {
+  display: grid;
+  place-items: center;
+  flex: 1 1 205px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid #91b8a5a1;
+  border-radius: 8px;
+  color: #d5eee1;
+  background: #152b23;
+  font-weight: 700;
+  text-align: center;
+}
+.weekly-theme-doom .weekly-actions .weekly-inspect { color: #142a23; background: #b7dfcc; }
+.weekly-theme-doom .weekly-actions a:hover { border-color: #dcf7e9; }
+.weekly-theme-doom :is(.weekly-actions a, #card-week-art-retry):focus-visible { outline: 2px solid #d4ffe9; outline-offset: 3px; }
+.weekly-theme-doom #card-week-art-retry { color: #d5eee1; background: #152b23; }
+@media (max-width: 820px) {
+  .weekly-theme-doom { --weekly-idle-z: 23px; --weekly-idle-lift: -7px; }
+  .weekly-theme-doom .weekly-scene::before { background-position: 14% center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .weekly-theme-doom .weekly-scene::before { animation: none; opacity: .65; }
+}
+
 .weekly-physical .ms-physical-shell {
   background: #08080c;
   /* The stage owns the moving ground shadow. The shell only paints the lifted edge. */

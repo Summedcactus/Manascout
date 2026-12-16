@@ -346,9 +346,11 @@
     facts.append(element("h3", unique ? record.name : recordTitle(item)));
     if (unique) facts.append(element("p", recordTitle(item)));
     if (record.flavourName || record.printedName && record.printedName !== record.name) {
-      facts.append(element("p", "Printed title · " + (record.language === "qya" ? "Quenya script" : record.printedName || record.flavourName)));
+      const title = record.printedName || record.flavourName;
+      const label = record.language === "qya" && /[\uE000-\uF8FF]/u.test(title) ? "Tengwar lettering" : title;
+      facts.append(element("p", "Printed title · " + label));
     }
-    facts.append(element("p", artworkCredit(item) + " · " + language(record.language)));
+    facts.append(element("p", artworkCredit(item) + " · Catalogue language " + language(record.language)));
     const features = [...new Set([ui.frame(card), ...ui.treatments(card)])];
     if (features.length) facts.append(element("p", features.join(" · ")));
     if (item.old) facts.append(element("p", "Catalogue number. This edition does not print it on the card."));

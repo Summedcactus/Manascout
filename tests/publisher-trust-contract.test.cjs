@@ -42,7 +42,7 @@ test("About is indexable, linked, and lists a real editorial and correction rout
   }
 });
 
-test("all 68 guides name their organisational author and publisher and show the existing modification date", () => {
+test("all registered guides name their organisational author and publisher and show the existing modification date", () => {
   for (const { slug } of guides) {
     const html = guide(slug);
     const article = graph(html).find(node => node["@type"] === "Article");
@@ -55,20 +55,23 @@ test("all 68 guides name their organisational author and publisher and show the 
   }
 });
 
+const currentSnippet = require("./helpers/current-guide-snippet.cjs");
+
 test("the static CTR cohort contains eight distinct metadata propositions with aligned social descriptions", () => {
   assert.equal(Object.keys(cohort).length, 8);
   for (const [slug, { old, new: next }] of Object.entries(cohort)) {
     const html = guide(slug);
     assert.notEqual(next.title, old.title);
     assert.notEqual(next.description, old.description);
-    assert.equal(title(html), next.title, slug);
+    const approved = currentSnippet(slug, next);
+    assert.equal(title(html), approved.title, slug);
     for (const name of ["description", "og:description", "twitter:description"]) {
-      assert.deepEqual(fields(html, name), [next.description], slug);
+      assert.deepEqual(fields(html, name), [approved.description], slug);
     }
     for (const name of ["og:title", "twitter:title"]) {
-      assert.deepEqual(fields(html, name), [next.title], slug);
+      assert.deepEqual(fields(html, name), [approved.title], slug);
     }
-    assert.equal(graph(html).find(node => node["@type"] === "Article").description, next.description, slug);
+    assert.equal(graph(html).find(node => node["@type"] === "Article").description, approved.description, slug);
   }
   const titles = guides.map(({ slug }) => title(guide(slug)));
   const descriptions = guides.map(({ slug }) => fields(guide(slug), "description")[0]);

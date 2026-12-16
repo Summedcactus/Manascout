@@ -960,6 +960,14 @@
       identity: { id: "43c56e15-ba46-4a27-b9b0-55cde9f8c933", oracle_id: "c53b7602-5e36-4900-896c-844bf6eac22e", name: "Smaug the Magnificent", set_name: "The Hobbit", artist: "Ted Nasmith", lang: "en", rarity: "mythic" },
       games: ["paper"], finishes: ["foil"], finishCount: 1,
       promo_types: ["poster", "headliner", "gleaminggold", "universesbeyond"], foilSurface: "gleaminggold"
+    },
+    "msh/394": {
+      identity: {
+        id: "06255e9e-5395-41ed-ad89-1e7b2b5478d3", oracle_id: "9e4fa592-71f8-4c71-8c91-78e6326cd736",
+        illustration_id: "02a2ef19-dd3d-4008-9883-05ae9766012c", name: "Doctor Doom", set_name: "Marvel Super Heroes",
+        artist: "Larry Lieber & Vince Colletta", lang: "en", rarity: "mythic", border_color: "borderless", layout: "normal"
+      },
+      games: ["paper"], finishes: ["foil"], finishCount: 1, promo_types: ["poster", "universesbeyond"], foilSurface: "foil"
     }
   };
 

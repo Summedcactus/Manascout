@@ -11,7 +11,7 @@ from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = runpy.run_path(str(ROOT / "tests/browser-phase10.py"))
-SMAUG = PRODUCT["WEEKLY"]
+SMAUG = PRODUCT["SMAUG_RECORDS"][0]
 CMP = "https://cdn-cookieyes.com/client_data/4008ba32bd192bfe35763f8b5ba535c4/script.js"
 ADS = "https://resources.infolinks.com/js/infolinks_main.js"
 KOFI = "https://ko-fi.com/manascout111"
@@ -128,6 +128,16 @@ def inspect_weekly(browser, base, artwork, screenshots):
         with browser.new_context(viewport={"width": width, "height": 900}, is_mobile=width == 390,
                                  has_touch=width == 390, reduced_motion="no-preference") as context:
             page, _, errors = configure(context, artwork)
+            historical = (ROOT / "tests/fixtures/weekly-hoard.fixture").read_text()
+
+            def historical_home(route):
+                response = route.fetch()
+                html, count = re.subn(r'<article[^>]+id="card-of-the-week"[^>]*>[\s\S]*?</article>',
+                                      lambda _: historical, response.text(), count=1)
+                assert count == 1
+                route.fulfill(response=response, body=html)
+
+            page.route(base + "/", historical_home)
             page.goto(base + "/")
             feature = page.locator("#card-of-the-week")
             expect(feature).to_have_attribute("data-weekly-printing-id", SMAUG["id"])

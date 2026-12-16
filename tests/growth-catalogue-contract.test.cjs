@@ -13,6 +13,7 @@ const audit = require("../docs/research/growth-31-guide-audit.json");
 const similarity = require("../docs/research/growth-31-similarity.json");
 const cohort = require("./fixtures/ctr-editorial-2026-11.json");
 const navigation = require("./fixtures/ctr-navigation-2026-12.json");
+const editorial = require("../docs/research/growth-46-editorial-ledger.json").pages;
 const hash = text => createHash("sha256").update(text).digest("hex");
 const allGuideHTML = guides.map(guide => read(`card/${guide.slug}/index.html`));
 const resource = slug => `https://manascout.co.uk/card/${slug}/`;
@@ -55,9 +56,10 @@ test("the CTR experiment verifies archived baselines and the narrowly reviewed G
       .replace(/(['"])\/assets\/([^?'"\s]+)\?[^'"]+\1/g, "$1/assets/$2$1");
     const content = page.slice(page.indexOf("<head>"), page.lastIndexOf(slug === "home" ? "</head>" : "</main>"));
     const reviewed = navigation[slug];
+    const approved = reviewed.growth46Candidate;
     // Primary links are generated and checked independently by validate-collector-release.py.
     const additions = content.match(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/g) || [];
-    assert.deepEqual(additions.map(hash), reviewed.foilEditorialLink ? [reviewed.foilEditorialLink] : [], slug);
+    assert.deepEqual(additions.map(hash), approved?.foilEditorialLinks || (reviewed.foilEditorialLink ? [reviewed.foilEditorialLink] : []), slug);
     const identifierLinks = content.match(/\n +<p data-identifier-link>[^\n]+<\/p>/g) || [];
     assert.deepEqual(identifierLinks.map(hash), reviewed.identifierLink ? [reviewed.identifierLink] : [], slug);
     const outsidePrimary = content
@@ -65,10 +67,10 @@ test("the CTR experiment verifies archived baselines and the narrowly reviewed G
       .replace(/\n +<p data-foil-editorial-link>[^\n]+<\/p>/, "")
       .replace(/\n +<p data-identifier-link>[^\n]+<\/p>/, "");
     const head = hash(page.match(/<head>[\s\S]*?<\/head>/)[0]);
-    assert.equal(head, reviewed.growth44Candidate?.head || reviewed.head, slug);
+    assert.equal(head, approved?.head || reviewed.growth44Candidate?.head || reviewed.head, slug);
     assert.equal(hash(outsidePrimary),
-      reviewed.growth44Candidate?.outsidePrimaryNavigation || reviewed.approvedOutsidePrimaryNavigation, slug);
-    if (reviewed.growth44Candidate && slug !== "home") {
+      approved?.outsidePrimaryNavigation || reviewed.growth44Candidate?.outsidePrimaryNavigation || reviewed.approvedOutsidePrimaryNavigation, slug);
+    if (!approved && reviewed.growth44Candidate && slug !== "home") {
       assert.equal(head, reviewed.head, slug);
       const baseline = outsidePrimary.replace(/\n    <section class="guide-collector-module" id="g44-[^"]+"[\s\S]*?<\/section>/, "");
       assert.equal(hash(baseline), reviewed.approvedOutsidePrimaryNavigation, slug);
@@ -77,8 +79,8 @@ test("the CTR experiment verifies archived baselines and the narrowly reviewed G
 });
 
 test("the dated assessment addresses the whole catalogue and identifies the protected cohort", () => {
-  assert.deepEqual(audit.guides.map(row => row.slug), guides.map(guide => guide.slug));
-  assert.equal(similarity.guides, guides.length);
+  assert.deepEqual(audit.guides.map(row => row.slug), guides.filter(guide => editorial[guide.slug]?.before !== null).map(guide => guide.slug));
+  assert.equal(similarity.guides, audit.guides.length);
   assert.equal(audit.guides.filter(row => row.gsc).length, 10);
   assert.deepEqual(audit.guides.filter(row => row.protected_by_ctr_experiment).map(row => row.slug).sort(),
     Object.keys(cohort).filter(name => name !== "home").sort());

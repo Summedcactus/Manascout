@@ -4,6 +4,7 @@ const app=fs.readFileSync('assets/js/app.js','utf8');
 const guides=Object.keys(require('../docs/phase61-baseline.json').guides).map(name=>({name}));
 const references=JSON.parse(fs.readFileSync('docs/phase1-reference-verification.json','utf8'));
 const verifiedComparisons=require('../docs/research/growth-32-printings.json').guides;
+const edited = require("../docs/research/growth-46-editorial-ledger.json").pages;
 const registry=new Set(require("../assets/js/guide-catalogue.js").slugs);
 test('every original permanent guide exposes one compact navigation, static reference and early comparison',()=>{
  for(const g of guides){
@@ -18,7 +19,8 @@ test('every original permanent guide exposes one compact navigation, static refe
   const nav=s.match(/<nav class="guide-jump-links"[^]*?<\/nav>/)[0];
   assert.match(nav,/Sources/);assert.match(nav,/Printing shortlist/);if([...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).upgrades),...Object.keys(JSON.parse(fs.readFileSync('docs/phase6-search-growth.json','utf8')).new_guides),'mr-spock-science-officer','sol-ring','arcane-signet','rhystic-study','deflecting-swat'].includes(g.name)) assert.match(nav,/<a class="guide-primary-cta" href="#[^"]+-printings-heading">Compare printings<\/a>/);else assert.match(nav,/Live explorer/);
   const history=s.search(/<section[^>]+aria-labelledby="[^"]*-history-heading"/);
-  assert.ok(s.indexOf('<table class="printings-table"')<history,g.name);
+  if (edited[g.name]) assert.ok(s.indexOf('<table class="printings-table"') < s.indexOf('id="printings-container"'), g.name);
+  else assert.ok(s.indexOf('<table class="printings-table"')<history,g.name);
   assert.match(s,/guide-skip/);assert.match(s,/guide-image-error/);assert.match(s,/data-static-status/);
  }
 });

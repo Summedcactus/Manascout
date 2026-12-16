@@ -40,8 +40,7 @@ class ArtworkStructure(HTMLParser):
 
 
 structure = ArtworkStructure(html)
-records = json.loads((ROOT / 'docs/phase6-search-growth.json').read_text())['new_guides']['smaug-the-magnificent']['records']
-card = next(card for card in records if card['collector_number'] == '249')
+card = json.loads((ROOT / 'docs/research/growth-46-printings.json').read_text())['records']['msh/394']
 assert card['image_uris']['normal'] == structure.image_urls['card-week-image']
 assert 'ms-physical-edge' in structure.layers
 assert 'ms-physical-reflection' in structure.layers
@@ -73,9 +72,11 @@ validate_css(home)
 validate_css(physical)
 keyframes = re.findall(r'@keyframes\s+([\w-]+)', home)
 assert len(keyframes) == len(set(keyframes)), 'Duplicate homepage keyframes'
-assert 'data-weekly-set="hob"' in html and 'data-weekly-number="249"' in html
-assert card['source'] in html
-assert 'Ted Nasmith' in html and 'GLEAMING GOLD FOIL · MYTHIC RARE' in html
+feature = re.search(r'<article[^>]+id="card-of-the-week"[^>]*>[\s\S]*?</article>', html)[0]
+assert f'data-weekly-set="{card["set"]}"' in feature
+assert f'data-weekly-number="{card["collector_number"]}"' in feature
+assert 'href="https://scryfall.com/card/msh/394/doctor-doom"' in feature
+assert 'Larry Lieber &amp; Vince Colletta' in feature and 'TRADITIONAL FOIL · MYTHIC RARE' in feature
 assert 'perspective: 950px' in physical and 'rotateX(var(--rx' in physical and 'rotateY(var(--ry' in physical
 eldrazi = home.split('/* Week 007', 1)[1]
 assert 'saturate(' not in eldrazi and 'brightness(' not in eldrazi

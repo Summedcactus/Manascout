@@ -8,7 +8,7 @@ const { setTimeout: wait } = require("node:timers/promises");
 const { dom } = require("./helpers/card-dom.cjs");
 const presentation = require("../assets/js/printing-presentation.js");
 const scryfall = require("../assets/js/scryfall-client.js");
-const weekly = require("../docs/phase6-search-growth.json").new_guides["smaug-the-magnificent"].records.find(card => card.collector_number === "249");
+const weekly = require("../docs/research/growth-46-printings.json").records["msh/394"];
 
 const root = path.join(__dirname, "..");
 const source = fs.readFileSync(path.join(root, "assets/js/scoutboard.js"), "utf8");
@@ -212,7 +212,9 @@ test("weekly identity or incomplete artwork mismatches retain static COTW", asyn
     { set: "dsk" }, { collector_number: "1" }, { name: "Other" },
     { id: "11111111-1111-4111-8111-111111111111" }, { artist: "Other" }, { lang: "ja" },
     { games: ["arena"] }, { finishes: ["etched"] }, { finishes: ["nonfoil", "foil"] }, { promo_types: ["surgefoil"] },
-    { promo_types: weekly.promo_types.filter(token => token !== "headliner") }, { oracle_id: weekly.id }, { rarity: "rare" }, { image_uris: {} }, { set_name: "" }
+    { promo_types: weekly.promo_types.filter(token => token !== "poster") }, { oracle_id: weekly.id },
+    { illustration_id: weekly.id }, { border_color: "black" }, { layout: "transform" },
+    { rarity: "rare" }, { image_uris: {} }, { set_name: "" }
   ]) {
     const page = mount(() => ({ ...weekly, ...change }), { features: false, active: true });
     await until(() => page.warnings.length);

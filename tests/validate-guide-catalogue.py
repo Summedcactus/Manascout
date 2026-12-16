@@ -152,6 +152,7 @@ def audit():
         if 'figures' in guide:
             evidence[ORIGIN + '/card/' + slug + '/'] = {
                 'lastmod': remediation['reviewed'], 'basis': 'Exact collector comparison added.'}
+    evidence.update(json.loads((ROOT / "docs/research/growth-46-editorial-ledger.json").read_text())["sitemap"])
     assert set(evidence) <= expected
     assert all(dates[url] == record['lastmod'] and record['basis']
                for url, record in evidence.items() if url != ORIGIN + '/card/')

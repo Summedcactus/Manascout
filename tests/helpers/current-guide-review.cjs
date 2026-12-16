@@ -2,4 +2,8 @@
 
 const { guides, reviewed } = require("../../docs/research/growth-32-printings.json");
 
-module.exports = (slug, historical) => guides[slug]?.figures ? reviewed : historical;
+const editorial = require("../../docs/research/growth-46-editorial-ledger.json");
+
+module.exports = (slug, historical) => editorial.pages[slug] || slug === "home"
+  ? editorial.reviewed
+  : guides[slug]?.figures ? reviewed : historical;

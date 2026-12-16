@@ -1,0 +1,1570 @@
+{
+  "verified": "2026-12-16",
+  "records": {
+    "ltr/246": {
+      "name": "The One Ring",
+      "id": "d5806e68-1054-458e-866d-1f2470f682b2",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "246",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-06-23",
+      "source": "https://api.scryfall.com/cards/d5806e68-1054-458e-866d-1f2470f682b2"
+    },
+    "ltr/451": {
+      "name": "The One Ring",
+      "id": "126ea71a-9a64-4d1e-a8ca-1efce3b8346f",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "451",
+      "lang": "en",
+      "artist": "Marta Nael",
+      "illustration_id": "678f6570-35c8-4436-9de3-06f379473b02",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/1/2/126ea71a-9a64-4d1e-a8ca-1efce3b8346f.jpg?1783916146"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond",
+        "boosterfun",
+        "bundle"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-06-23",
+      "source": "https://api.scryfall.com/cards/126ea71a-9a64-4d1e-a8ca-1efce3b8346f"
+    },
+    "ltr/697": {
+      "name": "The One Ring",
+      "id": "3b3f2e18-0cc3-42bf-af33-60b95c5e2e40",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "697",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "silverfoil",
+        "scroll",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "showcase",
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-11-03",
+      "source": "https://api.scryfall.com/cards/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40"
+    },
+    "ltr/748": {
+      "name": "The One Ring",
+      "id": "10a4e202-b564-4ac8-8bdf-a2a563662563",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "748",
+      "lang": "en",
+      "artist": "Justine Jones",
+      "illustration_id": "b9b0203c-8780-42b8-9e49-8d342a46dd42",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/1/0/10a4e202-b564-4ac8-8bdf-a2a563662563.jpg?1783913993"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "poster",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-11-03",
+      "source": "https://api.scryfall.com/cards/10a4e202-b564-4ac8-8bdf-a2a563662563"
+    },
+    "ltr/748z": {
+      "name": "The One Ring",
+      "id": "4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "748z",
+      "lang": "en",
+      "artist": "Justine Jones",
+      "illustration_id": "b9b0203c-8780-42b8-9e49-8d342a46dd42",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/4/e/4e6fee52-33a8-4085-b632-bf95dfd2b16d.jpg?1783913992"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond",
+        "boosterfun",
+        "serialized",
+        "poster",
+        "doublerainbow"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-11-03",
+      "source": "https://api.scryfall.com/cards/4e6fee52-33a8-4085-b632-bf95dfd2b16d"
+    },
+    "ltr/791": {
+      "name": "The One Ring",
+      "id": "6e817a37-235f-46fd-b857-9003b2264d10",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "791",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/6/e/6e817a37-235f-46fd-b857-9003b2264d10.jpg?1783913974"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "extendedart"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-11-03",
+      "source": "https://api.scryfall.com/cards/6e817a37-235f-46fd-b857-9003b2264d10"
+    },
+    "ltr/0": {
+      "name": "The One Ring",
+      "id": "93de9042-cc62-4ade-8d8d-68fdbc84bfae",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "0",
+      "lang": "qya",
+      "artist": "Veli Nyström",
+      "illustration_id": "a6795e84-6dd5-4795-a481-bc26b0b13ca4",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/9/3/93de9042-cc62-4ade-8d8d-68fdbc84bfae.jpg?1786082021"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond",
+        "boosterfun",
+        "serialized"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-06-23",
+      "source": "https://api.scryfall.com/cards/93de9042-cc62-4ade-8d8d-68fdbc84bfae"
+    },
+    "lea/232": {
+      "name": "Black Lotus",
+      "id": "b0faa7f2-b547-42c4-a810-839da50dadfe",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "lea",
+      "set_name": "Limited Edition Alpha",
+      "collector_number": "232",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/0/b0faa7f2-b547-42c4-a810-839da50dadfe.jpg?1783948669"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "1993-08-05",
+      "source": "https://api.scryfall.com/cards/b0faa7f2-b547-42c4-a810-839da50dadfe"
+    },
+    "leb/233": {
+      "name": "Black Lotus",
+      "id": "b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "leb",
+      "set_name": "Limited Edition Beta",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/3/b3a69a1c-c80f-4413-a6fd-ae54cabbce28.jpg?1783948607"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "1993-10-04",
+      "source": "https://api.scryfall.com/cards/b3a69a1c-c80f-4413-a6fd-ae54cabbce28"
+    },
+    "2ed/233": {
+      "name": "Black Lotus",
+      "id": "4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "2ed",
+      "set_name": "Unlimited Edition",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/4/a/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c.jpg?1783948539"
+      },
+      "layout": "normal",
+      "border_color": "white",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "1993-12-01",
+      "source": "https://api.scryfall.com/cards/4a2e428c-dd25-484c-bbc8-2d6ce10ef42c"
+    },
+    "ced/233": {
+      "name": "Black Lotus",
+      "id": "0948e6dc-8af7-45d3-91de-a2aebee83e82",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "ced",
+      "set_name": "Collectors' Edition",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/9/0948e6dc-8af7-45d3-91de-a2aebee83e82.jpg?1783948473"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "1993-12-10",
+      "source": "https://api.scryfall.com/cards/0948e6dc-8af7-45d3-91de-a2aebee83e82"
+    },
+    "cei/233": {
+      "name": "Black Lotus",
+      "id": "bad6b494-d773-4f7d-ac39-85d82e1d3015",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "cei",
+      "set_name": "Intl. Collectors' Edition",
+      "collector_number": "233",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/a/bad6b494-d773-4f7d-ac39-85d82e1d3015.jpg?1783948409"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "1993-12-10",
+      "source": "https://api.scryfall.com/cards/bad6b494-d773-4f7d-ac39-85d82e1d3015"
+    },
+    "30a/228": {
+      "name": "Black Lotus",
+      "id": "3a10650e-58f7-4a99-a77d-3f42d61ecf93",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "30a",
+      "set_name": "30th Anniversary Edition",
+      "collector_number": "228",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/3/a/3a10650e-58f7-4a99-a77d-3f42d61ecf93.jpg?1783919447"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "2022-11-28",
+      "source": "https://api.scryfall.com/cards/3a10650e-58f7-4a99-a77d-3f42d61ecf93"
+    },
+    "30a/525": {
+      "name": "Black Lotus",
+      "id": "983c1308-d81b-444f-9806-a9723b987af1",
+      "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+      "set": "30a",
+      "set_name": "30th Anniversary Edition",
+      "collector_number": "525",
+      "lang": "en",
+      "artist": "Christopher Rush",
+      "illustration_id": "54436824-977b-4dc7-8de1-8498e73e5ef2",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/9/8/983c1308-d81b-444f-9806-a9723b987af1.jpg?1783919270"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1997",
+      "legalities": {
+        "commander": "banned",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}, Sacrifice this artifact: Add three mana of any one color.",
+      "type_line": "Artifact",
+      "released_at": "2022-11-28",
+      "source": "https://api.scryfall.com/cards/983c1308-d81b-444f-9806-a9723b987af1"
+    },
+    "c20/50": {
+      "name": "Deflecting Swat",
+      "id": "84f035e1-6c89-457b-b05f-85680a50ed91",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "c20",
+      "set_name": "Commander 2020",
+      "collector_number": "50",
+      "lang": "en",
+      "artist": "Izzy",
+      "illustration_id": "f6211e11-2e62-4b24-bb90-9fb9fafae1c5",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/8/4/84f035e1-6c89-457b-b05f-85680a50ed91.jpg?1783931214"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2020-04-17",
+      "source": "https://api.scryfall.com/cards/84f035e1-6c89-457b-b05f-85680a50ed91"
+    },
+    "cmm/214": {
+      "name": "Deflecting Swat",
+      "id": "b4b36435-55b3-4615-8812-af41d4fc64d9",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "cmm",
+      "set_name": "Commander Masters",
+      "collector_number": "214",
+      "lang": "en",
+      "artist": "Izzy",
+      "illustration_id": "f6211e11-2e62-4b24-bb90-9fb9fafae1c5",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2023-08-04",
+      "source": "https://api.scryfall.com/cards/b4b36435-55b3-4615-8812-af41d4fc64d9"
+    },
+    "cmm/532": {
+      "name": "Deflecting Swat",
+      "id": "8a2a7ae1-467c-4eca-9ce2-39692804e492",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "cmm",
+      "set_name": "Commander Masters",
+      "collector_number": "532",
+      "lang": "en",
+      "artist": "Izzy",
+      "illustration_id": "f6211e11-2e62-4b24-bb90-9fb9fafae1c5",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/8/a/8a2a7ae1-467c-4eca-9ce2-39692804e492.jpg?1783915547"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "etched"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "inverted",
+        "etched"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2023-08-04",
+      "source": "https://api.scryfall.com/cards/8a2a7ae1-467c-4eca-9ce2-39692804e492"
+    },
+    "cmm/698": {
+      "name": "Deflecting Swat",
+      "id": "45e70109-0352-45fc-a2fd-892ca65cac2f",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "cmm",
+      "set_name": "Commander Masters",
+      "collector_number": "698",
+      "lang": "en",
+      "artist": "Greg Staples",
+      "illustration_id": "0e7aece1-1baf-4c95-a32c-e161869e421f",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/4/5/45e70109-0352-45fc-a2fd-892ca65cac2f.jpg?1783915492"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2023-08-04",
+      "source": "https://api.scryfall.com/cards/45e70109-0352-45fc-a2fd-892ca65cac2f"
+    },
+    "sld/1552": {
+      "name": "Deflecting Swat",
+      "id": "e2294ef4-3b8e-44be-991a-c68287b1cd14",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "1552",
+      "lang": "en",
+      "artist": "Jesper Ejsing",
+      "illustration_id": "a1289e2e-4d0b-46ac-a56c-a1c182f70c67",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/e/2/e2294ef4-3b8e-44be-991a-c68287b1cd14.jpg?1783907934"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2025-02-10",
+      "source": "https://api.scryfall.com/cards/e2294ef4-3b8e-44be-991a-c68287b1cd14"
+    },
+    "tle/311": {
+      "name": "Deflecting Swat",
+      "id": "c2cb5a93-d2f9-4df6-9488-c57b6f18ae2b",
+      "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+      "set": "tle",
+      "set_name": "Avatar: The Last Airbender Eternal",
+      "collector_number": "311",
+      "lang": "en",
+      "artist": "Patrick Gañas",
+      "illustration_id": "3d86aade-ff84-419e-94d8-c3adc5f79781",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/c/2/c2cb5a93-d2f9-4df6-9488-c57b6f18ae2b.jpg?1783904752"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "rare",
+      "games": [
+        "paper",
+        "arena",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "showcase"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nYou may choose new targets for target spell or ability.",
+      "type_line": "Instant",
+      "released_at": "2025-11-21",
+      "source": "https://api.scryfall.com/cards/c2cb5a93-d2f9-4df6-9488-c57b6f18ae2b"
+    },
+    "sld/IFIYW-5": {
+      "name": "Sol Ring",
+      "id": "3dd5ea51-68f7-4c12-a96b-8caca0d54640",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "IFIYW-5",
+      "lang": "en",
+      "artist": "Kevin Sidharta & Henry G. Higginbotham",
+      "illustration_id": "825612a3-39af-4976-aa94-3112c4ef686a",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/3/d/3dd5ea51-68f7-4c12-a96b-8caca0d54640.jpg?1783903998"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2026-04-01",
+      "source": "https://api.scryfall.com/cards/3dd5ea51-68f7-4c12-a96b-8caca0d54640"
+    },
+    "sld/IFIYW-10": {
+      "name": "Sol Ring",
+      "id": "d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "IFIYW-10",
+      "lang": "en",
+      "artist": "Kevin Sidharta & Henry G. Higginbotham",
+      "illustration_id": "c656b258-2a30-46ad-bc19-fd87ef143b98",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/d/7/d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7.jpg?1783903996"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "dazzlefoil",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2026-04-01",
+      "source": "https://api.scryfall.com/cards/d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7"
+    },
+    "sld/2467": {
+      "name": "Sol Ring",
+      "id": "8f69a74a-778c-4a1d-99ad-6ca04771fb23",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "2467",
+      "lang": "en",
+      "artist": "Chris Seaman",
+      "illustration_id": "79019604-9ae9-43fe-be48-dfbb002fc726",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/8/f/8f69a74a-778c-4a1d-99ad-6ca04771fb23.jpg?1783904264"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2026-01-26",
+      "source": "https://api.scryfall.com/cards/8f69a74a-778c-4a1d-99ad-6ca04771fb23"
+    },
+    "lea/269": {
+      "name": "Sol Ring",
+      "id": "c4300d24-1cae-4dd5-be7e-38cc677cf5bd",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "lea",
+      "set_name": "Limited Edition Alpha",
+      "collector_number": "269",
+      "lang": "en",
+      "artist": "Mark Tedin",
+      "illustration_id": "54462260-8d64-4ec2-bac7-f2d469f187f3",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/c/4/c4300d24-1cae-4dd5-be7e-38cc677cf5bd.jpg?1783948661"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "uncommon",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "1993",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "1993-08-05",
+      "source": "https://api.scryfall.com/cards/c4300d24-1cae-4dd5-be7e-38cc677cf5bd"
+    },
+    "cmd/261": {
+      "name": "Sol Ring",
+      "id": "71357a3d-9a9f-4ec6-8e01-1966b220206c",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "cmd",
+      "set_name": "Commander 2011",
+      "collector_number": "261",
+      "lang": "en",
+      "artist": "Mike Bierek",
+      "illustration_id": "146aaae4-93f4-409a-be32-010e86d137da",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/7/1/71357a3d-9a9f-4ec6-8e01-1966b220206c.jpg?1783941155"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "uncommon",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil"
+      ],
+      "frame": "2003",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2011-06-17",
+      "source": "https://api.scryfall.com/cards/71357a3d-9a9f-4ec6-8e01-1966b220206c"
+    },
+    "cmm/410": {
+      "name": "Sol Ring",
+      "id": "46ca0b66-a000-4483-b916-f5b89e710244",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "cmm",
+      "set_name": "Commander Masters",
+      "collector_number": "410",
+      "lang": "en",
+      "artist": "Mike Bierek",
+      "illustration_id": "146aaae4-93f4-409a-be32-010e86d137da",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/4/6/46ca0b66-a000-4483-b916-f5b89e710244.jpg?1783915591"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "uncommon",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2023-08-04",
+      "source": "https://api.scryfall.com/cards/46ca0b66-a000-4483-b916-f5b89e710244"
+    },
+    "mps/24": {
+      "name": "Sol Ring",
+      "id": "880711b0-da06-4c4f-aa4e-1be58fc0bc67",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "mps",
+      "set_name": "Kaladesh Inventions",
+      "collector_number": "24",
+      "lang": "en",
+      "artist": "Volkan Baǵa",
+      "illustration_id": "272adbe6-5e91-4220-8505-962a5dd9370e",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/8/8/880711b0-da06-4c4f-aa4e-1be58fc0bc67.jpg?1783937248"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "special",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2016-09-30",
+      "source": "https://api.scryfall.com/cards/880711b0-da06-4c4f-aa4e-1be58fc0bc67"
+    },
+    "cmm/703": {
+      "name": "Sol Ring",
+      "id": "7454e0cc-98c2-48a1-b2c9-49908d2aedcc",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "cmm",
+      "set_name": "Commander Masters",
+      "collector_number": "703",
+      "lang": "en",
+      "artist": "Mark Poole",
+      "illustration_id": "ecc93b09-f924-4627-bc5e-0daf32881abb",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/7/4/7454e0cc-98c2-48a1-b2c9-49908d2aedcc.jpg?1783915491"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "uncommon",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2023-08-04",
+      "source": "https://api.scryfall.com/cards/7454e0cc-98c2-48a1-b2c9-49908d2aedcc"
+    },
+    "who/245": {
+      "name": "Sol Ring",
+      "id": "0f44a54b-512e-45ef-80ee-7982d2eaf762",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "who",
+      "set_name": "Doctor Who",
+      "collector_number": "245",
+      "lang": "en",
+      "artist": "Kekai Kotaki",
+      "illustration_id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "uncommon",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2023-10-13",
+      "source": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762"
+    },
+    "who/836": {
+      "name": "Sol Ring",
+      "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+      "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+      "set": "who",
+      "set_name": "Doctor Who",
+      "collector_number": "836",
+      "lang": "en",
+      "artist": "Kekai Kotaki",
+      "illustration_id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "uncommon",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond",
+        "boosterfun"
+      ],
+      "frame": "2015",
+      "legalities": {
+        "commander": "legal",
+        "modern": "not_legal",
+        "legacy": "banned",
+        "vintage": "restricted"
+      },
+      "oracle_text": "{T}: Add {C}{C}.",
+      "type_line": "Artifact",
+      "released_at": "2023-10-13",
+      "source": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed"
+    },
+    "msh/95": {
+      "name": "Doctor Doom",
+      "id": "9b1f213a-e1d4-4a0f-954b-c83915698d98",
+      "oracle_id": "9e4fa592-71f8-4c71-8c91-78e6326cd736",
+      "set": "msh",
+      "set_name": "Marvel Super Heroes",
+      "collector_number": "95",
+      "lang": "en",
+      "artist": "David Palumbo",
+      "illustration_id": "4b8af736-bf86-424b-b8bf-c52ef82c6d45",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/9/b/9b1f213a-e1d4-4a0f-954b-c83915698d98.jpg?1783902944"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life.",
+      "type_line": "Legendary Creature — Human Scientist Villain",
+      "released_at": "2026-06-26",
+      "source": "https://api.scryfall.com/cards/9b1f213a-e1d4-4a0f-954b-c83915698d98",
+      "mana_cost": "{4}{B}{B}",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "variation": false,
+      "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+      "cmc": 6.0,
+      "oversized": false,
+      "digital": false,
+      "edhrec_rank": 8893,
+      "security_stamp": "oval"
+    },
+    "msh/336": {
+      "name": "Doctor Doom",
+      "id": "be8177e1-b0b4-4c8f-90b9-034313c7b271",
+      "oracle_id": "9e4fa592-71f8-4c71-8c91-78e6326cd736",
+      "set": "msh",
+      "set_name": "Marvel Super Heroes",
+      "collector_number": "336",
+      "lang": "en",
+      "artist": "Johan Grenier",
+      "illustration_id": "0161fc28-5f41-4145-bdeb-d3959a64bac4",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/e/be8177e1-b0b4-4c8f-90b9-034313c7b271.jpg?1783902860"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life.",
+      "type_line": "Legendary Creature — Human Scientist Villain",
+      "released_at": "2026-06-26",
+      "source": "https://api.scryfall.com/cards/be8177e1-b0b4-4c8f-90b9-034313c7b271",
+      "mana_cost": "{4}{B}{B}",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "variation": false,
+      "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+      "cmc": 6.0,
+      "oversized": false,
+      "digital": false,
+      "edhrec_rank": 8893,
+      "security_stamp": "oval"
+    },
+    "msh/365": {
+      "name": "Doctor Doom",
+      "id": "08b2c1c8-52cd-4c7d-a15a-4703df31dd14",
+      "oracle_id": "9e4fa592-71f8-4c71-8c91-78e6326cd736",
+      "set": "msh",
+      "set_name": "Marvel Super Heroes",
+      "collector_number": "365",
+      "lang": "en",
+      "artist": "Leonardo Vincent (Levinky)",
+      "illustration_id": "6f2b5258-45b5-482a-8700-c3575a1d6517",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/8/08b2c1c8-52cd-4c7d-a15a-4703df31dd14.jpg?1783902848"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life.",
+      "type_line": "Legendary Creature — Human Scientist Villain",
+      "released_at": "2026-06-26",
+      "source": "https://api.scryfall.com/cards/08b2c1c8-52cd-4c7d-a15a-4703df31dd14",
+      "mana_cost": "{4}{B}{B}",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "variation": false,
+      "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+      "cmc": 6.0,
+      "oversized": false,
+      "digital": false,
+      "edhrec_rank": 8893,
+      "security_stamp": "oval"
+    },
+    "msh/394": {
+      "name": "Doctor Doom",
+      "id": "06255e9e-5395-41ed-ad89-1e7b2b5478d3",
+      "oracle_id": "9e4fa592-71f8-4c71-8c91-78e6326cd736",
+      "set": "msh",
+      "set_name": "Marvel Super Heroes",
+      "collector_number": "394",
+      "lang": "en",
+      "artist": "Larry Lieber & Vince Colletta",
+      "illustration_id": "02a2ef19-dd3d-4008-9883-05ae9766012c",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/0/6/06255e9e-5395-41ed-ad89-1e7b2b5478d3.jpg?1783902838"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "poster",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "When Doctor Doom enters, create two 3/3 colorless Robot Villain artifact creature tokens named Doombot.\nAs long as you control an artifact creature or a Plan, Doctor Doom has indestructible.\nAt the beginning of your end step, you draw a card and lose 1 life.",
+      "type_line": "Legendary Creature — Human Scientist Villain",
+      "released_at": "2026-06-26",
+      "source": "https://api.scryfall.com/cards/06255e9e-5395-41ed-ad89-1e7b2b5478d3",
+      "mana_cost": "{4}{B}{B}",
+      "power": "3",
+      "toughness": "3",
+      "colors": [
+        "B"
+      ],
+      "color_identity": [
+        "B"
+      ],
+      "keywords": [],
+      "variation": false,
+      "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+      "cmc": 6.0,
+      "oversized": false,
+      "digital": false,
+      "edhrec_rank": 8893,
+      "security_stamp": "oval"
+    },
+    "sld/2606": {
+      "name": "Praetor's Grasp",
+      "id": "c89ac5e4-8b53-45f3-9b2d-9a3751e07e48",
+      "oracle_id": "6d56aeb1-0a50-46b6-abdb-cd6575a98dc3",
+      "set": "sld",
+      "set_name": "Secret Lair Drop",
+      "collector_number": "2606",
+      "lang": "en",
+      "artist": "Ivan Shavrin",
+      "illustration_id": "be7ffd03-0fb3-4f4f-b0f2-2bd4b5b190ea",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/c/8/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48.jpg?1797249891"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "rare",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "legal",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Search target opponent's library for a card and exile it face down. Then that player shuffles. You may play that card for as long as it remains exiled.",
+      "type_line": "Sorcery",
+      "released_at": "2026-12-16",
+      "source": "https://api.scryfall.com/cards/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48"
+    },
+    "hoc/44": {
+      "name": "The One Ring",
+      "id": "bdd2c783-1483-490a-ae93-c4664a0a9564",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "hoc",
+      "set_name": "The Hobbit Eternal",
+      "collector_number": "44",
+      "lang": "en",
+      "artist": "Dan Frazier & Marta Nael",
+      "illustration_id": "d21724aa-e91a-41cd-9f7d-291db0d16fca",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/b/d/bdd2c783-1483-490a-ae93-c4664a0a9564.jpg?1794595973"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo",
+        "arena"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2026-08-14",
+      "source": "https://api.scryfall.com/cards/bdd2c783-1483-490a-ae93-c4664a0a9564"
+    },
+    "hoc/84": {
+      "name": "The One Ring",
+      "id": "c2fed990-78fd-4688-8cac-9f57774297f6",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "hoc",
+      "set_name": "The Hobbit Eternal",
+      "collector_number": "84",
+      "lang": "en",
+      "artist": "Dan Frazier & Marta Nael",
+      "illustration_id": "d21724aa-e91a-41cd-9f7d-291db0d16fca",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/c/2/c2fed990-78fd-4688-8cac-9f57774297f6.jpg?1794595983"
+      },
+      "layout": "normal",
+      "border_color": "borderless",
+      "rarity": "mythic",
+      "games": [
+        "paper"
+      ],
+      "finishes": [
+        "foil"
+      ],
+      "promo_types": [
+        "surgefoil",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "inverted"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2026-08-14",
+      "source": "https://api.scryfall.com/cards/c2fed990-78fd-4688-8cac-9f57774297f6"
+    },
+    "ltr/380": {
+      "name": "The One Ring",
+      "id": "db80391f-1643-4b72-a397-d141bb5702ee",
+      "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+      "set": "ltr",
+      "set_name": "The Lord of the Rings: Tales of Middle-earth",
+      "collector_number": "380",
+      "lang": "en",
+      "artist": "Veli Nyström",
+      "illustration_id": "fa27f28e-747b-4490-aa17-329059fc5390",
+      "image_uris": {
+        "normal": "https://cards.scryfall.io/normal/front/d/b/db80391f-1643-4b72-a397-d141bb5702ee.jpg?1783916179"
+      },
+      "layout": "normal",
+      "border_color": "black",
+      "rarity": "mythic",
+      "games": [
+        "paper",
+        "mtgo"
+      ],
+      "finishes": [
+        "nonfoil",
+        "foil"
+      ],
+      "promo_types": [
+        "boosterfun",
+        "universesbeyond"
+      ],
+      "frame": "2015",
+      "frame_effects": [
+        "legendary",
+        "extendedart"
+      ],
+      "legalities": {
+        "commander": "legal",
+        "modern": "banned",
+        "legacy": "legal",
+        "vintage": "legal"
+      },
+      "oracle_text": "Indestructible\nWhen The One Ring enters, if you cast it, you gain protection from everything until your next turn.\nAt the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.\n{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",
+      "type_line": "Legendary Artifact",
+      "released_at": "2023-06-23",
+      "source": "https://api.scryfall.com/cards/db80391f-1643-4b72-a397-d141bb5702ee"
+    }
+  }
+}
