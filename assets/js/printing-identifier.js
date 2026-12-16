@@ -379,10 +379,11 @@
         const isSelected = session.compared.includes(record.id);
         actions.append(button(isSelected ? "Remove from comparison" : "Select to compare", "compare", { "data-id": record.id, "aria-pressed": isSelected }));
       }
-      const prices = ui.prices(card, selection);
-      facts.append(element("p", ui.material(card, selection).label + " · " + (prices.length
-        ? prices.join(" · ") + " · Scryfall reference prices. Source price timestamp unavailable. GBP estimates are available in the explorer when exchange rates are supplied."
-        : "Scryfall reference price unavailable.")));
+      const price = element("span", "");
+      ui.bindPrice(price, card, selection);
+      const line = element("p", ui.material(card, selection).label + " · ");
+      line.append(price, " · Scryfall reference. Source price timestamp unavailable.");
+      facts.append(line);
     } else facts.append(element("small", "Choose a physical finish to inspect, compare or open in Deck Studio."));
     if (guide) actions.append(link("Read the " + record.name + " guide", guide));
     facts.append(actions);

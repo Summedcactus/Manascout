@@ -42,7 +42,12 @@
     c.fullArt = source.fullArt === true;
     c.promoTypes = Array.isArray(source.promoTypes) ? source.promoTypes.filter(x => typeof x === "string").slice(0,30).map(x => x.slice(0,80)) : [];
     c.manaCost = typeof source.manaCost === "string" && source.manaCost.length <= 200 ? source.manaCost : "";
-    c.pricesEUR = Object.fromEntries(["nonfoil", "foil", "etched"].map(f => [f, typeof source.pricesEUR?.[f] === "number" && Number.isFinite(source.pricesEUR[f]) && source.pricesEUR[f] > 0 ? source.pricesEUR[f] : null]));
+    for (const key of ["pricesGBP", "pricesEUR", "pricesUSD"]) {
+      c[key] = Object.fromEntries([...finishes].map(finish => {
+        const amount = source[key]?.[finish];
+        return [finish, Number.isFinite(amount) && amount > 0 ? amount : null];
+      }));
+    }
     c.edhrecRank = Number.isSafeInteger(source.edhrecRank) && source.edhrecRank > 0 ? source.edhrecRank : null;
     c.colorIdentity = Array.isArray(source.colorIdentity) && source.colorIdentity.every(x => /^[WUBRG]$/.test(x)) ? [...new Set(source.colorIdentity)] : null;
     c.colors = Array.isArray(source.colors) ? source.colors.filter(x => /^[WUBRG]$/.test(x)) : [];

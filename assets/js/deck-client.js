@@ -3,6 +3,7 @@
   "use strict";
   const data = typeof module === "object" && module.exports ? require("./deck-data.js") : root.ManaScoutDeckData;
   const formats = typeof module === "object" && module.exports ? require("./deck-formats.js") : root.ManaScoutDeckFormats;
+  const pricing = typeof module === "object" && module.exports ? require("./printing-presentation.js") : root.ManaScoutPrinting;
   const API = "https://api.scryfall.com";
   const abortError = () => Object.assign(new Error("Request cancelled."), { name: "AbortError" });
   const pause = (ms, signal) => new Promise((resolve, reject) => {
@@ -238,18 +239,9 @@
       if (signal?.aborted) throw abortError();
       return cards;
     }
-    async function euroRate({ signal } = {}) {
-      const url = "https://api.frankfurter.dev/v1/latest?base=EUR&symbols=GBP";
-      return cached(url, async () => {
-        const unavailable = () => new data.SelectionError("A current EUR/GBP reference rate is unavailable. Try No limit, or retry later.", true);
-        const raw = await request(url, { signal }).catch(error => {
-          if (error.name === "AbortError") throw error;
-          throw unavailable();
-        });
-        const age = now() - Date.parse(raw?.date);
-        if (raw?.base !== "EUR" || !/^\d{4}-\d{2}-\d{2}$/.test(raw.date || "") || !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 || typeof raw.rates?.GBP !== "number" || !Number.isFinite(raw.rates.GBP) || raw.rates.GBP <= 0) throw unavailable();
-        return { rate: raw.rates.GBP, date: raw.date };
-      }, 3600000);
+    const exchange = pricing.createRateClient({ fetchImpl, now, timeout: Math.min(timeout, 3000) });
+    function exchangeRates({ signal } = {}) {
+      return waitFor(exchange.load(), signal);
     }
     async function autocomplete(query, { signal } = {}) {
       const q = String(query).trim().slice(0, 200);
@@ -354,7 +346,7 @@
       }
       return updated;
     }
-    return { search, resolveDeckRow, random, candidates, euroRate, autocomplete, printing, printings, commanderEligibility, refresh, ensure, current, commanderState,
+    return { search, resolveDeckRow, random, candidates, exchangeRates, autocomplete, printing, printings, commanderEligibility, refresh, ensure, current, commanderState,
       isVerified, proof, diagnostics:()=>events.map(event=>({...event})),
       clearProofs:()=>{proofEra++;proofs.clear();} };
   }

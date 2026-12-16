@@ -6,7 +6,6 @@
   const { origin: API, get: getScryfall, searchPageUrl: printingSearchUrl } = window.ManaScoutScryfall;
   const urlState = window.ManaScoutURLState;
   const guidePath = name => urlState.guidePath(name, window.ManaScoutGuideCatalogue?.slugs);
-  const FX = "https://api.frankfurter.dev/v2/rate";
   const $ = id => document.getElementById(id);
 
   const ui = {
@@ -33,7 +32,7 @@
   let suggestTimer = 0;
   let generation = 0;
   let activeSuggestion = -1;
-  const fxRates = new Map();
+  const { priceValue, exchange } = presentation;
   let currentCard = null;
   let currentPick = false;
   let archive = null;
@@ -107,11 +106,6 @@
       behavior: motion(),
       block: "start"
     });
-
-  const delay = ms =>
-    new Promise(resolve =>
-      setTimeout(resolve, ms)
-    );
 
   const sameName = (a, b) =>
     norm(a) === norm(b);
@@ -722,7 +716,7 @@
           <div class="ms-printing-facts">
             ${stat("Frame and treatment", treatmentText(card))}
             ${finishSelector(card)}
-            ${selectedPrice(card, selectedFinish(card))}
+            <div class="detail"><strong>Scryfall price</strong><span data-selected-price></span></div>
           </div>
           ${finishLabLink(card)}
           <div class="ms-selected-actions">
@@ -734,6 +728,7 @@
       </article>
     `;
 
+    presentation.bindPrice(ui.details.querySelector("[data-selected-price]"), card, selectedFinish(card));
     const explorer = ui.printings?.closest?.("section");
     const selection = ui.details.closest?.("section");
     explorer?.classList?.add("ms-live-explorer");
@@ -871,65 +866,6 @@
     if (explorer && showingExactResults) explorer.hidden = true;
   }
 
-
-  /* ========================================
-     CURRENCY AND PRICE DATA
-     ======================================== */
-
-  async function fetchRate(currency) {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
-    try {
-      const response = await fetch(`${FX}/${encodeURIComponent(currency)}/GBP`, {
-        signal: controller.signal, headers: { Accept: "application/json" }
-      });
-      if (!response.ok) throw new Error("FX rate unavailable");
-      const data = await response.json();
-      const { base, quote, date, rate } = data || {};
-      const dateValue = /^\d{4}-\d{2}-\d{2}$/.test(date) ? Date.parse(date) : NaN;
-      const age = Date.now() - dateValue;
-      if (base !== currency || quote !== "GBP" || !Number.isFinite(rate) || rate <= 0 ||
-          !Number.isFinite(age) || age < -86400000 || age > 7 * 86400000 ||
-          new Date(dateValue).toISOString().slice(0, 10) !== date) throw new Error("FX rate invalid");
-      return rate;
-    } finally {
-      clearTimeout(timer);
-    }
-  }
-
-  function cachedRate(currency) {
-    const cached = fxRates.get(currency);
-    if (cached && Date.now() < cached.expires) return cached.promise;
-    const entry = { expires: Infinity, promise: null };
-    entry.promise = fetchRate(currency).catch(() => null).then(rate => {
-      entry.expires = Date.now() + (rate === null ? 60_000 : 3_600_000);
-      return rate;
-    });
-    fxRates.set(currency, entry);
-    return entry.promise;
-  }
-
-  function exchangeRates() {
-    const available = {};
-    const pending = ["EUR", "USD"].map(async currency => {
-      const rate = await cachedRate(currency);
-      if (rate !== null) available[currency] = rate;
-    });
-    return {
-      ready: Promise.race([Promise.all(pending), delay(750)]),
-      snapshot: () => ({...available})
-    };
-  }
-
-  function priceValue(card, finish, rates) {
-    for (const currency of ["EUR", "USD"]) {
-      const raw = presentation.referencePrice(card, finish, currency);
-      if (raw === null || !rates?.[currency]) continue;
-      const converted = Number(raw) * rates[currency];
-      if (Number.isFinite(converted) && converted > 0) return converted;
-    }
-    return null;
-  }
 
   /* ========================================
      ALL PRINTINGS
@@ -1453,10 +1389,7 @@
   }
 
   function snapshotMarkup(cards, s) {
-    const fmt = x =>
-      x
-        ? x.price < .01 ? "<£0.01" : `≈£${x.price.toFixed(2)}`
-        : "—";
+    const fmt = x => presentation.formatPrice(x?.price);
 
     return `
       <section
@@ -1552,8 +1485,7 @@
 
         <p class="snapshot-note">
           Tap a tile to explore matching printings.
-          GBP estimates use available EUR or USD Scryfall
-          references for that finish. Price dates, UK retailer
+          GBP estimates use Scryfall references for that finish. Price dates, UK retailer
           stock and delivery costs are unverified.
         </p>
       </section>
@@ -1565,27 +1497,20 @@
      PRINTING TABLE
      ======================================== */
 
-  function selectedPrice(card, finish) {
-    const values = presentation.prices(card, finish);
-    return values.length ? stat("Scryfall Reference Price", values.join(" · ")) : "";
+  function referencePrices(card, rates) {
+    return finishes(card).map(finish =>
+      `<span><strong>${esc(finishLabel(finish, card))}</strong> ${esc(presentation.priceText(card, finish, rates))}</span>`
+    ).join("") || '<span class="muted">Price unavailable</span>';
   }
 
-  function referencePrices(card) {
-    const values = finishes(card).flatMap(finish => {
-      const prices = presentation.prices(card, finish);
-      return prices.length ? [`<span><strong>${esc(finishLabel(finish, card))}</strong> ${esc(prices.join(" · "))}</span>`] : [];
-    });
-    return values.length ? values.join("") : '<span class="muted">No reference price</span>';
-  }
-
-  const printingHead = '<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Card</th><th scope="col" role="columnheader">Printing</th><th scope="col" role="columnheader">Finish / Treatment</th><th scope="col" role="columnheader">Reference Price</th></tr></thead>';
+  const printingHead = '<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Card</th><th scope="col" role="columnheader">Printing</th><th scope="col" role="columnheader">Finish / Treatment</th><th scope="col" role="columnheader">GBP estimate</th></tr></thead>';
 
   function recordId(target) {
     return target.closest("[data-print-id]")?.dataset.printId ||
       (!target.closest("button, a, summary, details") && target.closest("[data-record-id]")?.dataset.recordId);
   }
 
-  function row(card, selected, { variants = [], search = false, requested } = {}) {
+  function row(card, selected, { variants = [], search = false, requested, rates } = {}) {
     const chosen = card.id === selected?.id;
     const finish = !chosen && card.finishes?.includes(requested) ? requested : selectedFinish(card);
     const identity = `${card.name}, ${presentation.printing(card)}, ${presentation.language(card.lang)}, ${finishLabel(finish, card)}`;
@@ -1601,7 +1526,7 @@
           <ul>${variants.map(variant => `<li><button type="button" data-print-id="${esc(variant.id)}">${esc(presentation.language(variant.lang))} · ${esc(finishText(variant))}</button></li>`).join("")}</ul></details>` : ""}
       </td>
       <td role="cell" class="ms-print-finish"><strong>${esc(finishText(card))}</strong>${tags.length ? `<span class="ms-print-note">${esc(tags.join(" · "))}</span>` : ""}</td>
-      <td role="cell" class="ms-print-prices">${referencePrices(card)}</td>
+      <td role="cell" class="ms-print-prices">${referencePrices(card, rates)}</td>
     </tr>`;
   }
 
@@ -1670,7 +1595,7 @@
     const cards =
       result.cards;
 
-    const hasRates = Boolean(rates?.EUR || rates?.USD);
+    const hasRates = cards.some(card => finishes(card).some(finish => priceValue(card, finish, rates) !== null));
     const s =
       snapshot(
         cards.filter(card => card.lang === "en" && paper(card)),
@@ -1860,7 +1785,7 @@
 
       </div>
 
-      ${hasRates ? "" : '<p class="ms-note">GBP estimates are unavailable. EUR and USD references are shown where supplied.</p>'}
+      ${hasRates ? "" : '<p class="ms-note">GBP estimates are unavailable.</p>'}
       </details>
 
       <div class="ms-live-printings">
@@ -1884,7 +1809,7 @@
       <details class="ms-printing-notes"><summary>About printing records and prices</summary><p class="ms-help">
         Each row is a catalogue record for a set, collector number and language;
         another language does not necessarily mean different artwork.
-        A record can offer several finishes. Scryfall reference prices are shown in their source currencies. Foil effects illustrate the selected finish.
+        A record can offer several finishes. GBP estimates use Scryfall reference prices. UK shop prices may differ. Foil effects illustrate the selected finish.
       </p></details>
     `;
 
@@ -2106,7 +2031,7 @@
         `Browsing English printings. Your ${presentation.language(state.selected.lang)} printing is still selected.`;
 
       c.body.innerHTML = page.map(({ primary, variants }) =>
-        row(primary, state.selected, { variants })
+        row(primary, state.selected, { variants, rates })
       ).join("") ||
         `
           <tr>
@@ -2470,7 +2395,7 @@
       );
       if (exact && opts.userSearch) trackExact(card, "search");
 
-      const rateRequest = exchangeRates();
+      const rateRequest = exchange.load();
       let result;
 
       try {
@@ -2508,8 +2433,7 @@
         return null;
       }
 
-      await rateRequest.ready;
-      const rates = rateRequest.snapshot();
+      const rates = await rateRequest;
 
       if (
         signal.aborted || token !== generation
@@ -2696,6 +2620,10 @@
       const group = records.slice(start, start + pageSize);
       if (intent.printing) {
         body.innerHTML = group.map(card => row(card, currentCard, { search: true, requested: intent.criteria.finish })).join("");
+        const cells = body.querySelectorAll(".ms-print-prices");
+        exchange.load().then(rates => {
+          if (!signal.aborted) cells.forEach((cell, index) => { cell.innerHTML = referencePrices(group[index], rates); });
+        });
       } else {
         body.replaceChildren();
         for (const card of group) {

@@ -81,13 +81,15 @@ def rates(browser, args):
             context.route(FX + "**", fx)
             page.goto(args.base_url + url(BASE), wait_until="domcontentloaded")
             selected(page, BASE, "nonfoil")
-            expect(page.locator("#card-details")).to_contain_text("€4.00 EUR · $5.00 USD")
+            expected = {"eur-failed": "Est. £3.75", "usd-pending": "Est. £3.20", "both-unavailable": "Price unavailable"}
+            expect(page.locator("[data-selected-price]")).to_have_text(expected[case])
             table = page.get_by_role("table", name="Printing catalogue records")
             expect(table).to_be_visible()
             surge_row = table.locator(f'tr[data-record-id="{SURGE["id"]}"]')
-            expect(surge_row.locator(".ms-print-prices")).to_contain_text("Surge Foil €20.00 EUR · $30.00 USD")
+            surge = {"eur-failed": "Est. £22.50", "usd-pending": "Est. £16.00", "both-unavailable": "Price unavailable"}
+            expect(surge_row.locator(".ms-print-prices")).to_contain_text("Surge Foil " + surge[case])
             expect(surge_row.locator(".ms-print-prices")).not_to_contain_text("€3.00")
-            expect(table.locator(f'tr[data-record-id="{OTHER[0]["id"]}"]')).to_contain_text("No reference price")
+            expect(table.locator(f'tr[data-record-id="{OTHER[0]["id"]}"]')).to_contain_text("Price unavailable")
             page.get_by_text("English printing highlights", exact=True).click()
             cheapest = page.locator('[data-snapshot="cheapest-foil"]')
             if case == "both-unavailable":
@@ -97,7 +99,7 @@ def rates(browser, args):
                 expect(page.locator('#printing-sort option[value="price-asc"]')).to_have_js_property("disabled", True)
                 expect(page.locator(".ms-archive-options")).to_contain_text("GBP estimates are unavailable")
             else:
-                expect(cheapest).to_contain_text("≈£2.25" if case == "eur-failed" else "≈£16.00")
+                expect(cheapest).to_contain_text("Est. £2.25" if case == "eur-failed" else "Est. £16.00")
                 page.locator("#ms-selected-finish").select_option("foil")
                 page.locator('[data-snapshot="cheapest"]').click()
                 selected(page, BASE, "nonfoil")
