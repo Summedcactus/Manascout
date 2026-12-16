@@ -1,0 +1,1837 @@
+{
+  "retrieved": "2026-12-16",
+  "property": "https://manascout.co.uk/",
+  "searchType": "web",
+  "dataState": "finalized",
+  "comparisonDays": [
+    "2026-12-01/2026-12-07",
+    "2026-12-08/2026-12-14"
+  ],
+  "pageWindow": [
+    "2026-11-17",
+    "2026-12-14"
+  ],
+  "daily": [
+    {
+      "date": "2026-12-01",
+      "impressions": 313,
+      "clicks": 1,
+      "ctr": 0.0032,
+      "position": 9.3099
+    },
+    {
+      "date": "2026-12-02",
+      "impressions": 410,
+      "clicks": 2,
+      "ctr": 0.0049,
+      "position": 9.4634
+    },
+    {
+      "date": "2026-12-03",
+      "impressions": 357,
+      "clicks": 2,
+      "ctr": 0.0056,
+      "position": 7.6106
+    },
+    {
+      "date": "2026-12-04",
+      "impressions": 384,
+      "clicks": 3,
+      "ctr": 0.0078,
+      "position": 8.0547
+    },
+    {
+      "date": "2026-12-05",
+      "impressions": 387,
+      "clicks": 6,
+      "ctr": 0.0155,
+      "position": 9.1421
+    },
+    {
+      "date": "2026-12-06",
+      "impressions": 374,
+      "clicks": 2,
+      "ctr": 0.0053,
+      "position": 9.3155
+    },
+    {
+      "date": "2026-12-07",
+      "impressions": 362,
+      "clicks": 2,
+      "ctr": 0.0055,
+      "position": 9.9558
+    },
+    {
+      "date": "2026-12-08",
+      "impressions": 342,
+      "clicks": 2,
+      "ctr": 0.0058,
+      "position": 8.576
+    },
+    {
+      "date": "2026-12-09",
+      "impressions": 390,
+      "clicks": 6,
+      "ctr": 0.0154,
+      "position": 8.6282
+    },
+    {
+      "date": "2026-12-10",
+      "impressions": 410,
+      "clicks": 1,
+      "ctr": 0.0024,
+      "position": 8.6024
+    },
+    {
+      "date": "2026-12-11",
+      "impressions": 434,
+      "clicks": 3,
+      "ctr": 0.0069,
+      "position": 7.682
+    },
+    {
+      "date": "2026-12-12",
+      "impressions": 420,
+      "clicks": 3,
+      "ctr": 0.0071,
+      "position": 7.2
+    },
+    {
+      "date": "2026-12-13",
+      "impressions": 393,
+      "clicks": 5,
+      "ctr": 0.0127,
+      "position": 7.028
+    },
+    {
+      "date": "2026-12-14",
+      "impressions": 535,
+      "clicks": 9,
+      "ctr": 0.0168,
+      "position": 6.9626
+    }
+  ],
+  "devices": [
+    [
+      {
+        "device": "MOBILE",
+        "impressions": 1661,
+        "clicks": 10,
+        "ctr": 0.006,
+        "position": 9.5449
+      },
+      {
+        "device": "DESKTOP",
+        "impressions": 912,
+        "clicks": 8,
+        "ctr": 0.0088,
+        "position": 7.9934
+      },
+      {
+        "device": "TABLET",
+        "impressions": 14,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6.1429
+      }
+    ],
+    [
+      {
+        "device": "MOBILE",
+        "impressions": 1783,
+        "clicks": 18,
+        "ctr": 0.0101,
+        "position": 7.8463
+      },
+      {
+        "device": "DESKTOP",
+        "impressions": 1120,
+        "clicks": 10,
+        "ctr": 0.0089,
+        "position": 7.6259
+      },
+      {
+        "device": "TABLET",
+        "impressions": 21,
+        "clicks": 1,
+        "ctr": 0.0476,
+        "position": 6.619
+      }
+    ]
+  ],
+  "cohort": [
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "impressions": 1164,
+      "clicks": 6,
+      "ctr": 0.0052,
+      "position": 7.9725
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "impressions": 718,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.2521
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "impressions": 658,
+      "clicks": 4,
+      "ctr": 0.0061,
+      "position": 5.0334
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "impressions": 640,
+      "clicks": 6,
+      "ctr": 0.0094,
+      "position": 6.8094
+    }
+  ],
+  "queue": [
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "impressions": 601,
+      "clicks": 1,
+      "ctr": 0.0017,
+      "position": 9.1531,
+      "impressionRank": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "impressions": 420,
+      "clicks": 5,
+      "ctr": 0.0119,
+      "position": 5.1833,
+      "impressionRank": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "impressions": 255,
+      "clicks": 1,
+      "ctr": 0.0039,
+      "position": 5.9255,
+      "impressionRank": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "impressions": 217,
+      "clicks": 6,
+      "ctr": 0.0276,
+      "position": 6.6221,
+      "impressionRank": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "impressions": 213,
+      "clicks": 1,
+      "ctr": 0.0047,
+      "position": 6.9953,
+      "impressionRank": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "impressions": 204,
+      "clicks": 1,
+      "ctr": 0.0049,
+      "position": 9.049,
+      "impressionRank": 10
+    }
+  ],
+  "otherHighVisibility": [
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "impressions": 184,
+      "clicks": 2,
+      "ctr": 0.0109,
+      "position": 8.8967
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "impressions": 175,
+      "clicks": 3,
+      "ctr": 0.0171,
+      "position": 11.1657
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "impressions": 152,
+      "clicks": 3,
+      "ctr": 0.0197,
+      "position": 8.1447
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "impressions": 149,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.4698
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "impressions": 140,
+      "clicks": 1,
+      "ctr": 0.0071,
+      "position": 9.5857
+    }
+  ],
+  "usPageTotals": [
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.2667
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "impressions": 36,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.2222
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "impressions": 83,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.3253
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "impressions": 21,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.3333
+    }
+  ],
+  "returnedMarkets": [
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United Kingdom",
+      "device": "DESKTOP",
+      "impressions": 110,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 30.6545
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United Kingdom",
+      "device": "MOBILE",
+      "impressions": 100,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.33
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United Kingdom",
+      "device": "TABLET",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United States",
+      "device": "DESKTOP",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.8462
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United States",
+      "device": "MOBILE",
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "country": "United States",
+      "device": "TABLET",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "country": "United Kingdom",
+      "device": "DESKTOP",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 32.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "country": "United Kingdom",
+      "device": "TABLET",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "country": "United States",
+      "device": "DESKTOP",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.1111
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "country": "United States",
+      "device": "MOBILE",
+      "impressions": 26,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.0385
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "country": "United States",
+      "device": "TABLET",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "country": "United Kingdom",
+      "device": "DESKTOP",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "country": "United Kingdom",
+      "device": "MOBILE",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "country": "United States",
+      "device": "DESKTOP",
+      "impressions": 28,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.8214
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "country": "United States",
+      "device": "MOBILE",
+      "impressions": 55,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.0727
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "country": "United Kingdom",
+      "device": "DESKTOP",
+      "impressions": 27,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "country": "United Kingdom",
+      "device": "MOBILE",
+      "impressions": 47,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "country": "United Kingdom",
+      "device": "TABLET",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "country": "United States",
+      "device": "DESKTOP",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 23.125
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "country": "United States",
+      "device": "MOBILE",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.6923
+    }
+  ],
+  "disclosedQueries": [
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can deflecting swat counter a counterspell",
+      "impressions": 1,
+      "clicks": 1,
+      "ctr": 1,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring first print",
+      "impressions": 36,
+      "clicks": 1,
+      "ctr": 0.0278,
+      "position": 5.5833
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "1993 limited edition alpha black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "beta black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 25
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lorus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus",
+      "impressions": 120,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 24.075
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus 1993",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus card",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.8
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus cards",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus documents",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus first edition",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus foil",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus illustrator",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 17.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic card",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13.9231
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic gathering",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 27
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 19.125
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic the gathering card",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus magic: the gathering",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus max numbers",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 18.3889
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mint",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 32
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12.3571
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg alpha",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 39
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus mtg original",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus original",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus price",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 37
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus release date",
+      "impressions": 12,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.8333
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus reprint",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus trading card",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus versions",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotus white border",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotuses",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 25
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black lotys",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "black.lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "blaxk lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "first edition black lotus",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many alpha black lotus exist",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many alpha black lotus were printed",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many black lotus cards are there",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many black lotus were printed",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 33
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how many black lotuses are there",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how much is a black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "how to obtain one",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 13
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic card black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering alpha black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering black lotus",
+      "impressions": 18,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 33.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic the gathering cards black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "magic: the gathering black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "mtg black lotus",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 27.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "mtg black lotus beta",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "original black lotus",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "original black lotus magic card",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "price",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "what card is it",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "what pack is black lotus in",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when did black lotus come out",
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "when was black lotus printed",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "query": "white border black lotus",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can deflecting swat counter a board wipe",
+      "impressions": 23,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4.0435
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can you deflecting swat a counterspell to deflecting swat",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "can you deflecting swat teferi's protection",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.6
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 37.25
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat counterspell",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5714
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat equipment",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "deflecting swat rulings",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "does deflecting swat work on board wipes",
+      "impressions": 13,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3.6923
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "how does deflecting swat work mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "mtg deflecting swat",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 17
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "query": "why is deflecting swat so expensive",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "all sol ring arts",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "all sol ring printings",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "first sol ring",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.7143
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "first sol ring print",
+      "impressions": 9,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "mark poole sol ring",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "original sol ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "serialized sol ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 17
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring original",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring original art",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring printings",
+      "impressions": 20,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.65
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol ring prints",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "sol rings",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "when did sol ring come out",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "when was it first printed",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "when was sol ring first printed",
+      "impressions": 45,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.4222
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "query": "which printing is this",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "001/001 one ring",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "2023 mtg lord of the rings the one ring",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "are there no alternatives?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "can you show them to me",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "difference between versions",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "foil the one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "full art one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how are they different",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how do you get it",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many are there",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many of the one ring cards were printed",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many of them is there",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many one ring cards are there",
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.0909
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many the one ring cards are there",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.2857
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "how many were printed?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "is it a reprint?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "is it rare?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "is there only one",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "lord of the rings the one ring mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic card the one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic the gathering one ring",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 25.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic the gathering one ring card",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic the gathering the one ring",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 26
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "magic the one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "mtg one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "mtg one ring serialized",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "mtg the one ring",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 18.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "non serialized",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one of one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 37
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring card",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 14.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring foil",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring magic card",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 24
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring magic the gathering",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 38
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring mtg card",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "one ring poster mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "ring card",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 46.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "scryfall the one ring",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 41.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "serialized?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "solo hay una?",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the hobbit one ring",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 45
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one magic card",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 37.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring (001/001)",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring (v.5)",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring 001",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring 001/001",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring alternate art",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring art",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring art card",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring card",
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 15.8571
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring card magic the gathering",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring collector's edition",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring extended art",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring extended art foil",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring foil",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9.75
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring foil mtg",
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring full art",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring full art foil",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring id",
+      "impressions": 14,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8.2143
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring magic card",
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 16.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring magic the gathering",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring magic the gathering card",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 21
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring markings",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 26.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg 1 of 1",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 31
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg art",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg card",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg foil",
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10.4
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring mtg full art",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring price",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 52
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring price mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring reprint",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring scene mtg",
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring silver foil",
+      "impressions": 3,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 5.6667
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one ring special art",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "the one rings id",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 44
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "what set is the one ring in mtg",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "what’s it look like",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "query": "when was is produced",
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 2
+    }
+  ]
+}
