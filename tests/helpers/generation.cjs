@@ -34,6 +34,6 @@ function fakeClient(f,{pool=f.records,fail=false,wait=null,priceRate=.85}={}){
  commanderEligibility:async(c,{signal}={})=>{calls.push({kind:'proof',id:c.id});if(signal?.aborted)throw Object.assign(Error('cancel'),{name:'AbortError'});const eligible=f.records.some(x=>x.id===c.id&&/Legendary Creature/.test(x.frontType));proofs.set(c.oracleId,eligible);return eligible;},
  refresh:async(cards,{signal}={})=>{calls.push({kind:'refresh',ids:cards.map(c=>c.id)});if(signal?.aborted)throw Object.assign(Error('cancel'),{name:'AbortError'});return cards.map(c=>f.records.find(x=>x.id===c.id)||pool.find(x=>x.id===c.id)).filter(Boolean);},
  candidates:async(q,options={})=>{calls.push({kind:'pool',q,options});if(wait)await wait();if(fail)throw Error('Candidate service unavailable');return q.includes("is:commander") ? pool.filter(c => /Legendary Creature/.test(c.frontType)) : pool;},
- euroRate:async()=>({rate:priceRate,date:'2026-11-04'})};
+ exchangeRates:async()=>({EUR:priceRate,date:'2026-11-04'})};
 }
 module.exports={fixture,fakeClient,card,raw,id};

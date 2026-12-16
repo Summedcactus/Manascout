@@ -3,6 +3,7 @@
 ((root) => {
   "use strict";
   const common = typeof module === "object" && module.exports;
+  const pricing = common ? require("./printing-presentation.js") : root.ManaScoutPrinting;
   const model = common ? require("./deck-model.js") : root.ManaScoutDeckModel;
   const rules = common ? require("./deck-rules.js") : root.ManaScoutDeckRules;
   const deckIdentity = common ? require("./deck-identity.js") : root.ManaScoutDeckIdentity;
@@ -86,14 +87,14 @@
       return !rules.validate(d, client).issues.some(i => !["size", "commander-missing"].includes(i.code));
     } catch { return false; }
   }
-  function estimate(deck, rate) {
+  function estimate(deck, rates) {
     let total = 0, unknown = 0;
     for (const e of deck.entries) {
-      const value = deck.cards[e.printingId]?.pricesEUR?.[e.finish];
-      if (typeof value !== "number" || !Number.isFinite(value) || value <= 0) unknown += e.quantity;
-      else total += value * e.quantity * rate;
+      const value = pricing.priceValue(deck.cards[e.printingId], e.finish, rates);
+      if (value === null) unknown += e.quantity;
+      else total += value * e.quantity;
     }
-    return { total, unknown };
+    return { total: Number(total.toPrecision(15)), unknown };
   }
   function targets(commanders, o, strategy) {
     const high = Math.max(...commanders.map(mv));
@@ -121,12 +122,13 @@
     const seed = fresh.get(ctx.seed.printingId);
     let commanders = candidate.entries.filter(e => e.zone === "commander").map(e => candidate.cards[e.printingId]);
     let strategy = o.strategy;
-    let rate = null;
-    if (o.budget !== null) { rate = await client.euroRate({ signal }); check(signal); }
-    const paid = c => o.budget === null || (typeof c.pricesEUR?.[c.finish] === "number" && c.pricesEUR[c.finish] > 0);
+    const rates = o.budget === null ? null : await client.exchangeRates({ signal });
+    check(signal);
+    function price(c) { return rates ? pricing.priceValue(c, c.finish, rates) : 0; }
+    const paid = c => price(c) !== null;
     if (o.budget !== null) {
-      const seedCost = estimate(candidate, rate.rate);
-      if (seedCost.unknown || seedCost.total >= o.budget) throw Error(seedCost.unknown ? "A preserved seed/commander finish has no EUR price. A pound budget cannot be checked; choose No limit or another seed." : "The preserved seed/commanders already use the budget. Increase it or choose No limit.");
+      const seedCost = estimate(candidate, rates);
+      if (seedCost.unknown || seedCost.total >= o.budget) throw Error(seedCost.unknown ? "Price unavailable for a preserved seed or commander finish. Retry later, choose No limit or change the seed." : "The preserved seed/commanders already use the budget. Increase it or choose No limit.");
     }
     if (!commanders.length) {
       const detected = infer([seed], false).filter(x => x.score >= 3);
@@ -139,11 +141,11 @@
       const ranked = pool.filter(c => validCard(c, client) && fits(seed, identity(c)) && c.oracleId !== seed.oracleId && normal(c.name) !== normal(seed.name) && !rules.background(c) && !rules.colorChoice(c) && paid(c)).map(c => {
         const matches = hints.filter(k => affinity(c, k, true) >= 4 && affinity(seed, k) >= 3);
         const extra = identity(c).filter(x => !identity(seed).includes(x)).length;
-        return { c, matches, score: matches.length * 8 - extra * 2 - (o.budget === null ? 0 : c.pricesEUR[c.finish] * rate.rate) };
+        return { c, matches, score: matches.length * 8 - extra * 2 - price(c) };
       }).filter(x => x.matches.length).sort((a, b) => b.score - a.score);
       let chosen;
       for (const item of ranked.slice(0, 4)) {
-        if (o.budget !== null && estimate(candidate, rate.rate).total + item.c.pricesEUR[item.c.finish] * rate.rate > o.budget * .45) continue;
+        if (o.budget !== null && estimate(candidate, rates).total + price(item.c) > o.budget * .45) continue;
         if (await at("Commander selection", () => client.commanderEligibility(item.c, { signal }))) { chosen = item; break; }
         check(signal);
       }
@@ -223,7 +225,6 @@
       for (const e of candidate.entries.filter(e => e.zone === "main")) for (const r of classify(candidate.cards[e.printingId])) result[r] = (result[r] || 0) + e.quantity;
       return result;
     };
-    function price(c) { return o.budget === null ? 0 : c.pricesEUR[c.finish] * rate.rate; }
     function add(c) {
       candidate = model.add(candidate, c); used.add(c.oracleId); usedNames.add(normal(c.name));
     }
@@ -238,7 +239,7 @@
     const basicPrice = Math.min(...chosenBasics.map(price));
     const basicReserve = chosenBasics.reduce((n, c) => n + price(c), 0) + Math.max(0, target.land - chosenBasics.length) * basicPrice;
     // Reserve room for remaining cards; the final estimate is checked again after refresh.
-    function affordable(c, reserve = 0) { return o.budget === null || estimate(candidate, rate.rate).total + price(c) + reserve <= o.budget; }
+    function affordable(c, reserve = 0) { return o.budget === null || estimate(candidate, rates).total + price(c) + reserve <= o.budget; }
     const selectedPackages=[];
     const packageIds=new Set();
     for(const pack of supportedPackages) {
@@ -246,7 +247,7 @@
       const cards=pack.cards.map((name,i)=>pool.find(c=>c.name===name && pack.checks[i].test(text(c))));
       if(cards.some(c=>!c))continue;
       const missing=cards.filter(c=>!used.has(c.oracleId));
-      if(missing.some(c=>!available(c)) || (o.budget!==null && estimate(candidate,rate.rate).total+missing.reduce((n,c)=>n+price(c),0)+basicReserve>o.budget))continue;
+      if(missing.some(c=>!available(c)) || (o.budget!==null && estimate(candidate,rates).total+missing.reduce((n,c)=>n+price(c),0)+basicReserve>o.budget))continue;
       for(const c of missing)add(c);
       cards.forEach(c=>packageIds.add(c.id));
       selectedPackages.push({id:pack.id,requires:pack.requires});
@@ -297,7 +298,7 @@
       await new Promise(resolve=>setTimeout(resolve,0)); check(signal);
       const incoming=pool.filter(c=>!land(c)&&available(c));
       const outgoing=candidate.entries.filter(e=>e.zone==="main"&&e.printingId!==seed.id&&!packageIds.has(e.printingId)&&!land(candidate.cards[e.printingId]));
-      const currentPrice=o.budget===null?0:estimate(candidate,rate.rate).total;
+      const currentPrice=o.budget===null?0:estimate(candidate,rates).total;
       const swap=deckIdentity.bestSwap(spellPlan,counts(),
         incoming.map(c=>({key:c.id,roles:roleMap.get(c.id)})),
         outgoing.map(e=>({key:e.key,roles:classify(candidate.cards[e.printingId])})),
@@ -343,7 +344,7 @@
       for(const c of incoming){for(const e of outgoing){
         if(o.priorities.combo==="none"&&deckIdentity.packageConflict(c,Object.values(candidate.cards).filter(x=>x.id!==e.printingId)))continue;
         let next=model.add(model.setQuantity(candidate,e.key,0),c);
-        if(o.budget!==null&&estimate(next,rate.rate).total>o.budget)continue;
+        if(o.budget!==null&&estimate(next,rates).total>o.budget)continue;
         const raw={};for(const x of next.entries.filter(x=>x.zone==="main"))for(const r of classify(next.cards[x.printingId]))raw[r]=(raw[r]||0)+x.quantity;
         if(Object.entries(composition.minima).some(([r,n])=>(raw[r]||0)<n))continue;
         const checked=qualityDebt(next);
@@ -374,12 +375,12 @@
     const finalQuality=quality.analyse(candidate,{styles,priorities:o.priorities,curve:o.curve});
     const verifiedSupport=supportCounts(candidate);
     if(finalQuality.unsupported.length||Object.entries(composition.minima).some(([r,n])=>(verifiedSupport[r]||0)<n))throw Error("Refreshed Oracle data no longer meets dependency/support requirements. Your deck is unchanged.");
-    const cost = rate ? estimate(candidate, rate.rate) : null;
+    const cost = rates ? estimate(candidate, rates) : null;
     if (cost && (cost.unknown || cost.total > o.budget)) throw Error("Current pricing could not confirm the selected budget after the final check. Your deck is unchanged; try No limit or a higher budget.");
     check(signal); progress("Generation complete · all construction and identity checks passed.");
     return { deck: model.edit(deck, { entries: candidate.entries, cards: candidate.cards, selection: candidate.selection,
-        generation: { version:1, primaryStyle:styles[0], secondaryStyle:styles[1], tertiaryStyle:styles[2], priorities:o.priorities, targets:composition.minima, counts:finalCounts, curve:o.curve, bracket:o.bracket, commanderOracles:commanders.map(c=>c.oracleId) } }), strategy, target, roles: finalCounts, quality:finalQuality, identity: { strategicRepairs, analysis, styles, priorities:o.priorities, targets:composition.minima, counts:finalCounts, repairs, packages:selectedPackages }, bracket: o.bracket, estimate: cost ? { gbp: cost.total, rateDate: rate.date, budget: o.budget } : null,
-      note: `${quality.summary(finalQuality)} Generated a ${styleDefinition.label.toLowerCase()} starting deck. Bracket ${o.bracket} is a power preference, not certification. Review synergies and win conditions before play; no combo verification is claimed. ${selectedPackages.length ? `${selectedPackages.length} suggested combo package(s); check prerequisites before play.` : "No deliberate combo package was assembled."}${cost ? ` Estimated £${cost.total.toFixed(2)} using Scryfall EUR prices and the ${rate.date} EUR/GBP reference rate; shipping and availability excluded.` : " No budget or price guarantee."}` };
+        generation: { version:1, primaryStyle:styles[0], secondaryStyle:styles[1], tertiaryStyle:styles[2], priorities:o.priorities, targets:composition.minima, counts:finalCounts, curve:o.curve, bracket:o.bracket, commanderOracles:commanders.map(c=>c.oracleId) } }), strategy, target, roles: finalCounts, quality:finalQuality, identity: { strategicRepairs, analysis, styles, priorities:o.priorities, targets:composition.minima, counts:finalCounts, repairs, packages:selectedPackages }, bracket: o.bracket, estimate: cost ? { gbp: cost.total, rateDate: rates.date, budget: o.budget } : null,
+      note: `${quality.summary(finalQuality)} Generated a ${styleDefinition.label.toLowerCase()} starting deck. Bracket ${o.bracket} is a power preference, not certification. Review synergies and win conditions before play; no combo verification is claimed. ${selectedPackages.length ? `${selectedPackages.length} suggested combo package(s); check prerequisites before play.` : "No deliberate combo package was assembled."}${cost ? ` ${pricing.formatPrice(cost.total)} using Scryfall references${rates.date ? " (FX " + rates.date + ")" : ""}, shipping and availability excluded.` : " No budget or price guarantee."}` };
   }
   const api = Object.freeze({ generate, context, needsConfirmation, strategies, analyse: deckIdentity.analyse, affinity, roles, options, estimate, targets });
   if (common) module.exports = api; else root.ManaScoutDeckGenerator = api;

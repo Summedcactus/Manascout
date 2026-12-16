@@ -1,6 +1,7 @@
 """Exercise the Printing Identifier against checked paper printing fixtures."""
 import argparse
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 import re
@@ -50,6 +51,10 @@ def install(ctx, base, artwork, *, missing=None, delayed=None, fails=None, pages
                 route.fulfill(path=image, content_type="image/jpeg")
             else:
                 route.abort()
+        elif address.hostname == "api.frankfurter.dev":
+            base_currency = address.path.split("/")[-2]
+            route.fulfill(json={"base": base_currency, "quote": "GBP", "rate": .8 if base_currency == "EUR" else .75,
+                                "date": datetime.now(timezone.utc).date().isoformat()})
         elif address.hostname == "api.scryfall.com":
             seen.append(route.request.url)
             path = unquote(address.path).split("/")
@@ -160,7 +165,7 @@ def workflow(browser, base, artwork, folder):
         screenshot(page, folder, "07-unique", "#identifier-result-title")
         finish(result(page, "Ulamog", "383"), "foil")
         ordinary = result(page, "Ulamog", "383")
-        expect(ordinary).to_contain_text("€4.50 EUR · $5.00 USD")
+        expect(ordinary).to_contain_text("Est. £3.60")
         expect(ordinary.get_by_role("link", name="Inspect this printing")).to_have_attribute("href", re.compile("finish=foil"))
         screenshot(page, folder, "09-finished-result", '#identifier-results')
         page.get_by_role("button", name="Copy identification link").click()
@@ -264,7 +269,7 @@ def acceptance(browser, base, art):
         expect(chosen).to_contain_text("Throne of Eldraine")
         open_name(page, "Lotus Petal")
         choose(page, "foil", "etched")
-        expect(result(page, "Lotus Petal", "2")).to_contain_text("Etched Foil · $7.00 USD")
+        expect(result(page, "Lotus Petal", "2")).to_contain_text("Etched Foil · Est. £5.25")
         chosen = open_exact(page, "Mana Crypt", "17f")
         expect(chosen).to_contain_text("Neon Ink")
         expect(chosen).to_contain_text("Banned in Commander")

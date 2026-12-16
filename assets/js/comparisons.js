@@ -100,13 +100,13 @@
     return urlState.inspectionUrl(base, {name, id: x.id}, x.finish, urlState.guidePath(name, guideSlugs))?.href || '';
   }
   const cell = value => '"' + (/^[\s]*[=+\-@\t\r\n]/.test(String(value)) ? "'" : '') + String(value ?? '').replaceAll('"','""') + '"';
-  function csv(items) {
-    const rows = [['Name','Printing UUID','Gameplay UUID','Finish','Set','Collector number','Language','Artist','Frame','Released','EUR reference','USD reference','Status','Source','Exact inspect link','Qualification']];
+  function csv(items, rates = presentation.exchange.current()) {
+    const rows = [['Name','Printing UUID','Gameplay UUID','Finish','Set','Collector number','Language','Artist','Frame','Released','GBP estimate','Status','Source','Exact inspect link','Qualification']];
     for(const x of items) {
       const c = x.card;
-      const values = ['EUR', 'USD'].map(currency => presentation.referencePrice(c, x.finish, currency));
+      const price = presentation.priceText(c, x.finish, rates);
       const qualification = `${x.live ? 'Scryfall reference' : 'Cached Scryfall snapshot'}; not a delivered shop quote; source price timestamp unknown`;
-      rows.push([c.name,x.id,x.oracleId,x.finish,c.set,c.collector_number,c.lang,c.artist,c.frame,c.released_at,...values,x.status,source(c.scryfall_uri),link(x),qualification]);
+      rows.push([c.name,x.id,x.oracleId,x.finish,c.set,c.collector_number,c.lang,c.artist,c.frame,c.released_at,price,x.status,source(c.scryfall_uri),link(x),qualification]);
     }
     return '\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\r\n');
   }
@@ -149,7 +149,6 @@
         const inspect = exact ? new URL(exact) : null;
         if (inspect && inspect.pathname !== location.pathname) inspect.hash = 'compare=' + shareState(items);
         const title = card.collector_number ? presentation.printing(card) : 'Printing unavailable';
-        const prices = presentation.prices(card, finish);
         const treatment = presentation.treatments(card);
         const selected = presentation.finishLabel(finish, live ? card : undefined);
         return `<article>
@@ -158,7 +157,7 @@
             <h3>${esc(title)}</h3>
             ${treatment.length ? `<p class="cmp-treatment">${esc(treatment.join(" · "))}</p>` : ""}
             <p class="cmp-finish">${esc(selected)}</p>
-            ${prices.length ? `<p class="cmp-price">${esc(prices.join(" · "))}<small>${live ? "Scryfall reference" : "Cached reference"}</small></p>` : '<p class="cmp-treatment">No reference price</p>'}
+            <p class="cmp-price"><span data-cmp-price></span><small>${live ? "Scryfall reference" : "Cached reference"}</small></p>
             ${!live ? '<p class="cmp-treatment">Exact finish could not be verified this session.</p>' : ""}
             <div class="cmp-actions">
               ${inspect ? `<a href="${esc(inspect.href)}" aria-label="${esc(`Inspect ${identity(card, finish)}`)}">Inspect</a>` : ""}
@@ -177,6 +176,10 @@
           </div>
         </article>`;
       }).join('');
+      grid.querySelectorAll("[data-cmp-price]").forEach((node, index) => {
+        const {card, finish} = items[index];
+        presentation.bindPrice(node, card, finish);
+      });
       const rows = presentation.differences(items.every(item => item.live) ? items : []);
       $('.cmp-differences').innerHTML = items.length < 2 ? '' : `<section aria-label="Differences">
         <h3>Differences</h3>
@@ -229,7 +232,10 @@
         if(b.dataset.cmp==='clear'){items=[];draw();$('.cmp-library summary').focus();say('Comparison cleared. Decks are unchanged.');}
         if(b.dataset.cmp==='save'){const s=decode(encode($('.cmp-name').value,items));const storage=persist([...saved,s]);renderLibrary();root.ManaScoutAnalytics?.track('comparison_save',{selection_count:items.length,storage});}
         if(b.dataset.cmp==='json')download(encode($('.cmp-name').value,items),'json','application/json');
-        if(b.dataset.cmp==='csv')download(csv(items),'csv','text/csv;charset=utf-8');
+        if (b.dataset.cmp === 'csv') {
+          const selected = items.slice();
+          download(csv(selected, await presentation.exchange.load()), 'csv', 'text/csv;charset=utf-8');
+        }
         if(b.dataset.cmp==='links'||b.dataset.cmp==='share'){const t=$('.cmp-links');t.hidden=false;const shared=new URL('/',location.origin);shared.hash='compare='+shareState(items);t.value=b.dataset.cmp==='share'?shared.href:items.map(item=>link(item)).filter(Boolean).join('\n');t.focus();t.select();let method='manual';try{await navigator.clipboard.writeText(t.value);method='clipboard';say(b.dataset.cmp==='share'?'Whole comparison link copied. Opening it does not save it automatically.':'Exact links copied.');}catch{say('Select and copy the exact links below.');}if(b.dataset.cmp==='share')root.ManaScoutAnalytics?.track('comparison_share',{selection_count:items.length,method});}
         if(b.dataset.open!==undefined)await open(saved[Number(b.dataset.open)]);
         if(b.dataset.rename!==undefined){const i=Number(b.dataset.rename),next=[...saved];next[i]=validate({...next[i],name:host.querySelector(`[data-saved-name="${i}"]`).value});persist(next);renderLibrary();}

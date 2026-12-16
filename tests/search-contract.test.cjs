@@ -39,7 +39,10 @@ function browser(handler = () => {}, { guide = false } = {}) {
     location: new URL(guide ? home + "card/sol-ring/" : home),
     ManaScoutURLState: urlState,
     ManaScoutGuideCatalogue: require("../assets/js/guide-catalogue.js"),
-    ManaScoutPrinting: require("../assets/js/printing-presentation.js"),
+    ManaScoutPrinting: {
+      ...require("../assets/js/printing-presentation.js"),
+      exchange: {load: async () => ({})}
+    },
     ManaScoutSearchIntent: guide ? undefined : require("../assets/js/search-intent.js"),
     ManaScoutScryfall: { ...transport, get: async (address, { signal } = {}) => {
       const request = new URL(address);

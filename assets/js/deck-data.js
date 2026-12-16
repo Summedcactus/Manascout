@@ -55,10 +55,12 @@
     return {
       id: selection.id, name: card.name, type: card.type_line || "Type not supplied",
       manaCost: typeof front.mana_cost === "string" ? front.mana_cost : "",
-      pricesEUR: Object.fromEntries(Object.keys(finishLabels).map(finish => {
-        const value = presentation.referencePrice(card, finish, "EUR");
-        return [finish, value === null ? null : Number(value)];
-      })),
+      ...Object.fromEntries(["GBP", "EUR", "USD"].map(currency => [
+        "prices" + currency, Object.fromEntries(Object.keys(finishLabels).map(finish => {
+          const value = presentation.referencePrice(card, finish, currency);
+          return [finish, value === null ? null : Number(value)];
+        }))
+      ])),
       edhrecRank: Number.isSafeInteger(card.edhrec_rank) && card.edhrec_rank > 0 ? card.edhrec_rank : null,
       oracleId: uuid.test(card.oracle_id || "") ? card.oracle_id.toLowerCase() : "",
       frontType: card.card_faces?.[0]?.type_line || card.type_line || "",

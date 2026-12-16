@@ -27,6 +27,13 @@ FIXED_CLOCK = datetime(2026, 12, 9, 13, tzinfo=timezone.utc)
 
 def install(context, artwork):
     PRODUCT["install"](context, artwork, CARDS)
+
+    def fx(route):
+        base = urlsplit(route.request.url).path.split("/")[-2]
+        route.fulfill(json={"base": base, "quote": "GBP", "date": FIXED_CLOCK.date().isoformat(),
+                            "rate": .8 if base == "EUR" else .75})
+
+    context.route("https://api.frankfurter.dev/**", fx)
     context.route("https://cards.scryfall.io/**", lambda route: images(route, artwork))
 
 
@@ -215,7 +222,7 @@ def transitions(browser, args):
 
         page.get_by_role("link", name="Inspect #383z in Double Rainbow Foil").click()
         expect(page.locator("#card-details [data-surface=doublerainbow]")).to_be_visible()
-        expect(page.locator("#card-details")).to_contain_text(re.compile(r"\$20(?:\.00)?"))
+        expect(page.locator("[data-selected-price]")).to_have_text("Est. £14.40")
         assert parse_qs(urlsplit(page.url).query) == {"printing": [serial], "finish": ["foil"]}
         expect(page.locator('link[rel="canonical"]')).to_have_attribute("href", "https://manascout.co.uk/card/ulamog-the-defiler/")
         page.reload(wait_until="domcontentloaded")

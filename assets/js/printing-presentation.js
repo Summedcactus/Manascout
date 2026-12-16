@@ -115,18 +115,23 @@
   }
   const finishList = card => available(card).map(finish => finishLabel(finish, card)).join(" · ") || "Finishes not supplied";
 
+  // Only source amounts belong in snapshots. Never write a conversion back into a card.
   const priceFields = Object.freeze({
-    nonfoil: { EUR: "eur", USD: "usd" },
-    foil: { EUR: "eur_foil", USD: "usd_foil" },
-    etched: { EUR: "eur_etched", USD: "usd_etched" }
+    nonfoil: { GBP: "gbp", EUR: "eur", USD: "usd" },
+    foil: { GBP: "gbp_foil", EUR: "eur_foil", USD: "usd_foil" },
+    etched: { GBP: "gbp_etched", EUR: "eur_etched", USD: "usd_etched" }
   });
+  const currencies = ["EUR", "USD"];
+  const sterling = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" });
+  const positive = value => Number.isFinite(value) && value > 0 && Number.isSafeInteger(Math.ceil(value * 100));
 
   function referencePrice(card, finish, currency) {
     const field = lookup(lookup(priceFields, finish) || {}, currency);
-    if (!field || !available(card).includes(finish)) return null;
-    const value = card.prices?.[field];
+    if (!field || !Array.isArray(available(card)) || !available(card).includes(finish)) return null;
+    // Deck Studio stores normalised, per-finish source fields, including legacy EUR snapshots.
+    const value = card.prices ? card.prices[field] : card["prices" + currency]?.[finish];
     return (typeof value === "number" || typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value)) &&
-      Number.isFinite(Number(value)) && Number(value) > 0 ? value : null;
+      positive(Number(value)) ? value : null;
   }
 
   function priceSnapshot(card) {
@@ -134,12 +139,108 @@
       Object.entries(fields).map(([currency, field]) => [field, referencePrice(card, finish, currency)])));
   }
 
-  function prices(card, finish) {
-    return [["EUR", "€"], ["USD", "$"]].flatMap(([currency, symbol]) => {
-      const value = referencePrice(card, finish, currency);
-      if (value === null) return [];
-      return [Number(value) < .01 ? `<${symbol}0.01 ${currency}` : `${symbol}${Number(value).toFixed(2)} ${currency}`];
-    });
+  // Frankfurter v2 quotes pounds per unit. Expiry follows the observation date,
+  // so re-fetching an old response cannot extend its useful life.
+  function createRateClient({ fetchImpl = root.fetch?.bind(root), now = Date.now, timeout = 3000,
+    storage = () => root.localStorage } = {}) {
+    const hour = 3600000, maximumAge = 7 * 24 * hour;
+    const entries = new Map(), pending = new Map(), retryAfter = new Map();
+    const key = base => "manascout.fx.v1." + base;
+    function valid(entry, base) {
+      if (entry?.base !== base || entry.quote !== "GBP" || !positive(entry.rate) ||
+          typeof entry.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(entry.date)) return false;
+      const day = Date.parse(entry.date);
+      return Number.isFinite(day) && new Date(day).toISOString().slice(0, 10) === entry.date &&
+        Number.isSafeInteger(entry.checkedAt) && day <= entry.checkedAt && entry.checkedAt <= now() &&
+        now() - day < maximumAge;
+    }
+    function cached(base) {
+      const entry = entries.get(base);
+      return valid(entry, base) ? entry : null;
+    }
+    async function refresh(base) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeout);
+      try {
+        const response = await fetchImpl("https://api.frankfurter.dev/v2/rate/" + base + "/GBP", {
+          signal: controller.signal, cache: "no-store", headers: { Accept: "application/json" }
+        });
+        if (!response.ok) throw Error("Rate unavailable");
+        const { base: from, quote, date, rate } = await response.json();
+        const entry = { base: from, quote, date, rate, checkedAt: now() };
+        const last = cached(base);
+        if (controller.signal.aborted || !valid(entry, base) || (last && date < last.date)) throw Error("Invalid rate");
+        entries.set(base, entry);
+        try { storage()?.setItem(key(base), JSON.stringify(entry)); } catch { /* Memory cache only. */ }
+      } catch {
+        retryAfter.set(base, now() + 60000);
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    function load(base) {
+      if (pending.has(base)) return pending.get(base);
+      try {
+        const saved = JSON.parse(storage()?.getItem(key(base)) || "null");
+        const local = cached(base);
+        if (valid(saved, base) && (!local || (saved.checkedAt > local.checkedAt && saved.date >= local.date))) {
+          entries.set(base, saved);
+        }
+      } catch { /* Unavailable or corrupt storage must not block pricing. */ }
+      const last = cached(base);
+      if ((last && now() - last.checkedAt < hour) || now() < retryAfter.get(base)) return;
+      const job = refresh(base).finally(() => pending.delete(base));
+      pending.set(base, job);
+      return job;
+    }
+    function current() {
+      const rates = {}, dates = new Set();
+      for (const base of currencies) {
+        const entry = cached(base);
+        if (!entry) continue;
+        // A long-lived archive can re-sort after the original quote expires.
+        const expires = Date.parse(entry.date) + maximumAge;
+        Object.defineProperty(rates, base, { enumerable: true, get: () => now() < expires ? entry.rate : undefined });
+        dates.add(entry.date);
+      }
+      rates.date = [...dates].sort().join(" / ");
+      return rates;
+    }
+    return { current, async load() { await Promise.all(currencies.map(load)); return current(); } };
+  }
+
+  const exchange = createRateClient();
+
+  function priceValue(card, finish, rates = exchange.current()) {
+    const native = referencePrice(card, finish, "GBP");
+    if (native !== null) return Number(native);
+    for (const currency of currencies) {
+      const amount = referencePrice(card, finish, currency);
+      const rate = rates?.[currency];
+      if (amount === null || !positive(rate)) continue;
+      // Remove binary multiplication noise at half pennies before Intl rounds.
+      const converted = Number((Number(amount) * rate).toPrecision(15));
+      if (positive(converted)) return converted;
+    }
+    return null;
+  }
+
+  function formatPrice(value) {
+    if (!positive(value)) return "Price unavailable";
+    return "Est. " + (value < .01 ? "<" + sterling.format(.01) : sterling.format(value));
+  }
+
+  function priceText(card, finish, rates) {
+    return formatPrice(priceValue(card, finish, rates));
+  }
+
+  // Update only this rendered node. A late reply cannot overwrite a new printing or finish.
+  function bindPrice(node, card, finish) {
+    if (!node) return;
+    node.textContent = priceText(card, finish);
+    if (referencePrice(card, finish, "GBP") !== null ||
+        !currencies.some(base => referencePrice(card, finish, base) !== null)) return;
+    exchange.load().then(rates => { node.textContent = priceText(card, finish, rates); });
   }
 
   const artwork = card => card.illustration_id || (card.card_faces?.length && card.card_faces.every(face => face.illustration_id)
@@ -305,7 +406,7 @@
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
     surface, materialVersion, material, labPath, labDestination, labPresetForAnchor, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
-    referencePrice, priceSnapshot, prices, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
+    referencePrice, priceSnapshot, createRateClient, exchange, priceValue, formatPrice, priceText, bindPrice, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 

@@ -43,11 +43,12 @@ test('only differing verified collector attributes are shown and artwork IDs sta
   assert.doesNotMatch(JSON.stringify(variations), /[\da-f]{8}-[\da-f]{4}-/);
 });
 
-test('reference prices come from available finish fields and retain source currencies', () => {
+test('reference prices come from available finish fields and display only GBP estimates', () => {
   const card = { finishes: ['foil', 'etched'], prices: { usd: '2.00', usd_foil: null, eur_foil: '5.20', usd_etched: '9.95' } };
-  assert.deepEqual(printing.prices(card, 'nonfoil'), []);
-  assert.deepEqual(printing.prices(card, 'foil'), ['€5.20 EUR']);
-  assert.deepEqual(printing.prices(card, 'etched'), ['$9.95 USD']);
+  const rates = { EUR: .8, USD: .75 };
+  assert.equal(printing.priceText(card, 'nonfoil', rates), 'Price unavailable');
+  assert.equal(printing.priceText(card, 'foil', rates), 'Est. £4.16');
+  assert.equal(printing.priceText(card, 'etched', rates), 'Est. £7.46');
 });
 
 test('the same rounded face contains card art, reflection and edge paint', () => {

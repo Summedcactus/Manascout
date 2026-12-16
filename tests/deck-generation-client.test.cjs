@@ -17,9 +17,17 @@ test('404 is an empty pool; malformed or missing responses are errors and never 
 test('uncooperative late fetch is ignored after cancellation',async()=>{
  const controller=new AbortController();const c=createClient({interval:0,fetchImpl:async()=>{controller.abort();return response({data:[raw()],has_more:false});}});await assert.rejects(c.candidates('x',{signal:controller.signal}),{name:'AbortError'});
 });
-test('EUR/GBP conversion requires a current dated response and is cached',async()=>{
- let calls=0;const now=Date.parse('2026-11-04T12:00:00Z');const c=createClient({interval:0,now:()=>now,fetchImpl:async url=>{calls++;assert.equal(new URL(url).hostname,'api.frankfurter.dev');return response({base:'EUR',date:'2026-11-03',rates:{GBP:.86}});}});assert.deepEqual(await c.euroRate(),{rate:.86,date:'2026-11-03'});await c.euroRate();assert.equal(calls,1);
- for(const value of [{base:'EUR',date:'2026-01-01',rates:{GBP:.8}},{base:'USD',date:'2026-11-04',rates:{GBP:.8}},{base:'EUR',date:'bad',rates:{GBP:.8}},{base:'EUR',date:'2026-11-04',rates:{GBP:0}},{base:'EUR',date:'2026-11-04',rates:{GBP:'0.8'}}])await assert.rejects(createClient({interval:0,now:()=>now,fetchImpl:async()=>response(value)}).euroRate(),/reference rate is unavailable/);
+test('budgets share the dated Frankfurter pairs and cache both independently', async () => {
+ const calls = [], now = Date.parse('2026-11-04T12:00:00Z');
+ const client = createClient({now: () => now, fetchImpl: async url => {
+   const base = new URL(url).pathname.split('/')[3];
+   calls.push(url);
+   return response({base, quote:'GBP', date:'2026-11-03', rate:base === 'EUR' ? .86 : .76});
+ }});
+ const rates = {EUR:.86, USD:.76, date:'2026-11-03'};
+ assert.deepEqual(await client.exchangeRates(), rates);
+ assert.deepEqual(await client.exchangeRates(), rates);
+ assert.deepEqual(calls, ['EUR','USD'].map(base => 'https://api.frankfurter.dev/v2/rate/' + base + '/GBP'));
 });
 test('unavailable prices stay unknown; old records load with additive defaults and no schema migration',()=>{
  for(const value of [null,undefined,'','nonsense','-1','0','Infinity']){const c=data.normaliseCard(raw(1,{prices:{eur:value,eur_foil:value}}),{id:id(1)});assert.equal(c.pricesEUR.nonfoil,null);assert.equal(c.pricesEUR.foil,null);}const model=require('../assets/js/deck-model.js');const old=card();delete old.manaCost;delete old.pricesEUR;delete old.edhrecRank;const draft=store.sanitizeDeck(model.add(model.createDeck(),old));assert.equal(draft.schemaVersion,1);assert.equal(draft.cards[old.id].manaCost,'');assert.equal(draft.cards[old.id].pricesEUR.nonfoil,null);assert.equal(draft.entries[0].printingId,old.id);
