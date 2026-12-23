@@ -31,6 +31,7 @@
   "gaeas-cradle",
   "gifts-given",
   "grim-monolith",
+  "griselbrand",
   "heroic-intervention",
   "highly-illogical",
   "hit-it",

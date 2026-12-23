@@ -360,6 +360,7 @@
     const unresolved = item.findings.filter(answer => answer.relation === "unknown" || answer.relation === "not-applicable");
     if (confirmed.length) facts.append(element("p", "Matches · " + confirmed.map(answer => nameOf(answer.key, answer.value, item)).join(" · ")));
     if (unresolved.length) facts.append(element("p", "Still open · " + unresolved.map(answer => fields[answer.key][0].replace(/\?$/, "")).join(" · ")));
+    if (card.game_changer === true) facts.append(element("p", "Commander Game Changer · check the table’s bracket."));
     if (card.legalities?.commander && card.legalities.commander !== "legal") {
       facts.append(element("p", card.legalities.commander === "banned" ? "Banned in Commander." : "This card is not listed as legal in Commander."));
     }
@@ -401,6 +402,7 @@
       : matchedMessage(remaining.length, verified, complete);
     $("recovery").hidden = remaining.length !== 0;
     $("results").replaceChildren(...remaining.slice(0, resultsLimit).map(item => showResult(item, remaining.length === 1)));
+    ui.watchPrices?.($("results"), remaining.slice(0, resultsLimit).filter(item => selected(item)).map(item => item.card), () => renderResults(outcome, complete));
     $("results-more").hidden = remaining.length <= resultsLimit;
     $("excluded").hidden = !excluded.length;
     $("excluded-list").replaceChildren(...excluded.slice(0, 5).map(item => {

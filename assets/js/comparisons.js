@@ -180,6 +180,7 @@
         const {card, finish} = items[index];
         presentation.bindPrice(node, card, finish);
       });
+      presentation.watchPrices?.(grid, items.map(item => item.card), draw, () => busy);
       const rows = presentation.differences(items.every(item => item.live) ? items : []);
       $('.cmp-differences').innerHTML = items.length < 2 ? '' : `<section aria-label="Differences">
         <h3>Differences</h3>

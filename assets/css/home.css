@@ -2162,3 +2162,42 @@
 }
 
 .ms-home .identifier-home-entry { color: #f2c891; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+
+/* Week 012. Keep the crimson light behind the physical card. */
+.weekly-theme-griselbrand {
+  background: radial-gradient(ellipse at 23% 44%, #622034, transparent 48%), linear-gradient(125deg, #130d18, #211322 60%, #100e18);
+}
+.weekly-theme-griselbrand .weekly-card-halo { background: radial-gradient(ellipse, #cc61584d, transparent 68%); }
+.weekly-theme-griselbrand .weekly-kicker { color: #ffd0b7; }
+[data-weekly-panel-theme="griselbrand"] .weekly-edition-badge {
+  color: #ffd0b7;
+  border-color: #985461;
+  background: #371622;
+}
+.weekly-theme-griselbrand :is(.weekly-printing-detail, .weekly-source a) { color: #facbb7; }
+.weekly-theme-griselbrand .weekly-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 22px; }
+.weekly-theme-griselbrand .weekly-actions a,
+.weekly-theme-griselbrand #card-week-art-retry {
+  flex: 1 1 185px;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid #cf8383;
+  border-radius: 8px;
+  background: #351520;
+  color: #ffe1ce;
+  text-align: center;
+  font-weight: 700;
+}
+.weekly-theme-griselbrand .weekly-actions .weekly-inspect { color: #2e111b; background: #ffceb5; }
+.weekly-theme-griselbrand :is(a,button):focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.weekly-theme-griselbrand .weekly-scene::before {
+  content: "";
+  position: absolute;
+  inset: -7%;
+  background: radial-gradient(ellipse at 18% 52%, #c32d3b54, transparent 39%),
+    linear-gradient(118deg, transparent 30%, #d7927b22 36%, transparent 45%);
+  animation: msDoomAtmosphere 14s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .weekly-theme-griselbrand .weekly-scene::before { animation: none; }
+}

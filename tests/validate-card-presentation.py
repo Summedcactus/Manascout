@@ -40,7 +40,7 @@ class ArtworkStructure(HTMLParser):
 
 
 structure = ArtworkStructure(html)
-card = json.loads((ROOT / 'docs/research/growth-46-printings.json').read_text())['records']['msh/394']
+card = json.loads((ROOT / 'docs/research/griselbrand.json').read_text())
 assert card['image_uris']['normal'] == structure.image_urls['card-week-image']
 assert 'ms-physical-edge' in structure.layers
 assert 'ms-physical-reflection' in structure.layers
@@ -75,8 +75,8 @@ assert len(keyframes) == len(set(keyframes)), 'Duplicate homepage keyframes'
 feature = re.search(r'<article[^>]+id="card-of-the-week"[^>]*>[\s\S]*?</article>', html)[0]
 assert f'data-weekly-set="{card["set"]}"' in feature
 assert f'data-weekly-number="{card["collector_number"]}"' in feature
-assert 'href="https://scryfall.com/card/msh/394/doctor-doom"' in feature
-assert 'Larry Lieber &amp; Vince Colletta' in feature and 'TRADITIONAL FOIL · MYTHIC RARE' in feature
+assert 'href="https://scryfall.com/card/inr/485/griselbrand"' in feature
+assert 'James Bousema' in feature and 'TRADITIONAL FOIL · MYTHIC RARE' in feature
 assert 'perspective: 950px' in physical and 'rotateX(var(--rx' in physical and 'rotateY(var(--ry' in physical
 eldrazi = home.split('/* Week 007', 1)[1]
 assert 'saturate(' not in eldrazi and 'brightness(' not in eldrazi

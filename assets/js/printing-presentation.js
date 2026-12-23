@@ -125,11 +125,109 @@
   const sterling = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP" });
   const positive = value => Number.isFinite(value) && value > 0 && Number.isSafeInteger(Math.ceil(value * 100));
 
+  // Network observations stay in memory. Imported snapshots cannot supply retrieval dates.
+  const quotes = new Map(), views = new Map();
+  const day = 86400000;
+  let running = false, nextManual = 0, retryAt = 0, timer;
+  function observePrices(response, started = Date.now()) {
+    for (const card of Array.isArray(response?.data) ? response.data : [response]) {
+      if (!card?.id || !card.prices || !card.lang || !Array.isArray(card.finishes)) continue;
+      if (quotes.get(card.id)?.started > started) continue;
+      quotes.set(card.id, { started, prices: card.prices, finishes: card.finishes, lang: card.lang, at: Date.now() });
+    }
+  }
+  function quote(card) {
+    const record = quotes.get(card?.id);
+    return record && record.lang === (card.lang || card.language || "").toLowerCase() ? record : null;
+  }
+  function activeViews() {
+    for (const [node] of views) if (!node.isConnected) views.delete(node);
+    return [...views.values()];
+  }
+  function describe(view, result = "") {
+    const dates = view.cards.map(card => quote(card)?.at || 0);
+    const oldest = Math.min(...dates);
+    const stamp = oldest ? "Oldest retrieval " + new Date(oldest).toLocaleString("en-GB") : "Some retrieval times unknown";
+    const stale = Date.now() - oldest >= day ? " · Cached or stale" : "";
+    const fx = exchange.current().date;
+    view.status.textContent = [result, "Scryfall · " + stamp + stale, fx ? "FX " + fx : "FX unavailable",
+      "Market observation time unavailable"].filter(Boolean).join(" · ");
+    view.button.disabled = running || Date.now() < nextManual;
+  }
+  async function revalidate(manual = false) {
+    if (running || (!manual && (root.document.hidden || Date.now() < retryAt)) || (manual && Date.now() < nextManual)) return;
+    const cards = activeViews().filter(view => !view.busy()).flatMap(view => view.cards);
+    const ids = [...new Set(cards.filter(card => manual || Date.now() - (quote(card)?.at || 0) >= day).map(card => card.id))];
+    if (!ids.length) return;
+    running = true;
+    activeViews().forEach(v => describe(v, "Refreshing…"));
+    const received = new Set();
+    const rates = exchange.load(manual);
+    try {
+      for (let i = 0; i < ids.length; i += 75) {
+        const batch = ids.slice(i, i + 75);
+        try {
+          const started = Date.now();
+          const response = await root.ManaScoutScryfall.collection(batch);
+          for (const card of response.data) {
+            if (!batch.includes(card.id) || !card.prices || !Array.isArray(card.finishes) ||
+                !cards.some(old => old.id === card.id && (old.lang || old.language || "").toLowerCase() === card.lang)) continue;
+            observePrices(card, started);
+            received.add(card.id);
+          }
+        } catch (error) {
+          if (error.status === 429 || error.code === "timeout") break;
+        }
+      }
+      await rates;
+    } finally {
+      running = false;
+      nextManual = Date.now() + 5000;
+      retryAt = received.size < ids.length ? Date.now() + 60000 : 0;
+      const result = received.size === ids.length ? "Catalogue refreshed" :
+        "Refreshed " + received.size + " of " + ids.length + " records. Unrefreshed values may be stale";
+      for (const view of activeViews()) view.paint();
+      activeViews().forEach(v => describe(v, result));
+      root.setTimeout(() => activeViews().forEach(v => { v.button.disabled = running; }), 5100);
+    }
+  }
+  function watchPrices(anchor, cards, paint, busy = () => false) {
+    if (!anchor?.insertAdjacentElement || !root.ManaScoutScryfall?.collection) return;
+    const previous = views.get(anchor);
+    previous?.bar.remove();
+    views.delete(anchor);
+    if (!cards.length) return;
+    const bar = root.document.createElement("div");
+    bar.className = "ms-price-refresh";
+    bar.innerHTML = '<button type="button">Refresh Prices</button><small role="status"></small>';
+    const button = bar.firstElementChild;
+    button.onclick = () => {
+      if (busy()) bar.lastElementChild.textContent = "Checking current card data. Try again when this finishes.";
+      else revalidate(true);
+    };
+    anchor.insertAdjacentElement("beforebegin", bar);
+    const view = { cards, paint, busy, button, bar, status: bar.lastElementChild };
+    views.set(anchor, view);
+    describe(view);
+    exchange.load().then(() => {
+      if (views.get(anchor) === view && !running && !nextManual) describe(view);
+    });
+    root.clearTimeout(timer);
+    timer = root.setTimeout(() => revalidate(), 100);
+  }
+  if (root.document?.addEventListener && root.setInterval) {
+    root.document.addEventListener("visibilitychange", () => revalidate());
+    root.addEventListener("pageshow", () => revalidate());
+    root.setInterval(() => revalidate(), 60000);
+  }
+
   function referencePrice(card, finish, currency) {
     const field = lookup(lookup(priceFields, finish) || {}, currency);
     if (!field || !Array.isArray(available(card)) || !available(card).includes(finish)) return null;
     // Deck Studio stores normalised, per-finish source fields, including legacy EUR snapshots.
-    const value = card.prices ? card.prices[field] : card["prices" + currency]?.[finish];
+    const live = quote(card);
+    if (live && !live.finishes.includes(finish)) return null;
+    const value = live ? live.prices[field] : card.prices ? card.prices[field] : card["prices" + currency]?.[finish];
     return (typeof value === "number" || typeof value === "string" && /^\d+(?:\.\d+)?$/.test(value)) &&
       positive(Number(value)) ? value : null;
   }
@@ -178,7 +276,7 @@
         clearTimeout(timer);
       }
     }
-    function load(base) {
+    function load(base, force) {
       if (pending.has(base)) return pending.get(base);
       try {
         const saved = JSON.parse(storage()?.getItem(key(base)) || "null");
@@ -188,7 +286,7 @@
         }
       } catch { /* Unavailable or corrupt storage must not block pricing. */ }
       const last = cached(base);
-      if ((last && now() - last.checkedAt < hour) || now() < retryAfter.get(base)) return;
+      if ((!force && last && now() - last.checkedAt < hour) || now() < retryAfter.get(base)) return;
       const job = refresh(base).finally(() => pending.delete(base));
       pending.set(base, job);
       return job;
@@ -206,7 +304,7 @@
       rates.date = [...dates].sort().join(" / ");
       return rates;
     }
-    return { current, async load() { await Promise.all(currencies.map(load)); return current(); } };
+    return { current, async load(force = false) { await Promise.all(currencies.map(base => load(base, force))); return current(); } };
   }
 
   const exchange = createRateClient();
@@ -230,8 +328,17 @@
     return "Est. " + (value < .01 ? "<" + sterling.format(.01) : sterling.format(value));
   }
 
-  function priceText(card, finish, rates) {
-    return formatPrice(priceValue(card, finish, rates));
+  function priceText(card, finish, rates = exchange.current()) {
+    const primary = priceValue(card, finish, rates);
+    const text = formatPrice(primary);
+    if (!primary || referencePrice(card, finish, "GBP") !== null) return text;
+    const euro = Number(referencePrice(card, finish, "EUR")) * rates?.EUR;
+    const dollar = Number(referencePrice(card, finish, "USD")) * rates?.USD;
+    if (positive(euro) && positive(dollar) && Math.abs(euro - dollar) >= 5 &&
+        Math.max(euro, dollar) >= 1.3 * Math.min(euro, dollar)) {
+      return text + " (EUR reference) · Markets differ. USD reference " + formatPrice(dollar);
+    }
+    return text;
   }
 
   // Update only this rendered node. A late reply cannot overwrite a new printing or finish.
@@ -406,7 +513,7 @@
 
   const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
     surface, materialVersion, material, labPath, labDestination, labPresetForAnchor, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
-    referencePrice, priceSnapshot, createRateClient, exchange, priceValue, formatPrice, priceText, bindPrice, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
+    observePrices, watchPrices, referencePrice, priceSnapshot, createRateClient, exchange, priceValue, formatPrice, priceText, bindPrice, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 

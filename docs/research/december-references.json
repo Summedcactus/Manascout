@@ -1,0 +1,1213 @@
+[
+  {
+    "id": "ee40458c-7f3a-4fa6-976f-be1f7a336fdc",
+    "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "set": "cmr",
+    "collector_number": "297",
+    "artist": "Dan Murayama Scott",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "0.58",
+      "usd_foil": "2.32",
+      "usd_etched": null,
+      "eur": "0.50",
+      "eur_foil": "1.80",
+      "tix": "0.05"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "84128e98-87d6-4c2f-909b-9435a7833e63",
+    "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "set": "eld",
+    "collector_number": "331",
+    "artist": "Dan Murayama Scott",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "arena",
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "0.59",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "0.93",
+      "eur_foil": null,
+      "tix": "0.43"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "2ac9fdee-ad50-486a-9fde-4aba6848a6c6",
+    "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+    "name": "Arcane Signet",
+    "set": "sld",
+    "collector_number": "589",
+    "artist": "Dan Frazier",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil",
+      "etched"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "33.13",
+      "usd_foil": null,
+      "usd_etched": "26.15",
+      "eur": "24.90",
+      "eur_foil": "38.56",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "4a2e428c-dd25-484c-bbc8-2d6ce10ef42c",
+    "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "set": "2ed",
+    "collector_number": "233",
+    "artist": "Christopher Rush",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "22549.99",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "14595.32",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "b3a69a1c-c80f-4413-a6fd-ae54cabbce28",
+    "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "set": "leb",
+    "collector_number": "233",
+    "artist": "Christopher Rush",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "22454.09",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "b0faa7f2-b547-42c4-a810-839da50dadfe",
+    "oracle_id": "5089ec1a-f881-4d55-af14-5d996171203b",
+    "name": "Black Lotus",
+    "set": "lea",
+    "collector_number": "232",
+    "artist": "Christopher Rush",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "33768.47",
+      "eur_foil": null,
+      "tix": "491.06"
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "84f035e1-6c89-457b-b05f-85680a50ed91",
+    "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+    "name": "Deflecting Swat",
+    "set": "c20",
+    "collector_number": "50",
+    "artist": "Izzy",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "88.33",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "66.84",
+      "eur_foil": null,
+      "tix": "13.17"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "8a2a7ae1-467c-4eca-9ce2-39692804e492",
+    "oracle_id": "ae120613-97d6-4393-b39d-c3e6c076f5d6",
+    "name": "Deflecting Swat",
+    "set": "cmm",
+    "collector_number": "532",
+    "artist": "Izzy",
+    "lang": "en",
+    "finishes": [
+      "etched"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": "136.41",
+      "eur": null,
+      "eur_foil": null,
+      "tix": "18.39"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "c8d5d6a5-6807-4a80-9460-7633dc430ee9",
+    "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "name": "Demonic Tutor",
+    "set": "2ed",
+    "collector_number": "105",
+    "artist": "Douglas Shuler",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "179.16",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "94.56",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "a5e571ef-1645-4584-ab53-e7ea5d443dea",
+    "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "name": "Demonic Tutor",
+    "set": "leb",
+    "collector_number": "105",
+    "artist": "Douglas Shuler",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "567.75",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "565.86",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "711d4d54-5520-4de8-9b93-79902ed8e562",
+    "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "name": "Demonic Tutor",
+    "set": "lea",
+    "collector_number": "104",
+    "artist": "Douglas Shuler",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "1539.99",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "1021.11",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "3009ba46-c9f8-46dc-8ffc-2aa4cef7b17c",
+    "oracle_id": "82004860-e589-4e38-8d61-8c0210e4ea39",
+    "name": "Demonic Tutor",
+    "set": "sta",
+    "collector_number": "27",
+    "artist": "Anato Finnstark",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil",
+      "etched"
+    ],
+    "games": [
+      "arena",
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "81.42",
+      "usd_foil": "121.64",
+      "usd_etched": "120.12",
+      "eur": "64.04",
+      "eur_foil": "124.26",
+      "tix": "7.67"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "a577ba08-0aa8-45be-aa83-d5078770127c",
+    "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "name": "Edgar Markov",
+    "set": "inr",
+    "collector_number": "234",
+    "artist": "Volkan Baǵa",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "45.41",
+      "usd_foil": "46.41",
+      "usd_etched": null,
+      "eur": "39.36",
+      "eur_foil": "38.76",
+      "tix": "0.66"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "8d94b8ec-ecda-43c8-a60e-1ba33e6a54a4",
+    "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "name": "Edgar Markov",
+    "set": "c17",
+    "collector_number": "36",
+    "artist": "Volkan Baǵa",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "43.56",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "31.54",
+      "tix": "2.00"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "089b6e6f-c178-4612-866f-da9cbc01b442",
+    "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "name": "Edgar Markov",
+    "set": "inr",
+    "collector_number": "328",
+    "artist": "Betty Jiang",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "33.17",
+      "usd_foil": "35.05",
+      "usd_etched": null,
+      "eur": "23.55",
+      "eur_foil": "30.75",
+      "tix": "1.39"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "e70bfc25-3c0c-4574-b504-1d1f73e9e790",
+    "oracle_id": "41e2790d-49f5-4e98-b8d9-04179f47f13a",
+    "name": "Edgar Markov",
+    "set": "inr",
+    "collector_number": "491",
+    "artist": "Jack Hughes",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "2825.00",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "1585.79",
+      "tix": "6.39"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "ebc01ab4-d89a-4d25-bf54-6aed33772f4b",
+    "oracle_id": "956381ba-6d37-4a8a-846c-bad79222dbee",
+    "name": "Force of Will",
+    "set": "ema",
+    "collector_number": "49",
+    "artist": "Terese Nielsen",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "63.33",
+      "usd_foil": "149.57",
+      "usd_etched": null,
+      "eur": "52.03",
+      "eur_foil": "82.68",
+      "tix": "14.88"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "9a879b60-4381-447d-8a5a-8e0b6a1d49ca",
+    "oracle_id": "956381ba-6d37-4a8a-846c-bad79222dbee",
+    "name": "Force of Will",
+    "set": "all",
+    "collector_number": "28",
+    "artist": "Terese Nielsen",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "69.73",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "56.81",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "026983a4-03ca-4812-b129-5ea523596942",
+    "oracle_id": "956381ba-6d37-4a8a-846c-bad79222dbee",
+    "name": "Force of Will",
+    "set": "mp2",
+    "collector_number": "14",
+    "artist": "Jaime Jones",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "365.22",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "331.77",
+      "tix": "15.70"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "53ed5673-728f-4da3-ad18-3bd72032e815",
+    "oracle_id": "956381ba-6d37-4a8a-846c-bad79222dbee",
+    "name": "Force of Will",
+    "set": "j14",
+    "collector_number": "4",
+    "artist": "Matt Stewart",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "514.07",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "478.60",
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "4069e510-f3f3-4668-9f13-3546fa9bc7c3",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "inr",
+    "collector_number": "115",
+    "artist": "Igor Kieryluk",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "56.05",
+      "usd_foil": "61.19",
+      "usd_etched": null,
+      "eur": "23.17",
+      "eur_foil": "20.03",
+      "tix": "1.09"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "d06b486e-14c5-4368-b4e6-7b942f400b25",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "inr",
+    "collector_number": "381",
+    "artist": "Igor Kieryluk",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "56.01",
+      "usd_foil": "89.79",
+      "usd_etched": null,
+      "eur": "28.27",
+      "eur_foil": "51.57",
+      "tix": "17.99"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "cf2a5c2e-7fe1-45eb-b01c-891ab961186f",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "mm3",
+    "collector_number": "72",
+    "artist": "Igor Kieryluk",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "58.29",
+      "usd_foil": "23.67",
+      "usd_etched": null,
+      "eur": "19.10",
+      "eur_foil": "13.63",
+      "tix": "1.65"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "b51666ae-2aef-4cb1-9cd4-44aec81530f8",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "avr",
+    "collector_number": "106",
+    "artist": "Igor Kieryluk",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "57.65",
+      "usd_foil": "145.38",
+      "usd_etched": null,
+      "eur": "21.73",
+      "eur_foil": "55.76",
+      "tix": "1.18"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "9bc860fe-af9e-44d8-82e6-da0a24466378",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "inr",
+    "collector_number": "485",
+    "artist": "James Bousema",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "105.11",
+      "usd_foil": "140.78",
+      "usd_etched": null,
+      "eur": "50.91",
+      "eur_foil": "65.33",
+      "tix": "12.99"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "61805d7f-382c-46ff-8380-d995fc0b9d25",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "sld",
+    "collector_number": "1620",
+    "artist": "Stephen Andrade & Scott Okumura",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "72.85",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "21.65",
+      "eur_foil": "18.45",
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "a624eff1-9347-4a99-8986-a2312258791c",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "sld",
+    "collector_number": "160",
+    "artist": "ZIUK",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "75.13",
+      "usd_foil": "76.74",
+      "usd_etched": null,
+      "eur": "16.21",
+      "eur_foil": "21.65",
+      "tix": "2.03"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "c506f57a-e8b9-410f-9b7e-086900e26e46",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "sld",
+    "collector_number": "160★",
+    "artist": "ZIUK",
+    "lang": "en",
+    "finishes": [
+      "etched"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": "73.65",
+      "eur": null,
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "1ab640f0-72cf-4659-98fd-20d0bb787e40",
+    "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+    "name": "Griselbrand",
+    "set": "pgpx",
+    "collector_number": "2015",
+    "artist": "Jaime Jones",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "63.22",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "24.65",
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "1af70720-ba91-41b0-ba4a-ff2035afdb0e",
+    "oracle_id": "23216e59-f147-4bb7-a698-12777c2f8584",
+    "name": "Jeweled Lotus",
+    "set": "cmm",
+    "collector_number": "611",
+    "artist": "Alayna Danner",
+    "lang": "en",
+    "finishes": [
+      "etched"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": "154.15",
+      "eur": null,
+      "eur_foil": null,
+      "tix": "5.28"
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "6e934462-bf6c-48ff-92a4-1df476c420b7",
+    "oracle_id": "23216e59-f147-4bb7-a698-12777c2f8584",
+    "name": "Jeweled Lotus",
+    "set": "cmm",
+    "collector_number": "702",
+    "artist": "Olena Richards",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "140.18",
+      "usd_foil": "199.16",
+      "usd_etched": null,
+      "eur": "92.48",
+      "eur_foil": "179.15",
+      "tix": "7.47"
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "99192884-b279-483e-a48a-3724f2e594bd",
+    "oracle_id": "23216e59-f147-4bb7-a698-12777c2f8584",
+    "name": "Jeweled Lotus",
+    "set": "cmm",
+    "collector_number": "1066",
+    "artist": "Olena Richards",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "664.42",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "673.52",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "banned"
+  },
+  {
+    "id": "3394cefd-a3c6-4917-8f46-234e441ecfb6",
+    "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+    "name": "Rhystic Study",
+    "set": "pcy",
+    "collector_number": "45",
+    "artist": "Terese Nielsen",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "62.01",
+      "usd_foil": "456.12",
+      "usd_etched": null,
+      "eur": "38.77",
+      "eur_foil": "288.46",
+      "tix": "5.39"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "d67be074-cdd4-41d9-ac89-0a0456c4e4b2",
+    "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "name": "Sheoldred, the Apocalypse",
+    "set": "dmu",
+    "collector_number": "107",
+    "artist": "Chris Rahn",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "arena",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "129.42",
+      "usd_foil": "122.42",
+      "usd_etched": null,
+      "eur": "89.52",
+      "eur_foil": "98.68",
+      "tix": "4.39"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "c68629ff-72b3-40a2-b578-cddb6ddb4ccf",
+    "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "name": "Sheoldred, the Apocalypse",
+    "set": "sds",
+    "collector_number": "11",
+    "artist": "Nicky Barkla",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo",
+      "arena"
+    ],
+    "prices": {
+      "usd": "72.40",
+      "usd_foil": "85.37",
+      "usd_etched": null,
+      "eur": "56.88",
+      "eur_foil": "90.11",
+      "tix": "4.97"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "fc5be7df-16e0-494c-b960-19fd64d57b35",
+    "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "name": "Sheoldred, the Apocalypse",
+    "set": "dmu",
+    "collector_number": "290",
+    "artist": "Joe Esposito",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "arena",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "122.49",
+      "usd_foil": "117.76",
+      "usd_etched": null,
+      "eur": "89.65",
+      "eur_foil": "110.72",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "a9494e5f-bfd2-45b0-b324-fd1407d9b644",
+    "oracle_id": "34f34409-326d-4994-a0ea-1a69aa278f03",
+    "name": "Sheoldred, the Apocalypse",
+    "set": "dmu",
+    "collector_number": "331",
+    "artist": "Joe Esposito",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "arena",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "154.97",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "129.89",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "6a5d8fad-2ffd-4645-8c49-907999b6cecf",
+    "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "set": "hob",
+    "collector_number": "110",
+    "artist": "Francisco Miyara",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo",
+      "arena"
+    ],
+    "prices": {
+      "usd": "18.95",
+      "usd_foil": "22.62",
+      "usd_etched": null,
+      "eur": "21.95",
+      "eur_foil": "22.99",
+      "tix": "1.80"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "4edcf8eb-d0b0-4aec-bec0-64c56982cdce",
+    "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "set": "hob",
+    "collector_number": "229",
+    "artist": "John Tedrick",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "36.12",
+      "usd_foil": "39.62",
+      "usd_etched": null,
+      "eur": "36.69",
+      "eur_foil": "55.71",
+      "tix": "3.05"
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "43c56e15-ba46-4a27-b9b0-55cde9f8c933",
+    "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "set": "hob",
+    "collector_number": "249",
+    "artist": "Ted Nasmith",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "24500.00",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "300.00",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "b6529666-0ec8-45a8-8740-3bffc19d2265",
+    "oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
+    "name": "Smaug the Magnificent",
+    "set": "hob",
+    "collector_number": "265",
+    "artist": "John Tedrick",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": "155.11",
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "153.67",
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "c0fb91ec-20a8-4c13-9469-18885b1ecca3",
+    "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "set": "leb",
+    "collector_number": "270",
+    "artist": "Mark Tedin",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "869.99",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "609.25",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "c4300d24-1cae-4dd5-be7e-38cc677cf5bd",
+    "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "set": "lea",
+    "collector_number": "269",
+    "artist": "Mark Tedin",
+    "lang": "en",
+    "finishes": [
+      "nonfoil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": "3300.00",
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": "1061.58",
+      "eur_foil": null,
+      "tix": null
+    },
+    "game_changer": false,
+    "commander": "legal"
+  },
+  {
+    "id": "0483c869-38dc-4b0b-82f3-dd08a1ab985f",
+    "oracle_id": "52b88034-bf0f-4d29-b776-40ce421f1107",
+    "name": "Sylvan Primordial",
+    "set": "gtc",
+    "collector_number": "136",
+    "artist": "Stephan Martiniere",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "14.57",
+      "usd_foil": "93.57",
+      "usd_etched": null,
+      "eur": "9.05",
+      "eur_foil": "21.73",
+      "tix": "0.03"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "10a4e202-b564-4ac8-8bdf-a2a563662563",
+    "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "set": "ltr",
+    "collector_number": "748",
+    "artist": "Justine Jones",
+    "lang": "en",
+    "finishes": [
+      "nonfoil",
+      "foil"
+    ],
+    "games": [
+      "paper",
+      "mtgo"
+    ],
+    "prices": {
+      "usd": "942.18",
+      "usd_foil": "2244.89",
+      "usd_etched": null,
+      "eur": "1025.59",
+      "eur_foil": "2173.83",
+      "tix": "1.27"
+    },
+    "game_changer": true,
+    "commander": "legal"
+  },
+  {
+    "id": "4e6fee52-33a8-4085-b632-bf95dfd2b16d",
+    "oracle_id": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+    "name": "The One Ring",
+    "set": "ltr",
+    "collector_number": "748z",
+    "artist": "Justine Jones",
+    "lang": "en",
+    "finishes": [
+      "foil"
+    ],
+    "games": [
+      "paper"
+    ],
+    "prices": {
+      "usd": null,
+      "usd_foil": null,
+      "usd_etched": null,
+      "eur": null,
+      "eur_foil": "4863.56",
+      "tix": null
+    },
+    "game_changer": true,
+    "commander": "legal"
+  }
+]

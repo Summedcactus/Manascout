@@ -1,0 +1,637 @@
+{
+  "retrieved": "2026-12-23",
+  "source": "Google Search Console via Windsor, 20–21 December 2026. No 22 December data returned. Page and query dimensions are separate.",
+  "sitemap": "Search Console property https://manascout.co.uk/ has 1 sitemap.",
+  "inspections": [
+    "URL https://manascout.co.uk/ on https://manascout.co.uk/: verdict PASS. Coverage: Submitted and indexed. Last crawled 2026-12-21T15:29:43Z. Google canonical https://manascout.co.uk/. User canonical https://manascout.co.uk/. robots.txt ALLOWED. Page fetch SUCCESSFUL. No rich results found.",
+    "URL https://manascout.co.uk/card/smaug-the-magnificent/ on https://manascout.co.uk/: verdict PASS. Coverage: Submitted and indexed. Last crawled 2026-11-17T12:11:50Z. Google canonical https://manascout.co.uk/card/smaug-the-magnificent/. User canonical https://manascout.co.uk/card/smaug-the-magnificent/. robots.txt ALLOWED. Page fetch SUCCESSFUL. Rich results: Breadcrumbs.",
+    "URL https://manascout.co.uk/card/sol-ring/ on https://manascout.co.uk/: verdict PASS. Coverage: Submitted and indexed. Last crawled 2026-12-21T14:41:49Z. Google canonical https://manascout.co.uk/card/sol-ring/. User canonical https://manascout.co.uk/card/sol-ring/. robots.txt ALLOWED. Page fetch SUCCESSFUL. Rich results: Breadcrumbs.",
+    "URL https://manascout.co.uk/card/doctor-doom/ on https://manascout.co.uk/: verdict PASS. Coverage: Submitted and indexed. Last crawled 2026-12-17T15:31:30Z. Google canonical https://manascout.co.uk/card/doctor-doom/. User canonical https://manascout.co.uk/card/doctor-doom/. robots.txt ALLOWED. Page fetch SUCCESSFUL. Rich results: Breadcrumbs."
+  ],
+  "dates": [
+    {
+      "date": "2026-12-20",
+      "clicks": 5,
+      "impressions": 592,
+      "position": 6.9662,
+      "ctr": 0.0084
+    },
+    {
+      "date": "2026-12-21",
+      "clicks": 5,
+      "impressions": 535,
+      "position": 7.2991,
+      "ctr": 0.0093
+    }
+  ],
+  "devices": [
+    {
+      "device": "MOBILE",
+      "clicks": 6,
+      "impressions": 745,
+      "position": 6.6282,
+      "ctr": 0.0081
+    },
+    {
+      "device": "DESKTOP",
+      "clicks": 4,
+      "impressions": 379,
+      "position": 8.1161,
+      "ctr": 0.0106
+    },
+    {
+      "device": "TABLET",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5,
+      "ctr": 0
+    }
+  ],
+  "countries": [
+    {
+      "country": "United States",
+      "clicks": 3,
+      "impressions": 475,
+      "position": 6.4,
+      "ctr": 0.0063
+    },
+    {
+      "country": "United Kingdom",
+      "clicks": 1,
+      "impressions": 181,
+      "position": 10.5249,
+      "ctr": 0.0055
+    }
+  ],
+  "pages": [
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/",
+      "clicks": 1,
+      "impressions": 43,
+      "position": 5.7209,
+      "ctr": 0.0233
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-crypt/",
+      "clicks": 1,
+      "impressions": 24,
+      "position": 4.3333,
+      "ctr": 0.0417
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystical-tutor/",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 2.6667,
+      "ctr": 0.3333
+    },
+    {
+      "page": "https://manascout.co.uk/card/rhystic-study/",
+      "clicks": 1,
+      "impressions": 44,
+      "position": 4.6364,
+      "ctr": 0.0227
+    },
+    {
+      "page": "https://manascout.co.uk/card/skullclamp/",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 6.8,
+      "ctr": 0.2
+    },
+    {
+      "page": "https://manascout.co.uk/card/smaug-the-magnificent/",
+      "clicks": 1,
+      "impressions": 37,
+      "position": 7.7568,
+      "ctr": 0.027
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-one-ring/",
+      "clicks": 1,
+      "impressions": 78,
+      "position": 6.1667,
+      "ctr": 0.0128
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/step-and-compleat-foil/",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 8.5385,
+      "ctr": 0.0769
+    },
+    {
+      "page": "https://manascout.co.uk/original-mtg-printings/",
+      "clicks": 1,
+      "impressions": 58,
+      "position": 9,
+      "ctr": 0.0172
+    },
+    {
+      "page": "https://manascout.co.uk/printing-identifier/",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 10.1176,
+      "ctr": 0.0588
+    },
+    {
+      "page": "https://manascout.co.uk/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 13,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 12.1176,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/ancient-tomb/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 5.6364,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/arcane-signet/",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 4.2439,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/birds-of-paradise/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 8.1111,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/black-lotus/",
+      "clicks": 0,
+      "impressions": 44,
+      "position": 9.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/bloodline-recollector/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/brainstorm/",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 7.3125,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-james-t-kirk/",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 3.8571,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/captain-jean-luc-picard/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 6.9,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/cavern-of-souls/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 7.1667,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/command-tower/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/cyclonic-rift/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 10.3636,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/dark-ritual/",
+      "clicks": 0,
+      "impressions": 17,
+      "position": 5.2353,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/deep-space-9/",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 6.25,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/deflecting-swat/",
+      "clicks": 0,
+      "impressions": 80,
+      "position": 5.3625,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-consultation/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 6,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/demonic-tutor/",
+      "clicks": 0,
+      "impressions": 39,
+      "position": 6.0769,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/dockside-extortionist/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 8,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/doctor-doom/",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 5.8,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/doubling-season/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/edgar-markov/",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 6.625,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/enlightened-tutor/",
+      "clicks": 0,
+      "impressions": 14,
+      "position": 12.0714,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/esper-sentinel/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 8.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/fierce-guardianship/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 4.75,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/force-of-will/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 8.8,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/gaeas-cradle/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/gifts-given/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 2,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/heroic-intervention/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 13.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/highly-illogical/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.6667,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/jace-the-mind-sculptor/",
+      "clicks": 0,
+      "impressions": 6,
+      "position": 17.8333,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeskas-will/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/jeweled-lotus/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/lightning-bolt/",
+      "clicks": 0,
+      "impressions": 9,
+      "position": 8.3333,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/living-death/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 6,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/#lotus-petal-foil-heading",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/#lotus-petal-identity-heading",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/lotus-petal/#lotus-petal-shortlist-heading",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-drain/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mana-vault/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 6.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-diamond/",
+      "clicks": 0,
+      "impressions": 10,
+      "position": 8.1,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-jasper/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 16,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mox-opal/",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 6.8571,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mr-spock-science-officer/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 5.6,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/mystic-sanctuary/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 5.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/nazgul/",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 7.6154,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/necropotence/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/orcish-bowmasters/",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 7.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/path-to-exile/",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 5.125,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/reanimate/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 1,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/senseis-divining-top/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 12,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/sheoldred-the-apocalypse/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 8.6,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/sliver-queen/",
+      "clicks": 0,
+      "impressions": 12,
+      "position": 6.5833,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/smothering-tithe/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 6.0909,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/sol-ring/",
+      "clicks": 0,
+      "impressions": 109,
+      "position": 5.1193,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/swords-to-plowshares/",
+      "clicks": 0,
+      "impressions": 16,
+      "position": 6.375,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/teferis-protection/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.3333,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/the-theorist-jace-beleren/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 41.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/thoughtseize/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9.3333,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/urzas-saga/",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 7.2,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/card/vampiric-tutor/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7.3333,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/deck/",
+      "clicks": 0,
+      "impressions": 8,
+      "position": 12.375,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/",
+      "clicks": 0,
+      "impressions": 32,
+      "position": 7.6875,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/etched-foil/",
+      "clicks": 0,
+      "impressions": 11,
+      "position": 8.2727,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/fracture-foil/",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/surge-foil/",
+      "clicks": 0,
+      "impressions": 64,
+      "position": 10.0312,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/textured-foil/",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8.5,
+      "ctr": 0
+    },
+    {
+      "page": "https://manascout.co.uk/foil-lab/traditional-foil/",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 6.6667,
+      "ctr": 0
+    }
+  ],
+  "queries": [
+    {
+      "query": "arcane signet first printing",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 4.4,
+      "ctr": 0
+    },
+    {
+      "query": "step and compleat foil",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 8.1429,
+      "ctr": 0
+    },
+    {
+      "query": "surge foil mtg",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 27.2,
+      "ctr": 0
+    }
+  ]
+}

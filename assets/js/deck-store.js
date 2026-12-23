@@ -27,6 +27,7 @@
   function sanitizeCard(source, expectedId) {
     if (!source || source.id !== expectedId || !uuid.test(source.id) || expectedId !== expectedId.toLowerCase()) invalid("A draft has a missing or invalid printing ID.");
     const c = { id: source.id.toLowerCase(), name: string(source.name), type: string(source.type, 500),
+      gameChanger: source.gameChanger === true,
       oracleId: uuid.test(source.oracleId || "") ? source.oracleId.toLowerCase() : "",
       frontType: string(source.frontType, 500, true), frontText: string(source.frontText, 16000, true), rulesText: string(source.rulesText, 24000, true),
       manaValue: string(source.manaValue, 30), setName: string(source.setName, 400), setCode: string(source.setCode, 30, true), collectorNumber: string(source.collectorNumber, 80),

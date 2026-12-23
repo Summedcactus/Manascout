@@ -13,6 +13,11 @@
       "head": "807e2c09501dc0239ebc7e7213037173407384c025e35709f7f6df35560a46ea",
       "outsidePrimaryNavigation": "ac8c850d68d678c0125a8e17e5f154c602525a92352006673ea1dbfbfdf2189b",
       "foilEditorialLinks": []
+    },
+    "decemberCandidate": {
+      "head": "3f72e77720e2521ec06ab839a1562e4a8c04109c5f8a15d0b455175c9d4255a8",
+      "outsidePrimaryNavigation": "85543e8fc997fbffc3df6ef9cfc85c55a918430cbd3d69d98ca17d4f341bd8d6",
+      "foilEditorialLinks": []
     }
   },
   "mr-spock-science-officer": {
@@ -36,6 +41,11 @@
       "head": "2e33bca4dd6ef1b4f3bbabd63cb93c566fcb11a9c6a93e704baa445a0a915d51",
       "outsidePrimaryNavigation": "8ecc8ca4acfcd9f4a596b1f130529586d95146b0400c338708b20672cc1b3c44",
       "foilEditorialLinks": []
+    },
+    "decemberCandidate": {
+      "head": "7ad7690dbeb69d3241f9d97df405fd6c2fd1496263ed07dde088efcae3b3e0cc",
+      "outsidePrimaryNavigation": "05ab19689266b6f79daf39bf27a38a8634396ca11617c5ee96e2905d07a7e08c",
+      "foilEditorialLinks": []
     }
   },
   "arcane-signet": {
@@ -47,7 +57,12 @@
       "head": "378dfce843d0a4e308eb8590cee1e5400d0c7012c59614345e7cfe0589cb2f9f",
       "outsidePrimaryNavigation": "bb8c849ec865421fa8eb0af3d1ac30656a134d42d1c6944b286fd344c0e10666"
     },
-    "identifierLink": "665977da97462fc931ea8d1b75b5336437c9095661b9f5707aa9712dc96d0444"
+    "identifierLink": "665977da97462fc931ea8d1b75b5336437c9095661b9f5707aa9712dc96d0444",
+    "decemberCandidate": {
+      "head": "11b9625e4498b002f573cc11e7f702b5f217c10e3211254054c2c59d193489da",
+      "outsidePrimaryNavigation": "e447df072d8eb862f29c32c71e77805fe40a5b8bd5c841a26517dea392bb2acd",
+      "foilEditorialLinks": []
+    }
   },
   "deflecting-swat": {
     "approvedFull": "6df0da16ad5e1e230f9fe5edb3c2f5d5935ae83457e0e5668a4bda4d8538b246",
@@ -61,6 +76,11 @@
     "growth46Candidate": {
       "head": "d673c2bf50cea003b3ce30848d20d28c4a91de719e0316c56ccc998abfb3dca2",
       "outsidePrimaryNavigation": "0b7dd739775f79939a1428adf3b184aab9f1adca7aaf6533f38bd64a50101dc3",
+      "foilEditorialLinks": []
+    },
+    "decemberCandidate": {
+      "head": "26ee1ca3c78eeae1ed3a51577e2e567608fa78e3442b93d10c7e1739b142a067",
+      "outsidePrimaryNavigation": "08533aa902badaade010fb36f76feaf796f6199f3cf43b959dd3fe0a9200b08b",
       "foilEditorialLinks": []
     }
   },
@@ -80,7 +100,12 @@
     "approvedFull": "74a0dadff9b0b09bbf50e12dbf1857a1387571772d6ea8bc3c2afd1b07357d9a",
     "head": "ba20cc392aa69640c4b056841ae8345f6436b9d22342a807e4d43ef534d236b2",
     "originalCopy": "c76ffafa4e264038f744a3fb126af01cb71d327786251d52a3be311168703a4e",
-    "approvedOutsidePrimaryNavigation": "8961a847fdf8769a60657fa79801d14d23f586413a87220ed46111b70ae3887a"
+    "approvedOutsidePrimaryNavigation": "8961a847fdf8769a60657fa79801d14d23f586413a87220ed46111b70ae3887a",
+    "decemberCandidate": {
+      "head": "82afc7e825679ac7d38189a4dea26fa1690901a43979e1c1b6104e15e4626db6",
+      "outsidePrimaryNavigation": "c5cb1dfd529748e5533374e4045abfe8bdbaeead47869e6b5aba2495387af87f",
+      "foilEditorialLinks": []
+    }
   },
   "dockside-extortionist": {
     "approvedFull": "9c3d64d04f09fab008ee87a5fad0d49d6d71d736e973ebc35458260e9a917f6d",
@@ -108,6 +133,11 @@
     "growth44Candidate": {
       "head": "350186a86f3eac539516c2034f3d4a42a202f5c0364a3f341c64f8f66ae8d50f",
       "outsidePrimaryNavigation": "efa5a698f2caec320e0666a3f4fc6cc3265fc9b645bfb998b7ce14013cf23d54"
+    },
+    "decemberCandidate": {
+      "head": "87a5844a343dc90fc93222747e95a51b4f6d11c49f5dcd09a5f7982be3db2d8a",
+      "outsidePrimaryNavigation": "93ce91c1c56b1ab7a9d3d1149c39a2a16f433c3eccce79951f2fca0047ea687f",
+      "foilEditorialLinks": []
     }
   }
 }

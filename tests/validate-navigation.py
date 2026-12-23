@@ -14,6 +14,7 @@ LEDGER = json.loads((ROOT / "docs/research/growth-34-printings.json").read_text(
 RECORDS = {card["id"]: card for card in LEDGER}
 GROWTH_46 = json.loads((ROOT / "docs/research/growth-46-printings.json").read_text())["records"]
 RECORDS.update({card["id"]: card for card in GROWTH_46.values()})
+RECORDS.update({card["id"]: card for card in json.loads((ROOT / "docs/research/december-references.json").read_text())})
 LAB_EVIDENCE = json.loads((ROOT / "docs/research/collector-evidence-v1.json").read_text())["examples"]
 LAB_RECORDS = {
     card["id"]: {"name": card["name"], "oracle_id": card["oracleId"], "lang": card["language"],
@@ -153,15 +154,16 @@ assert stats["lab_exact_links"] > 0, stats
 assert seen_evidence == Counter(MARKETPLACE_EVIDENCE.keys()), seen_evidence
 homepage = (ROOT / "index.html").read_text()
 weekly = json.loads(re.search(r'id="card-week-archive-data"\s+type="application/json"\s*>(.*?)</script>', homepage, re.S)[1])
-assert weekly["currentWeek"] == 11
+assert weekly["currentWeek"] == 12
 assert [entry["week"] for entry in weekly["entries"]] == list(range(1, weekly["currentWeek"] + 1))
 for entry in weekly["entries"]:
     card = RECORDS[entry["printingId"]]
     assert (card["name"], card["set"], card["collector_number"]) == (entry["card"], entry["setCode"], entry["collectorNumber"])
     assert entry["finish"] in card["finishes"], entry
-assert weekly["entries"][-2]["printingId"] == "43c56e15-ba46-4a27-b9b0-55cde9f8c933"
+assert weekly["entries"][-3]["printingId"] == "43c56e15-ba46-4a27-b9b0-55cde9f8c933"
 assert weekly["entries"][-2]["status"] == "archived"
-assert weekly["entries"][-1]["printingId"] == GROWTH_46["msh/394"]["id"]
+assert weekly["entries"][-1]["printingId"] == "9bc860fe-af9e-44d8-82e6-da0a24466378"
+assert weekly["entries"][-2]["printingId"] == GROWTH_46["msh/394"]["id"]
 assert [entry["week"] for entry in weekly["entries"] if entry["status"] == "current"] == [weekly["currentWeek"]]
 print(f"PASS {stats['pages']} public pages, {stats['guides']} guide routes, {stats['exact_links']} exact HTML links, {len(RECORDS)} verified records and {weekly['currentWeek']} weekly identities")
 print(f"PASS Foil Laboratory adds {stats['lab_exact_links']} exact HTML links from {len(lab_ids)} exact identities, including {len(lab_ids - RECORDS.keys())} identities beyond the original ledger")

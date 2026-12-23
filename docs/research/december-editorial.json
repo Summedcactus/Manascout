@@ -1,0 +1,180 @@
+{
+  "arcane-signet": {
+    "before": {
+      "title": "Arcane Signet — Identify the First Printing & Reprints",
+      "description": "Use artwork, set codes and collector numbers to identify the original Arcane Signet, then compare borderless reprints and foil finishes.",
+      "opening": "Arcane Signet was first printed in the Throne of Eldraine Brawl decks, released on 4 October 2019. The original ELD #331 is a nonfoil-only common illustrated by Dan Murayama Scott, not a regular Draft Booster inclusion. Compare later artwork, borderless versions and foil finishes separately from that original printing."
+    },
+    "after": {
+      "title": "Arcane Signet — Identify the First Printing & Reprints",
+      "description": "Use artwork, set codes and collector numbers to identify the original Arcane Signet, then compare borderless reprints and foil finishes.",
+      "opening": "Arcane Signet was first printed in the Throne of Eldraine Brawl decks, released on 4 October 2019. The original ELD #331 is a nonfoil-only common illustrated by Dan Murayama Scott, not a regular Draft Booster inclusion. Compare later artwork, borderless versions and foil finishes separately from that original printing."
+    },
+    "intent": "What makes a Signet an original?",
+    "addition": "If you recognise Dan Murayama Scott’s ring, cover the illustration and read the bottom line. ELD 331 is the 2019 Brawl deck card and comes in nonfoil. CMR 297 repeats the illustration and can shine. A foil copy of this artwork therefore rules out the Brawl original. For a different collecting goal, Dan Frazier’s SLD 589 pairs an older frame style with a choice of surfaces. Compare the nonfoil first to decide whether the painting itself appeals, then see what the etched finish adds."
+  },
+  "black-lotus": {
+    "before": {
+      "title": "Black Lotus MTG — Alpha, Beta & Unlimited Identification | ManaScout",
+      "description": "Identify Black Lotus by its border, corner shape and card back. Compare the three 1993 editions, exact catalogue numbers and what a scan can verify.",
+      "opening": "Black Lotus first appeared in Limited Edition Alpha (LEA), 5 August 1993. The original record is LEA #232, at rare, illustrated by Christopher Rush. Original finish availability: nonfoil only. Compare Alpha with later editions and non-tournament reproductions; this guide identifies printings, not authenticity or market value."
+    },
+    "after": {
+      "title": "Black Lotus MTG — Alpha, Beta & Unlimited Identification | ManaScout",
+      "description": "Identify Black Lotus by its border, corner shape and card back. Compare the three 1993 editions, exact catalogue numbers and what a scan can verify.",
+      "opening": "Black Lotus first appeared in Limited Edition Alpha (LEA), 5 August 1993. The original record is LEA #232, at rare, illustrated by Christopher Rush. Original finish availability: nonfoil only. Compare Alpha with later editions and non-tournament reproductions; this guide identifies printings, not authenticity or market value."
+    },
+    "intent": "What is missing from the listing?",
+    "addition": "A sleeve can hide square corners and a front-only photograph conceals the gold-bordered backs of Collector’s Edition cards. Ask to see both sides outside the sleeve. Compare the black and white borders here as a first identification step. A scan cannot authenticate the stock or rule out a reback."
+  },
+  "deflecting-swat": {
+    "before": {
+      "title": "Deflecting Swat vs. Board Wipes — MTG Targeting Guide",
+      "description": "Check which targeted effects Deflecting Swat can redirect with board-wipe examples. Then distinguish the original printing from later artwork and finishes.",
+      "opening": "Deflecting Swat changes targets; it does not counter spells or abilities. It cannot redirect an untargeted board wipe. Its first printing is Commander 2020 (C20) #50, a nonfoil-only rare illustrated by Izzy, included in the Arcane Maelstrom deck associated with Kalamax, the Stormsire. The targeted-versus-untargeted distinction is explained below."
+    },
+    "after": {
+      "title": "Deflecting Swat vs. Board Wipes — MTG Targeting Guide",
+      "description": "Check which targeted effects Deflecting Swat can redirect with board-wipe examples. Then distinguish the original printing from later artwork and finishes.",
+      "opening": "Deflecting Swat changes targets; it does not counter spells or abilities. It cannot redirect an untargeted board wipe. Its first printing is Commander 2020 (C20) #50, a nonfoil-only rare illustrated by Izzy, included in the Arcane Maelstrom deck associated with Kalamax, the Stormsire. The targeted-versus-untargeted distinction is explained below."
+    },
+    "intent": "What happens when the targets change?",
+    "addition": "If a spell says “destroy target creature”, you can choose another legal creature. If it says “destroy all creatures”, there are no targets to move. Swat can still target that spell, but the wipe resolves normally. The etched Commander Masters version follows the same rule as the preconstructed deck card."
+  },
+  "demonic-tutor": {
+    "before": {
+      "title": "Demonic Tutor — Compare Early Printings & Alternate Art",
+      "description": "Tell early Demonic Tutor editions apart by set and collector number. Compare the original artwork with later borderless and etched versions.",
+      "opening": "Demonic Tutor debuted in Limited Edition Alpha in August 1993. The original uncommon is LEA #104, illustrated by Douglas Shuler, and is nonfoil only. Beta and several later early editions use catalogue number 105 instead; the set code is essential when identifying an original. Compare the Alpha original with later alternate art and etched records; the set code matters as much as the number."
+    },
+    "after": {
+      "title": "Demonic Tutor — Compare Early Printings & Alternate Art",
+      "description": "Tell early Demonic Tutor editions apart by set and collector number. Compare the original artwork with later borderless and etched versions.",
+      "opening": "Demonic Tutor debuted in Limited Edition Alpha in August 1993. The original uncommon is LEA #104, illustrated by Douglas Shuler, and is nonfoil only. Beta and several later early editions use catalogue number 105 instead; the set code is essential when identifying an original. Compare the Alpha original with later alternate art and etched records; the set code matters as much as the number."
+    },
+    "intent": "Why do two black borders give different answers?",
+    "addition": "Douglas Shuler’s demon spans Alpha, Beta and Unlimited. Start with the white border of Unlimited, then compare the deeper rounding of Alpha with Beta at the same scale. Early catalogue numbers are filing aids. A seller’s crop can hide all four corners, so ask for the entire front and back. Trimming and reproductions complicate identification. For the Mystical Archive version, follow the decorative frame to Anato Finnstark’s credit instead."
+  },
+  "edgar-markov": {
+    "before": {
+      "title": "Edgar Markov Printings – First Release & Movie Poster | ManaScout",
+      "description": "Find Edgar Markov’s Commander 2017 debut. Compare the Innistrad Remastered fang frame #328 and the serialised movie poster #491 by artwork and foil.",
+      "opening": "Edgar Markov first appeared in Commander 2017 (C17), 25 August 2017. The original is C17 #36, at mythic, illustrated by Volkan Baga. Available original finishes: Traditional foil only."
+    },
+    "after": {
+      "title": "Edgar Markov Printings – First Release & Movie Poster | ManaScout",
+      "description": "Find Edgar Markov’s Commander 2017 debut. Compare the Innistrad Remastered fang frame #328 and the serialised movie poster #491 by artwork and foil.",
+      "opening": "Edgar Markov first appeared in Commander 2017 (C17), 25 August 2017. The original is C17 #36, at mythic, illustrated by Volkan Baga. Available original finishes: Traditional foil only."
+    },
+    "intent": "Does the portrait identify the first Edgar?",
+    "addition": "Volkan Baǵa’s painting survives the jump from C17 #36 to INR #234. Read the expansion symbol and lower edge before dating a copy. The original is foil, so a nonfoil with that portrait is a useful elimination clue. Betty Jiang’s #328 puts fangs around the picture. Jack Hughes’s #491 turns the whole card into a poster. Ask to see the individual stamp on the Double Rainbow Foil. An obscured catalogue number in a stock scan cannot identify the seller’s copy. Compare Griselbrand’s unnumbered poster from the same set."
+  },
+  "force-of-will": {
+    "before": {
+      "title": "Force of Will MTG — Alliances, Judge Foil & Invocation | ManaScout",
+      "description": "Distinguish the 1996 Alliances Force of Will from the 2014 Judge foil and Amonkhet Invocation with scans, artists, collector numbers and exact finishes.",
+      "opening": "Force of Will debuted in Alliances in June 1996. ALL #28 is an uncommon illustrated by Terese Nielsen, available only in nonfoil. The number is a catalogue identifier: the original card predates printed modern collector-number lines. Compare the Alliances original with the later artwork and foil records below; choose the edition before choosing a reflective surface."
+    },
+    "after": {
+      "title": "Force of Will MTG — Alliances, Judge Foil & Invocation | ManaScout",
+      "description": "Distinguish the 1996 Alliances Force of Will from the 2014 Judge foil and Amonkhet Invocation with scans, artists, collector numbers and exact finishes.",
+      "opening": "Force of Will debuted in Alliances in June 1996. ALL #28 is an uncommon illustrated by Terese Nielsen, available only in nonfoil. The number is a catalogue identifier: the original card predates printed modern collector-number lines. Compare the Alliances original with the later artwork and foil records below; choose the edition before choosing a reflective surface."
+    },
+    "intent": "Which Force has the Alliances painting?",
+    "addition": "Terese Nielsen’s artwork returned in Eternal Masters. Look below the picture for the Alliances flag, then check the frame and bottom line. A modern collector line and a holographic oval point away from the 1996 card. The Judge foil changes the artist to Matt Stewart. The Amonkhet Invocation uses Jaime Jones’s painting inside a sculpted gold surround with highly stylised lettering. If the lettering is hard to read, start with the artist and frame before trying to match the title."
+  },
+  "griselbrand": {
+    "before": null,
+    "after": {
+      "title": "Griselbrand MTG Printings — Movie Poster #485 | ManaScout",
+      "description": "Compare Griselbrand’s Avacyn Restored debut with Innistrad Remastered movie poster #485. Identify foil finishes and check Commander legality after the unban.",
+      "opening": "Griselbrand’s movie poster is Innistrad Remastered #485 by James Bousema. Both nonfoil and Traditional Foil exist. The large lettering identifies the artwork, but only a change of light can show whether the surface reflects. There is no individual serial number on this edition."
+    },
+    "intent": "How much of the difference is the finish?",
+    "addition": "Keep the set, number and language fixed for the first two records. Switch to Avacyn Restored only after comparing the two poster references. A gap between the foil and the original mixes two separate collecting decisions."
+  },
+  "jeweled-lotus": {
+    "before": {
+      "title": "Jeweled Lotus MTG — Original, Textured & Etched Foils | ManaScout",
+      "description": "Identify Jeweled Lotus CMR #319 and compare extended art, etched and textured Commander Masters editions. Check printing, artist and finish separately.",
+      "opening": "Jeweled Lotus first appeared in Commander Legends (CMR), 20 November 2020. The original is CMR #319, at mythic, illustrated by Alayna Danner. Available original finishes: Nonfoil, traditional foil. Compare the original with the later etched and textured records below; those are different physical finishes, not interchangeable foil labels."
+    },
+    "after": {
+      "title": "Jeweled Lotus MTG — Original, Textured & Etched Foils | ManaScout",
+      "description": "Identify Jeweled Lotus CMR #319 and compare extended art, etched and textured Commander Masters editions. Check printing, artist and finish separately.",
+      "opening": "Jeweled Lotus first appeared in Commander Legends (CMR), 20 November 2020. The original is CMR #319, at mythic, illustrated by Alayna Danner. Available original finishes: Nonfoil, traditional foil. Compare the original with the later etched and textured records below; those are different physical finishes, not interchangeable foil labels."
+    },
+    "intent": "Which Lotus shares the textured artwork?",
+    "addition": "Olena Richards’s borderless #702 can be shiny even when it has no texture. Check for CMM #1066 and ask for raking light across the flower. For etched, look for #611 and Alayna Danner’s illustration. A seller describing every premium copy as etched would put these in the wrong groups. The Commander ban covers all three. Buying another treatment cannot make the card legal in that format."
+  },
+  "sheoldred-the-apocalypse": {
+    "before": {
+      "title": "Sheoldred, the Apocalypse MTG — Printings, Foils & Art | ManaScout",
+      "description": "Compare Sheoldred’s original DMU #107, showcase and textured foils, concept art and SDS #11 Stardates reprint. Identify exact artists, numbers and finishes.",
+      "opening": "Sheoldred, the Apocalypse was first printed in Dominaria United on 9 September 2022. The original DMU #107 is a mythic rare illustrated by Chris Rahn, available in nonfoil and traditional foil. Compare DMU showcase and textured records separately from the later SDS #11 Stardates reprint."
+    },
+    "after": {
+      "title": "Sheoldred, the Apocalypse MTG — Printings, Foils & Art | ManaScout",
+      "description": "Compare Sheoldred’s original DMU #107, showcase and textured foils, concept art and SDS #11 Stardates reprint. Identify exact artists, numbers and finishes.",
+      "opening": "Sheoldred, the Apocalypse was first printed in Dominaria United on 9 September 2022. The original DMU #107 is a mythic rare illustrated by Chris Rahn, available in nonfoil and traditional foil. Compare DMU showcase and textured records separately from the later SDS #11 Stardates reprint."
+    },
+    "intent": "Two stained-glass cards, one artist",
+    "addition": "Chris Rahn’s DMU #107 is the starting point. Joe Esposito’s stained glass narrows the choice to #290 or #331. Even a foil reflection leaves both in play. Ask for the bottom line and a close view at a shallow angle to check #331’s texture. Nicky Barkla’s SDS #11 takes a different route. Check the underlying card name before excluding a crossover copy on the strength of its title."
+  },
+  "smaug-the-magnificent": {
+    "before": {
+      "title": "Smaug the Magnificent MTG – Gleaming Gold #249",
+      "description": "Identify the Gleaming Gold #249 headliner and compare the original, Dragon hoard and Surge Foil art. See what Wizards’ estimate of about 500 covers.",
+      "opening": "Smaug the Magnificent was first printed in The Hobbit on 14 August 2026. The original HOB #110 is a mythic rare illustrated by Francisco Miyara, available in nonfoil and traditional foil. The approximately 500-copy gleaming gold #249 is a separate headliner treatment, not the total number of Smaug cards."
+    },
+    "after": {
+      "title": "Smaug the Magnificent MTG – Gleaming Gold #249",
+      "description": "Identify the Gleaming Gold #249 headliner and compare the original, Dragon hoard and Surge Foil art. See what Wizards’ estimate of about 500 covers.",
+      "opening": "Smaug the Magnificent was first printed in The Hobbit on 14 August 2026. The original HOB #110 is a mythic rare illustrated by Francisco Miyara, available in nonfoil and traditional foil. The approximately 500-copy gleaming gold #249 is a separate headliner treatment, not the total number of Smaug cards."
+    },
+    "intent": "Which photograph should you ask for?",
+    "addition": "A straight-on shot separates Francisco Miyara’s #110 from John Tedrick’s Dragon hoard. It leaves an important ambiguity. Tedrick’s hoard appears on both #229 and #265. Ask for the lower edge and a short tilt under one light. On #265 look for the moving streaks of Surge Foil. A shiny #229 can simply be Traditional Foil. Ted Nasmith’s poster #249 has a different composition and a gold surface. Scarcity describes the print run. Glare alone tells you nothing about that run. Move the light across the two Smaug examples to see the illustrative difference."
+  },
+  "sol-ring": {
+    "before": {
+      "title": "Sol Ring First Printing Guide — Identify Your Edition",
+      "description": "Find the Alpha first printing, compare Deadpool and Dogmeat’s Secret Lair artwork, and tell Traditional Foil from Surge on the Doctor Who Sol Ring.",
+      "opening": "Sol Ring was first printed in Limited Edition Alpha in August 1993. The original uncommon features Mark Tedin's artwork and is catalogued as LEA #269. It is nonfoil; that catalogue number is a database identifier, not a number printed on the Alpha card. Compare later artwork and foil versions in the explorer."
+    },
+    "after": {
+      "title": "Sol Ring First Printing Guide — Identify Your Edition",
+      "description": "Find the Alpha first printing, compare Deadpool and Dogmeat’s Secret Lair artwork, and tell Traditional Foil from Surge on the Doctor Who Sol Ring.",
+      "opening": "Sol Ring was first printed in Limited Edition Alpha in August 1993. The original uncommon features Mark Tedin's artwork and is catalogued as LEA #269. It is nonfoil; that catalogue number is a database identifier, not a number printed on the Alpha card. Compare later artwork and foil versions in the explorer."
+    },
+    "intent": "Can you find 269 on an Alpha Sol Ring?",
+    "addition": "No. The catalogue assigns 269 to the Alpha record. Compare Mark Tedin’s black-bordered cards at the top corners, where the Alpha cut removes more of the border. A squared crop hides the clue. Ask for the uncropped card before choosing a record."
+  },
+  "the-one-ring": {
+    "before": {
+      "title": "The One Ring MTG — Identify Printings & Foils",
+      "description": "See why Justine Jones’s serialised poster stands out. Compare exact One Ring printings, foils and the unique Black Speech 001/001 edition.",
+      "opening": "The One Ring debuted in The Lord of the Rings: Tales of Middle-earth, released on 23 June 2023. The original standard printing is LTR #246, a mythic rare illustrated by Veli Nyström, available in nonfoil and traditional foil. Compare the original with scene, scroll and special-finish records below; the unique 001/001 headliner is not every foil One Ring."
+    },
+    "after": {
+      "title": "The One Ring MTG — Identify Printings & Foils",
+      "description": "See why Justine Jones’s serialised poster stands out. Compare exact One Ring printings, foils and the unique Black Speech 001/001 edition.",
+      "opening": "The One Ring debuted in The Lord of the Rings: Tales of Middle-earth, released on 23 June 2023. The original standard printing is LTR #246, a mythic rare illustrated by Veli Nyström, available in nonfoil and traditional foil. Compare the original with scene, scroll and special-finish records below; the unique 001/001 headliner is not every foil One Ring."
+    },
+    "intent": "Does the number identify a single Ring?",
+    "addition": "Keep three fields separate when recording a copy. The 748z catalogue suffix identifies a poster series. The numerator on its stamp identifies one copy within the series. The unique 001/001 card instead carries Black Speech in Tengwar. Neither a language code nor the poster’s collector number records an individual serial."
+  },
+  "ulamog-the-defiler": {
+    "before": {
+      "title": "Ulamog, the Defiler – Which Printing Should You Choose?",
+      "description": "Compare borderless MH3 #383 with serialised #383z, see why the ordinary art is my favourite, and learn how annihilator and Commander legality work.",
+      "opening": "I’d choose the ordinary Vincent Proce borderless Ulamog, MH3 #383. Compare it with the serialised #383z, then see what happens when this Eldrazi actually attacks."
+    },
+    "after": {
+      "title": "Ulamog, the Defiler – Which Printing Should You Choose?",
+      "description": "Compare borderless MH3 #383 with serialised #383z, see why the ordinary art is my favourite, and learn how annihilator and Commander legality work.",
+      "opening": "I’d choose the ordinary Vincent Proce borderless Ulamog, MH3 #383. Compare it with the serialised #383z, then see what happens when this Eldrazi actually attacks."
+    },
+    "intent": "Updated Commander context",
+    "addition": "Replaced obsolete ban statement with dated history and current Game Changer context."
+  }
+}

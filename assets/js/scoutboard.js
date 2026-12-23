@@ -961,6 +961,11 @@
       games: ["paper"], finishes: ["foil"], finishCount: 1,
       promo_types: ["poster", "headliner", "gleaminggold", "universesbeyond"], foilSurface: "gleaminggold"
     },
+    "inr/485": {
+      identity: {"id": "9bc860fe-af9e-44d8-82e6-da0a24466378", "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f", "illustration_id": "5df2f559-c605-4fde-a99d-e59eafd45ba6", "border_color": "borderless", "layout": "normal", "set_name": "Innistrad Remastered", "name": "Griselbrand", "artist": "James Bousema", "lang": "en", "rarity": "mythic"},
+      games: ["paper"], finishes: ["foil", "nonfoil"], finishCount: 2,
+      promo_types: ["poster"], excludedPromos: ["serialized"], foilSurface: "foil"
+    },
     "msh/394": {
       identity: {
         id: "06255e9e-5395-41ed-ad89-1e7b2b5478d3", oracle_id: "9e4fa592-71f8-4c71-8c91-78e6326cd736",
@@ -1520,6 +1525,7 @@
       if (artStatus) artStatus.textContent = failed ? "Artwork is unavailable. You can still open the exact printing below."
         : retryingArtwork ? "Retrying artwork…" : state === "loading" ? "Loading artwork…" : "";
       if (retryArtwork) {
+        retryArtwork.textContent = failed || retryingArtwork ? "Retry artwork" : "";
         retryArtwork.disabled = retryingArtwork;
         retryArtwork.hidden = !failed && !retryingArtwork;
         if (ready || failed) {

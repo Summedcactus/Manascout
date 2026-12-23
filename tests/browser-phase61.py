@@ -12,7 +12,7 @@ async def main():
  # This record is the same checked catalogue snapshot used by Phase 6 tests.
  cotw=json.loads((ROOT/'tests/fixtures/cosmic-spider-man.json').read_text())
  historical_section=(ROOT/'tests/fixtures/weekly-cosmic.fixture').read_text().strip()
- current=json.loads((ROOT/'docs/research/growth-46-printings.json').read_text())['records']['msh/394']
+current=json.loads((ROOT/'docs/research/griselbrand.json').read_text())
  site=args.site.resolve()
  old=json.loads(subprocess.check_output(['node','-e',"const{raw}=require('./tests/helpers/cards.cjs');console.log(JSON.stringify(raw(777,{name:'Synthetic existing card'})));"],cwd=ROOT,text=True))
  seed=json.loads(subprocess.check_output(['node','-e',"const{MemoryStorage}=require('./tests/helpers/memory-storage.cjs'),{card}=require('./tests/helpers/cards.cjs'),m=require('./assets/js/deck-model.js'),p=require('./assets/js/deck-store.js');const storage=new MemoryStorage();const deck=m.add(m.createDeck({name:'Private existing draft',format:'modern'}),card(777,{name:'Synthetic existing card'}),{quantity:3,finish:'nonfoil'});p.createStore({storage}).save(deck);console.log(JSON.stringify({id:deck.id,values:Object.fromEntries(storage.values)}));"],cwd=ROOT,text=True))
