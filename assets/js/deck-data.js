@@ -69,6 +69,7 @@
       colors: Array.isArray(card.colors) ? card.colors.filter(c => /^[WUBRG]$/.test(c)) : [],
       colorIdentity: Array.isArray(card.color_identity) && card.color_identity.every(c => /^[WUBRG]$/.test(c)) ? [...new Set(card.color_identity)] : null,
       keywords: Array.isArray(card.keywords) ? card.keywords.filter(k => typeof k === "string") : [],
+      gameChanger: card.game_changer === true,
       legalities: Object.fromEntries(formats.legalityKeys.map(key => [key, statuses.has(card.legalities?.[key]) ? card.legalities[key] : "unknown"])),
       hasPrintedPT: typeof front.power === "string" && typeof front.toughness === "string",
       isRebalanced: /^A-/.test(card.name),

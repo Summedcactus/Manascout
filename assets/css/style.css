@@ -4633,3 +4633,8 @@ span:last-child {
 
 .ms-finish-lab-link { display: inline-flex; align-items: center; min-height: 44px; color: #f0bdcc; text-underline-offset: .22em; }
 .ms-finish-lab-link:focus-visible { outline: 2px solid #f4c58e; outline-offset: 3px; }
+
+.ms-price-refresh { display:flex; flex-wrap:wrap; align-items:center; gap:.55rem; margin:.75rem 0; }
+.ms-price-refresh small { flex:1 1 14rem; line-height:1.5; color:inherit; overflow-wrap:anywhere; }
+.ms-price-refresh button { font:inherit; color:inherit; cursor:pointer; border:1px solid currentColor; border-radius:.6rem; padding:.6rem .9rem; min-height:44px; background:transparent; }
+.ms-price-refresh button:disabled { opacity:.65; cursor:wait; }

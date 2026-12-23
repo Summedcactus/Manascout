@@ -394,6 +394,19 @@
   function renderDeck() {
     const position=captureBrowser();
     panels.deck.dataset.deckId=deck.id;
+    const valuation = $("deck-valuation");
+    if (valuation && generator?.estimate && presentation?.watchPrices) {
+      const snapshot = deck;
+      const paint = () => {
+        if (snapshot !== deck) return;
+        const { total, unknown } = generator.estimate(deck, presentation.exchange.current());
+        valuation.textContent = deck.entries.length ? (unknown ? "Partial subtotal · " : "Deck total · ") +
+          presentation.formatPrice(total) + (unknown ? " · " + unknown + " unpriced copies" : "") : "";
+      };
+      presentation.watchPrices(valuation, deck.entries.map(e => deck.cards[e.printingId]).filter(Boolean), paint, () => refreshing);
+      paint();
+      if (deck.entries.length) presentation.exchange.load().then(paint);
+    }
     if (document.activeElement !== $("deck-name")) $("deck-name").value = deck.name;
     $("deck-format").value = deck.format;
     const profile = formats.get(deck.format);
@@ -664,6 +677,7 @@
       else if (eligible === null) { note += pending ? " Checking commander eligibility." : ` ${profile.leaderLabel} eligibility has not been verified.`; button.disabled = true; }
       else note += ` ${profile.leaderLabel} eligibility checked; pairing and deck rules still apply.`;
     }
+    if (fresh && deck.format === "commander" && current.gameChanger) note += " Game Changer. Check the table’s bracket.";
     $("preview-legality").textContent = note;
     const verification=profile.eligibility === "commander" ? client.commanderState?.(current) : null;
     if(verification?.state === "verified-legal" && verification.refreshError)$("preview-legality").textContent += " Previously verified; currently unable to refresh. Verification keeps its normal expiry. Use Recheck current card data to retry.";

@@ -4,12 +4,12 @@
 
   <url>
     <loc>https://manascout.co.uk/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
     <loc>https://manascout.co.uk/card/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -19,7 +19,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/arcane-signet/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -29,7 +29,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/black-lotus/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -44,7 +44,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/deflecting-swat/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -54,7 +54,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/demonic-tutor/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -74,7 +74,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/force-of-will/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -144,7 +144,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/sol-ring/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -159,7 +159,7 @@
 
   <url>
     <loc>https://manascout.co.uk/card/the-one-ring/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
 
   <url>
@@ -204,7 +204,7 @@
 
   <url>
     <loc>https://manascout.co.uk/deck/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://manascout.co.uk/card/captain-jean-luc-picard/</loc>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://manascout.co.uk/card/jeweled-lotus/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://manascout.co.uk/card/lotus-petal/</loc>
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://manascout.co.uk/card/edgar-markov/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://manascout.co.uk/card/skullclamp/</loc>
@@ -297,9 +297,9 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url><loc>https://manascout.co.uk/card/captain-james-t-kirk/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://manascout.co.uk/card/smaug-the-magnificent/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://manascout.co.uk/card/smaug-the-magnificent/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://manascout.co.uk/card/bloodline-recollector/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://manascout.co.uk/card/sheoldred-the-apocalypse/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://manascout.co.uk/card/sheoldred-the-apocalypse/</loc><lastmod>2026-12-23</lastmod></url>
   <url>
     <loc>https://manascout.co.uk/card/deep-space-9/</loc>
     <lastmod>2026-11-25</lastmod>
@@ -354,7 +354,7 @@
   </url>
   <url>
     <loc>https://manascout.co.uk/card/ulamog-the-defiler/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://manascout.co.uk/card/zilortha-strength-incarnate/</loc>
@@ -417,10 +417,14 @@
   <!-- END FOIL EDITORIAL -->
   <url>
     <loc>https://manascout.co.uk/printing-identifier/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://manascout.co.uk/card/doctor-doom/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://manascout.co.uk/card/griselbrand/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

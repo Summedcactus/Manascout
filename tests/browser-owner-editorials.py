@@ -1,4 +1,4 @@
-"""Exercise the four authored guides and exact Doctor Doom feature in staged Chromium."""
+"""Exercise the four authored guides and exact Griselbrand feature in staged Chromium."""
 import argparse
 from datetime import datetime, timezone
 from io import BytesIO
@@ -14,7 +14,7 @@ from playwright.sync_api import expect, sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 PRODUCT = runpy.run_path(str(ROOT / "tests/browser-phase10.py"))
 RECORDS = json.loads((ROOT / "docs/research/growth-46-printings.json").read_text())["records"]
-DOOM = RECORDS["msh/394"]
+POSTER = PRODUCT["WEEKLY"]
 SMAUG = PRODUCT["SMAUG_RECORDS"][0]
 WIDTHS = (320, 390, 768, 1024, 1280, 1366, 1440, 1920)
 ARTICLES = {
@@ -136,11 +136,11 @@ def weekly(browser, args, width):
         page.on("pageerror", lambda error: errors.append(str(error)))
         visit(page, args, "/")
         week = page.locator("#card-of-the-week")
-        expect(week).to_have_attribute("data-weekly-id", DOOM["id"])
+        expect(week).to_have_attribute("data-weekly-id", POSTER["id"])
         expect(week).to_have_attribute(ATTR, "true")
         art = week.locator("#card-week-image")
-        verified_image(art, DOOM["id"])
-        expect(week).to_have_attribute("data-weekly-printing-id", DOOM["id"])
+        verified_image(art, POSTER["id"])
+        expect(week).to_have_attribute("data-weekly-printing-id", POSTER["id"])
         expect(week).to_have_attribute("data-weekly-art-state", "ready")
         expect(week).to_have_attribute(ATTR, "false")
         stage = week.locator(".weekly-card-stage")
@@ -152,7 +152,7 @@ def weekly(browser, args, width):
         PRODUCT["no_overflow"](page, width)
         if width in (390, 1440):
             centre(art)
-            capture(page, args, "doom-weekly-mobile" if width == 390 else "doom-weekly-desktop")
+            capture(page, args, "griselbrand-weekly-mobile" if width == 390 else "griselbrand-weekly-desktop")
             bounds = stage.bounding_box()
             x, y = bounds["x"]+bounds["width"]*.69, bounds["y"]+bounds["height"]*.41
             if width == 390:
@@ -176,8 +176,8 @@ def weekly(browser, args, width):
             after = Image.open(BytesIO(page.screenshot(clip=clip))).convert("RGB")
             changed = sum(max(pixel)>9 for pixel in ImageChops.difference(before,after).getdata()) / (before.width*before.height)
             assert changed > .025, f"Traditional Foil changed only {changed:.2%} within the fixed artwork"
-            before.save(args.frames/"doom-foil-frame-1.png")
-            after.save(args.frames/"doom-foil-frame-2.png")
+            before.save(args.frames/"griselbrand-foil-frame-1.png")
+            after.save(args.frames/"griselbrand-foil-frame-2.png")
             scene = week.locator(".weekly-scene")
             pose = lambda: scene.evaluate("el => getComputedStyle(el,'::before').transform")
             first = pose()
@@ -193,7 +193,7 @@ def weekly(browser, args, width):
             assert scene.evaluate("el => getComputedStyle(el,'::before').animationPlayState") == "paused"
             page.evaluate("""() => { delete document.hidden; document.dispatchEvent(new Event('visibilitychange')); }""")
             expect(ref).to_have_css("animation-play-state", "running")
-            print(f"PASS fixed-card Traditional Foil changed {changed:.1%} of sampled artwork pixels, independent green scene and hidden-tab pause", flush=True)
+            print(f"PASS fixed-card Traditional Foil changed {changed:.1%} of sampled artwork pixels, independent crimson scene and hidden-tab pause", flush=True)
         page.emulate_media(reduced_motion="reduce")
         expect(ref).to_have_css("animation-name", "none")
         expect(ref).to_have_css("visibility", "visible")
@@ -205,9 +205,9 @@ def weekly(browser, args, width):
             page.reload(wait_until="domcontentloaded")
             expect(page.locator(".ms-edge-atmosphere")).to_be_attached()
             assert page.locator(".ms-edge-atmosphere").get_attribute("data-winter") is None
-            expect(week).to_have_class(re.compile(r"\bweekly-theme-doom\b"))
+            expect(week).to_have_class(re.compile(r"\bweekly-theme-griselbrand\b"))
         assert not errors and not calls, (errors, calls)
-    print(f"PASS {width}px Doom identity, shared foil, normal and reduced motion, no horizontal overflow and providers off", flush=True)
+    print(f"PASS {width}px Griselbrand identity, shared foil, normal and reduced motion, no horizontal overflow and providers off", flush=True)
 
 
 def handoffs_and_failures(browser, args):
@@ -215,17 +215,17 @@ def handoffs_and_failures(browser, args):
         page = ctx.new_page()
         visit(page, args, "/")
         week = page.locator("#card-of-the-week")
-        link = week.get_by_role("link", name="Read the Doctor Doom printing guide")
+        link = week.get_by_role("link", name="Read the Griselbrand printing guide")
         link.click()
-        assert_exact(page, DOOM, "foil", "/card/doctor-doom/")
+        assert_exact(page, POSTER, "foil", "/card/griselbrand/")
         expect(page.locator("#card-details [data-surface=foil]")).to_be_visible()
-        page.get_by_role("link", name="check MSH #394 in the Printing Identifier").click()
-        expect(page.locator("#identifier-results")).to_contain_text("MSH #394")
+        page.get_by_role("link", name="check INR #485 in the Printing Identifier").click()
+        expect(page.locator("#identifier-results")).to_contain_text("INR #485")
         page.go_back()
-        assert_exact(page, DOOM, "foil", "/card/doctor-doom/")
-        page.get_by_role("link", name="Preview Doctor Doom as commander in Deck Studio").click()
-        assert_exact(page, DOOM, "foil", "/deck/")
-        expect(page.locator("#card-preview[open] #preview-id")).to_have_text(DOOM["id"])
+        assert_exact(page, POSTER, "foil", "/card/griselbrand/")
+        page.get_by_role("link", name="Preview Griselbrand as commander in Deck Studio").click()
+        assert_exact(page, POSTER, "foil", "/deck/")
+        expect(page.locator("#card-preview[open] #preview-id")).to_have_text(POSTER["id"])
         visit(page, args, "/")
         archive = page.get_by_role("link", name="Week 010 · Smaug the Magnificent")
         archive.click()
@@ -243,11 +243,11 @@ def handoffs_and_failures(browser, args):
         page = ctx.new_page()
         visit(page, args, "/")
         week = page.locator("#card-of-the-week")
-        verified_image(week.locator("#card-week-image"), DOOM["id"])
+        verified_image(week.locator("#card-week-image"), POSTER["id"])
         expect(week).to_have_attribute("data-weekly-art-state", "ready")
-        expect(week).not_to_have_attribute("data-weekly-printing-id", DOOM["id"])
-        assert DOOM["id"] in week.get_by_role("link", name="Read the Doctor Doom printing guide").get_attribute("href")
-        ctx.route(re.compile("https://cards.scryfall.io/.+" + DOOM["id"]), lambda route: route.fallback()
+        expect(week).not_to_have_attribute("data-weekly-printing-id", POSTER["id"])
+        assert POSTER["id"] in week.get_by_role("link", name="Read the Griselbrand printing guide").get_attribute("href")
+        ctx.route(re.compile("https://cards.scryfall.io/.+" + POSTER["id"]), lambda route: route.fallback()
                   if "retry" in parse_qs(urlsplit(route.request.url).query) else route.abort())
         visit(page, args, "/")
         week.locator("#card-week-image").scroll_into_view_if_needed()
@@ -256,8 +256,8 @@ def handoffs_and_failures(browser, args):
         expect(retry).to_be_visible()
         retry.press("Enter")
         expect(week).to_have_attribute("data-weekly-art-state", "ready")
-        expect(week.get_by_role("link", name="Read the Doctor Doom printing guide")).to_be_focused()
-    print("PASS exact Doom guide, Identifier and Deck Studio, archived Week 010, API outage and artwork retry", flush=True)
+        expect(week.get_by_role("link", name="Read the Griselbrand printing guide")).to_be_focused()
+    print("PASS exact Griselbrand guide, Identifier and Deck Studio, archived Week 010, API outage and artwork retry", flush=True)
 
 
 def main():

@@ -1,0 +1,88 @@
+{
+  "id": "9bc860fe-af9e-44d8-82e6-da0a24466378",
+  "name": "Griselbrand",
+  "set": "inr",
+  "collector_number": "485",
+  "artist": "James Bousema",
+  "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974",
+    "normal": "https://cards.scryfall.io/normal/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974",
+    "large": "https://cards.scryfall.io/large/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974",
+    "png": "https://cards.scryfall.io/png/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.png?1783907974",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974",
+    "thumb": "https://cards.scryfall.io/thumb/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.webp?1783907974",
+    "grid": "https://cards.scryfall.io/grid/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.webp?1783907974",
+    "display": "https://cards.scryfall.io/display/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.webp?1783907974",
+    "art": "https://cards.scryfall.io/art/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.webp?1783907974",
+    "crop": "https://cards.scryfall.io/crop/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.webp?1783907974",
+    "jpeg": "https://cards.scryfall.io/normal/front/9/b/9bc860fe-af9e-44d8-82e6-da0a24466378.jpg?1783907974"
+  },
+  "finishes": [
+    "nonfoil",
+    "foil"
+  ],
+  "promo_types": [
+    "poster",
+    "boosterfun"
+  ],
+  "illustration_id": "5df2f559-c605-4fde-a99d-e59eafd45ba6",
+  "oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+  "games": [
+    "paper",
+    "mtgo"
+  ],
+  "rarity": "mythic",
+  "lang": "en",
+  "border_color": "borderless",
+  "layout": "normal",
+  "set_name": "Innistrad Remastered",
+  "object": "card",
+  "type_line": "Legendary Creature \u2014 Demon",
+  "mana_cost": "{4}{B}{B}{B}{B}",
+  "cmc": 8.0,
+  "oracle_text": "Flying, lifelink\nPay 7 life: Draw seven cards.",
+  "color_identity": [
+    "B"
+  ],
+  "colors": [
+    "B"
+  ],
+  "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "banned",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "not_legal"
+  },
+  "game_changer": true,
+  "keywords": [
+    "Flying",
+    "Lifelink"
+  ],
+  "scryfall_uri": "https://scryfall.com/card/inr/485/griselbrand?utm_source=api",
+  "frame": "2015",
+  "released_at": "2025-01-24",
+  "oversized": false,
+  "power": "7",
+  "toughness": "7",
+  "security_stamp": "oval"
+}

@@ -31,26 +31,26 @@ const sitemapDates=text=>new Map([...text.matchAll(/<loc>([^<]+)<\/loc>\s*<lastm
 const currentDates=sitemapDates(current);
 for(const [url,date] of sitemapDates(expected)) {
   if(url==='https://manascout.co.uk/card/')assert.ok(currentDates.get(url)>=date,url);
-  else assert.equal(currentDates.get(url),currentGuideReview(url === "https://manascout.co.uk/" ? "home" : url.match(/\/card\/([^/]+)\//)?.[1],date),url);
+  else assert.equal(currentDates.get(url),require("../docs/research/december-sitemap.json")[url]?.lastmod || currentGuideReview(url === "https://manascout.co.uk/" ? "home" : url.match(/\/card\/([^/]+)\//)?.[1],date),url);
 }
 for(const [slug,g]of Object.entries(b.guides)){const s=fs.readFileSync(`card/${slug}/index.html`,'utf8');const decode=value=>value.replaceAll("&amp;","&").replaceAll("&#x27;","'");const expected=currentSnippet(slug,{title:decode(g.title),description:decode(g.description)});assert.equal(decode(s.match(/<title>([^]*?)<\/title>/)[1]),expected.title);assert.equal(decode(s.match(/name="description" content="([^"]+)"/)[1]),expected.description);const expectedOpening = g.opening.replace(
   "Captain Jean-Luc Picard’s first release is Star Trek (TRK), scheduled for global tabletop release on 13 November 2026.",
   "Captain Jean-Luc Picard debuted in Star Trek (TRK) on 13 November 2026."
 );assert.equal(s.match(/class="hero-copy">([^]*?)<\/p>/)[1],expected.openingHtml || expectedOpening);}for(const [p,hash]of Object.entries(b.preserved))assertPreserved(p,hash);});
 test('current COTW has exact copy, primary/secondary hierarchy and bounded handoff', () => {
-  const card = require('../docs/research/growth-46-printings.json').records['msh/394'];
+  const card = require('../docs/research/griselbrand.json');
   const html = fs.readFileSync('index.html', 'utf8');
   const feature = html.match(/<article class="weekly-card-feature[^]*?<\/article>/)[0];
-  assert.match(html, /Doctor Doom in Classic Comic/);
-  assert.match(feature, /weekly-physical weekly-theme-doom/);
-  const build = feature.match(/<a class="weekly-build"[^>]+href="([^"]+)"[^>]*>Build a deck with Doctor Doom<\/a>/)[1];
+  assert.match(html, /Griselbrand’s movie poster/);
+  assert.match(feature, /weekly-physical weekly-theme-griselbrand/);
+  const build = feature.match(/<a class="weekly-build"[^>]+href="([^"]+)"[^>]*>Build a deck with Griselbrand<\/a>/)[1];
   const url = new URL(build.replaceAll('&amp;', '&'), 'https://manascout.co.uk');
   assert.equal(url.pathname, '/deck/');
   for (const [key, value] of Object.entries({
     printing: card.id, card: card.name, set: card.set, number: card.collector_number,
     finish: 'foil', source: 'cotw', intent: 'commander'
   })) assert.equal(url.searchParams.get(key), value);
-  assert.ok(feature.indexOf('Read the Doctor Doom printing guide') < feature.indexOf('Build a deck with Doctor Doom'));
+  assert.ok(feature.indexOf('Read the Griselbrand printing guide') < feature.indexOf('Build a deck with Griselbrand'));
   assert.equal((feature.match(/data-cotw-action=/g) || []).length, 2);
 });
 test('legacy workflow provider names stay exact, complete and validated',()=>{const expected={printing_table_select:'Printing Table Select',finish_switch:'Finish Switch',printing_difference_expand:'Printing Difference Expand',search_success:'Search Success',exact_printing_select:'Exact Printing Select',guide_compare_start:'Compare Started',comparison_save:'Comparison Save',comparison_share:'Comparison Share',deck_import_complete:'Deck Import Complete',deck_export:'Deck Export',cotw_inspect:'COTW Inspect',cotw_deck_start:'COTW Deck Start',deck_studio_open:'Deck Studio Open',guide_deck_start:'Guide Deck Start',deck_generation_start:'Deck Generation Start',deck_generation_complete:'Deck Generation Complete',merchant_exit:'Merchant Exit',support_exit:'Support Exit'};assert.deepEqual(api.MAPPING,expected);assert.deepEqual(Object.keys(api.schemas).sort(),Object.keys(expected).sort());const props={search_success:{surface:'guide',exact_printing:true},guide_compare_start:{guide:'sol-ring',selection_count:1},comparison_save:{selection_count:2,storage:'memory'},comparison_share:{selection_count:2,method:'clipboard'},deck_import_complete:{import_format:'csv',deck_format:'modern'},deck_export:{export_format:'txt',deck_format:'commander',method:'manual'}};const e=env(),t=createTracker({adapter:createPlausibleAdapter(enabled,e)});for(const[event,p]of Object.entries(props))assert.equal(t.track(event,p),true);assert.deepEqual(e.requests.map(r=>r.body.name),Object.keys(props).map(k=>expected[k]));});

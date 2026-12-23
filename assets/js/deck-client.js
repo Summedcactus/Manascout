@@ -67,12 +67,15 @@
         try {
           lastStart = now();
           const work=(async()=>{
-            const response=await fetchImpl(url,{method,headers:{Accept:"application/json",...(body?{"Content-Type":"application/json"}:{})},...(body?{body:JSON.stringify(body)}:{}),...(cache?{cache}:{}),signal:controller.signal});
+            const started = Date.now();
+            const response=await fetchImpl(url,{method,headers:{Accept:"application/json",...(body?{"Content-Type":"application/json"}:{})},...(body?{body:JSON.stringify(body)}:{}),cache: cache || "no-store",signal:controller.signal});
             if(!response.ok){
               const error=new data.SelectionError(response.status===404?"No matching card was found.":response.status===429?"Scryfall is busy. Wait a moment before trying again.":"Scryfall could not complete this request. Try again later.",response.status!==404);
               error.status=response.status;throw error;
             }
-            return response.json();
+            const result = await response.json();
+            if (!controller.signal.aborted) root.ManaScoutPrinting?.observePrices?.(result, started);
+            return result;
           })();
           return await Promise.race([work,boundary]);
         } catch (error) {

@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 CARDS = json.loads((ROOT / "tests/fixtures/phase10-printings.json").read_text())
-WEEKLY = json.loads((ROOT / "docs/research/growth-46-printings.json").read_text())["records"]["msh/394"]
+WEEKLY = json.loads((ROOT / "docs/research/griselbrand.json").read_text())
 SMAUG = json.loads((ROOT / "tests/fixtures/smaug-gleaming-gold.json").read_text())
 SMAUG_RECORDS = [SMAUG, *(card for card in json.loads((ROOT / "docs/phase6-search-growth.json").read_text())[
     "new_guides"]["smaug-the-magnificent"]["records"] if card["id"] != SMAUG["id"])]

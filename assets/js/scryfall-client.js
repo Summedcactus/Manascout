@@ -95,7 +95,7 @@
       return slot.then(() => request);
     }
 
-    async function fetchJson(url, signal, deadline, random) {
+    async function fetchJson(url, signal, deadline, random, ids) {
       checkAbort(signal);
       const controller = new AbortController();
       let interrupt;
@@ -113,7 +113,9 @@
           try {
             response = await fetchImpl(url, {
               signal: controller.signal, redirect: "error", headers: { Accept: "application/json" },
-              ...(random ? { cache: "no-store" } : {})
+              cache: "no-store",
+              ...(ids ? { method: "POST", body: JSON.stringify({ identifiers: ids.map(id => ({ id })) }),
+                headers: { Accept: "application/json", "Content-Type": "application/json" } } : {})
             });
           } catch {
             checkAbort(controller.signal);
@@ -190,8 +192,10 @@
       if (!job) {
         const controller = new AbortController();
         job = { key, controller, users: 0 };
+        const started = Date.now();
         job.promise = schedule(controller.signal, () => fetchJson(url.href, controller.signal, deadline, random))
           .then(data => {
+            if (!controller.signal.aborted) root.ManaScoutPrinting?.observePrices?.(data, started);
             if (save && !controller.signal.aborted) {
               cache.set(url.href, { data, expires: now() + cacheTtl });
               while (cache.size > cacheLimit) cache.delete(cache.keys().next().value);
@@ -204,7 +208,15 @@
       return subscribe(job, signal);
     }
 
-    return Object.freeze({ get });
+    function collection(ids) {
+      if (!Array.isArray(ids) || !ids.length || ids.length > 75 ||
+          ids.some(id => !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(id))) {
+        throw new TypeError("Expected 1–75 printing UUIDs");
+      }
+      const { signal } = new AbortController();
+      return schedule(signal, () => fetchJson(origin + "/cards/collection", signal, timeout, false, ids));
+    }
+    return Object.freeze({ get, collection });
   }
 
   const api = Object.freeze({ origin, searchPageUrl, createClient, ...createClient() });

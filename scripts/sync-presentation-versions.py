@@ -19,6 +19,8 @@ ASSETS = {
     "assets/js/deck-data.js",
     "assets/js/deck-generator.js",
     "assets/js/deck-store.js",
+    "assets/js/deck-studio.js",
+    "assets/js/scryfall-client.js",
     "assets/js/guide-catalogue.js",
     "assets/js/scoutboard.js",
     "assets/js/printing-presentation.js",

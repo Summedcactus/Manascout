@@ -728,7 +728,10 @@
       </article>
     `;
 
-    presentation.bindPrice(ui.details.querySelector("[data-selected-price]"), card, selectedFinish(card));
+    const selectedPrice = ui.details.querySelector("[data-selected-price]");
+    const paintPrice = () => presentation.bindPrice(selectedPrice, card, selectedFinish(card));
+    paintPrice();
+    presentation.watchPrices?.(selectedPrice?.parentElement, [card], paintPrice);
     const explorer = ui.printings?.closest?.("section");
     const selection = ui.details.closest?.("section");
     explorer?.classList?.add("ms-live-explorer");
@@ -784,7 +787,7 @@
       <details><summary>Rules &amp; legality</summary>
           <p class="ms-help">
             <strong>Legal in:</strong>
-            ${esc(legalFormats(card))}
+            ${esc(legalFormats(card))}${card.game_changer === true ? " · Commander Game Changer" : ""}
           </p>
 
           ${oracleHtml(card)}
@@ -1809,7 +1812,7 @@
       <details class="ms-printing-notes"><summary>About printing records and prices</summary><p class="ms-help">
         Each row is a catalogue record for a set, collector number and language;
         another language does not necessarily mean different artwork.
-        A record can offer several finishes. GBP estimates use Scryfall reference prices. UK shop prices may differ. Foil effects illustrate the selected finish.
+        A record can offer several finishes. GBP estimates use Scryfall reference prices. After direct GBP we prefer converted EUR, then USD. When converted references differ by at least 30% and £5, we show both. These estimates cannot confirm UK stock, condition or a sale. Foil effects illustrate the selected finish.
       </p></details>
     `;
 
@@ -2217,6 +2220,15 @@
       );
 
     const loadMore = $("ms-load-printings");
+    presentation.watchPrices?.(ui.printings.querySelector(".ms-live-printings"), cards, () => {
+      if (token !== generation || archive !== state) return;
+      renderArchive(result, exchange.current(), token, {
+        values: Object.fromEntries(["find", "set", "lang", "finish", "treatment", "sort"].map(field => [field, c[field].value])),
+        multilingual: c.multilingual.checked, limit: state.limit, snapshot: state.snapshot,
+        open: ui.printings.querySelector(".ms-archive-options").open,
+        highlightsOpen: ui.printings.querySelector(".ms-snapshot-options").open
+      });
+    });
     loadMore?.addEventListener("click", async () => {
       const status = $("ms-archive-request");
       loadMore.disabled = true;
@@ -2620,6 +2632,7 @@
       const group = records.slice(start, start + pageSize);
       if (intent.printing) {
         body.innerHTML = group.map(card => row(card, currentCard, { search: true, requested: intent.criteria.finish })).join("");
+        presentation.watchPrices?.(list, group, drawPage);
         const cells = body.querySelectorAll(".ms-print-prices");
         exchange.load().then(rates => {
           if (!signal.aborted) cells.forEach((cell, index) => { cell.innerHTML = referencePrices(group[index], rates); });
