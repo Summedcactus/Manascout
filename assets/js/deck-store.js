@@ -76,6 +76,16 @@
       ...(Array.isArray(source.commanderOracles)&&source.commanderOracles.length<=2&&source.commanderOracles.every(id=>uuid.test(id))?{commanderOracles:[...source.commanderOracles]}:{}),
       primaryStyle:style(source.primaryStyle),secondaryStyle:style(source.secondaryStyle),tertiaryStyle:style(source.tertiaryStyle),priorities,targets:numbers(source.targets),counts:numbers(source.counts)}};
   }
+  function generationSettings(settings) {
+    if (!settings || typeof settings !== "object") return {};
+    const fields = ["bracket","budget","custom-budget","strategy","secondary","tertiary","curve","randomness",
+      "ramp","draw","removal","wipes","protection","tutors","combo","adherence"];
+    const values = {};
+    for (const key of fields.map(field => "generation-" + field)) {
+      if (typeof settings[key] === "string" && /^[a-z0-9:.+-]{0,60}$/i.test(settings[key])) values[key] = settings[key];
+    }
+    return { generationSettings: values };
+  }
   function sanitizeDeck(source) {
     if (!source || ![1,2].includes(source.schemaVersion)) invalid("This deck version is not supported. The original has not been changed.");
     if (!safeId.test(source.id || "") || !formats.get(source.format) || !["artwork", "list"].includes(source.view)) invalid("A draft has an invalid identity, unsupported format or view. The original has not been changed.");
@@ -101,7 +111,7 @@
       selection = { printingId: source.selection.printingId, finish: source.selection.finish };
     }
     const used = new Set([...entries.map(e => e.printingId), selection?.printingId].filter(Boolean));
-    return { ...generationMetadata(source.generation), schemaVersion: source.schemaVersion===2||entries.some(e=>e.identityChoices||e.zone==="maybeboard")?2:1, id: source.id, name: string(source.name, 80), format: source.format, view: source.view, entries, selection,
+    return { ...generationMetadata(source.generation), ...generationSettings(source.generationSettings), schemaVersion: source.schemaVersion===2||entries.some(e=>e.identityChoices||e.zone==="maybeboard")?2:1, id: source.id, name: string(source.name, 80), format: source.format, view: source.view, entries, selection,
       cards: Object.fromEntries(Object.entries(records).filter(([id]) => used.has(id))), revision: integer(source.revision, 0, 1000000000) ? source.revision : 0,
       updatedAt: Number.isFinite(source.updatedAt) && source.updatedAt >= 0 ? source.updatedAt : 0 };
   }

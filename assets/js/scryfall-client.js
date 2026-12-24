@@ -132,7 +132,8 @@
           }
           if (!response.ok) throw new ScryfallError("http", `Scryfall HTTP ${response.status}.`, { status: response.status });
           try {
-            return await response.json();
+            const raw = await response.json();
+            return root.ManaScoutPrinting?.canonicalResponse?.(raw) ?? raw;
           } catch {
             checkAbort(controller.signal);
             throw new ScryfallError("invalid_response", "Scryfall returned invalid JSON.");

@@ -1001,7 +1001,7 @@
       "finish": "foil",
       "catalogueTreatment": "neonink",
       "label": "Neon Ink Foil",
-      "currentSurface": "unavailable",
+      "currentSurface": "neonink",
       "opticalReference": "unverified",
       "claims": [
         {
@@ -1465,7 +1465,7 @@
       "finish": "foil",
       "catalogueTreatment": "raisedfoil",
       "label": "Raised Foil",
-      "currentSurface": "unavailable",
+      "currentSurface": "raisedfoil",
       "opticalReference": "unverified",
       "claims": [
         {

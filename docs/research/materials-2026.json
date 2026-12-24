@@ -1,0 +1,1791 @@
+{
+  "observed": "2026-12-23",
+  "examples": [
+    {
+      "key": "spg-17a",
+      "printing": {
+        "id": "b3ce1be9-8ee7-4956-a895-ca22759ccf65",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17a",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "27b71ab5-c377-496a-ae45-d7b68fb128e0",
+          "scan": "https://cards.scryfall.io/normal/front/b/3/b3ce1be9-8ee7-4956-a895-ca22759ccf65.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/b3ce1be9-8ee7-4956-a895-ca22759ccf65"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-17b",
+      "printing": {
+        "id": "8ae08978-3281-4ed3-8bca-2d3f091834ad",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17b",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "d4da8223-6679-4483-9a30-89fc8f16fadc",
+          "scan": "https://cards.scryfall.io/normal/front/8/a/8ae08978-3281-4ed3-8bca-2d3f091834ad.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "wizardsplaynetwork",
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/8ae08978-3281-4ed3-8bca-2d3f091834ad"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-17c",
+      "printing": {
+        "id": "36f0f28e-1185-4a4d-ada1-c3742ff93c24",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17c",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "2ebae1fe-5297-41a3-9892-93edc98b7f68",
+          "scan": "https://cards.scryfall.io/normal/front/3/6/36f0f28e-1185-4a4d-ada1-c3742ff93c24.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/36f0f28e-1185-4a4d-ada1-c3742ff93c24"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-17d",
+      "printing": {
+        "id": "126f2ea6-56a4-44d1-a9ac-e700392622f9",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17d",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "51b4f45c-4497-4556-a965-07efd887731f",
+          "scan": "https://cards.scryfall.io/normal/front/1/2/126f2ea6-56a4-44d1-a9ac-e700392622f9.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/126f2ea6-56a4-44d1-a9ac-e700392622f9"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-17e",
+      "printing": {
+        "id": "83457482-c031-4927-b7a3-6fd8bd5aeeee",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17e",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "141f4d3e-8e5c-4e04-82f4-472cc1766fa0",
+          "scan": "https://cards.scryfall.io/normal/front/8/3/83457482-c031-4927-b7a3-6fd8bd5aeeee.jpg?1783913617"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/83457482-c031-4927-b7a3-6fd8bd5aeeee"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-17f",
+      "printing": {
+        "id": "babd0a51-97f5-43d6-98db-e668ece3f16c",
+        "oracleId": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+        "name": "Mana Crypt",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "17f",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Dominik Mayer",
+          "id": "c1f6355b-9148-4710-b534-24417b0ade95",
+          "scan": "https://cards.scryfall.io/normal/front/b/a/babd0a51-97f5-43d6-98db-e668ece3f16c.jpg?1783913615"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/babd0a51-97f5-43d6-98db-e668ece3f16c"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "spg-102",
+      "printing": {
+        "id": "e8cbf26a-ee33-4272-a71b-61def9c342aa",
+        "oracleId": "ec3d4466-547c-4e02-b1b5-a156ec4637e9",
+        "name": "Chrome Mox",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "102",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-02-14",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Princess Hidir",
+          "id": "1357b96d-41d1-4942-a423-87a2d7e39eb8",
+          "scan": "https://cards.scryfall.io/normal/front/e/8/e8cbf26a-ee33-4272-a71b-61def9c342aa.jpg?1783907680"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "firstplacefoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/e8cbf26a-ee33-4272-a71b-61def9c342aa"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "firstplacefoil",
+      "claims": []
+    },
+    {
+      "key": "fin-551a",
+      "printing": {
+        "id": "81690ce7-0651-40e4-9769-baebe10e2cbf",
+        "oracleId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+        "name": "Traveling Chocobo",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fin",
+        "collectorNumber": "551a",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-06-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Toni Infante",
+          "id": "0cb0e9de-908c-43f9-8e01-9681d39e90c2",
+          "scan": "https://cards.scryfall.io/normal/front/8/1/81690ce7-0651-40e4-9769-baebe10e2cbf.jpg?1783906438"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/81690ce7-0651-40e4-9769-baebe10e2cbf"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "fin-551b",
+      "printing": {
+        "id": "ac3db85f-8cc3-4869-a555-882b62a1726b",
+        "oracleId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+        "name": "Traveling Chocobo",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fin",
+        "collectorNumber": "551b",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-06-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Toni Infante",
+          "id": "4c9800e3-3ab9-4578-bd73-93c75d848563",
+          "scan": "https://cards.scryfall.io/normal/front/a/c/ac3db85f-8cc3-4869-a555-882b62a1726b.jpg?1783906437"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/ac3db85f-8cc3-4869-a555-882b62a1726b"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "fin-551c",
+      "printing": {
+        "id": "156cfd45-1556-4804-becf-039cfff7de3d",
+        "oracleId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+        "name": "Traveling Chocobo",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fin",
+        "collectorNumber": "551c",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-06-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Toni Infante",
+          "id": "7016de96-acb0-4db6-a582-d3877dba1a35",
+          "scan": "https://cards.scryfall.io/normal/front/1/5/156cfd45-1556-4804-becf-039cfff7de3d.jpg?1783906436"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/156cfd45-1556-4804-becf-039cfff7de3d"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "fin-551d",
+      "printing": {
+        "id": "e40d85a5-ecfa-4f95-920b-404eb448324f",
+        "oracleId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+        "name": "Traveling Chocobo",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fin",
+        "collectorNumber": "551d",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-06-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Toni Infante",
+          "id": "633d0671-0bf0-4947-a423-3675b87f8a0c",
+          "scan": "https://cards.scryfall.io/normal/front/e/4/e40d85a5-ecfa-4f95-920b-404eb448324f.jpg?1783906437"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond",
+            "ffvii",
+            "neonink",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/e40d85a5-ecfa-4f95-920b-404eb448324f"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "fin-568",
+      "printing": {
+        "id": "f58e882a-c59f-4f72-91b5-0291f8360a2c",
+        "oracleId": "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9",
+        "name": "Traveling Chocobo",
+        "printedName": null,
+        "flavourName": null,
+        "set": "fin",
+        "collectorNumber": "568",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-12-05",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Ishikawa Kenta",
+          "id": "0be12591-9339-4032-98fc-c0edc37f1766",
+          "scan": "https://cards.scryfall.io/normal/front/f/5/f58e882a-c59f-4f72-91b5-0291f8360a2c.jpg?1783904641"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "chocobotrackfoil",
+            "universesbeyond",
+            "ffvii"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/f58e882a-c59f-4f72-91b5-0291f8360a2c"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "chocobotrackfoil",
+      "claims": []
+    },
+    {
+      "key": "lci-410a",
+      "printing": {
+        "id": "a6675d55-5960-4da4-a31c-45654ab9974d",
+        "oracleId": "89ca686a-7c72-4d8f-9290-e89635624a83",
+        "name": "Cavern of Souls",
+        "printedName": null,
+        "flavourName": null,
+        "set": "lci",
+        "collectorNumber": "410a",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-17",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Pedro Correa",
+          "id": "491edeca-6d9b-4fad-b9b4-1293c85ac96c",
+          "scan": "https://cards.scryfall.io/normal/front/a/6/a6675d55-5960-4da4-a31c-45654ab9974d.jpg?1783913669"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "neonink"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/a6675d55-5960-4da4-a31c-45654ab9974d"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "neonink",
+      "claims": []
+    },
+    {
+      "key": "ltr-551",
+      "printing": {
+        "id": "5d03872a-42df-47e3-ace4-dce13a69f916",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "551",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Igor Krstic",
+          "id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "scan": "https://cards.scryfall.io/normal/front/5/d/5d03872a-42df-47e3-ace4-dce13a69f916.jpg?1783914119"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/5d03872a-42df-47e3-ace4-dce13a69f916"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-554",
+      "printing": {
+        "id": "7cb981e3-2db7-48c8-83fb-f36ac43689e1",
+        "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3",
+        "name": "Orcish Bowmasters",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "554",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Maxim Kostin",
+          "id": "5d612592-36c8-4e1b-8808-554a8f9b9f0f",
+          "scan": "https://cards.scryfall.io/normal/front/7/c/7cb981e3-2db7-48c8-83fb-f36ac43689e1.jpg?1783914113"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/7cb981e3-2db7-48c8-83fb-f36ac43689e1"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-697",
+      "printing": {
+        "id": "3b3f2e18-0cc3-42bf-af33-60b95c5e2e40",
+        "oracleId": "3aa83ed2-f48b-4ce6-a614-2c54ddf50538",
+        "name": "The One Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "697",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Veli Nyström",
+          "id": "fa27f28e-747b-4490-aa17-329059fc5390",
+          "scan": "https://cards.scryfall.io/normal/front/3/b/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40.jpg?1783914028"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase",
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/3b3f2e18-0cc3-42bf-af33-60b95c5e2e40"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-723",
+      "printing": {
+        "id": "a8b11411-8f7d-4fb8-a262-11e857975418",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "723",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Wonchun Choi",
+          "id": "2f5607bb-5e33-4699-8036-a39e2253434f",
+          "scan": "https://cards.scryfall.io/normal/front/a/8/a8b11411-8f7d-4fb8-a262-11e857975418.jpg?1783914014"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/a8b11411-8f7d-4fb8-a262-11e857975418"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-724",
+      "printing": {
+        "id": "1a708266-e3e9-4d25-a75b-80671bf36f5e",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "724",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Chris Cold",
+          "id": "45d99930-8184-4adc-af39-7a7aae019472",
+          "scan": "https://cards.scryfall.io/normal/front/1/a/1a708266-e3e9-4d25-a75b-80671bf36f5e.jpg?1783914013"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/1a708266-e3e9-4d25-a75b-80671bf36f5e"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-725",
+      "printing": {
+        "id": "b87485b3-af48-4de6-8b17-eb60ac1d0f6b",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "725",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Nino Is",
+          "id": "e9ee1143-194c-4ee4-8891-f1c1e58b1564",
+          "scan": "https://cards.scryfall.io/normal/front/b/8/b87485b3-af48-4de6-8b17-eb60ac1d0f6b.jpg?1783914014"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/b87485b3-af48-4de6-8b17-eb60ac1d0f6b"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-726",
+      "printing": {
+        "id": "3a91aea3-3d04-4d66-bfbc-b039ccf1eb62",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "726",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Yigit Koroglu",
+          "id": "b5a47d8e-9ebb-4b10-b6d1-a7c2db1c919c",
+          "scan": "https://cards.scryfall.io/normal/front/3/a/3a91aea3-3d04-4d66-bfbc-b039ccf1eb62.jpg?1783914012"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/3a91aea3-3d04-4d66-bfbc-b039ccf1eb62"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-727",
+      "printing": {
+        "id": "15bab0bd-3467-429f-897a-188e11ff101e",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "727",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Igor Krstic",
+          "id": "ba2c7348-4fe4-445c-b86a-1bbcfbbe246b",
+          "scan": "https://cards.scryfall.io/normal/front/1/5/15bab0bd-3467-429f-897a-188e11ff101e.jpg?1783914013"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/15bab0bd-3467-429f-897a-188e11ff101e"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-728",
+      "printing": {
+        "id": "8c20df77-2a4d-44a6-9389-125c4e5f5e40",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "728",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Miklós Ligeti",
+          "id": "00253c12-db22-4881-be42-95f78051abda",
+          "scan": "https://cards.scryfall.io/normal/front/8/c/8c20df77-2a4d-44a6-9389-125c4e5f5e40.jpg?1783914012"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/8c20df77-2a4d-44a6-9389-125c4e5f5e40"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-729",
+      "printing": {
+        "id": "8bb48b87-8ed9-41b2-80ca-5d37cf24455a",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "729",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Antonio José Manzanedo",
+          "id": "35a3c71e-9e9e-4e76-bb11-4c6dd55dc932",
+          "scan": "https://cards.scryfall.io/normal/front/8/b/8bb48b87-8ed9-41b2-80ca-5d37cf24455a.jpg?1783914012"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/8bb48b87-8ed9-41b2-80ca-5d37cf24455a"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "ltr-730",
+      "printing": {
+        "id": "b9b6ec63-7df4-450e-b849-920121fe245c",
+        "oracleId": "48a62778-7c11-486f-a0e1-020c283a7ef9",
+        "name": "Nazgûl",
+        "printedName": null,
+        "flavourName": null,
+        "set": "ltr",
+        "collectorNumber": "730",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-11-03",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Lorenzo Mastroianni",
+          "id": "a64bd6e6-2ed5-4979-8c8f-9158c723ddc7",
+          "scan": "https://cards.scryfall.io/normal/front/b/9/b9b6ec63-7df4-450e-b849-920121fe245c.jpg?1783914011"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "silverfoil",
+            "scroll",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/b9b6ec63-7df4-450e-b849-920121fe245c"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "silverfoil",
+      "claims": []
+    },
+    {
+      "key": "blb-353",
+      "printing": {
+        "id": "af6c496c-c70e-46f0-b161-661620767de5",
+        "oracleId": "3c970f43-17da-4187-a084-efd53b579067",
+        "name": "Ral, Crackling Wit",
+        "printedName": null,
+        "flavourName": null,
+        "set": "blb",
+        "collectorNumber": "353",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-08-02",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Atsushi Furusawa",
+          "id": "63424892-2cf6-432c-99b7-b51b8070daec",
+          "scan": "https://cards.scryfall.io/normal/front/a/f/af6c496c-c70e-46f0-b161-661620767de5.jpg?1783910753"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "showcase",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "raisedfoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/af6c496c-c70e-46f0-b161-661620767de5"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "raisedfoil",
+      "claims": []
+    },
+    {
+      "key": "blc-93",
+      "printing": {
+        "id": "97c67e86-5aa5-4136-a15c-c0c5704e2b94",
+        "oracleId": "7f77a84e-5a4b-4834-aefa-3cecc175ae8e",
+        "name": "Jace, the Mind Sculptor",
+        "printedName": null,
+        "flavourName": null,
+        "set": "blc",
+        "collectorNumber": "93",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-08-02",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "TAPIOCA",
+          "id": "f9a557cf-31d1-4da4-a68c-560ce8dfc54f",
+          "scan": "https://cards.scryfall.io/normal/front/9/7/97c67e86-5aa5-4136-a15c-c0c5704e2b94.jpg?1783910708"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "imagine",
+            "raisedfoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/97c67e86-5aa5-4136-a15c-c0c5704e2b94"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "raisedfoil",
+      "claims": []
+    },
+    {
+      "key": "sld-1823",
+      "printing": {
+        "id": "180679fa-b820-4793-8f2e-a2d8791192d5",
+        "oracleId": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+        "name": "Fierce Guardianship",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "1823",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-10-14",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Mike Burns",
+          "id": "aae4dcbf-8ad1-4360-a2b1-adb6640848bb",
+          "scan": "https://cards.scryfall.io/normal/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": true,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "rainbowfoil",
+            "poster"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/180679fa-b820-4793-8f2e-a2d8791192d5"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "rainbowfoil",
+      "claims": []
+    },
+    {
+      "key": "sld-796★",
+      "printing": {
+        "id": "f20b3a5b-c07e-4314-ab3e-097212ff5e6e",
+        "oracleId": "736892cb-a34b-4bb9-b56c-e26e3db207a2",
+        "name": "Mana Vault",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "796★",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-04-08",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "AKQA",
+          "id": "3f0de0f1-5088-4950-bdcd-5d781a3e629e",
+          "scan": "https://cards.scryfall.io/normal/front/f/2/f20b3a5b-c07e-4314-ab3e-097212ff5e6e.jpg?1783912039"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "rainbowfoil",
+            "sldbonus",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/f20b3a5b-c07e-4314-ab3e-097212ff5e6e"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "rainbowfoil",
+      "claims": []
+    },
+    {
+      "key": "sld-1620",
+      "printing": {
+        "id": "61805d7f-382c-46ff-8380-d995fc0b9d25",
+        "oracleId": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+        "name": "Griselbrand",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "1620",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-05-13",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Stephen Andrade & Scott Okumura",
+          "id": "f925beb1-2cd5-4475-81be-82c0e71da7c8",
+          "scan": "https://cards.scryfall.io/normal/front/6/1/61805d7f-382c-46ff-8380-d995fc0b9d25.jpg?1783911483"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "rainbowfoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/61805d7f-382c-46ff-8380-d995fc0b9d25"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "rainbowfoil",
+      "claims": []
+    },
+    {
+      "key": "sld-ifiyw-10",
+      "printing": {
+        "id": "d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "IFIYW-10",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2026-04-01",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "Kevin Sidharta & Henry G. Higginbotham",
+          "id": "c656b258-2a30-46ad-bc19-fd87ef143b98",
+          "scan": "https://cards.scryfall.io/normal/front/d/7/d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7.jpg?1783903996"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "dazzlefoil",
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/d75bfbe3-41a0-44e1-86ce-f56c9bcf57d7"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "dazzlefoil",
+      "claims": []
+    },
+    {
+      "key": "who-836",
+      "printing": {
+        "id": "06be8262-4636-4a2c-a0c8-de741cf45aed",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "who",
+        "collectorNumber": "836",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-10-13",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Kekai Kotaki",
+          "id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+          "scan": "https://cards.scryfall.io/normal/front/0/6/06be8262-4636-4a2c-a0c8-de741cf45aed.jpg?1783914359"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "surgefoil",
+            "universesbeyond",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/06be8262-4636-4a2c-a0c8-de741cf45aed"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "surgefoil",
+      "claims": []
+    },
+    {
+      "key": "who-245",
+      "printing": {
+        "id": "0f44a54b-512e-45ef-80ee-7982d2eaf762",
+        "oracleId": "6ad8011d-3471-4369-9d68-b264cc027487",
+        "name": "Sol Ring",
+        "printedName": null,
+        "flavourName": null,
+        "set": "who",
+        "collectorNumber": "245",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-10-13",
+        "rarity": "uncommon",
+        "illustration": {
+          "artist": "Kekai Kotaki",
+          "id": "39d5453c-e425-4ead-9d63-73be5404b59f",
+          "scan": "https://cards.scryfall.io/normal/front/0/f/0f44a54b-512e-45ef-80ee-7982d2eaf762.jpg?1783914593"
+        },
+        "faces": [],
+        "finishes": [
+          "nonfoil",
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "universesbeyond"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/0f44a54b-512e-45ef-80ee-7982d2eaf762"
+      },
+      "finish": "foil",
+      "catalogueTreatment": null,
+      "claims": []
+    },
+    {
+      "key": "mh3-512",
+      "printing": {
+        "id": "c7bb0ba5-67c5-4b04-b604-27182878be1a",
+        "oracleId": "d8ad23a1-0b43-48ea-9fbe-d89b29194509",
+        "name": "Accursed Marauder",
+        "printedName": null,
+        "flavourName": null,
+        "set": "mh3",
+        "collectorNumber": "512",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2024-06-14",
+        "rarity": "common",
+        "illustration": {
+          "artist": "Paolo Parente",
+          "id": "217bfcd9-0ffb-4712-ae01-3ef988ec3b41",
+          "scan": "https://cards.scryfall.io/normal/front/c/7/c7bb0ba5-67c5-4b04-b604-27182878be1a.jpg?1783911138"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "ripplefoil",
+            "boosterfun"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/c7bb0ba5-67c5-4b04-b604-27182878be1a"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "ripplefoil",
+      "claims": []
+    },
+    {
+      "key": "spg-114",
+      "printing": {
+        "id": "152ddaab-83dd-4f74-bd7f-8a14c1a9d0f2",
+        "oracleId": "c5acf2a5-40f4-433d-a74d-1cb56c521464",
+        "name": "Arid Mesa",
+        "printedName": null,
+        "flavourName": null,
+        "set": "spg",
+        "collectorNumber": "114",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2025-04-11",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Constantin Marin",
+          "id": "df537329-90a7-4403-939b-632d83decba3",
+          "scan": "https://cards.scryfall.io/normal/front/1/5/152ddaab-83dd-4f74-bd7f-8a14c1a9d0f2.jpg?1783907424"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "boosterfun",
+            "dragonscalefoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/152ddaab-83dd-4f74-bd7f-8a14c1a9d0f2"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "dragonscalefoil",
+      "claims": []
+    },
+    {
+      "key": "sld-453",
+      "printing": {
+        "id": "7cc19f85-7ef6-4fd2-83e5-0dbae1d80f2b",
+        "oracleId": "7e6b9b59-cd68-4e3c-827b-38833c92d6eb",
+        "name": "Atraxa, Praetors' Voice",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "453",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2022-04-12",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Tom Roberts",
+          "id": "f45bb2be-e5f8-46d6-bc8e-fbbc70c9cb97",
+          "scan": "https://cards.scryfall.io/normal/front/7/c/7cc19f85-7ef6-4fd2-83e5-0dbae1d80f2b.jpg?1783923544"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary",
+            "showcase",
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "gilded"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/7cc19f85-7ef6-4fd2-83e5-0dbae1d80f2b"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "gilded",
+      "claims": []
+    },
+    {
+      "key": "one-352",
+      "printing": {
+        "id": "4ff67241-4c6a-436d-893b-ef7760825e68",
+        "oracleId": "477374dc-042c-48f7-9ebe-99c15d8ae04f",
+        "name": "All Will Be One",
+        "printedName": null,
+        "flavourName": null,
+        "set": "one",
+        "collectorNumber": "352",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2023-02-10",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Alejandro Mirabal",
+          "id": "42a8abb5-b3a6-45a1-907f-69b2b23b7e04",
+          "scan": "https://cards.scryfall.io/normal/front/4/f/4ff67241-4c6a-436d-893b-ef7760825e68.jpg?1783917941"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "borderless",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "inverted"
+          ]
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "oilslick",
+            "raisedfoil"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/4ff67241-4c6a-436d-893b-ef7760825e68"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "oilslick",
+      "claims": []
+    },
+    {
+      "key": "sld-669",
+      "printing": {
+        "id": "eb35ff06-c5bf-460e-8a79-422bda257cfe",
+        "oracleId": "6b75b94e-83b7-457e-ac41-7ca90b5a59aa",
+        "name": "Battlefield Forge",
+        "printedName": null,
+        "flavourName": null,
+        "set": "sld",
+        "collectorNumber": "669",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2021-11-20",
+        "rarity": "rare",
+        "illustration": {
+          "artist": "MSCHF",
+          "id": "c6ffd901-110d-40bf-b57c-f029f1fc64c1",
+          "scan": "https://cards.scryfall.io/normal/front/e/b/eb35ff06-c5bf-460e-8a79-422bda257cfe.jpg?1790528152"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": true,
+          "textless": false,
+          "effects": null
+        },
+        "promo": {
+          "flag": false,
+          "types": [
+            "sldbonus",
+            "glossy"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/eb35ff06-c5bf-460e-8a79-422bda257cfe"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "glossy",
+      "claims": []
+    },
+    {
+      "key": "pafr-87a",
+      "printing": {
+        "id": "621a9aad-403e-412f-ad21-b90bc84bc696",
+        "oracleId": "31b4e85d-89fc-4712-8f05-7ec097b1d3b6",
+        "name": "Acererak the Archlich",
+        "printedName": null,
+        "flavourName": null,
+        "set": "pafr",
+        "collectorNumber": "87a",
+        "language": "en",
+        "layout": "normal",
+        "releaseDate": "2021-07-23",
+        "rarity": "mythic",
+        "illustration": {
+          "artist": "Andrey Kuzinskiy",
+          "id": "3a1da420-3906-4091-9594-54b4ce14a956",
+          "scan": "https://cards.scryfall.io/normal/front/6/2/621a9aad-403e-412f-ad21-b90bc84bc696.jpg?1783926069"
+        },
+        "faces": [],
+        "finishes": [
+          "foil"
+        ],
+        "frame": {
+          "code": "2015",
+          "borderColour": "black",
+          "fullArt": false,
+          "textless": false,
+          "effects": [
+            "legendary"
+          ]
+        },
+        "promo": {
+          "flag": true,
+          "types": [
+            "embossed",
+            "instore"
+          ]
+        },
+        "serializedTag": false,
+        "catalogueSource": "https://api.scryfall.com/cards/621a9aad-403e-412f-ad21-b90bc84bc696"
+      },
+      "finish": "foil",
+      "catalogueTreatment": "embossed",
+      "claims": []
+    }
+  ]
+}

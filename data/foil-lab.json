@@ -16,7 +16,11 @@
     "blb": "Bloomburrow",
     "spm": "Marvel’s Spider-Man",
     "mh3": "Modern Horizons 3",
-    "spg": "Special Guests"
+    "spg": "Special Guests",
+    "ltr": "The Lord of the Rings: Tales of Middle-earth",
+    "sld": "Secret Lair Drop",
+    "fin": "Final Fantasy",
+    "pafr": "Adventures in the Forgotten Realms Promos"
   },
   "treatments": [
     {
@@ -193,26 +197,27 @@
       "id": "raised",
       "name": "Raised Foil",
       "example": "ral-raised",
-      "status": "plain",
-      "description": "Wizards documents a raised treatment for the listed Bloomburrow variants. Ral BLB #353 is the representative physical printing.",
-      "inspect": "Use low side light to locate raised areas on the real card. The plain preview gives the artwork and identity while exact relief and coverage remain under study.",
+      "status": "animated",
+      "description": "Wizards documents a raised treatment for the listed Bloomburrow variants.",
+      "inspect": "Use low side light to locate raised areas on the real card.",
       "aliases": [
         "raised"
       ],
-      "summary": "Wizards identifies a raised treatment. This printing has a plain preview.",
+      "summary": "A soft relief illustration cannot identify the raised areas on your copy.",
       "preferredComparison": "textured-raised",
-      "limitation": "Plain preview · relief area unverified"
+      "limitation": "No approved physical coverage map."
     },
     {
       "id": "cosmic",
       "name": "Cosmic Foil",
       "example": "soul-stone-cosmic",
-      "status": "animated",
-      "description": "Wizards identifies the textless Soul Stone SPM #242 as Cosmic Foil. The preview illustrates an angled iridescent band over fixed fine texture. Its structure and coverage are uncalibrated.",
-      "inspect": "Confirm SPM #242 and the textless illustration before comparing. Cosmic Spider-Man SPM #271 is a separate Traditional Foil printing.",
+      "status": "flat",
+      "description": "Wizards identifies the textless Soul Stone SPM #242 as Cosmic Foil.",
+      "inspect": "Confirm SPM #242 and the textless illustration before comparing.",
       "aliases": [],
-      "summary": "An illustrative band of iridescent light reveals a fine, fixed shimmer.",
-      "preferredComparison": "cosmic"
+      "summary": "The exact scan stays flat without moving light.",
+      "preferredComparison": "cosmic",
+      "limitation": "No approved physical coverage map."
     },
     {
       "id": "double-rainbow",
@@ -231,30 +236,180 @@
       "id": "neon",
       "name": "Neon Ink Foil",
       "example": "mana-crypt-neon",
-      "status": "plain",
-      "description": "Neon ink distinguishes variants such as Mana Crypt SPG #17a. The visible ink colour and the reflected finish are separate observations.",
-      "inspect": "Match the printed colour and exact collector number. The plain preview avoids inventing an ink-region reflection map.",
+      "status": "animated",
+      "description": "Neon ink distinguishes variants such as Mana Crypt SPG #17a.",
+      "inspect": "Match the printed colour and exact collector number.",
       "aliases": [
         "neon ink"
       ],
-      "summary": "Look for the printed neon colour. This printing has a plain preview.",
+      "summary": "Compare the printed ink colour under neutral light. The glow is illustrative.",
       "preferredComparison": "neon",
-      "limitation": "Plain preview · ink reflection unverified"
+      "limitation": "No approved physical coverage map."
+    },
+    {
+      "id": "silver",
+      "name": "Silver Foil",
+      "example": "ltr-697",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks The One Ring LTR #697 with the silverfoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "silverfoil",
+        "silver"
+      ],
+      "summary": "Compare Silver Foil with nonfoil on the same artwork.",
+      "preferredComparison": "silver",
+      "limitation": "Illustrative lighting. Placement unverified."
     },
     {
       "id": "rainbow",
       "name": "Rainbow Foil",
-      "example": null,
-      "status": "unresolved",
-      "description": "Rainbow is also used informally to describe a spectral sheen. Double Rainbow is a documented treatment name for specific releases.",
-      "inspect": "An independent verified exact printing is needed before this Lab enables a Rainbow example. Check the publisher terminology and the collector listing before relying on the name.",
+      "example": "sld-1620",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Griselbrand SLD #1620 with the rainbowfoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
       "aliases": [
-        "rainbow",
-        "rainbow sheen"
+        "rainbowfoil",
+        "rainbow"
       ],
-      "summary": "An independently verified example for this name is still unavailable.",
-      "preferredComparison": null,
-      "token": "rainbowfoil"
+      "summary": "Compare Rainbow Foil with nonfoil on the same artwork.",
+      "preferredComparison": "rainbow",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "dazzle",
+      "name": "Dazzle Foil",
+      "example": "sld-ifiyw-10",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Sol Ring SLD #IFIYW-10 with the dazzlefoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "dazzlefoil",
+        "dazzle"
+      ],
+      "summary": "Compare Dazzle Foil with Traditional Foil.",
+      "preferredComparison": "dazzle",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "first-place",
+      "name": "First Place Foil",
+      "example": "spg-102",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Chrome Mox SPG #102 with the firstplacefoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "firstplacefoil",
+        "first place"
+      ],
+      "summary": "Compare First Place Foil with Traditional Foil.",
+      "preferredComparison": "first-place",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "chocobo-track",
+      "name": "Chocobo Track Foil",
+      "example": "fin-568",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Traveling Chocobo FIN #568 with the chocobotrackfoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "chocobotrackfoil",
+        "chocobo track"
+      ],
+      "summary": "Compare Chocobo Track Foil with Traditional Foil.",
+      "preferredComparison": "chocobo-track",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "ripple",
+      "name": "Ripple Foil",
+      "example": "mh3-512",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Accursed Marauder MH3 #512 with the ripplefoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "ripplefoil",
+        "ripple"
+      ],
+      "summary": "Compare Ripple Foil with Traditional Foil.",
+      "preferredComparison": "ripple",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "dragonscale",
+      "name": "Dragonscale Foil",
+      "example": "spg-114",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Arid Mesa SPG #114 with the dragonscalefoil tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "dragonscalefoil",
+        "dragonscale"
+      ],
+      "summary": "Compare Dragonscale Foil with Traditional Foil.",
+      "preferredComparison": "dragonscale",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "gilded",
+      "name": "Gilded Foil",
+      "example": "sld-453",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Atraxa, Praetors' Voice SLD #453 with the gilded tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "gilded",
+        "gilded"
+      ],
+      "summary": "Compare Gilded Foil with Traditional Foil.",
+      "preferredComparison": "gilded",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "oil-slick-raised",
+      "name": "Oil Slick Raised Foil",
+      "example": "one-352",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks All Will Be One ONE #352 with the oilslick tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "oilslick",
+        "oil slick raised"
+      ],
+      "summary": "Compare Oil Slick Raised Foil with Traditional Foil.",
+      "preferredComparison": "oil-slick-raised",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy Foil",
+      "example": "sld-669",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Battlefield Forge SLD #669 with the glossy tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "glossy",
+        "glossy"
+      ],
+      "summary": "Compare Glossy Foil with Traditional Foil.",
+      "preferredComparison": "glossy",
+      "limitation": "Illustrative lighting. Placement unverified."
+    },
+    {
+      "id": "embossed",
+      "name": "Embossed Foil",
+      "example": "pafr-87a",
+      "status": "animated",
+      "description": "The Scryfall catalogue marks Acererak the Archlich PAFR #87a with the embossed tag.",
+      "inspect": "Check the set, number and finish. Confirm reflective areas on a physical copy under side lighting.",
+      "aliases": [
+        "embossed",
+        "embossed"
+      ],
+      "summary": "Compare Embossed Foil with Traditional Foil.",
+      "preferredComparison": "embossed",
+      "limitation": "Illustrative lighting. Placement unverified."
     }
   ],
   "presets": [
@@ -336,7 +491,7 @@
         "ral-raised"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork and frames. Raised has a plain preview while its relief and coverage remain uncalibrated."
+      "note": "Different cards and artwork. A soft relief illustration cannot identify the raised areas on your copy."
     },
     {
       "id": "gold",
@@ -386,7 +541,7 @@
         "soul-stone-cosmic"
       ],
       "kind": "educational",
-      "note": "Different cards and artwork. Compare the broad sweep with a narrow, textured band. The Cosmic optical model is illustrative."
+      "note": "Different cards and artwork. The exact scan stays flat without moving light."
     },
     {
       "id": "double-rainbow",
@@ -406,7 +561,7 @@
         "mana-crypt-neon"
       ],
       "kind": "educational",
-      "note": "Different cards, artwork and frame details. Neon Ink uses a plain preview and retains the exact printed variant."
+      "note": "Different cards and artwork. Compare the printed ink colour under neutral light. The glow is illustrative."
     },
     {
       "id": "confetti-galaxy",
@@ -427,6 +582,116 @@
       ],
       "kind": "educational",
       "note": "Different cards and artwork. Compare narrow broken seams with individual reflecting facets."
+    },
+    {
+      "id": "silver",
+      "name": "Nonfoil vs Silver Foil",
+      "examples": [
+        "ltr-697:nonfoil",
+        "ltr-697"
+      ],
+      "kind": "matched",
+      "note": "Same printing, different physical finishes."
+    },
+    {
+      "id": "rainbow",
+      "name": "Nonfoil vs Rainbow Foil",
+      "examples": [
+        "sld-1620:nonfoil",
+        "sld-1620"
+      ],
+      "kind": "matched",
+      "note": "Same printing, different physical finishes."
+    },
+    {
+      "id": "dazzle",
+      "name": "Traditional vs Dazzle Foil",
+      "examples": [
+        "rhystic-regular",
+        "sld-ifiyw-10"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "first-place",
+      "name": "Traditional vs First Place Foil",
+      "examples": [
+        "rhystic-regular",
+        "spg-102"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "chocobo-track",
+      "name": "Traditional vs Chocobo Track Foil",
+      "examples": [
+        "rhystic-regular",
+        "fin-568"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "ripple",
+      "name": "Traditional vs Ripple Foil",
+      "examples": [
+        "rhystic-regular",
+        "mh3-512"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "dragonscale",
+      "name": "Traditional vs Dragonscale Foil",
+      "examples": [
+        "rhystic-regular",
+        "spg-114"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "gilded",
+      "name": "Traditional vs Gilded Foil",
+      "examples": [
+        "rhystic-regular",
+        "sld-453"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "oil-slick-raised",
+      "name": "Traditional vs Oil Slick Raised Foil",
+      "examples": [
+        "rhystic-regular",
+        "one-352"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "glossy",
+      "name": "Traditional vs Glossy Foil",
+      "examples": [
+        "rhystic-regular",
+        "sld-669"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
+    },
+    {
+      "id": "embossed",
+      "name": "Traditional vs Embossed Foil",
+      "examples": [
+        "rhystic-regular",
+        "pafr-87a"
+      ],
+      "kind": "educational",
+      "note": "Different cards and artwork. Use the exact collector number to identify the edition."
     }
   ]
 }

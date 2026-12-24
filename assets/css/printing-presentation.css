@@ -133,16 +133,64 @@
   --pattern-gain: .46;
   background: radial-gradient(ellipse 31% 66% at var(--lit-x) var(--lit-y), #f1dfc449, #dcccbc29 33%, transparent 91%);
 }
-.ms-physical[data-surface="cosmicfoil"] .ms-physical-reflection {
-  --sweep-duration: 6.6s;
-  --pattern-content: "";
-  /* Illustrative interference texture, fixed to the surface. No measured pattern is asserted. */
-  --pattern: repeating-radial-gradient(ellipse 140% 75% at 13% 91%, #d9f9ff75 0 1px, #cdadff22 1.4px 2px, transparent 2.5px 6px);
-  --pattern-gain: .80;
-  --beam: radial-gradient(ellipse 41% 47% at var(--lit-x) var(--lit-y), #000 6%, #000b 42%, #0003 66%, transparent 88%);
-  background:
-    radial-gradient(ellipse 18% 52% at calc(var(--lit-x) - 9%) calc(var(--lit-y) + 9%), #c6feff86, #68dce748 34%, #789cde27 54%, transparent 82%),
-    radial-gradient(ellipse 52% 26% at calc(var(--lit-x) + 12%) calc(var(--lit-y) - 13%), #e1b2fb60, #7c9dec3d 37%, transparent 90%);
+/* Cosmetic light studies only. Colours reference the exact scan, never a coverage mask. */
+.ms-physical[data-ms-physical="b3ce1be9-8ee7-4956-a895-ca22759ccf65"] { --ink: #ffe640; }
+.ms-physical[data-ms-physical="8ae08978-3281-4ed3-8bca-2d3f091834ad"] { --ink: #fff76a; }
+.ms-physical[data-ms-physical="36f0f28e-1185-4a4d-ada1-c3742ff93c24"] { --ink: #47caff; }
+.ms-physical[data-ms-physical="126f2ea6-56a4-44d1-a9ac-e700392622f9"] { --ink: #ff74d7; }
+.ms-physical[data-ms-physical="83457482-c031-4927-b7a3-6fd8bd5aeeee"] { --ink: #ff432b; }
+.ms-physical[data-ms-physical="babd0a51-97f5-43d6-98db-e668ece3f16c"] { --ink: #88ff5b; }
+.ms-physical[data-ms-physical="81690ce7-0651-40e4-9769-baebe10e2cbf"] { --ink: #ffc732; }
+.ms-physical[data-ms-physical="ac3db85f-8cc3-4869-a555-882b62a1726b"] { --ink: #ff3180; }
+.ms-physical[data-ms-physical="156cfd45-1556-4804-becf-039cfff7de3d"] { --ink: #16b7ff; }
+.ms-physical[data-ms-physical="e40d85a5-ecfa-4f95-920b-404eb448324f"] { --ink: #50ff7d; }
+.ms-physical[data-ms-physical="a6675d55-5960-4da4-a31c-45654ab9974d"] { --ink: #ff6240; }
+.ms-physical[data-surface="cosmicfoil"] :is(.ms-physical-edge, .ms-physical-reflection) { display: none; }
+.ms-physical[data-surface="cosmicfoil"] :is(.ms-physical-drift,.ms-physical-reflection,.ms-physical-shell) {
+  animation: none !important; transform: none !important; transition: none !important;
+}
+.ms-physical[data-surface="neonink"] .ms-physical-reflection {
+  mix-blend-mode: color-dodge; --material-gain: .48;
+  background: radial-gradient(ellipse 45% 55% at var(--lit-x) var(--lit-y),var(--ink,#ddfaff),transparent);
+}
+.ms-physical[data-surface="silverfoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 26% 90% at var(--lit-x) var(--lit-y),#ecfbff95,#c4d7e351 50%,transparent);
+}
+.ms-physical[data-surface="rainbowfoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 80% 60% at var(--lit-x) var(--lit-y),transparent 10%,#a6bcff65 21%,#70eedb66 30%,#fff46666 40%,#ff80774d 48%,transparent 60%);
+}
+.ms-physical[data-surface="raisedfoil"] .ms-physical-reflection {
+  box-shadow: inset 0 3px 3px #ffedbca6;
+  background: radial-gradient(ellipse 60% 38% at var(--lit-x) var(--lit-y), #f3c47612 32%,#ffe1a481 40%,transparent 46%);
+}
+.ms-physical[data-surface="firstplacefoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 65% 52% at var(--lit-x) var(--lit-y),#fff3b7ae,#e8a83166 43%,transparent 91%);
+}
+.ms-physical[data-surface="dazzlefoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 45% 25% at var(--lit-x) var(--lit-y),#fff9,transparent),
+    radial-gradient(ellipse 16% 54% at var(--lit-x) var(--lit-y),#bfddff93,transparent);
+}
+.ms-physical[data-surface="chocobotrackfoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 23% 45% at var(--lit-x) var(--lit-y),#ffe19a91,transparent),
+    radial-gradient(ellipse 19% 38% at calc(var(--lit-x) + 19%) calc(var(--lit-y) + 21%),#ffd58054,transparent);
+}
+.ms-physical[data-surface="ripplefoil"] .ms-physical-reflection {
+  background: repeating-radial-gradient(ellipse at var(--lit-x) var(--lit-y),#d9efff55,transparent 6%); mask-image: var(--beam);
+}
+.ms-physical[data-surface="dragonscalefoil"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 68% 24% at var(--lit-x) var(--lit-y),#72ffcc80,transparent);
+}
+.ms-physical[data-surface="gilded"] .ms-physical-reflection {
+  background: linear-gradient(120deg,transparent 24%,#ffd27491,transparent 73%); mask-image: var(--beam);
+}
+.ms-physical[data-surface="oilslick"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 28% 70% at var(--lit-x) var(--lit-y),#6feaff55,#bc7cff4e,transparent);
+}
+.ms-physical[data-surface="glossy"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 15% 60% at var(--lit-x) var(--lit-y),#fff9,transparent);
+}
+.ms-physical[data-surface="embossed"] .ms-physical-reflection {
+  background: radial-gradient(ellipse 70% 20% at var(--lit-x) var(--lit-y),#fff4e780,transparent);
 }
 .ms-physical[data-surface="doublerainbow"] .ms-physical-reflection {
   --sweep-duration: 8.6s;

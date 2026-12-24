@@ -933,16 +933,20 @@
     if (!first) {
       return {
         cards: [card],
-        complete: true,
+        complete: false,
         notice:
           "Scryfall did not provide a printing search."
       };
     }
 
     const result = previous ? [...previous.cards] : [];
-    const ids = new Set(result.map(item => item.id));
+    const positions = new Map(result.map((item, i) => [item.id, i]));
     const visited = new Set(previous?.visited);
-    let next = previous ? previous.next : first;
+    const accepted = new Set(previous?.accepted);
+    let rejected = previous?.rejected || 0;
+    let total = previous?.total;
+    let inconsistent = previous?.inconsistent || false;
+    let next = previous && !previous.restart ? previous.next : first;
     let pages = 0;
     let complete = true;
     let notice = "";
@@ -988,20 +992,35 @@
         };
       }
 
-      if (!Array.isArray(data.data) || data.data.some(item => !item?.id || (card.oracle_id ? item.oracle_id !== card.oracle_id : !sameName(item.name,card.name)))) {
-        complete = false; notice = "The printing archive returned incomplete or mismatched card identities; only accepted pages are shown."; next = ""; break;
+      if (!Array.isArray(data.data) || typeof data.has_more !== "boolean") {
+        complete = false;
+        notice = "The catalogue page was incomplete. Retry loading printings.";
+        next = "";
+        break;
       }
-      for (
-        const item of data.data
-      ) {
-        if (
-          !item?.id ||
-          ids.has(item.id)
-        ) {
+      if (Number.isSafeInteger(data.total_cards)) {
+        inconsistent ||= total !== undefined && total !== data.total_cards;
+        total = data.total_cards;
+      }
+      for (const raw of data.data) {
+        const item = presentation.archiveRecord(raw, card.oracle_id);
+        if (!item || (item.id === card.id && (item.set !== card.set ||
+            item.collector_number !== card.collector_number || item.lang !== card.lang))) {
+          rejected++;
           continue;
         }
-
-        ids.add(item.id);
+        if (accepted.has(item.id)) inconsistent = true;
+        accepted.add(item.id);
+        if (positions.has(item.id)) {
+          const old = result[positions.get(item.id)];
+          if (old.lang !== item.lang || old.set !== item.set || old.collector_number !== item.collector_number) {
+            rejected++;
+            continue;
+          }
+          result[positions.get(item.id)] = item;
+          continue;
+        }
+        positions.set(item.id, result.length);
         result.push(item);
       }
 
@@ -1020,14 +1039,28 @@
 
     }
 
+    if (visited.size >= 512 && next) {
+      next = "";
+      complete = false;
+      notice = "Catalogue page limit reached.";
+    }
     if (next) complete = false;
+    if (rejected || inconsistent || (!next && total !== undefined && total !== accepted.size)) {
+      complete = false;
+      notice += " Partial archive. " + (rejected ? rejected + " incomplete or mismatched records excluded. " : "") +
+        accepted.size + " unique verified records" + (total !== undefined ? " of " + total + " reported." : ".");
+    }
 
     if (
-      !ids.has(card.id)
+      !positions.has(card.id)
     ) {
       result.push(card);
     }
 
+    if (complete && result.some(row => !accepted.has(row.id))) {
+      complete = false;
+      notice = "Partial archive. A selected or previously verified record was absent from the refreshed catalogue.";
+    }
     const normal =
       result.filter(
         c =>
@@ -1036,8 +1069,7 @@
             "token",
             "emblem",
             "double_faced_token"
-          ].includes(c.layout) &&
-          !c.oversized
+          ].includes(c.layout)
       );
 
     const visible =
@@ -1057,7 +1089,7 @@
     );
 
     return {
-      cards: visible,
+      cards: visible, accepted, total, rejected, inconsistent, retry: !complete && !next,
       complete,
       notice,
       next,
@@ -1135,7 +1167,7 @@
       })
     ) {
       if (
-        promos.includes(key)
+        promos.some(tag => presentation.materialToken(tag) === key)
       ) {
         score += value;
       }
@@ -1391,6 +1423,23 @@
     `;
   }
 
+  function marketOverview(card, rates) {
+    const finish = selectedFinish(card);
+    const price = presentation.marketReferences(card, finish, rates);
+    const fmt = value => esc(presentation.formatPrice(value).replace(/^Est[.] /, ""));
+    const label = type => esc(finishLabel(type, card));
+    const range = price.conflict && !price.native;
+    const caption = price.native ? "Direct GBP reference" : price.value ? "Converted marketplace references" : "No current GBP reference";
+    const sources = ["EUR", "USD"].filter(key => price[key]).map(key => key + " " + fmt(price[key])).join(" · ");
+    return '<div><strong>' + esc(card.name + " · " + presentation.setCode(card.set) + " #" + card.collector_number) +
+      " · " + label(finish) + '</strong><b>' + (range ? fmt(price.low) + " – " + fmt(price.high) : fmt(price.value)) +
+      '</b><small>' + caption + ' · UK retail price unverified' + (price.stale ? ' · Cached or stale' : '') +
+      '</small><small>' + sources + (range ? ' · Higher reference used for budgets and sorting' : '') +
+      '</small></div><dl>' + finishes(card).map(type =>
+        '<div' + (type === finish ? ' class="ms-market-active"' : '') + '><dt>' + label(type) + '</dt><dd>' +
+        fmt(priceValue(card, type, rates)) + '</dd></div>').join("") + '</dl>';
+  }
+
   function snapshotMarkup(cards, s) {
     const fmt = x => presentation.formatPrice(x?.price);
 
@@ -1523,7 +1572,7 @@
       <td role="cell" class="ms-print-art"><button class="ms-print-thumbnail" ${select} aria-label="${esc(`Inspect ${identity}`)}">${previewImage(card, true, finish)}</button></td>
       <td role="cell" class="ms-print-identity">
         <button class="ms-print-name" ${select}>${search ? `<strong>${esc(card.name)}</strong>` : ""}${esc(presentation.printing(card))}</button>
-        <span class="ms-print-note">${esc([card.artist, card.lang !== "en" && presentation.language(card.lang), !search && card.released_at].filter(Boolean).join(" · "))}</span>
+        <span class="ms-print-note">${esc([card.oversized && "Oversized", card.artist, card.lang !== "en" && presentation.language(card.lang), !search && card.released_at].filter(Boolean).join(" · "))}</span>
         ${!search ? `<button type="button" data-compare-id="${esc(card.id)}">Compare version</button><a href="#ms-comparison-current" data-compare-jump hidden>View comparison</a>` : ""}
         ${variants.length ? `<details class="ms-print-variants"><summary>${variants.length} other language ${variants.length === 1 ? "version" : "versions"}</summary>
           <ul>${variants.map(variant => `<li><button type="button" data-print-id="${esc(variant.id)}">${esc(presentation.language(variant.lang))} · ${esc(finishText(variant))}</button></li>`).join("")}</ul></details>` : ""}
@@ -1652,6 +1701,11 @@
     if (differences) differences.innerHTML = guideDifferences(currentCard);
 
     ui.printings.innerHTML = `
+      <section id="ms-market" aria-label="Selected printing prices" aria-live="polite"></section>
+      <details class="ms-printing-notes ms-snapshot-options" open>
+        <summary>English printing highlights</summary>
+        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), s)}
+      </details>
       <label class="ms-language-toggle"><input id="ms-show-languages" type="checkbox" aria-controls="ms-language-filter ms-print-body"> Show other languages</label>
         <label id="ms-language-filter" hidden>
           Language
@@ -1734,18 +1788,8 @@
             <option value="fullart">
               Full art
             </option>
-            <option value="surgefoil">
-              Surge Foil
-            </option>
-            <option value="galaxyfoil">
-              Galaxy Foil
-            </option>
-            <option value="halofoil">
-              Halo Foil
-            </option>
-            <option value="textured">
-              Textured Foil
-            </option>
+            ${Object.entries(presentation.materialNames).filter(([key]) => key !== "nonfoil")
+              .map(([key, name]) => '<option value="' + key + '">' + esc(name) + '</option>').join("")}
             <option value="serialized">
               Serialized
             </option>
@@ -1805,14 +1849,10 @@
 
       ${result.next || result.retry ? `<button type="button" id="ms-load-printings">${result.retry ? "Retry loading printings" : "Load more catalogue printings"}</button>` : ""}
       <p id="ms-archive-request" class="ms-note" role="status"></p>
-      <details class="ms-printing-notes ms-snapshot-options">
-        <summary>English printing highlights</summary>
-        ${snapshotMarkup(cards.filter(card => card.lang === "en" && paper(card)), s)}
-      </details>
       <details class="ms-printing-notes"><summary>About printing records and prices</summary><p class="ms-help">
         Each row is a catalogue record for a set, collector number and language;
         another language does not necessarily mean different artwork.
-        A record can offer several finishes. GBP estimates use Scryfall reference prices. After direct GBP we prefer converted EUR, then USD. When converted references differ by at least 30% and £5, we show both. These estimates cannot confirm UK stock, condition or a sale. Foil effects illustrate the selected finish.
+        A record can offer several finishes. GBP estimates use Scryfall reference prices. After direct GBP we use converted EUR, then USD. If references differ by at least 30% and £5, sorting, deck totals and budgets use the higher estimate. These estimates cannot confirm UK stock, condition or a sale. Foil effects illustrate the selected finish.
       </p></details>
     `;
 
@@ -1859,6 +1899,7 @@
         return Boolean(card.promo);
       }
 
+      if (Object.hasOwn(presentation.materialNames, presentation.materialToken(key))) return presentation.matchesMaterial(card, key);
       return [
         ...(card.frame_effects || []),
         ...(card.promo_types || [])
@@ -1902,14 +1943,14 @@
             card.collector_number,
             card.lang,
             LANGS[card.lang],
-            treatmentText(card)
+            treatmentText(card), finishText(card)
           ]
             .join(" ")
             .toLowerCase();
 
           return (
             paper(card) &&
-            (!q || haystack.includes(q)) &&
+            (!q || haystack.includes(q) || presentation.matchesMaterial(card, q)) &&
 
             (
               !set || norm(card.set) === set || norm(card.set_name).includes(set)
@@ -2021,6 +2062,8 @@
         return;
       }
 
+      const market = $("ms-market");
+      if (market) market.innerHTML = marketOverview(state.selected, rates);
       const list = filtered();
       const groups = groupPrintings(list, state.selected);
       const start = state.limit - state.pageSize;
@@ -2051,6 +2094,11 @@
       ui.status.textContent = c.multilingual.checked
         ? `${list.length} printings · ${languages} ${languages === 1 ? "language" : "languages"}`
         : `${list.length} English ${list.length === 1 ? "printing" : "printings"}`;
+      if (result.accepted?.size) {
+        ui.status.textContent += " · " + result.accepted.size + " verified catalogue records";
+        if (cards.some(card => !paper(card))) ui.status.textContent += " including digital editions";
+        if (!result.accepted.has(state.selected.id)) ui.status.textContent += " · selected printing shown separately";
+      }
       if (!result.complete) ui.status.textContent += " · from loaded records";
 
 
@@ -2234,7 +2282,7 @@
       loadMore.disabled = true;
       status.textContent = "Loading more printings…";
       try {
-        const next = await fetchPrintings(currentCard, token, controller.signal, result.retry ? undefined : result);
+        const next = await fetchPrintings(currentCard, token, controller.signal, result.retry ? { cards: result.cards, restart: true } : result);
         if (token !== generation) return;
         renderArchive(next, rates, token, {
           values: Object.fromEntries(["find", "set", "lang", "finish", "treatment", "sort"].map(field => [field, c[field].value])),

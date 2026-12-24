@@ -13,7 +13,7 @@ PAGE = ROOT / 'foil-lab/index.html'
 PRESENTATION = ROOT / 'assets/js/printing-presentation.js'
 FINISHES = {'nonfoil': 'Nonfoil', 'foil': 'Foil', 'etched': 'Etched'}
 LANGUAGES = {'en': 'English', 'ph': 'Phyrexian'}
-STATUS = {'control': 'Nonfoil control', 'animated': 'Illustrative simulation',
+STATUS = {'flat': 'Flat scan', 'control': 'Nonfoil control', 'animated': 'Illustrative simulation',
           'plain': 'Plain preview', 'unresolved': 'Exact example unverified'}
 
 
@@ -34,6 +34,7 @@ def validated_catalogue():
     content = read('data/foil-lab.json')
     guides = {g['name']: g['slug'] for g in read('data/guides.json')}
     evidence = {entry['key']: entry for entry in research['examples']}
+    evidence.update({e['key']: e for e in read('docs/research/materials-2026.json')['examples']})
     treatments = content['treatments']
     by_example = {item['example']: item for item in treatments if item['example']}
     keys = {key for preset in content['presets'] for key in preset['examples']} | set(by_example)

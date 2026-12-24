@@ -19,6 +19,10 @@ BY_ID.update({record["id"]: record for record in HANDOFFS})
 WEEKLY = PRODUCT["WEEKLY"]
 HANDOFFS = [record for record in HANDOFFS if record["id"] != WEEKLY["id"]] + [WEEKLY]
 BY_ID[WEEKLY["id"]] = WEEKLY
+BY_ID.update({card["id"]: card for card in json.loads(
+    (ROOT / "docs/research/growth-46-printings.json").read_text())["records"].values()})
+BY_ID.update({card["id"]: card for card in json.loads(
+    (ROOT / "docs/research/december-references.json").read_text()) if card["id"] not in BY_ID})
 CARD_ART = "https://cards.scryfall.io"
 DETAILS = "#card-details"
 HOST = "https://manascout.co.uk"
@@ -191,7 +195,7 @@ def compare_and_deck(page, base, output, width):
 
     page.goto(base + "/", wait_until="domcontentloaded")
     archive = page.locator("#ms-weekly-archive")
-    expect(archive.get_by_role("link")).to_have_count(9)
+    expect(archive.get_by_role("link")).to_have_count(11)
     for name, card in [("Week 006", record("ltc", "390")), ("Week 007", record("mh3", "383")),
                        ("Week 009", record("spm", "271"))]:
         link = archive.get_by_role("link", name=new_name(name))

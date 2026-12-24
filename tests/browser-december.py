@@ -64,7 +64,7 @@ with sync_playwright() as p:
     assert 'finish=foil' in page.url and poster['id'] in page.url
     page.evaluate('''() => { const now=Date.now(); Date.now=()=>now+86401000; window.dispatchEvent(new Event("pageshow")); }''')
     expect(page.locator('.ms-price-refresh small').first).to_contain_text('Refreshed 0')
-    expect(price).to_have_text('Est. £83.66')
+    expect(price).to_have_text('Est. £83.66 · Cached or stale')
     assert not errors, errors
     print('PASS exact foil, partial refresh, expiry, failed retrieval and stale fallback')
 

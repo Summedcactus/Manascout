@@ -49,7 +49,12 @@
       const members=pack.cards.map((name,i)=>cards.find(c=>c.name===name&&pack.checks[i].test(c.rulesText||c.frontText||"")));
       if(members.every(Boolean))members.forEach(c=>comboIds.add(c.id));
     }
-    const cardRoles=Object.fromEntries(cards.map(card=>[card.id,identity.inspect(card,{styles,comboIds})]));
+    const composition=quality.composition(deck);
+    const cardRoles=Object.fromEntries(cards.map(card=>{
+      const facts=identity.inspect(card,{styles,comboIds});
+      const supported=roles=>[...quality.effectiveRoles(card,roles,composition)];
+      return [card.id,{...facts,roles:supported(facts.roles),components:supported(facts.components)}];
+    }));
     const counts={},componentCounts={},commanderCounts={},entries=[];
     for(const entry of deck.entries){
       const classification=cardRoles[entry.printingId]||{roles:[],components:[],styles:[],evidence:{}};
@@ -105,7 +110,7 @@
     let state=analysis.structuralState;
     if(analysis.configured&&analysis.strategicQuality?.unsupported.length&&state==="healthy")state="needs-attention";
     if(analysis.configured&&state==="healthy"&&!validation.complete)state=validation.status==="unverified"?"needs-verification":"needs-attention";
-    const labels={healthy:"Healthy", "needs-attention":"Needs attention", "major-gaps":"Major gaps", "needs-verification":"Needs verification", "not-assessed":"No generated plan"};
+    const labels={healthy:"Composition targets met", "needs-attention":"Needs attention", "major-gaps":"Major gaps", "needs-verification":"Needs verification", "not-assessed":"No generated plan"};
     return {...analysis,state,label:labels[state],validation};
   }
   function filterKeys(analysis,id="all"){

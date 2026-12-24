@@ -8,6 +8,7 @@ const renderer = require('../assets/js/printing-presentation.js');
 const config = require('../data/foil-lab.json');
 const guides = require('../data/guides.json');
 const { examples } = require('../docs/research/collector-evidence-v1.json');
+examples.push(...require("../docs/research/materials-2026.json").examples);
 const html = readFileSync('foil-lab/index.html', 'utf8');
 const payload = JSON.parse(html.match(/<script type="application\/json" id="foil-lab-data">([^]*?)<\/script>/)[1]);
 const origin = 'https://manascout.co.uk';
@@ -141,7 +142,7 @@ test('the directory describes plain and unresolved finishes without assigning an
       assert.equal(sample.finish, 'foil');
     }
   }
-  assert.equal(config.treatments.find(treatment => treatment.id === 'rainbow').example, null);
-  assert.ok(!Object.values(payload.examples).some(example => example.profile === 'rainbowfoil'));
+  assert.equal(config.treatments.find(treatment => treatment.id === 'rainbow').example, 'sld-1620');
+  assert.ok(Object.values(payload.examples).some(example => example.profile === 'rainbowfoil'));
   assert.ok(!html.includes('/assets/js/analytics.js'));
 });

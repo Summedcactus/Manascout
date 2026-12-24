@@ -17,7 +17,7 @@ test('quantity updates retain every existing card, image and focused action, whi
  const {s}=await start(t),before=entries(s),images=before.map(e=>e.querySelector('img')),entry=main(s).find(e=>e.dataset.roles.split(' ').includes('land')),plus=button(entry,'increase');
  s.el('studio-deck').scrollTop=640;plus.focus();const lands=Number(chip(s,'land').textContent.match(/\d+/)[0]),quantity=Number(entry.querySelector('.ds-entry-quantity').textContent);await plus.emit('click');
  assert.equal(Number(entry.querySelector('.ds-entry-quantity').textContent),quantity+1);assert.equal(s.document.activeElement,plus);assert.equal(s.el('studio-deck').scrollTop,640);assert.deepEqual(entries(s),before);assert.deepEqual(entries(s).map(e=>e.querySelector('img')),images);assert.equal(s.el('stat-count').textContent,'101 / 100');assert.equal(chip(s,'land').textContent,'Lands '+(lands+1));
- await button(entry,'decrease').emit('click');assert.equal(s.el('stat-count').textContent,'100 / 100');assert.equal(s.el('health-state').textContent,'Healthy');
+ await button(entry,'decrease').emit('click');assert.equal(s.el('stat-count').textContent,'100 / 100');assert.equal(s.el('health-state').textContent,'Composition targets met');
 });
 test('one removed entry leaves unrelated nodes and lazy images connected and returns focus to a visible control',async t=>{
  const {s}=await start(t),all=entries(s),target=main(s).find(e=>!e.dataset.roles.split(' ').includes('land')),rest=all.filter(e=>e!==target),images=rest.map(e=>e.querySelector('img'));
