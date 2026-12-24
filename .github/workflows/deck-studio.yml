@@ -16,7 +16,7 @@ concurrency:
 jobs:
   core-tests:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -26,4 +26,42 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run dependency-free site checks
-        run: python tests/run-deck-studio.py
+        run: python tests/release-gate.py core --out /tmp/integrity
+
+  browser-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Install Chromium and pixel comparison tools
+        run: |
+          python -m pip install playwright Pillow
+          python -m playwright install --with-deps chromium
+      - name: Replay exact queries at mobile and desktop widths
+        run: python tests/release-gate.py browser --out /tmp/integrity
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-frames
+          path: /tmp/integrity/frames
+          if-no-files-found: error
+
+  catalogue-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Check current catalogue independently of replay
+        run: python tests/release-gate.py live --out /tmp/integrity
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: catalogue-responses
+          path: /tmp/integrity/live
+          if-no-files-found: error
