@@ -73,7 +73,7 @@
               const error=new data.SelectionError(response.status===404?"No matching card was found.":response.status===429?"Scryfall is busy. Wait a moment before trying again.":"Scryfall could not complete this request. Try again later.",response.status!==404);
               error.status=response.status;throw error;
             }
-            const result = await response.json();
+            const result = pricing.canonicalResponse(await response.json());
             if (!controller.signal.aborted) root.ManaScoutPrinting?.observePrices?.(result, started);
             return result;
           })();
@@ -219,9 +219,9 @@
       return accepted;
     }
     // Bounded role pools share the same queue, pacing, normalisation and cache as Search.
-    async function candidates(query, { signal, pages = 1, order = "edhrec" } = {}) {
+    async function candidates(query, { signal, pages = 1, order = "edhrec", prints = false } = {}) {
       if (!["edhrec", "eur", "name"].includes(order) || !Number.isInteger(pages) || pages < 1 || pages > 2) throw new data.SelectionError("Invalid generation pool request.");
-      let url = `${API}/cards/search?${new URLSearchParams({ q: `f:commander game:paper (${query})`, unique: "cards", order, dir: "asc", include_extras: "false" })}`;
+      let url = `${API}/cards/search?${new URLSearchParams({ q: `f:commander game:paper (${query})`, unique: prints ? "prints" : "cards", order, dir: "asc", include_extras: "false" })}`;
       const cards = [];
       for (let page = 0; page < pages && url; page++) {
         if (signal?.aborted) throw abortError();
@@ -285,9 +285,18 @@
       const result = await cached(url, async () => {
         try {
           const raw = await request(url, { signal });
-          if (!Array.isArray(raw.data) || raw.data.some(card => card?.oracle_id?.toLowerCase() !== oracleId.toLowerCase() || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(card?.id || ""))) throw new data.SelectionError("The printing catalogue did not match this Oracle card.",true);
+          if (!Array.isArray(raw.data)) throw new data.SelectionError("The printing catalogue is incomplete.",true);
+          const cards = [];
+          for (const row of raw.data) {
+            const card = pricing.archiveRecord(row, oracleId);
+            if (!card) continue;
+            try { cards.push(data.normaliseCard(card, {id: card.id.toLowerCase()})); }
+            catch (error) { if (!(error instanceof data.SelectionError)) throw error; }
+          }
+          const rejected = raw.data.length - cards.length;
+          if (rejected && !cards.length && !raw.has_more) throw new data.SelectionError("The printing catalogue did not match this Oracle card.",true);
           if (raw.has_more && !raw.next_page) throw new data.SelectionError("The printing catalogue omitted its next page. Retry the lookup.",true);
-          return { cards: raw.data.map(card => data.normaliseCard(card,{id:card.id?.toLowerCase()})), nextPage: raw.has_more ? checkedPage(raw.next_page) : "", total: Number.isSafeInteger(raw.total_cards) ? raw.total_cards : null };
+          return { cards, rejected, nextPage: raw.has_more ? checkedPage(raw.next_page) : "", total: Number.isSafeInteger(raw.total_cards) ? raw.total_cards : null };
         } catch (error) { if (error.status === 404) return { cards: [], nextPage: "", total: 0 }; throw error; }
       });
       if (signal?.aborted) throw abortError();

@@ -34,6 +34,7 @@
   const normalNumber = value => value.toLocaleLowerCase("en-GB");
 
   function candidate(card) {
+    card = printing.canonicalCard(card);
     const record = evidence.printingSnapshot(card);
     if (!record || card.digital === true || record.layout === "art_series") return null;
     const old = Object.hasOwn(early, record.set) ? early[record.set] : null;

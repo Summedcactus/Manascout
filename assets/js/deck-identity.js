@@ -105,7 +105,7 @@
     add("creature",/Creature/.test(ty)); add("artifact",/Artifact/.test(ty));
     add("tribal",!!tribal && (/changeling/i.test(t)||new RegExp(`\\b${escape(tribal)}\\b`,"i").test(ty.split(/[—–]/)[1]||"")) && /Creature/.test(ty));
     add("artifactPayoff",/whenever you (?:cast|sacrifice)[^\n.]*artifact|artifact (?:spells?|cards?|tokens?)[^\n.]*you (?:cast|control|own)|artifact cards? from your graveyard|artifacts? you control|for each artifact|affinity|improvise|metalcraft/i.test(t));
-    add("manaEngine",/add \{|cost[^\n.]*less|additional land|treasure token/i.test(t));
+    add("manaEngine",quality.infrastructure(c).has("ramp"));
     add("tokenMaker",/create[^\n.]*token|populate/i.test(t));
     add("creatureToken",/create[^\n.]*creature tokens?|create[^\n.]*token[^\n.]*copy[^\n.]*creature|populate/i.test(t));
     add("tokenPayoff",/tokens? you control|whenever you create[^\n.]*tokens?|whenever[^\n.]*tokens? (?:enters?|dies?|leaves?|deals?|attacks?|is|are)|creatures you control get|populate|convoke|twice[^\n.]*tokens?/i.test(t));
@@ -118,12 +118,12 @@
     add("recursion",/return[^\n.]*graveyard|cast[^\n.]*graveyard|play[^\n.]*\blands?\b[^\n.]*graveyard|escape|flashback|unearth/i.test(t));
     add("gravePayoff",/return[^\n.]*from[^\n.]*graveyard|cast[^\n.]*graveyard|(?:cards?|creatures?|lands?)[^\n.]*in your graveyard|whenever[^\n.]*your graveyard|dredge|escape|flashback|unearth/i.test(t));
     // A nonland card is not evidence of land ramp or land recursion.
-    add("landRamp",/search your library[^\n.]*\blands?\b|additional land|play[^\n.]*\blands?\b[^\n.]*graveyard/i.test(t));
+    add("landRamp",r.has("manaEngine")&&/search your library[^\n.]*\blands?\b|additional land|play[^\n.]*\blands?\b[^\n.]*graveyard/i.test(t));
     add("landPayoff",/\blandfall\b|whenever[^\n.]*\blands?\b[^\n.]*enters|\blands?\b[^\n.]*graveyard/i.test(t));
     add("attachment",/Equipment/.test(ty)||/Aura/.test(ty)&&/enchant creature you control|enchanted creature[^\n.]*(?:gets? \+|flying|trample|lifelink|hexproof|indestructible|double strike|menace)|whenever enchanted creature[^\n.]*damage/i.test(t)); add("evasion",/flying|trample|menace|unblockable|can[’']t be blocked|double strike/i.test(t));
     add("counterMaker",/put[^\n.]*\+1\/\+1 counter|proliferate|enters[^\n.]*counter/i.test(t));
     add("counterPayoff",/whenever[^\n.]*counter|each[^\n.]*counter|with[^\n.]*counter|double[^\n.]*counter|proliferate/i.test(t));
-    add("life",/gain[^\n.]*life|loses?[^\n.]*life|lifelink/i.test(t));add("lifePayoff",/whenever[^\n.]*(?:gain|lose|loses)[^\n.]*life/i.test(t));
+    add("life",/gain[^\n.]*life|loses?[^\n.]*life|lifelink/i.test(t));add("lifePayoff",/whenever[^,\n.]*(?:gains?|loses?)\b[^,\n.]*life\b/i.test(t));
     add("blink",/exile[^\n.]*return[^\n.]*battlefield/i.test(t)); add("enters",/when[^\n.]*enters/i.test(t));
     add("enchantment",/Enchantment/.test(ty));add("enchantPayoff",/enchantment (?:spells?|cards?)|constellation|enchantments? you control/i.test(t));
     add("vehicle",/Vehicle/.test(ty));add("crew",/crew|pilot|create[^\n.]*creature token/i.test(t));

@@ -2,6 +2,33 @@
 ((root) => {
   "use strict";
 
+  const uuid = /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i;
+  // Only duplicate-face reversible cards can supply a missing parent identity.
+  function canonicalCard(raw) {
+    if (raw?.layout !== "reversible_card") return raw;
+    const faces = raw.card_faces;
+    const front = faces?.[0];
+    if (!Array.isArray(faces) || faces.length !== 2 || !front?.name || !uuid.test(front.oracle_id) ||
+        faces.some(f => f?.oracle_id !== front.oracle_id || f.name !== front.name) ||
+        (raw.oracle_id && raw.oracle_id !== front.oracle_id) ||
+        ![front.name, faces.map(f => f.name).join(" // ")].includes(raw.name)) return { ...raw, oracle_id: null };
+    return { ...raw, name: front.name, oracle_id: front.oracle_id, oracle_text: front.oracle_text,
+      type_line: front.type_line, mana_cost: front.mana_cost, cmc: front.cmc ?? raw.cmc };
+  }
+  function canonicalResponse(raw) {
+    return Array.isArray(raw?.data) ? { ...raw, data: raw.data.map(canonicalCard) } : canonicalCard(raw);
+  }
+  function archiveRecord(raw, oracle) {
+    const card = canonicalCard(raw);
+    if (typeof oracle !== "string" || !uuid.test(oracle) || typeof card?.id !== "string" || !uuid.test(card.id) || card.oracle_id?.toLowerCase?.() !== oracle.toLowerCase() ||
+        ![card.name, card.lang, card.set, card.collector_number].every(x => typeof x === "string" && x.trim()) ||
+        (card.object !== undefined && card.object !== "card") ||
+        ["promo_types","frame_effects","games"].some(k => card[k] != null &&
+          (!Array.isArray(card[k]) || card[k].some(item => typeof item !== "string"))) ||
+        !Array.isArray(card.finishes) || !card.finishes.some(x => ["nonfoil","foil","etched"].includes(x))) return null;
+    return card;
+  }
+
   const languages = Object.freeze({
     en: "English", es: "Spanish", fr: "French", de: "German", it: "Italian", pt: "Portuguese",
     ja: "Japanese", ko: "Korean", ru: "Russian", zhs: "Simplified Chinese", zht: "Traditional Chinese",
@@ -24,18 +51,32 @@
     commanderparty: "Commander Party", bundle: "Bundle promo", poster: "Poster",
     sourcematerial: "Source Material", boxtopper: "Box topper"
   });
-  const aliases = Object.freeze({ texturedfoil: "textured", rainbow: "rainbowfoil", etchedfoil: "etched" });
+  const aliases = Object.freeze({
+    texturedfoil: "textured", rainbow: "rainbowfoil", etchedfoil: "etched", doublerainbowfoil: "doublerainbow",
+    stepandcompleatfoil: "stepandcompleat", gleaminggoldfoil: "gleaminggold", neoninkfoil: "neonink",
+    raised: "raisedfoil", gildedfoil: "gilded", oilslickraisedfoil: "oilslick", embossedfoil: "embossed",
+    glossyfoil: "glossy", chocobotrack: "chocobotrackfoil", firstplace: "firstplacefoil"
+  });
   // Material profiles v1. Supported physical finishes remain stable.
   const materialVersion = 1;
   const materialNames = Object.freeze({ ...finishNames, doublerainbow: "Double Rainbow Foil",
     neonink: "Neon Ink Foil", fracturefoil: "Fracture Foil", manafoil: "Mana Foil",
-    raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil", dazzlefoil: "Dazzle Foil" });
-  const illustrated = new Set(["foil", "etched", "surgefoil", "galaxyfoil", "halofoil", "confettifoil",
-    "textured", "stepandcompleat", "gleaminggold", "fracturefoil", "facetfoil", "doublerainbow", "cosmicfoil", "manafoil"]);
+    raisedfoil: "Raised Foil", cosmicfoil: "Cosmic Foil", facetfoil: "Facet Foil",
+    silverfoil: "Silver Foil", dazzlefoil: "Dazzle Foil", firstplacefoil: "First Place Foil",
+    chocobotrackfoil: "Chocobo Track Foil", ripplefoil: "Ripple Foil", dragonscalefoil: "Dragonscale Foil",
+    gilded: "Gilded Foil", oilslick: "Oil Slick Raised Foil", glossy: "Glossy Foil", embossed: "Embossed Foil" });
+  const illustrated = new Set(Object.keys(materialNames));
   const documentedPatterns = new Set(["galaxyfoil", "stepandcompleat", "gleaminggold", "fracturefoil", "manafoil", "facetfoil", "doublerainbow"]);
-  const schematic = new Set(["manafoil", "stepandcompleat"]);
+  const schematic = new Set(["manafoil", "stepandcompleat", "neonink", "raisedfoil", "silverfoil", "rainbowfoil", "dazzlefoil", "firstplacefoil", "chocobotrackfoil", "ripplefoil", "dragonscalefoil", "gilded", "oilslick", "glossy", "embossed"]);
   const lookup = (map, value) => Object.hasOwn(map, value) ? map[value] : "";
   const tokens = (card = {}) => [...(card.promo_types || card.promoTypes || []), ...(card.frame_effects || card.frameEffects || []), ...(card.treatmentTags || [])];
+  function materialToken(token) {
+    const key = String(token).toLowerCase().replace(/[^a-z0-9]/g, "");
+    return lookup(aliases, key) || key;
+  }
+  function matchesMaterial(card, key) {
+    return available(card).some(finish => material(card, finish).profile === materialToken(key));
+  }
   const available = card => card?.availableFinishes || (Array.isArray(card?.finishes) ? card.finishes : []);
   const defaultFinish = card => available(card).includes("nonfoil") ? "nonfoil" : available(card)[0] || "";
   const language = code => lookup(languages, String(code || "").toLowerCase()) || "Language not supplied";
@@ -48,7 +89,7 @@
   };
   const frameNames = Object.freeze({ 1993: "Original frame", 1997: "Classic frame", 2003: "Modern frame", 2015: "Modern frame (2015)", future: "Future Sight frame" });
   const frame = card => lookup(frameNames, card?.frame);
-  const treatmentLabel = token => lookup(treatmentNames, token) || lookup(materialNames, token);
+  const treatmentLabel = token => lookup(treatmentNames, token) || lookup(materialNames, materialToken(token));
   function treatments(card = {}) {
     return [...new Set([
       (card.border_color || card.borderColor) === "borderless" && "Borderless",
@@ -61,7 +102,7 @@
 
   // BEGIN GENERATED LAB NAVIGATION
   const labDefault = "surge";
-  const labTreatments = {"nonfoil":["nonfoil","nonfoil"],"foil":["traditional","nonfoil"],"etched":["etched","etched"],"surgefoil":["surge","surge"],"galaxyfoil":["galaxy","galaxy"],"halofoil":["halo","halo-confetti"],"confettifoil":["confetti","confetti"],"textured":["textured","textured-raised"],"stepandcompleat":["step","step"],"gleaminggold":["gold","gold"],"fracturefoil":["fracture","fracture"],"facetfoil":["facet","facet"],"manafoil":["mana","mana"],"raisedfoil":["raised","textured-raised"],"cosmicfoil":["cosmic","cosmic"],"doublerainbow":["double-rainbow","double-rainbow"],"neonink":["neon","neon"],"rainbowfoil":["rainbow",null]};
+  const labTreatments = {"nonfoil":["nonfoil","nonfoil"],"foil":["traditional","nonfoil"],"etched":["etched","etched"],"surgefoil":["surge","surge"],"galaxyfoil":["galaxy","galaxy"],"halofoil":["halo","halo-confetti"],"confettifoil":["confetti","confetti"],"textured":["textured","textured-raised"],"stepandcompleat":["step","step"],"gleaminggold":["gold","gold"],"fracturefoil":["fracture","fracture"],"facetfoil":["facet","facet"],"manafoil":["mana","mana"],"raisedfoil":["raised","textured-raised"],"cosmicfoil":["cosmic","cosmic"],"doublerainbow":["double-rainbow","double-rainbow"],"neonink":["neon","neon"],"silverfoil":["silver","silver"],"rainbowfoil":["rainbow","rainbow"],"dazzlefoil":["dazzle","dazzle"],"firstplacefoil":["first-place","first-place"],"chocobotrackfoil":["chocobo-track","chocobo-track"],"ripplefoil":["ripple","ripple"],"dragonscalefoil":["dragonscale","dragonscale"],"gilded":["gilded","gilded"],"oilslick":["oil-slick-raised","oil-slick-raised"],"glossy":["glossy","glossy"],"embossed":["embossed","embossed"]};
   // END GENERATED LAB NAVIGATION
   const labPath = (id, fallback = labDefault) =>
     "/foil-lab/" + (id === fallback ? "" : "?" + new URLSearchParams({ preset: id }));
@@ -84,17 +125,19 @@
     if (finish === "nonfoil") return choose("Nonfoil", "nonfoil", "catalogue", "control");
     if (finish === "etched") return choose("Etched Foil", "etched", "catalogue", "illustrative");
 
-    const selected = [...new Set(tokens(card).map(token => lookup(aliases, token) || token).filter(token =>
+    const selected = [...new Set(tokens(card).map(materialToken).filter(token =>
       typeof token === "string" && (token === "etched" ? !available(card).includes("etched") :
         token !== "foil" && (Object.hasOwn(materialNames, token) || /(?:foil|etched)$/.test(token)))))];
+    if (selected.includes("oilslick") && selected.includes("raisedfoil")) selected.splice(selected.indexOf("raisedfoil"), 1);
     if (!selected.length) return choose("Traditional Foil", "foil", "catalogue", "illustrative");
     if (selected.length > 1) return choose("Foil · Treatment uncertain", "unavailable", "insufficient", "unavailable",
       null, "Specialist preview unavailable because catalogue treatments conflict.");
     const [token] = selected;
     const label = lookup(materialNames, token) || "Foil · Specialist treatment";
     const evidence = documentedPatterns.has(token) ? "publisher" : lookup(materialNames, token) ? "catalogue" : "insufficient";
+    if (token === "cosmicfoil") return choose(label, token, evidence, "control", token, "Flat scan. No simulated shimmer.");
     return illustrated.has(token)
-      ? choose(label, token, evidence, "illustrative", token, schematic.has(token) ? "Schematic motifs. Exact placement is unverified." : "")
+      ? choose(label, token, evidence, "illustrative", token, schematic.has(token) ? "Illustrative only. Exact placement is unverified." : "")
       : choose(label, "unavailable", evidence, "unavailable", token, "Specialist preview unavailable for this printing.");
   }
 
@@ -133,11 +176,17 @@
     for (const card of Array.isArray(response?.data) ? response.data : [response]) {
       if (!card?.id || !card.prices || !card.lang || !Array.isArray(card.finishes)) continue;
       if (quotes.get(card.id)?.started > started) continue;
-      quotes.set(card.id, { started, prices: card.prices, finishes: card.finishes, lang: card.lang, at: Date.now() });
+      quotes.set(card.id, { started, oracle: card.oracle_id, set: card.set, number: card.collector_number, prices: card.prices, finishes: card.finishes, lang: card.lang, at: Date.now() });
     }
   }
   function quote(card) {
     const record = quotes.get(card?.id);
+    const oracle = card?.oracle_id || card?.oracleId;
+    const set = card?.set || card?.setCode;
+    const number = card?.collector_number || card?.collectorNumber;
+    if (record && ((oracle && record.oracle && record.oracle !== oracle) ||
+        (record.set && set && record.set.toLowerCase() !== set.toLowerCase()) ||
+        (record.number && number && number !== record.number))) return null;
     return record && record.lang === (card.lang || card.language || "").toLowerCase() ? record : null;
   }
   function activeViews() {
@@ -309,18 +358,26 @@
 
   const exchange = createRateClient();
 
-  function priceValue(card, finish, rates = exchange.current()) {
-    const native = referencePrice(card, finish, "GBP");
-    if (native !== null) return Number(native);
+  function marketReferences(card, finish, rates = exchange.current()) {
+    const native = Number(referencePrice(card, finish, "GBP"));
+    const values = {};
     for (const currency of currencies) {
       const amount = referencePrice(card, finish, currency);
       const rate = rates?.[currency];
       if (amount === null || !positive(rate)) continue;
-      // Remove binary multiplication noise at half pennies before Intl rounds.
       const converted = Number((Number(amount) * rate).toPrecision(15));
-      if (positive(converted)) return converted;
+      if (positive(converted)) values[currency] = converted;
     }
-    return null;
+    const { EUR, USD } = values;
+    const high = Math.max(EUR, USD), low = Math.min(EUR, USD);
+    const conflict = high - low >= 5 && high >= low * 1.3;
+    const at = quote(card)?.at;
+    return { ...values, native, conflict, high, low, stale: !!at && Date.now() - at >= day,
+      value: native || (conflict ? high : EUR || USD || null) };
+  }
+
+  function priceValue(card, finish, rates) {
+    return marketReferences(card, finish, rates).value;
   }
 
   function formatPrice(value) {
@@ -329,16 +386,11 @@
   }
 
   function priceText(card, finish, rates = exchange.current()) {
-    const primary = priceValue(card, finish, rates);
-    const text = formatPrice(primary);
-    if (!primary || referencePrice(card, finish, "GBP") !== null) return text;
-    const euro = Number(referencePrice(card, finish, "EUR")) * rates?.EUR;
-    const dollar = Number(referencePrice(card, finish, "USD")) * rates?.USD;
-    if (positive(euro) && positive(dollar) && Math.abs(euro - dollar) >= 5 &&
-        Math.max(euro, dollar) >= 1.3 * Math.min(euro, dollar)) {
-      return text + " (EUR reference) · Markets differ. USD reference " + formatPrice(dollar);
-    }
-    return text;
+    const market = marketReferences(card, finish, rates);
+    const text = market.conflict && !market.native
+      ? formatPrice(market.EUR) + " (EUR reference) · Markets differ. USD reference " + formatPrice(market.USD)
+      : formatPrice(market.value);
+    return text + (market.stale ? " · Cached or stale" : "");
   }
 
   // Update only this rendered node. A late reply cannot overwrite a new printing or finish.
@@ -496,6 +548,10 @@
   // Future comparisons can pass the same input to two hosts without sharing DOM or card state.
   function setLighting(host, { view, light, paused = false } = {}) {
     if (!host?.hasAttribute("data-ms-physical")) return;
+    if (host.dataset?.surface === "cosmicfoil") {
+      resetLighting(host);
+      return;
+    }
     const controlled = Array.isArray(view) || Array.isArray(light);
     if (controlled) setLight(host, Array.isArray(view) ? view : [], Array.isArray(light) ? light : []);
     host.toggleAttribute("data-tilting", controlled);
@@ -511,9 +567,9 @@
     return override === "on" || (override === "auto" && now >= winterStart && now < winterEnd);
   }
 
-  const api = { languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
+  const api = { aliases, materialNames, materialToken, matchesMaterial, canonicalCard, canonicalResponse, archiveRecord, languages, language, setCode, printing, frame, treatments, treatmentLabel, available, defaultFinish,
     surface, materialVersion, material, labPath, labDestination, labPresetForAnchor, borderMask, lightResponse, setLighting, resetLighting, finishLabel, finishList,
-    observePrices, watchPrices, referencePrice, priceSnapshot, createRateClient, exchange, priceValue, formatPrice, priceText, bindPrice, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
+    observePrices, watchPrices, referencePrice, priceSnapshot, createRateClient, exchange, marketReferences, priceValue, formatPrice, priceText, bindPrice, artwork, rules, differences, imageUrl, markup, enhance, artworkReady, winterActive };
   if (typeof module === "object" && module.exports) { module.exports = api; return; }
   root.ManaScoutPrinting = Object.freeze(api);
 

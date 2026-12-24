@@ -100,11 +100,11 @@ test("specialist identity, simulation status and genuine observations stay disti
   for (const evidence of [/favourites/, /shimmer/, /slightly different/, /feel sleeker/, /seem to bend more easily/, /overrated/, /leagues better/, /Necrons/, /Hobbit/]) {
     assert.match(surge, evidence);
   }
-  assert.match(hubNotes.rainbow, /has not verified a standalone Rainbow comparison/);
-  assert.match(hubNotes.raised, /plain scan/);
+  assert.match(hubNotes.rainbow, /SLD #1620 supports both finishes/);
+  assert.match(hubNotes.raised, /Relief lighting is illustrative/);
   assert.match(hubNotes.mana, /schematic/);
   assert.match(read("docs/research/foil-editorial/step.md"), /schematic/);
-  assert.match(read("docs/research/foil-editorial/neon.md"), /plain/i);
+  assert.match(read("docs/research/foil-editorial/neon.md"), /digital illustration/i);
 });
 
 test("published articles, hub and sitemap match their authoring sources", () => {

@@ -16,6 +16,7 @@ GROWTH_46 = json.loads((ROOT / "docs/research/growth-46-printings.json").read_te
 RECORDS.update({card["id"]: card for card in GROWTH_46.values()})
 RECORDS.update({card["id"]: card for card in json.loads((ROOT / "docs/research/december-references.json").read_text())})
 LAB_EVIDENCE = json.loads((ROOT / "docs/research/collector-evidence-v1.json").read_text())["examples"]
+LAB_EVIDENCE += json.loads((ROOT / "docs/research/materials-2026.json").read_text())["examples"]
 LAB_RECORDS = {
     card["id"]: {"name": card["name"], "oracle_id": card["oracleId"], "lang": card["language"],
                  "finishes": card["finishes"], "games": ["paper"]}

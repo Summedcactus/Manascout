@@ -3,11 +3,14 @@
   "use strict";
   const dep=name=>typeof module==="object"&&module.exports?require(`./deck-${name}.js`):root[`ManaScoutDeck${name[0].toUpperCase()+name.slice(1)}`];
   const model=dep("model"),data=dep("data"),rules=dep("rules"),formats=dep("formats"),printings=dep("printings");
+  const presentation=typeof module==="object"&&module.exports ? require("./printing-presentation.js") : root.ManaScoutPrinting;
   const premium=[['serialized',1000],['textured',900],['confettifoil',800],['halofoil',700],['surgefoil',600],['galaxyfoil',500]];
   const retro=c=>["1993","1997"].includes(c.frame);
   const borderless=c=>c.borderColor==="borderless"||c.fullArt===true;
   const rank=(c,finish)=>{
-    for(const [tag,value]of premium)if(c.promoTypes?.includes(tag)&&(tag==='serialized'||finish!=="nonfoil"))return value;
+    const surface=presentation.material(c,finish);
+    for(const [tag,value]of premium)if(tag==="serialized"?c.promoTypes?.includes(tag):surface.profile===tag)return value;
+    if(surface.token&&surface.profile!=="unavailable")return 450;
     if(c.frameEffects?.includes("showcase")&&finish==="foil")return 400;
     return finish==="etched"?300:finish==="foil"?200:c.frameEffects?.includes("showcase")?120:borderless(c)?100:0;
   };
@@ -82,7 +85,7 @@
           check(signal);if(visited.has(page)||visited.size>=512)throw Error("The printing catalogue repeated or exceeded the bounded page limit. Nothing was applied.");visited.add(page);
           onProgress(`Checking printings ${done+1} / ${total} entries · ${original.name} · catalogue page ${visited.size}`);
           const response=await client.printings(original.oracleId,{format:deck.format,order:preset==="original"?"oldest":"newest",page,signal});check(signal);
-          if(!Array.isArray(response.cards))throw Error("The printing catalogue is incomplete; retry without changing the deck.");
+          if(response.rejected||!Array.isArray(response.cards))throw Error("The printing catalogue is incomplete; retry without changing the deck.");
           for(const card of response.cards){
             if(!data.sameOracleCard(original,card))throw Error("The catalogue has different or incomplete Oracle facts. Recheck current card data before styling.");
             const possible=choice(card,preset,"nonfoil");if(!possible)continue;

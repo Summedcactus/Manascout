@@ -38,6 +38,7 @@
     return {format:source.format, version:1, name:source.name.trim(), items};
   }
   function add(items, card, finish) {
+    card = presentation.canonicalCard(card);
     if (!UUID.test(card?.id) || !UUID.test(card?.oracle_id) || !FINISHES.includes(finish) || !card.finishes?.includes(finish) || !card.games?.includes('paper')) fail('A verified physical printing and available finish are required.');
     const x = {id:card.id,oracleId:card.oracle_id,finish,card:snapshot(card),live:true,status:'Catalogue loaded this session; source price timestamp unknown'};
     if(items.some(i=>key(i)===key(x))) fail('This exact printing and finish is already selected.');
@@ -63,7 +64,7 @@
   }
   async function refresh(item, exact) {
     try {
-      const card = await exact(item.id);
+      const card = presentation.canonicalCard(await exact(item.id));
       if(card.id !== item.id || !UUID.test(card.oracle_id) || (item.oracleId && card.oracle_id !== item.oracleId) || !card.finishes?.includes(item.finish) || !card.games?.includes('paper')) fail('Exact identity or finish could not be confirmed');
       return {...item,oracleId:card.oracle_id,unresolved:false,card:snapshot(card),live:true,status:'Exact record refreshed this session; source price timestamp unknown'};
     } catch { return {...item,live:false,status:'Exact record unavailable or incompatible; cached snapshot only. No substitute selected.'}; }
@@ -81,7 +82,7 @@
     for(const x of requested){
       let item={...x,oracleId:'',unresolved:true,card:snapshot({}),live:false,status:'Exact record unavailable. Requested UUID and finish retained; no substitute selected.'};
       try {
-        const card=await exact(x.id);
+        const card=presentation.canonicalCard(await exact(x.id));
         if(card.id!==x.id||!UUID.test(card.oracle_id))throw Error('Invalid exact identity');
         if(oracle && oracle!==card.oracle_id)fail('mixed-gameplay-identities');
         oracle=card.oracle_id;

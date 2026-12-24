@@ -93,6 +93,8 @@
         img.addEventListener("error", () => { img.hidden = true; fallback.hidden = false; }, { once: true });
         img.src = image;
         box.append(img);
+        const finish = selected(item);
+        if (finish) ui.enhance(img, card, finish, { compact: !large });
       }
       box.append(fallback);
       frame.append(box);

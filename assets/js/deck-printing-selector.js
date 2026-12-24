@@ -62,7 +62,7 @@
       if(active)[...$("printing-results").querySelectorAll("button")].find(b=>b.dataset.printing===active)?.focus({preventScroll:true});
       $("printing-more").hidden=visible.length>=matching.length&&!s.next;
       $("printing-more").disabled=s.loading||s.applying;
-      if(!s.loading&&!s.error)$("printing-status").textContent=`${s.catalogue.size} catalogue printings loaded${s.next?" · more available":" · all catalogue pages loaded"}. Showing ${visible.length} / ${matching.length} matching loaded editions; includes your saved edition.`;
+      if(!s.loading&&!s.error)$("printing-status").textContent=`${s.catalogue.size} catalogue printings loaded${s.next?" · more available":s.rejected?" · partial catalogue, some records excluded":" · all catalogue pages loaded"}. Showing ${visible.length} / ${matching.length} matching loaded editions; includes your saved edition.`;
     }
     $("printing-results").addEventListener("click",event=>{
       const b=event.target.closest("button[data-printing]"),s=session;if(!b||!s||s.applying)return;
@@ -87,6 +87,7 @@
         if(result.nextPage&&(result.nextPage===page||(!reset&&s.pages.has(result.nextPage))))throw Error("The catalogue repeated a page. Retry the printing lookup.");
         if(reset){s.cards=new Map([[s.original.id,s.original]]);s.catalogue=new Set();s.pages=new Set();s.limit=24;}
         for(const card of result.cards){s.cards.set(card.id,card);s.catalogue.add(card.id);}
+        s.rejected=(reset?0:s.rejected||0)+(result.rejected||0);
         s.pages.add(page);s.next=result.nextPage;s.limit=reset?24:s.limit+24;
       } catch(error) {
         if(live(s)&&s.request===controller&&error.name!=="AbortError"){s.error=true;$("printing-status").textContent=`${error.message} Your deck is unchanged.`;$("printing-retry").hidden=false;}

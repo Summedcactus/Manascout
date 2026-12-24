@@ -26,7 +26,7 @@ test('material verification does not alter exact selected finish or serialized a
   }
   assert.equal(renderer.material(...fixture('wildfire')).optics, 'control');
   assert.equal(renderer.material(...fixture('soul-stone-cosmic')).label, 'Cosmic Foil');
-  assert.equal(renderer.material(...fixture('soul-stone-cosmic')).optics, 'illustrative');
+  assert.equal(renderer.material(...fixture('soul-stone-cosmic')).optics, 'control');
 });
 
 test('unresolved and conflicting material data retains honest names and no speculative foil map', () => {

@@ -70,8 +70,13 @@ test('identity metadata, exact finishes and selected printing survive version-1 
 test('old version-1 drafts without generation metadata remain readable; hostile metadata is bounded',()=>{
  const d=model.createDeck(),old=store.decodeBackup(store.encodeBackup(d));assert.equal(old.generation,undefined);const restored=store.sanitizeDeck({...d,generation:{version:1,primaryStyle:'<script>',targets:{ramp:Infinity},counts:{land:36},priorities:{ramp:'heavy',unexpected:'secret'}}});assert.equal(restored.generation.primaryStyle,'');assert.deepEqual(restored.generation.targets,{});assert.deepEqual(restored.generation.priorities,{ramp:'heavy'});assert.equal(restored.schemaVersion,1);
 });
-test('three styles and combo searches remain bounded at twelve candidate pages',async()=>{
- const f=identityFixture(),client=fakeClient(f);await run(f,{primaryStyle:'tribal:vampire',secondaryStyle:'tokens',tertiaryStyle:'aristocrats',priorities:{combo:'some'}},client);assert.ok(client.calls.filter(c=>c.kind==='pool').reduce((n,c)=>n+c.options.pages,0)<=12);
+test('three styles and combo searches stay within twelve role pages plus one exact recovery per unpriced basic',async()=>{
+ const f=identityFixture(),client=fakeClient(f);await run(f,{primaryStyle:'tribal:vampire',secondaryStyle:'tokens',tertiaryStyle:'aristocrats',priorities:{combo:'some'}},client);
+ const queries=client.calls.filter(c=>c.kind==='pool');
+ const recoveries=queries.filter(c=>c.options.prints);
+ assert.ok(queries.filter(c=>!c.options.prints).reduce((n,c)=>n+c.options.pages,0)<=12);
+ assert.deepEqual(recoveries.map(c=>c.q).sort(),['!"Mountain" t:basic t:land','!"Plains" t:basic t:land','!"Swamp" t:basic t:land']);
+ assert.ok(recoveries.every(c=>c.options.pages===1 && c.options.order==='eur'));
 });
 test('English plural creature references are normalised without inventing tribes from pronouns',()=>{
  const c={frontType:'Legendary Creature — Elf Druid',frontText:'Elves you control get +1/+1.',colorIdentity:['G']};assert.equal(identity.analyse([c]).styles[0].key,'tribal:elf');assert.ok(!identity.analyse([{...c,frontText:'This spell costs less to cast.'}]).styles.some(x=>x.key.startsWith('tribal:')));

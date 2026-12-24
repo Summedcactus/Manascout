@@ -799,8 +799,21 @@
       commitState(entry ? model.moveOne(deck, entry.key, "signature", owner.id) : model.add(deck, current, { zone: "signature", finish: currentFinish, assignedTo: owner.id }), `Assigned ${current.name} as ${owner.name}'s signature spell.`);
     } catch (error) { message(error.message); }
   });
+  const generationFields = ["generation-bracket", "generation-budget", "generation-custom-budget", "generation-strategy", "generation-curve", "generation-randomness", "generation-secondary", "generation-tertiary", "generation-ramp", "generation-draw", "generation-removal", "generation-wipes", "generation-protection", "generation-tutors", "generation-combo", "generation-adherence"];
+  const generationDefaults = Object.fromEntries(generationFields.map(id => [id, $(id).value]));
+  function generationInput() {
+    if (!generator || generator.context(deck)) return deck;
+    const commander = deck.entries.find(entry => entry.zone === "commander");
+    return commander ? { ...deck, selection: commander } : deck;
+  }
+  $("open-generation")?.addEventListener("click", () => {
+    closePreview();
+    activatePanel("deck");
+    $("generation-heading").focus();
+  });
   function syncGeneration() {
-    const assigned = generator?.context(deck);
+    const input = generationInput();
+    const assigned = generator?.context(input);
     let validRole = false;
     if (assigned) {
       const keys = new Set([...assigned.commanders.map(e => e.key), assigned.seed.key]);
@@ -809,26 +822,43 @@
     }
     if (!validRole && $("generation-controls").contains(document.activeElement)) $("preview-add").focus({ preventScroll: true });
     $("generation-controls").hidden = !validRole;
+    if ($("open-generation")) $("open-generation").hidden = !validRole;
+    if ($("generation-leaders")) $("generation-leaders").textContent = assigned ?
+      [...new Set([...assigned.commanders, assigned.seed])].map(entry => {
+        const c = deck.cards[entry.printingId];
+        return c.name + " · " + c.setCode + " #" + c.collectorNumber + " · " + entry.finish;
+      }).join(" + ") : "";
     $("generate-deck").disabled = !!generationJob || !validRole || loading || refreshing;
     $("generate-deck").textContent = generationJob ? "Generating…" : "Generate Deck";
     $("generate-deck").setAttribute("aria-busy", String(!!generationJob));
     $("cancel-generation").hidden = !generationJob;
-    const suggested = generator?.strategies(deck) || [];
+    const suggested = generator?.strategies(input) || [];
     const key = deck.id + ":" + (assigned?.commanders.map(e=>e.printingId).join(":") || assigned?.seed.printingId || "") + ":" + suggested.map(x=>x.value).join(":");
     const primary=$("generation-strategy"), secondary=$("generation-secondary"), tertiary=$("generation-tertiary");
     const commanderChanged=primary.dataset.identity !== key;
     const draftChanged=primary.dataset.deck!==deck.id;
     const savedIdentity=draftChanged?deck.generation:null;
-    if(savedIdentity)for(const k of ["ramp","draw","removal","wipes","protection","tutors","combo","adherence"])if(savedIdentity.priorities[k])$("generation-"+k).value=savedIdentity.priorities[k];
-    const savedPrimary=savedIdentity?.primaryStyle;
+    const settings=deck.generationSettings || {};
+    if (draftChanged) {
+      for (const id of generationFields) {
+        const fallback = savedIdentity?.[id.slice(11)] ?? generationDefaults[id];
+        const control = $(id);
+        control.value = settings[id] ?? String(fallback);
+        if (control.selectedIndex === -1) control.value = generationDefaults[id];
+      }
+      $("generation-custom-label").hidden = $("generation-budget").value !== "custom";
+      $("generation-status").textContent = deck.generation ? "Saved generation settings restored." : "Build around this assigned printing.";
+    }
+    if(savedIdentity&&!deck.generationSettings)for(const k of ["ramp","draw","removal","wipes","protection","tutors","combo","adherence"])if(savedIdentity.priorities[k])$("generation-"+k).value=savedIdentity.priorities[k];
+    const savedPrimary=settings["generation-strategy"] ?? savedIdentity?.primaryStyle;
     const selectedPrimary=commanderChanged?(suggested.some(x=>x.value===savedPrimary)?savedPrimary:"auto"):primary.value || "auto";
     const effectivePrimary=selectedPrimary==="auto"?suggested[0]?.value:selectedPrimary;
-    const selectedSecondary=commanderChanged?savedIdentity?.secondaryStyle||"":secondary.value;
+    const selectedSecondary=commanderChanged?settings["generation-secondary"] ?? savedIdentity?.secondaryStyle ?? "":secondary.value;
     const effectiveSecondary=suggested.some(x=>x.value===selectedSecondary&&x.value!==effectivePrimary)?selectedSecondary:"";
     for(const [select, selected, blocked, first] of [
       [primary,selectedPrimary,[],"Auto · " + (suggested[0]?.label || "analyse after commander selection")],
       [secondary,effectiveSecondary,[effectivePrimary],"None"],
-      [tertiary,commanderChanged?savedIdentity?.tertiaryStyle||"":tertiary.value,[effectivePrimary,effectiveSecondary],"None"]
+      [tertiary,commanderChanged?settings["generation-tertiary"] ?? savedIdentity?.tertiaryStyle ?? "":tertiary.value,[effectivePrimary,effectiveSecondary],"None"]
     ]) {
       const choices=suggested.filter(x=>!blocked.includes(x.value));
       const choiceKey=key+":"+blocked.join(":");
@@ -856,13 +886,15 @@
     syncGeneration();
   }
   $("cancel-generation").addEventListener("click", () => { cancelGeneration(); $("generate-deck").focus({ preventScroll: true }); });
-  for (const id of ["generation-bracket", "generation-budget", "generation-custom-budget", "generation-strategy", "generation-curve", "generation-randomness", "generation-secondary", "generation-tertiary", "generation-ramp", "generation-draw", "generation-removal", "generation-wipes", "generation-protection", "generation-tutors", "generation-combo", "generation-adherence"]) $(id).addEventListener("change", () => {
+  for (const id of generationFields) $(id).addEventListener("change", () => {
     cancelGeneration("Generation cancelled because deck options changed.");
     $("generation-custom-label").hidden = $("generation-budget").value !== "custom";
     syncGeneration();
+    const generationSettings = Object.fromEntries(generationFields.map(key => [key, $(key).value]));
+    commitState(model.edit(deck, { generationSettings }), "Generation settings updated.");
   });
   $("generate-deck").addEventListener("click", async () => {
-    if (!generator?.context(deck) || $("generate-deck").disabled || $("generation-controls").hidden || generationJob || loading) return;
+    if (!generator?.context(generationInput()) || $("generate-deck").disabled || $("generation-controls").hidden || generationJob || loading) return;
     cancelDiscovery("Discovery cancelled while generating a deck.");
     const snapshot = deck;
     const job = { controller: new AbortController(), snapshot, analytics:generationProperties(snapshot), analyticsFinished:false };
@@ -870,14 +902,14 @@
     window.ManaScoutAnalytics?.track("deck_generation_start",{...job.analytics,bracket_selected:Number($("generation-bracket").value)});
     const active = () => generationJob === job && !job.controller.signal.aborted && deck === snapshot;
     try {
-      const replaces = generator.needsConfirmation(snapshot);
+      const replaces = generator.needsConfirmation(generationInput());
       if (replaces) {
         const confirmed = await confirmAction("Generate a new deck around this card?", "Existing manual/generated contents will be replaced. The selected printing and finish, and assigned commanders, are preserved. A recovery snapshot will be kept before replacement. You can also download a JSON backup here.", "Generate");
         if (!active()) return;
         if (!confirmed) { cancelGeneration(); return; }
       }
       if ($("generation-budget").value === "custom" && !$("generation-custom-budget").value.trim()) throw Error("Enter a custom GBP budget, or choose No limit.");
-      const result = await generator.generate(snapshot, {
+      const result = await generator.generate(generationInput(), {
         bracket: $("generation-bracket").value, budget: $("generation-budget").value === "custom" ? $("generation-custom-budget").value : $("generation-budget").value,
         strategy: $("generation-strategy").value,
         secondaryStyle: $("generation-secondary").value, tertiaryStyle: $("generation-tertiary").value,
@@ -1019,6 +1051,9 @@
     cancelGeneration("Generation cancelled because the active draft changed.");
     cancelDiscovery("Discovery cancelled because the active draft changed.");
     clearTimeout(saveTimer);
+    delete $("generation-strategy").dataset.deck;
+    delete $("generation-strategy").dataset.identity;
+    for (const key of ["strategy","secondary","tertiary"]) delete $("generation-"+key).dataset.choices;
     deck = record.deck; savedToken = record.token || null; dirty = !!record.dirty || markDirty; storagePaused = false; lastSaveError = "";
     if (record.recovered) { deck = { ...deck, id: model.newId(), revision: 0 }; savedToken = null; dirty = true; note = "Recovered a previous snapshot as a new draft. The damaged original was left untouched."; }
     current = null; currentFinish = ""; closePreview();

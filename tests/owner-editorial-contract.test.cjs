@@ -63,7 +63,7 @@ test("Sol Ring handoffs distinguish the Deadpool variants, Dogmeat and the exact
   assert.equal(art.oracle_id, pool.oracle_id);
   assert.equal(art.oracle_id, dog.oracle_id);
   assert.notEqual(art.illustration_id, pool.illustration_id);
-  assert.equal(materials.material(pool, "foil").profile, "unavailable");
+  assert.equal(materials.material(pool, "foil").profile, "dazzlefoil");
   const ordinary = exact(html, "who/245", "foil");
   const surge = exact(html, "who/836", "foil");
   assert.equal(ordinary.illustration_id, surge.illustration_id);

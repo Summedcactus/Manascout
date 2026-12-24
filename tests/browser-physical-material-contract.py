@@ -17,9 +17,13 @@ PROFILES = {
     'rhystic-confetti': 'confettifoil', 'liliana-textured': 'textured',
     'norn-step-phyrexian': 'stepandcompleat', 'smaug-gleaming': 'gleaminggold',
     'enduring-fracture': 'fracturefoil', 'abyssal-mana': 'manafoil', 'facet-colossus': 'facetfoil',
-    'ulamog-double-rainbow': 'doublerainbow', 'mana-crypt-neon': 'unavailable',
-    'ral-raised': 'unavailable', 'soul-stone-cosmic': 'cosmicfoil', 'spider-week-nine': 'foil',
+    'ulamog-double-rainbow': 'doublerainbow', 'mana-crypt-neon': 'neonink',
+    'ral-raised': 'raisedfoil', 'soul-stone-cosmic': 'cosmicfoil', 'spider-week-nine': 'foil',
 }
+for sample in json.loads((ROOT / 'docs/research/materials-2026.json').read_text())['examples']:
+    if sample['catalogueTreatment']:
+        LEDGER[sample['key']] = sample
+        PROFILES[sample['key']] = sample['catalogueTreatment']
 PAIRS = {'sol-surge': 'sol-traditional', 'unfinity-galaxy': 'unfinity-traditional', 'rhystic-confetti': 'rhystic-regular',
          'enduring-fracture': 'enduring-traditional', 'smaug-gleaming': 'smaug-regular'}
 HARNESS = '''<!doctype html><html lang="en"><meta charset="utf-8">
@@ -125,7 +129,7 @@ def inspect_profile(page, name, expected, frames, width):
     left = face.screenshot()
     manual(page, [0, 0], [.95, .75])
     moving_light = pixels_difference(left, face.screenshot())
-    if expected in ('nonfoil', 'unavailable'):
+    if expected in ('nonfoil', 'unavailable', 'cosmicfoil'):
         assert moving_light == 0, (name, width, moving_light)
         expect(reflection).to_have_css('display', 'none')
     else:
@@ -163,7 +167,10 @@ def optical_controls(page, frames, width):
             manual(page, [0, 0], light)
             state = page.locator('.ms-physical').evaluate_all('''hosts => hosts.map(host =>
               ['--rx', '--ry', '--px', '--py'].map(name => host.style.getPropertyValue(name)))''')
-            assert state[0] == state[1]
+            if right == 'soul-stone-cosmic':
+                assert not any(state[1])
+            else:
+                assert state[0] == state[1]
             measurements.append(pixels_difference(faces.nth(0).screenshot(), faces.nth(1).screenshot()))
         assert all(measurements), (left, right, width)
         if frames:

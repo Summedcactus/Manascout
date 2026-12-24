@@ -574,3 +574,18 @@
   .deck-studio .ds-header { flex-wrap: wrap; row-gap: 0; }
   .deck-studio .ds-header nav { flex-basis: 100%; gap: 16px; font-size: 12px; }
 }
+
+.deck-studio #generation-controls {
+  flex: 0 0 auto;
+  padding: clamp(12px, 3vw, 22px);
+  border: 1px solid var(--ds-line);
+  border-radius: 14px;
+  background: linear-gradient(135deg, #8f273338, transparent 65%), #15151c;
+  container-type: inline-size;
+}
+.deck-studio #generation-controls h3 { margin: .2em 0; font-size: 1.35rem; }
+.deck-studio #generation-controls summary { cursor: pointer; padding-block: 12px; font-weight: 650; }
+.deck-studio #generation-controls label { font-size: .83rem; }
+.deck-studio #generation-controls .ds-generation-actions { margin-block: 12px; }
+.deck-studio #generation-controls .ds-generation-fields { grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); }
+.deck-studio #generation-controls fieldset { min-width: 0; }

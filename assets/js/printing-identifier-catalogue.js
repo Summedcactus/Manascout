@@ -44,11 +44,13 @@
       const candidates = new Map(state.candidates);
       const visited = new Set(state.visited);
       let next = state.next;
-      let blocked = false;
+      let blocked = !!state.blocked;
+      let reported = state.reported;
+      const accepted = new Set(state.accepted);
       let error = null;
       for (let page = 0; next && page < budget; page++) {
         const address = transport.searchPageUrl(next);
-        if (!address || visited.has(address)) {
+        if (!address || visited.has(address) || visited.size >= 512) {
           blocked = true;
           next = "";
           break;
@@ -59,9 +61,19 @@
             throw fail("This catalogue page was incomplete.");
           }
           visited.add(address);
+          if (Number.isSafeInteger(list.total_cards)) {
+            if (reported !== undefined && reported !== list.total_cards) blocked = true;
+            reported = list.total_cards;
+          }
           for (const row of list.data) {
-            const item = model.candidate(row);
-            if (item?.record.oracleId && item.record.oracleId === state.oracle) candidates.set(item.record.id, item);
+            const card = model.printing.archiveRecord(row, state.oracle);
+            const item = card && model.candidate(card);
+            if (!item || accepted.has(item.record.id)) {
+              blocked = true;
+              continue;
+            }
+            accepted.add(item.record.id);
+            candidates.set(item.record.id, item);
           }
           next = list.has_more ? transport.searchPageUrl(list.next_page) : "";
           if (list.has_more && !next) blocked = true;
@@ -71,7 +83,8 @@
           break;
         }
       }
-      return { ...state, candidates, visited, next, blocked, error };
+      if (!next && reported !== undefined && accepted.size !== reported) blocked = true;
+      return { ...state, candidates, visited, next, blocked, error, accepted, reported };
     }
 
     async function begin(session, signal) {

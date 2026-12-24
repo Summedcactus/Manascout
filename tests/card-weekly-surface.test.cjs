@@ -27,7 +27,7 @@ test('etching, classic foil, unavailable finishes and conflicting metadata remai
   assert.equal(printing.surface(cards[4], 'foil'), 'foil');
   assert.equal(printing.surface({ finishes: ['foil'], promo_types: ['surgefoil', 'galaxyfoil'] }, 'foil'), 'unavailable');
   const rainbow = { finishes: ['foil'], promo_types: ['rainbowfoil'] };
-  assert.equal(printing.surface(rainbow, 'foil'), 'unavailable');
+  assert.equal(printing.surface(rainbow, 'foil'), 'rainbowfoil');
   assert.equal(printing.finishLabel('foil', rainbow), 'Rainbow Foil');
   assert.equal(printing.language('JA'), 'Japanese');
   assert.equal(printing.language('en'), 'English');

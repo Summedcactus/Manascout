@@ -12,7 +12,7 @@ Ask for a second, neutral-light photo if a seller offers several colours in the 
 
 ## What the Neon Ink comparison shows
 
-The [Foil Lab’s Neon Ink example](preset:preferred) preserves the exact #17a artwork and uses a plain preview on that side. The Traditional Foil Rhystic Study beside it does use simulated light. Use #17a’s credited scan to check the art and collector identity. The Traditional Foil next to it demonstrates lighting on a different card. It cannot tell you which regions of #17a reflect light, where the optical edge of the ink lies or how vivid the physical treatment will be.
+The [Foil Lab’s Neon Ink example](preset:preferred) uses the exact #17a artwork. Compare its yellow accents with the other colours in the Mana Crypt guide. The soft glow is a digital illustration. It does not establish which areas reflect light or how vivid the ink will look in person.
 
 Mayer’s design appears across the other #17 suffixes too, so recognise the design first and check the colour variant second. That's a reason to confirm both the suffix and the colour. For ordinary #17, use the finish selector to choose the conventional foil or nonfoil. For #17a, the foil label alone omits the most useful part of the listing.
 

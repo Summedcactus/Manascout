@@ -124,7 +124,12 @@
     let strategy = o.strategy;
     const rates = o.budget === null ? null : await client.exchangeRates({ signal });
     check(signal);
-    function price(c) { return rates ? pricing.priceValue(c, c.finish, rates) : 0; }
+    const priceCache = new WeakMap();
+    function price(c) {
+      if (!rates) return 0;
+      if (!priceCache.has(c)) priceCache.set(c, pricing.priceValue(c, c.finish, rates));
+      return priceCache.get(c);
+    }
     const paid = c => price(c) !== null;
     if (o.budget !== null) {
       const seedCost = estimate(candidate, rates);
@@ -184,22 +189,30 @@
     const ci = colors.length ? `id<=${colors.join("").toLowerCase()}` : "id=c";
     const base = `${ci} -t:land`;
     const order = o.budget === null ? "edhrec" : "eur";
-    // At most 12 search pages including commander discovery; never fetch each card separately.
+    // A price-only sort on every pool crowds out useful spells with low-cost bulk.
+    // Keep price-ordered alternatives for scarce slots, including secondary themes.
+    const utilityOrder = o.budget === null || o.budget - estimate(candidate, rates).total >= 100 ? "edhrec" : "eur";
+    // At most 13 role and commander pages, plus up to five basic recoveries; never fetch each card separately.
     const supportedPackages = o.priorities.combo === "none" ? [] : deckIdentity.packages.filter(p=>styles.some(k=>p.styles.includes(k)));
     const extraQueries = styles.filter(Boolean).slice(1).map(k=>deckIdentity.definition(k).query);
     if(o.priorities.combo!=="none")extraQueries.push('(o:untap or o:copy or o:"return")', ...supportedPackages.flatMap(p=>p.cards.map(name=>`!"${name}"`)));
     const queries = [
       { q: `${ci} t:basic t:land -t:snow`, order: "name" },
       { q: `${ci} t:land -t:basic`, order },
-      { q: `${base} (o:"add" or o:"search your library" or o:"additional land")`, order },
-      { q: `${base} (o:"draw" or o:"look at" or o:"exile the top")`, order },
-      { q: `${base} (o:"destroy" or o:"exile" or o:"counter target" or o:"damage to")`, order },
+      { q: `${base} (o:"add" or o:"search your library" or o:"additional land")`, order: "edhrec" },
+      { q: `${base} (o:"draw" or o:"look at" or o:"exile the top")`, order: "edhrec" },
+      { q: `${base} (o:"destroy" or o:"exile" or o:"counter target" or o:"damage to")`, order: utilityOrder },
       { q: `${base} (o:"destroy all" or o:"exile all" or o:"each creature gets" or o:"damage to each creature")`, order },
-      { q: `${base} (o:"hexproof" or o:"indestructible" or o:"graveyard" or o:"phase out")`, order },
-      { q: `${base} ${styleDefinition.query}`, order, pages: 2 },
+      { q: `${base} (o:"hexproof" or o:"indestructible" or o:"graveyard" or o:"phase out")`, order: utilityOrder },
+      { q: `${base} ${styleDefinition.query}`, order: utilityOrder, pages: 2 },
       ...(extraQueries.length ? [{ q: `${base} (${extraQueries.join(" or ")})`, order }] : []),
-      { q: `${base} (o:"each opponent" or o:"creatures you control get" or o:"trample" or o:"double strike" or o:"win the game")`, order }
+      { q: `${base} (o:"each opponent" or o:"creatures you control get" or o:"trample" or o:"double strike" or o:"win the game")`, order: utilityOrder }
     ];
+    // A high ramp preference needs cheap, reusable sources, not just cards
+    // mentioning mana in combat or on the reverse face.
+    if (o.priorities.ramp === "heavy") {
+      queries.push({ q: base + ' mv<=3 (o:"{T}: Add" or o:"basic land card")', order });
+    }
     const found = new Map();
     for (let i = 0; i < queries.length; i++) {
       check(signal); progress(`Loading role pool ${i + 1}/${queries.length} · ${i}/${queries.length} complete…`);
@@ -216,7 +229,15 @@
     // No land destruction, extra turns or one-mana accelerants are slipped into casual targets.
     let pool = [...found.values()].filter(c => fits(c, colors) && validCard(c, client) && paid(c) && powerAllowed(c, o) && (o.priorities.tutors !== "none" || !deckIdentity.features(c).has("tutor")));
     const optimistic=quality.composition({entries:pool.map(c=>({printingId:c.id,quantity:1,zone:"main"})),cards:Object.fromEntries(pool.map(c=>[c.id,c]))});
-    pool=pool.filter(c=>quality.supported(quality.profile(c),optimistic).length===0);
+    // Fourteen Dragons somewhere in a search result do not support a Dragon
+    // discount in a Goblin deck. Restrict tribal dependencies before scoring.
+    const tribes = new Set([...styles, ...analysis.styles.map(s => s.key)]
+      .filter(key => key?.startsWith("tribal:")).map(key => "tribe:" + key.slice(7)));
+    pool = pool.filter(c => {
+      const profile = quality.profile(c);
+      return profile.deps.every(d => !d.startsWith("tribe:") || tribes.has(d)) &&
+        quality.supported(profile, optimistic).length === 0;
+    });
     const roleMap = new Map(pool.map(c => [c.id, classify(c)]));
     const useful = c => [...roleMap.get(c.id)].some(role=>(target[role]||0)>0);
     const jitter = new Map(pool.map(c => [c.id, random() * (o.randomness === "wild" ? 3 : o.randomness === "mixed" ? 1.2 : .15)]));
@@ -235,11 +256,46 @@
     const basicMap = { W: "Plains", U: "Island", B: "Swamp", R: "Mountain", G: "Forest" };
     const needed = colors.length ? colors : ["C"];
     const chosenBasics = needed.map(color => basics.filter(c => color === "C" ? c.name === "Wastes" : c.name === basicMap[color]).sort((a, b) => price(a) - price(b))[0]);
+    // Unique-card search may pick an unpriced promo. Look up one exact page
+    // per missing basic. In unlimited builds an outage may leave an explicitly
+    // unpriced legal representative, but cannot cause an unnecessary failure.
+    const quoted = c => ["GBP", "EUR", "USD"].some(currency =>
+      pricing.referencePrice(c, c.finish, currency) !== null);
+    for (const [i, color] of needed.entries()) {
+      const fallback = chosenBasics[i];
+      if (fallback && (o.budget !== null || quoted(fallback))) continue;
+      const name = basicMap[color] || "Wastes";
+      progress("Checking alternative " + name + " prices…");
+      let options;
+      try {
+        options = await at(name + " editions", () =>
+          client.candidates('!"' + name + '" t:basic t:land', { signal, prints: true, order: "eur", pages: 1 }));
+      } catch (error) {
+        if (!fallback || error.name === "AbortError" || signal?.aborted || !error.retryable) throw error;
+        continue;
+      }
+      check(signal);
+      const original = [...found.values()].find(c => basic(c) && c.name === name);
+      chosenBasics[i] = options.filter(c => basic(c) && c.name === name &&
+        (!original || original.oracleId === c.oracleId) && fits(c, colors) && validCard(c, client) &&
+        quoted(c) && paid(c) && powerAllowed(c, o)).sort((a, b) => price(a) - price(b))[0] || fallback;
+    }
     if (chosenBasics.some(c => !c)) throw Error("A suitable current basic-land printing or its budget price is missing. Your deck is unchanged.");
     const basicPrice = Math.min(...chosenBasics.map(price));
     const basicReserve = chosenBasics.reduce((n, c) => n + price(c), 0) + Math.max(0, target.land - chosenBasics.length) * basicPrice;
     // Reserve room for remaining cards; the final estimate is checked again after refresh.
-    function affordable(c, reserve = 0) { return o.budget === null || estimate(candidate, rates).total + price(c) + reserve <= o.budget; }
+    // Only additions and swaps change the immutable candidate. Estimate once per
+    // revision, not once per possible incoming spell. Always reprice after refresh.
+    let pricedCandidate, subtotal;
+    function affordable(c, reserve = 0) {
+      if (o.budget === null) return true;
+      if (candidate !== pricedCandidate) {
+        subtotal = estimate(candidate, rates).total;
+        pricedCandidate = candidate;
+      }
+      const value = price(c);
+      return value !== null && subtotal + value + reserve <= o.budget;
+    }
     const selectedPackages=[];
     const packageIds=new Set();
     for(const pack of supportedPackages) {
@@ -261,8 +317,18 @@
       const have = counts();
       const supportContext=quality.prepareScore(candidate);
       const choices = pool.filter(c => !land(c) && available(c) && useful(c) && affordable(c, basicReserve));
+      const slots = spellsNeeded - model.count(candidate, "main") + have.land;
+      // Do not spend the last pounds on one spell when cheaper role cards can
+      // still fill the remaining slots. This lower bound never assumes free copies.
+      let floor = 0, cutoff = 0;
+      if (o.budget !== null && slots > 1 && choices.length >= slots) {
+        const prices = choices.map(price).sort((a,b) => a - b);
+        floor = prices.slice(0, slots - 1).reduce((sum, value) => sum + value, 0);
+        cutoff = prices[slots - 1];
+      }
       let best = null, bestScore = -Infinity;
       for (const c of choices) {
+        if (floor && !affordable(c, basicReserve + floor + Math.max(0, cutoff - price(c)))) continue;
         const rs = roleMap.get(c.id);
         let score = 0;
         for (const r of rs) {
@@ -278,12 +344,18 @@
         score += o.randomness === "reliable" ? Math.max(0, 2 - Math.log10(rank) / 2.5) : o.randomness === "wild" ? Math.min(1, Math.log10(rank) / 5) : 0;
         score += quality.score(c,supportContext)+quality.overlap(c,styles)+quality.curveScore(c,supportContext,o.curve);
         const mechanics=quality.profile(c);
+        if (have.ramp < target.ramp && rs.has("ramp")) score += mv(c) <= 3 ? 6 : -3;
         if(have.draw<target.draw&&!quality.supported(mechanics,supportContext.counts).length)score+=mechanics.drawKind.includes("engine")?1.5:mechanics.drawKind==="card advantage"?1:0;
         if(mechanics.blocksGraveyard&&styles.includes("graveyard"))score-=25;
         if(mechanics.tutorKind==="equipment"&&styles.includes("voltron")||mechanics.tutorKind==="creature"&&styles.some(k=>k.startsWith("tribal:")))score+=1.5;
         if(quality.profile(c).outlet&&(have.outlet||0)>=Math.max(3,target.outlet||3))score-=4+Math.max(0,(have.outlet||0)-(target.outlet||3))*1.5;
         score += jitter.get(c.id);
-        if (o.budget !== null) score -= price(c) * 1.5;
+        if (o.budget !== null) {
+          const remaining = Math.max(1, o.budget - subtotal - basicReserve);
+          const perSlot = remaining / Math.max(1, slots);
+          score -= price(c) * Math.min(1.5, 1 / perSlot);
+          if (perSlot >= 1 && o.randomness === "reliable" && rank < 1000) score += 2;
+        }
         if (score > bestScore) { bestScore = score; best = c; }
       }
       if (!best) throw Error("The bounded candidate pools cannot fill a coherent deck within these options. Try Auto, a higher budget or another commander. Your deck is unchanged.");
@@ -311,7 +383,9 @@
     const missing=Object.entries(composition.minima).filter(([role,n])=>!["land","landUtility"].includes(role)&&(counts()[role]||0)<n);
     if(missing.length)throw Error(`Not enough verified cards to meet ${styleDefinition.label} composition targets (${missing.map(([r,n])=>`${r}: ${counts()[r]||0}/${n}`).join(", ")}). Try lighter priorities, another style or a higher budget. Your deck is unchanged.`);
     // Prefer basics; reserve up to eight useful fixing/utility lands for coloured decks.
-    const nonbasics = pool.filter(c => land(c) && !basic(c) && available(c) && !/destroy target land|sacrifice[^\n.]*destroy[^\n.]*land/i.test(text(c)) && /add \{|any color|any colour|search your library[^\n.]*land/i.test(text(c))).sort((a, b) => ((composition.minima.landUtility ? Number(classify(b).has("landUtility"))-Number(classify(a).has("landUtility")) : 0) || price(a) - price(b) || (a.edhrecRank || 100000) - (b.edhrecRank || 100000)));
+    // A mono-colour deck gains little from paying a land drop to fix another colour.
+    const nonbasics = pool.filter(c => land(c) && !basic(c) && available(c) &&
+      (colors.length !== 1 || !/sacrifice it unless you pay|\{1\}, \{T\}: Add one mana of any color/i.test(text(c))) && !/destroy target land|sacrifice[^\n.]*destroy[^\n.]*land/i.test(text(c)) && /add \{|any color|any colour|search your library[^\n.]*land/i.test(text(c))).sort((a, b) => ((composition.minima.landUtility ? Number(classify(b).has("landUtility"))-Number(classify(a).has("landUtility")) : 0) || price(a) - price(b) || (a.edhrecRank || 100000) - (b.edhrecRank || 100000)));
     for (const c of nonbasics.slice(0, colors.length > 1 ? 8 : 3)) if (counts().land < target.land && affordable(c, (target.land - counts().land - 1) * basicPrice)) add(c);
     const weights = Object.fromEntries(needed.map(color => [color, 1]));
     for (const e of candidate.entries) for (const color of needed) weights[color] += ((candidate.cards[e.printingId].manaCost || "").match(new RegExp(`\\{[^}]*${color}[^}]*\\}`, "g")) || []).length * e.quantity;

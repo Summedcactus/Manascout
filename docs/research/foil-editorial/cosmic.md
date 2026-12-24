@@ -12,7 +12,7 @@ If you're comparing listings for #242, ask each seller to photograph the same th
 
 ## Where the Lab can help
 
-The [Traditional versus Cosmic preset](preset:preferred) pairs this Soul Stone with Traditional Foil Rhystic Study. You’re seeing different artwork, print frames and colours as well as the two material models. Move one light and try following the narrow bands on the Cosmic demonstration. Their exact structure and coverage are uncalibrated. The Lab is useful for talking about how a highlight moves, without treating a generated pattern as a visual fingerprint for an authentic card.
+The [Traditional versus Cosmic preset](preset:preferred) pairs this Soul Stone with Traditional Foil Rhystic Study. Cosmic stays flat so you can inspect the scan without a moving highlight. Check the appearance of the foil on the physical card. The artwork, frames and colours also differ between these examples.
 
 If you’re thinking about [Galaxy Foil](treatment:galaxy), the Unfinity comparison concerns a separate printing family. The two finishes are easy to lump together when the picture has a space theme. A copy may be listed with a similar description even when the catalogue uses a different documented label. For “space foil” labels, start by matching the printing’s set and number to its documented treatment. Read the set and collector number, then ask the seller about the physical finish of the card they can show.
 
